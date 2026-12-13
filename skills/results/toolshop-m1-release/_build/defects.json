@@ -1,0 +1,361 @@
+[
+ {
+  "id": "01",
+  "title": "Mobile: the Filters button does not open, so search and sort cannot be used",
+  "sev": "Critical",
+  "pri": "P1",
+  "env": "mobile",
+  "tcs": "4, 5, 6, mobile cells of 7–10; BLOCK in 35, 36, 38, 41",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "02",
+  "title": "Product detail: the + button does not increase the quantity",
+  "sev": "Major",
+  "pri": "P1",
+  "env": "all",
+  "tcs": "13, 15; causes the badge results in 17, 18, 19",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "03",
+  "title": "Cart: every line price shows $00.00",
+  "sev": "Major",
+  "pri": "P1",
+  "env": "all",
+  "tcs": "18, 19 (these TCs stopped earlier at the badge because of TSBUG-02; confirmed in a follow-up check on 2026-12-12)",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "04",
+  "title": "Add to cart shows the error toast \"Oeps, something went wrong.\" although the product is added",
+  "sev": "Major",
+  "pri": "P2",
+  "env": "all",
+  "tcs": "15, 16",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "05",
+  "title": "Login: empty fields and a malformed email show only \"Invalid email or password\"",
+  "sev": "Major",
+  "pri": "P2",
+  "env": "all",
+  "tcs": "20, 21, 22, 25",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "06",
+  "title": "Search: the keyword ' OR '1'='1 lists unrelated products",
+  "sev": "Major",
+  "pri": "P1",
+  "env": "chrome",
+  "tcs": "42",
+  "sev_confirmed": "Major",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "07",
+  "title": "Sorting is reversed: Price (Low - High) and Name (A - Z) sort descending",
+  "sev": "Minor",
+  "pri": "P2",
+  "env": "all",
+  "tcs": "7, 8, 9, 10",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "08",
+  "title": "Contact: a selected Subject is ignored, so the form can never be sent",
+  "sev": "Minor",
+  "pri": "P2",
+  "env": "all",
+  "tcs": "27, 28, 29, 31",
+  "sev_confirmed": "Major",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "09",
+  "title": "Search responds slower on the RC",
+  "sev": "Minor",
+  "pri": "P3",
+  "env": "all",
+  "tcs": "35, 38",
+  "sev_confirmed": "Minor",
+  "cls": "Expected-value change (not a real FAIL)"
+ },
+ {
+  "id": "10",
+  "title": "Layout shift on the RC is much larger than on LIVE",
+  "sev": "Minor",
+  "pri": "P3",
+  "env": "chromium",
+  "tcs": "33, 34",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "11",
+  "title": "Menu label typo: \"Contakt\"",
+  "sev": "Trivial",
+  "pri": "P3",
+  "env": "all",
+  "tcs": "3",
+  "sev_confirmed": "Trivial",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "12",
+  "title": "Contact: the Subject list contains error texts as options",
+  "sev": "Trivial",
+  "pri": "P3",
+  "env": "all",
+  "tcs": "— (found while checking TSBUG-08 on 2026-12-12; no TC covers it)",
+  "sev_confirmed": "Trivial",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "13",
+  "title": "Contact form sends a request although First name, Last name or Email is empty (Chromium)",
+  "sev": "Minor",
+  "pri": "P3",
+  "env": "chromium",
+  "tcs": "27, 28, 29",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "14",
+  "title": "No security response headers on the site and the API",
+  "sev": "Major",
+  "pri": "P2",
+  "env": "chrome",
+  "tcs": "40",
+  "sev_confirmed": "Major",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "15",
+  "title": "Product detail loads slowly and shifts layout (Chromium)",
+  "sev": "Minor",
+  "pri": "P3",
+  "env": "chromium",
+  "tcs": "33 (Android), 34",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "16",
+  "title": "Adding a product that is already in the cart is lost: badge and quantity stay the same",
+  "sev": "Major",
+  "pri": "P1",
+  "et": "ET-TS-01-08, ET-TS-02-07",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "17",
+  "title": "Cart total is one cent short for some carts (e.g. $60.41 instead of $60.42)",
+  "sev": "Major",
+  "pri": "P1",
+  "et": "ET-TS-01-09, ET-TS-02-08",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "18",
+  "title": "Cart accepts quantity 0 and keeps the line after reload",
+  "sev": "Major",
+  "pri": "P2",
+  "et": "ET-TS-01-10, ET-TS-02-18",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "19",
+  "title": "Cart quantity is silently capped at 10",
+  "sev": "Major",
+  "pri": "P2",
+  "et": "ET-TS-01-11",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "20",
+  "title": "Decimal cart quantity 2.5 is silently saved as 2",
+  "sev": "Minor",
+  "pri": "P3",
+  "et": "ET-TS-01-12",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "21",
+  "title": "Cart delete button does nothing",
+  "sev": "Major",
+  "pri": "P1",
+  "et": "ET-TS-01-14, ET-TS-02-17",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "22",
+  "title": "Header logo image is broken (broken.png, 404)",
+  "sev": "Trivial",
+  "pri": "P3",
+  "et": "ET-TS-01-13",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "23",
+  "title": "Text errors: \"Sorth\", \"Serch\", \"Reltded products\", duplicated \"Total\" column header",
+  "sev": "Trivial",
+  "pri": "P3",
+  "et": "ET-TS-01-06 (header), ET-TS-02-14 (Errror), ET suggestion list",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "24",
+  "title": "Checkout: no \"Continue as Guest\" — only login is possible",
+  "sev": "Major",
+  "pri": "P2",
+  "et": "ET-TS-02-09",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "25",
+  "title": "Payment step shows the same Account name / Account number fields for every payment method",
+  "sev": "Major",
+  "pri": "P1",
+  "et": "ET-TS-02-12",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "26",
+  "title": "Bank Transfer accepts a non-numeric account number and HTML in the account name, and enables Confirm",
+  "sev": "Major",
+  "pri": "P1",
+  "et": "ET-TS-02-13",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "27",
+  "title": "Payment method \"Errror 304 - Missing Payment Gateway\" can be selected and Confirm is enabled",
+  "sev": "Major",
+  "pri": "P1",
+  "et": "ET-TS-02-14",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "28",
+  "title": "After login the user menu reads \"User Data not found\"",
+  "sev": "Minor",
+  "pri": "P3",
+  "et": "ET-TS-02-10",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "29",
+  "title": "Billing: City of spaces shows an empty red alert; the proceed button has no label",
+  "sev": "Minor",
+  "pri": "P3",
+  "et": "ET-TS-02-11",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "30",
+  "title": "Clicking the cart during the Payment step does not return to the cart",
+  "sev": "Minor",
+  "pri": "P3",
+  "et": "ET-TS-02-15",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — decision needed"
+ },
+ {
+  "id": "31",
+  "title": "Billing accepts Postcode \"abc!!\", State \"<b>x</b>\" and a 300-character address",
+  "sev": "Minor",
+  "pri": "P3",
+  "et": "ET-TS-02-16",
+  "found": "RC",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "32",
+  "title": "Cart: a rejected decimal quantity still changes the line total, so the lines no longer add up to the Total",
+  "sev": "Minor",
+  "pri": "P3",
+  "et": "ET-TS-01-01, ET-TS-02-04",
+  "found": "LIVE",
+  "recheck": "Re-checked 2026-12-12",
+  "sev_confirmed": "Major",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "33",
+  "title": "Cart page logs many \"TypeError: Cannot read properties of null (reading 'cart_items')\" errors",
+  "sev": "Trivial",
+  "pri": "P3",
+  "et": "ET-TS-01-04",
+  "found": "LIVE",
+  "recheck": "Seen on 2026-12-09; not re-checked.",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — record only"
+ },
+ {
+  "id": "34",
+  "title": "Payment: an invalid Card Holder Name shows an empty red alert",
+  "sev": "Minor",
+  "pri": "P3",
+  "et": "ET-TS-02-02",
+  "found": "LIVE",
+  "recheck": "Seen on 2026-12-09",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — record only"
+ }
+]

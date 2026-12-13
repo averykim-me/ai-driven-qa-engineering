@@ -1,0 +1,1922 @@
+{
+ "1": {
+  "tc": 1,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "Home showed 9 product cards, each with a name and a price in $0.00 format, from \"Combination Pliers $14.15\" to \"Thor Hammer $11.14\". Two cards are marked \"Out of stock\" (Combination Pliers, Long Nose Pliers).",
+  "note": "The browser console showed errors on Home: broken.png returned 404, which may be a missing image. There were also two 401 responses from /users/me plus a related \"Unauthorized\" error, which is normal when not logged in. None of these affect this TC.",
+  "harness_error": null,
+  "turns": 5,
+  "seconds": 21,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 1950,
+   "cache_read_input_tokens": 154094,
+   "output_tokens": 928,
+   "output_tokens_details": {
+    "thinking_tokens": 71
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 1950,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 495,
+     "cache_read_input_tokens": 39505,
+     "cache_creation_input_tokens": 544,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 544
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.06501080000000001,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:31:03.585Z"
+ },
+ "2": {
+  "tc": 2,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "After clicking \"page 2\", 9 products appeared (ECO Sledgehammer $17.75 … Mini Screwdriver $13.96), none of them from page 1, and each had a name and a $0.00-format price.",
+  "note": "The browser console showed 4 errors as soon as Home loaded, before any test step. I didn't look into them; they didn't affect this test. The URL stayed at \"#/\" on page 2, so the page number isn't in the address and you can't link to page 2 directly.",
+  "harness_error": null,
+  "turns": 9,
+  "seconds": 33,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 33340,
+   "cache_read_input_tokens": 246870,
+   "output_tokens": 1411,
+   "output_tokens_details": {
+    "thinking_tokens": 16
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 33340,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 581,
+     "cache_read_input_tokens": 41423,
+     "cache_creation_input_tokens": 125,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 125
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3443700000000001,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:31:51.229Z"
+ },
+ "3": {
+  "tc": 3,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "The top menu reads \"Home · Categories · Contakt · Sign in\" instead of \"Contact\", and the search button reads \"Serch\" instead of \"Search\".",
+  "note": "Outside this TC: the \"Home\" menu link points to \"#/contact\" instead of Home, and the \"Sort\" heading on Home is misspelled as \"Sorth\". These may need their own TCs or defect reports. The console showed 4 errors while Home loaded; I did not look into them.",
+  "harness_error": null,
+  "turns": 4,
+  "seconds": 16,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 44123,
+   "cache_read_input_tokens": 136991,
+   "output_tokens": 514,
+   "output_tokens_details": {
+    "thinking_tokens": 30
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 44123,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 339,
+     "cache_read_input_tokens": 52247,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.39069420000000005,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:32:07.326Z"
+ },
+ "4": {
+  "tc": 4,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "After entering \"Hammer\" and clicking search, \"Searched for: Hammer\" was shown with 6 products: Thor Hammer, Hammer, Claw Hammer with Fiberglass Handle, Court Hammer, Claw Hammer with Shock Reduction Grip, Claw Hammer. Every name contains \"Hammer\".",
+  "note": "These are outside this TC's expected result, so they don't affect the verdict. The search button reads \"Serch\" instead of \"Search\", and the sort heading reads \"Sorth\" instead of \"Sort\". The console showed 4 errors when the page loaded. I didn't check whether any Hammer products were missing from the results.",
+  "harness_error": null,
+  "turns": 9,
+  "seconds": 25,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 32414,
+   "cache_read_input_tokens": 242530,
+   "output_tokens": 1216,
+   "output_tokens_details": {
+    "thinking_tokens": 70
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32414,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 472,
+     "cache_read_input_tokens": 40469,
+     "cache_creation_input_tokens": 153,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 153
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.33219400000000004,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:32:32.081Z"
+ },
+ "5": {
+  "tc": 5,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "After searching \"zzqxv\", the caption \"Searched for: zzqxv\" appeared with the text \"0 products found for 'zzqxv'\", and no product cards were listed (0 found).",
+  "note": "These defects are outside this test case: the search button is labelled \"Serch\" instead of \"Search\", and the page also shows \"Contakt\" and \"Sorth\". The browser console showed 4 errors when Home loaded. The category filter list contains many leftover test categories such as \"qa-cat-…\" and a very long \"aaaa…\" name.",
+  "harness_error": null,
+  "turns": 9,
+  "seconds": 26,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 33798,
+   "cache_read_input_tokens": 285468,
+   "output_tokens": 1188,
+   "output_tokens_details": {
+    "thinking_tokens": 76
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 33798,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 355,
+     "cache_read_input_tokens": 41922,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.35130160000000005,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:32:58.109Z"
+ },
+ "6": {
+  "tc": 6,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "Searching \"hammer\" showed \"Searched for: hammer\" and 6 products (Thor Hammer, Hammer, Claw Hammer with Fiberglass Handle, Court Hammer, Claw Hammer with Shock Reduction Grip, Claw Hammer), exactly the same list in the same order as the search for \"Hammer\".",
+  "note": "Outside this TC: the search button is labelled \"Serch\" (likely a typo defect), and the console showed 4 errors on Home load. No \"Sledgehammer\" appeared in either search; I didn't check whether one exists on this site.",
+  "harness_error": null,
+  "turns": 9,
+  "seconds": 32,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 32369,
+   "cache_read_input_tokens": 282559,
+   "output_tokens": 1414,
+   "output_tokens_details": {
+    "thinking_tokens": 130
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32369,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 564,
+     "cache_read_input_tokens": 40493,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.34380779999999994,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:33:30.235Z"
+ },
+ "7": {
+  "tc": 7,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "With \"Price (Low - High)\" selected, page 1 listed prices in descending order: $125.23, $119.24, $100.79, $80.19, $73.59, $66.54, $58.48, $48.41, $46.50.",
+  "note": "The \"Price (Low - High)\" option is tied to the value \"price,desc\" and \"Price (High - Low)\" to \"price,asc\", so the labels and values look swapped. The name options are swapped too, but I did not run those sorts. Small extras: the heading is misspelled \"Sorth\", and the console had 4 errors on page load. I checked page 1 only (9 products).",
+  "harness_error": null,
+  "turns": 8,
+  "seconds": 26,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 32173,
+   "cache_read_input_tokens": 242310,
+   "output_tokens": 1248,
+   "output_tokens_details": {
+    "thinking_tokens": 31
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32173,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 609,
+     "cache_read_input_tokens": 40283,
+     "cache_creation_input_tokens": 98,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 98
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.33086200000000004,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:33:56.646Z"
+ },
+ "8": {
+  "tc": 8,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "After selecting \"Name (A - Z)\" in the Home sort menu, page 1 listed products in descending order: \"Wood Saw\", \"Thor Hammer\", \"Slip Joint Pliers\", \"Sledgehammer\", \"Sheet Sander\", \"Random Orbit Sander\", \"Pliers\", \"Phillips Screwdriver\", \"Open-end Spanners (Set)\".",
+  "note": "Likely cause: the menu labels are attached to the wrong values. \"Name (A - Z)\" has the value `name,desc` and \"Name (Z - A)\" has `name,asc`. The price options are also reversed: \"Price (High - Low)\" is `price,asc`. The sort heading is misspelled \"Sorth\". The page logged 4 console errors from when it loaded; I did not look into them.",
+  "harness_error": null,
+  "turns": 8,
+  "seconds": 23,
+  "usage": {
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 31905,
+   "cache_read_input_tokens": 202522,
+   "output_tokens": 895,
+   "output_tokens_details": {
+    "thinking_tokens": 38
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 31905,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 321,
+     "cache_read_input_tokens": 39990,
+     "cache_creation_input_tokens": 123,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 123
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.31369240000000004,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:34:19.876Z"
+ },
+ "9": {
+  "tc": 9,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "Searching \"Hammer\" correctly listed only 6 Hammer products, but \"Price (Low - High)\" ordered them by descending price, from $20.14 (Claw Hammer with Fiberglass Handle) down to $11.14 (Thor Hammer).",
+  "note": "The sort labels are swapped against their values: \"Price (Low - High)\" sends price,desc, \"Price (High - Low)\" sends price,asc, and \"Name (A - Z)\" sends name,desc. The sort panel heading is misspelled \"Sorth\". After sorting, the search box was empty even though the \"Searched for: Hammer\" filter stayed on. The page showed 4 console errors on load.",
+  "harness_error": null,
+  "turns": 11,
+  "seconds": 31,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 33836,
+   "cache_read_input_tokens": 246482,
+   "output_tokens": 1715,
+   "output_tokens_details": {
+    "thinking_tokens": 65
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 33836,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 615,
+     "cache_read_input_tokens": 41960,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.35434039999999994,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:34:50.453Z"
+ },
+ "10": {
+  "tc": 10,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "With \"Price (Low - High)\" selected, page 1 ran from $125.23 down to $46.50, and page 2 showed $38.51, $20.33, $20.14, $18.63, $17.75, $14.24, $14.15, $14.14, $13.96. Its first price ($38.51) is lower than page 1's last ($46.50), and its prices fall instead of rise.",
+  "note": "Likely cause: the dropdown's option values are swapped (\"Price (Low - High)\" sends `price,desc`, \"Price (High - Low)\" sends `price,asc`, \"Name (A - Z)\" sends `name,desc`). The page order stays the same across pages, but in the wrong direction. The sort heading is misspelled \"Sorth\", and the console showed 4 errors from page load.",
+  "harness_error": null,
+  "turns": 14,
+  "seconds": 37,
+  "usage": {
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 34791,
+   "cache_read_input_tokens": 370978,
+   "output_tokens": 1963,
+   "output_tokens_details": {
+    "thinking_tokens": 80
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 34791,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 703,
+     "cache_read_input_tokens": 42915,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3918636,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:35:27.161Z"
+ },
+ "11": {
+  "tc": 11,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "After clicking \"Pliers\" (the first in-stock product), the detail page at #/product/2 showed the name \"Pliers\", the price \"$12.01\" (same as the Home card) and a full description text (\"Reliable general-purpose pliers crafted from drop-forged carbon steel…\").",
+  "note": "The first Home card \"Combination Pliers\" was \"Out of stock\" and was skipped. Unrelated likely bugs: the menu shows \"Contakt\" and its \"Home\" link points to #/contact; the pages show the typos \"Sorth\", \"Serch\" and \"Reltded products\"; 4 console errors on load.",
+  "harness_error": null,
+  "turns": 7,
+  "seconds": 24,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 35493,
+   "cache_read_input_tokens": 168664,
+   "output_tokens": 921,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 35493,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 519,
+     "cache_read_input_tokens": 43617,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3361368,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:35:51.518Z"
+ },
+ "12": {
+  "tc": 12,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "The first in-stock product on Home was \"Pliers\" at $12.01, and its detail page (#/product/2) shows the heading \"Pliers\", unit price $12.01 and a full description (\"Reliable general-purpose pliers crafted from drop-forged carbon steel…\").",
+  "note": "These are outside this test case: the \"Home\" menu link points to #/contact, the menu shows \"Contakt\", the detail page heading says \"Reltded products\", and the Home sidebar shows \"Sorth\" and \"Serch\". The browser console showed 4 errors, which I did not look into.",
+  "harness_error": null,
+  "turns": 7,
+  "seconds": 21,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 35529,
+   "cache_read_input_tokens": 168736,
+   "output_tokens": 837,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 35529,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 391,
+     "cache_read_input_tokens": 43653,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3347592,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:36:12.334Z"
+ },
+ "13": {
+  "tc": 13,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "On the product detail page for \"ECO Pliers\" (#/product/2), the quantity box showed \"1\" after each of the 3 clicks on [+], instead of going 1 → 2 → 3 → 4.",
+  "note": "The [+] button responds to clicks (it shows as active) but does not change the quantity. No new console errors appeared during the clicks; 4 console errors were already there from the Home page load and were not checked. I tested only one product, so whether it affects all products is not confirmed.",
+  "harness_error": null,
+  "turns": 12,
+  "seconds": 27,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 36918,
+   "cache_read_input_tokens": 259756,
+   "output_tokens": 1347,
+   "output_tokens_details": {
+    "thinking_tokens": 19
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 36918,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 414,
+     "cache_read_input_tokens": 45042,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.37429119999999994,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:36:39.775Z"
+ },
+ "14": {
+  "tc": 14,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "On Pliers (product/2), clicking [-] at 1 kept \"1\" and typing 0 reset the field to \"1\"; Add to cart showed cart badge \"1\" and the cart lists Pliers, Quantity 1, $12.01.",
+  "note": "Not part of this test case: Add to cart also shows the error alert \"Oeps, something went wrong.\", and the cart line Total shows \"$00.00\" instead of $12.01. Both should be raised as separate defects.",
+  "harness_error": null,
+  "turns": 14,
+  "seconds": 34,
+  "usage": {
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 36997,
+   "cache_read_input_tokens": 387033,
+   "output_tokens": 1648,
+   "output_tokens_details": {
+    "thinking_tokens": 128
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 36997,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 465,
+     "cache_read_input_tokens": 45069,
+     "cache_creation_input_tokens": 136,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 136
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.4064225999999999,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:37:14.046Z"
+ },
+ "15": {
+  "tc": 15,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "After clicking +, the quantity field still showed \"1\", not 2. After clicking Add to cart, an alert said \"Oeps, something went wrong.\" instead of \"Product added to shopping cart.\", and the cart badge showed \"1\" instead of 2.",
+  "note": "There may be two separate bugs: the + button does nothing, and adding to cart shows an error even though the item does land in the cart (badge \"1\"). The browser console showed 4 errors from the time the Home page loaded. I clicked + once with no retries, and the badge was checked only on the product page.",
+  "harness_error": null,
+  "turns": 16,
+  "seconds": 37,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 38891,
+   "cache_read_input_tokens": 307071,
+   "output_tokens": 1566,
+   "output_tokens_details": {
+    "thinking_tokens": 78
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 38891,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 436,
+     "cache_read_input_tokens": 47015,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.4039262,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:37:51.412Z"
+ },
+ "16": {
+  "tc": 16,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "On Bolt Cutters, clicking [+] left the quantity at \"1\". After [Add to cart] the badge went from \"1\" to \"2\" (expected 3), and the toast said \"Oeps, something went wrong.\" instead of \"Product added to shopping cart.\"",
+  "note": "Two separate defects: (1) the [+] button on the product page does not increase the quantity; (2) adding to cart shows the error toast \"Oeps, something went wrong.\" while the badge still goes up. Defect 2 also happened in the pre-condition step for Pliers. The page logged 5 console errors, which I did not examine.",
+  "harness_error": null,
+  "turns": 16,
+  "seconds": 43,
+  "usage": {
+   "input_tokens": 24,
+   "cache_creation_input_tokens": 37083,
+   "cache_read_input_tokens": 469598,
+   "output_tokens": 2007,
+   "output_tokens_details": {
+    "thinking_tokens": 203
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 37083,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 544,
+     "cache_read_input_tokens": 45207,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.43081959999999997,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:38:34.718Z"
+ },
+ "17": {
+  "tc": 17,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "After adding ECO Pliers with quantity 1 and then quantity 2, the badge showed \"2\" and the cart line \"Pliers\" showed qty 2, price $12.01, line total \"$00.00\", cart total $24.02. Expected: badge 3, qty 3, line total $36.03.",
+  "note": "More defects seen: the [+] button did not raise the quantity (I typed 2 as a workaround); each Add to cart showed the alert \"Oeps, something went wrong.\"; the cart names the product \"Pliers\" instead of \"ECO Pliers\"; the line total of $00.00 doesn't match the cart total of $24.02.",
+  "harness_error": null,
+  "turns": 21,
+  "seconds": 50,
+  "usage": {
+   "input_tokens": 24,
+   "cache_creation_input_tokens": 37361,
+   "cache_read_input_tokens": 464172,
+   "output_tokens": 2744,
+   "output_tokens_details": {
+    "thinking_tokens": 281
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 37361,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 720,
+     "cache_read_input_tokens": 45485,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.44669840000000005,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:39:24.585Z"
+ },
+ "18": {
+  "tc": 18,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "The cart shows \"Pliers\", quantity 2, unit price $12.01, but the line Total is \"$00.00\" instead of $24.02. The cart Total is \"$24.02\", so it does not equal the line price.",
+  "note": "Two more problems on the product page: the \"+\" button did not raise the quantity from 1, so I typed 2 into the field instead, and Add to cart showed the message \"Oeps, something went wrong.\" even though the item was added. The cart table also has two column headers both named \"Total\".",
+  "harness_error": null,
+  "turns": 16,
+  "seconds": 43,
+  "usage": {
+   "input_tokens": 24,
+   "cache_creation_input_tokens": 38875,
+   "cache_read_input_tokens": 484792,
+   "output_tokens": 1784,
+   "output_tokens_details": {
+    "thinking_tokens": 98
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 38875,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 657,
+     "cache_read_input_tokens": 46999,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.4437344,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:40:07.095Z"
+ },
+ "19": {
+  "tc": 19,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "Cart shows Pliers $12.01 × 2 and Bolt Cutters $48.41 × 1, but both line prices are \"$00.00\" (expected $24.02 and $48.41). The total is \"$72.42\" instead of $72.43.",
+  "note": "Other defects seen during setup: the \"+\" quantity button on the product page does nothing, so I typed the quantity instead. Each \"Add to cart\" shows \"Oeps, something went wrong.\" even though the item is added. The quantity field carries over from one product page to the next. The cart table header has \"Total\" twice. The 2 items added this session are still in this browser's cart.",
+  "harness_error": null,
+  "turns": 19,
+  "seconds": 51,
+  "usage": {
+   "input_tokens": 28,
+   "cache_creation_input_tokens": 40531,
+   "cache_read_input_tokens": 580724,
+   "output_tokens": 2804,
+   "output_tokens_details": {
+    "thinking_tokens": 228
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 40531,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 699,
+     "cache_read_input_tokens": 48588,
+     "cache_creation_input_tokens": 151,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 151
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.49658479999999994,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:40:58.597Z"
+ },
+ "20": {
+  "tc": 20,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "Clicking Login with an empty email and password showed only \"Invalid email or password\" below the Login button; neither \"Email is required\" nor \"Password is required\" was displayed.",
+  "note": "The single general message suggests the form may skip its own check and send the empty login to the server. The page was already logging console errors before the click (5 by the end). Elsewhere on the page, the menu link reads \"Contakt\" instead of \"Contact\", a separate typo outside this test case.",
+  "harness_error": null,
+  "turns": 6,
+  "seconds": 23,
+  "usage": {
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 31664,
+   "cache_read_input_tokens": 203159,
+   "output_tokens": 742,
+   "output_tokens_details": {
+    "thinking_tokens": 60
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 31664,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 368,
+     "cache_read_input_tokens": 39757,
+     "cache_creation_input_tokens": 115,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 115
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3088318,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:41:21.169Z"
+ },
+ "21": {
+  "tc": 21,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "After clicking Login with an empty Email and Password \"Test1234!\", no \"Email is required\" message appeared; only \"Invalid email or password\" (data-test=\"login-error\") was shown. \"Password is required\" was not shown and the URL stayed on #/auth/login.",
+  "note": "The empty-email check seems to be missing in the form, so the login was sent to the server anyway. This is the \"with-bugs\" build, so it may be a planted defect. The console already showed errors before the click (5 errors after it); I did not check them.",
+  "harness_error": null,
+  "turns": 11,
+  "seconds": 26,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 35906,
+   "cache_read_input_tokens": 253917,
+   "output_tokens": 1137,
+   "output_tokens_details": {
+    "thinking_tokens": 23
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 35906,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 336,
+     "cache_read_input_tokens": 44030,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3608274000000001,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:41:47.174Z"
+ },
+ "22": {
+  "tc": 22,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "After entering nobody-qa-0001@example.com with an empty password and clicking Login, the page stayed on #/auth/login and showed only \"Invalid email or password\". \"Password is required\" did not appear and \"Email is required\" was not shown.",
+  "note": "The form does not check for an empty password before submitting: a POST to /users/login was sent and returned 401. The console already had errors when the page loaded (3 at load, 5 after the click).",
+  "harness_error": null,
+  "turns": 11,
+  "seconds": 30,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 35459,
+   "cache_read_input_tokens": 295292,
+   "output_tokens": 1044,
+   "output_tokens_details": {
+    "thinking_tokens": 41
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 35459,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 327,
+     "cache_read_input_tokens": 43583,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3636744,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:42:17.246Z"
+ },
+ "23": {
+  "tc": 23,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "After entering `qa.unregistered.tc23.x9k@example.com` / `SomePass123!` and clicking Login, the message \"Invalid email or password\" appeared below the Login button and the URL stayed at `#/auth/login`.",
+  "note": "Seen along the way but outside this test case: the menu \"Home\" link goes to `#/contact`, the contact menu item is spelled \"Contakt\", and the browser console logged errors (1 on page load, 5 after login; details not checked).",
+  "harness_error": null,
+  "turns": 6,
+  "seconds": 19,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 32234,
+   "cache_read_input_tokens": 164528,
+   "output_tokens": 749,
+   "output_tokens_details": {
+    "thinking_tokens": 46
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32234,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 374,
+     "cache_read_input_tokens": 40358,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.30579760000000006,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:42:36.497Z"
+ },
+ "24": {
+  "tc": 24,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "After I entered customer@practicesoftwaretesting.com / welcome01 and clicked Login, the URL changed to /#/account and the page showed the heading \"My account\". The page also showed Favorites, Profile, Invoices and Messages buttons.",
+  "note": "Outside this test case's expected result: after login, the user menu in the top navigation said \"User Data not found\" instead of the customer's name. The browser console had 6 errors by the end, and 1 was already there when the login page first loaded. These are worth a separate defect check. The browser tab title stays \"Practice Software Testing - Toolshop - v5.0 with bugs\"; the \"My account\" title appears as the page heading.",
+  "harness_error": null,
+  "turns": 7,
+  "seconds": 25,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 32670,
+   "cache_read_input_tokens": 164905,
+   "output_tokens": 756,
+   "output_tokens_details": {
+    "thinking_tokens": 30
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32670,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 277,
+     "cache_read_input_tokens": 40763,
+     "cache_creation_input_tokens": 115,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 115
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.30950099999999997,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:43:01.396Z"
+ },
+ "25": {
+  "tc": 25,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "After entering \"nobody-qa@\" / \"Test1234!\" and clicking Login, the user stayed on #/auth/login and was not logged in. The only message shown was \"Invalid email or password\"; \"Email format is invalid\" never appeared.",
+  "note": "The invalid email was sent to the server (POST /users/login returned 401) without being checked on the page first. This is the with-bugs build; also seen in passing: the menu reads \"Contakt\" and the Home link points to #/contact.",
+  "harness_error": null,
+  "turns": 10,
+  "seconds": 27,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 35522,
+   "cache_read_input_tokens": 252092,
+   "output_tokens": 1149,
+   "output_tokens_details": {
+    "thinking_tokens": 75
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 35522,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 419,
+     "cache_read_input_tokens": 43388,
+     "cache_creation_input_tokens": 342,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 342
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3576304,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:43:27.930Z"
+ },
+ "26": {
+  "tc": 26,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "After clicking Send with every field empty, the page showed \"First name is required\", \"Last name is required\", \"Email is required\", \"Subject is required\" and \"Message is required\" under their fields.",
+  "note": "The browser console showed errors before the click (1 when the page loaded, 4 before the click, 5 after); I didn't look at what they say. The Message field's placeholder is spelled \"Massage\", which looks like a typo; it's outside this test case.",
+  "harness_error": null,
+  "turns": 6,
+  "seconds": 19,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 32643,
+   "cache_read_input_tokens": 164358,
+   "output_tokens": 509,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32643,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 198,
+     "cache_read_input_tokens": 40767,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3042356,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:43:46.674Z"
+ },
+ "32": {
+  "tc": 32,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "After entering \"John\" in First name and clicking Send again, \"First name is required\" disappeared while \"Last name is required\", \"Email is required\", \"Subject is required\" and \"Message is required\" were still shown. The form was not sent (no success message, no message/contact request).",
+  "note": "Separate cosmetic defects seen, outside this TC's expected result: the menu link reads \"Contakt\" instead of \"Contact\", the Home menu link points to #/contact, and the Message placeholder reads \"Massage\". The browser console showed 5 errors from page load onwards.",
+  "harness_error": null,
+  "turns": 12,
+  "seconds": 28,
+  "usage": {
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 36021,
+   "cache_read_input_tokens": 333614,
+   "output_tokens": 1196,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 36021,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 390,
+     "cache_read_input_tokens": 44145,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.37888279999999996,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:44:14.495Z"
+ },
+ "33": {
+  "tc": 33,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "The median LCP of 3 cold runs was 1.876 s (runs: 1.768 / 1.876 / 2.544 s), which meets ≤ 2.5 s. The median CLS was 0.944 (runs: 0.093 / 0.951 / 0.944), which is far above ≤ 0.1.",
+  "note": "The large layout shift showed up in 2 of 3 runs, so it is intermittent; run 1 had CLS 0.093. I didn't find which element shifts, so the next step is to check what moves while the product list loads. These were lab measurements from a single client, so network timing can vary a little.",
+  "harness_error": null,
+  "turns": 3,
+  "seconds": 40,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 31866,
+   "cache_read_input_tokens": 86320,
+   "output_tokens": 1471,
+   "output_tokens_details": {
+    "thinking_tokens": 176
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 31866,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 590,
+     "cache_read_input_tokens": 39912,
+     "cache_creation_input_tokens": 162,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 162
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.301636,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:44:54.719Z"
+ },
+ "34": {
+  "tc": 34,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "Over 3 cold loads of #/product/2 (ECO Pliers), LCP was 3264/3044/3028 ms (median 3.04 s, above 2.5 s) and CLS with all shifts added up was 1.0467/1.0467/1.2567 (median 1.05, above 0.1); a 4th load measured the official way gave CLS 0.54.",
+  "note": "Scores come from the browser's own performance measurements, taken from a single location over a public network, so absolute LCP may vary. The CLS is caused by the product image, related-product cards and footer moving at about 2.5–2.8 s, which fails the limit by a wide margin. The product page heading reads \"Pliers\" while the Home card says \"ECO Pliers\" (outside this test case).",
+  "harness_error": null,
+  "turns": 6,
+  "seconds": 64,
+  "usage": {
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 33822,
+   "cache_read_input_tokens": 206610,
+   "output_tokens": 2562,
+   "output_tokens_details": {
+    "thinking_tokens": 292
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 33822,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 872,
+     "cache_read_input_tokens": 41946,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.363186,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:45:58.968Z"
+ },
+ "35": {
+  "tc": 35,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "In 3 cold runs, the result list (caption \"Searched for: Hammer\" plus 6 hammer products) appeared 805 / 909 / 833 ms after clicking Search, so the median of 833 ms is under 2 s.",
+  "note": "The search button text reads \"Serch\" instead of \"Search\", a separate UI text defect. The Home page logged console errors on load (1 at first, 4 later) that I didn't investigate. Timing runs from the button click until the caption and filtered cards show in the page; actual on-screen paint may be a few ms later.",
+  "harness_error": null,
+  "turns": 6,
+  "seconds": 41,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 33253,
+   "cache_read_input_tokens": 166299,
+   "output_tokens": 1830,
+   "output_tokens_details": {
+    "thinking_tokens": 205
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 33253,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 602,
+     "cache_read_input_tokens": 41377,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3359238,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:46:40.009Z"
+ },
+ "36": {
+  "tc": 36,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "After choosing \"Price (Low - High)\", the list refreshed with a median of 691 ms (691 / 683 / 828 ms), but it was sorted high to low ($125.23, $119.24, $100.79, …). A low-to-high list never appeared, even after waiting 15 s in each of the 3 runs.",
+  "note": "Speed alone meets the 2 s goal. The failure is a sorting defect: \"Price (Low - High)\" returns prices in descending order. It should be filed as a functional bug, and TC 36 re-run once it is fixed. Times were measured in the page itself, from the selection until the list changed. All 3 runs were in fresh contexts with one user and no load.",
+  "harness_error": null,
+  "turns": 4,
+  "seconds": 112,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 33156,
+   "cache_read_input_tokens": 127766,
+   "output_tokens": 2081,
+   "output_tokens_details": {
+    "thinking_tokens": 375
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 33156,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 720,
+     "cache_read_input_tokens": 41280,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.33245320000000006,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:48:31.688Z"
+ },
+ "37": {
+  "tc": 37,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "Median over 3 cold runs: toast shown 203 ms after Add to cart (175–205 ms) and cart total \"$12.01\" shown 301 ms after clicking the cart (284–517 ms), both within 2 s.",
+  "note": "The toast after Add to cart is a red error toast reading \"Oeps, something went wrong.\" even though the item is added (cart quantity 1, total $12.01). This looks like a functional bug to log against the Add to cart test case. Timings were measured from the click until the element appeared in the page.",
+  "harness_error": null,
+  "turns": 11,
+  "seconds": 70,
+  "usage": {
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 41590,
+   "cache_read_input_tokens": 359782,
+   "output_tokens": 3060,
+   "output_tokens_details": {
+    "thinking_tokens": 441
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 41590,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 690,
+     "cache_read_input_tokens": 49714,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.46594840000000004,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:49:41.216Z"
+ },
+ "38": {
+  "tc": 38,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "Home page, 3 cold runs per build, median page-load time is RC 2507 ms vs LIVE 1777 ms (+41.1%), above the 20% limit. The other medians are within 20%: first byte +5.4%, structure ready +11.8%, first paint +9.6%, largest paint +9.6%.",
+  "note": "Only the Home page was compared; I had no earlier RC Performance results, so both builds were measured fresh in this session. RC's slow page-load time repeats in every run, while LIVE finishes loading at about the same moment its structure is ready, which suggests extra late-loading content on RC. Console showed 4 errors per load on RC vs 3 on LIVE (not looked into).",
+  "harness_error": null,
+  "turns": 14,
+  "seconds": 81,
+  "usage": {
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 42284,
+   "cache_read_input_tokens": 216611,
+   "output_tokens": 4356,
+   "output_tokens_details": {
+    "thinking_tokens": 684
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 42284,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 793,
+     "cache_read_input_tokens": 50042,
+     "cache_creation_input_tokens": 450,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 450
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.4687622,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:51:01.741Z"
+ },
+ "39": {
+  "tc": 39,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "http://with-bugs.practicesoftwaretesting.com redirected to https://with-bugs.practicesoftwaretesting.com/#/ (location.protocol = \"https:\"). The console had 4 errors and 0 warnings, with no mixed-content warning, and no file was loaded over http://.",
+  "note": "The console errors are not HTTPS-related: a 404 for /broken.png (missing image, may be a planted bug worth its own test) and 401 Unauthorized for /users/me (normal when not logged in). The redirect type and HSTS header were not checked.",
+  "harness_error": null,
+  "turns": 5,
+  "seconds": 23,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 31098,
+   "cache_read_input_tokens": 123731,
+   "output_tokens": 941,
+   "output_tokens_details": {
+    "thinking_tokens": 29
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 31098,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 612,
+     "cache_read_input_tokens": 38919,
+     "cache_creation_input_tokens": 387,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 387
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.29238220000000004,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:51:24.849Z"
+ },
+ "40": {
+  "tc": 40,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "Neither the Home document response nor the /products API response contains Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options, X-Frame-Options or a CSP frame-ancestors rule, and the page has no meta CSP either.",
+  "note": "Outside this test's expected result, the API also sends `access-control-allow-origin: *` and reveals its server version (`Apache/2.4.52 (Ubuntu)`). Someone should decide whether these count as configuration risks.",
+  "harness_error": null,
+  "turns": 8,
+  "seconds": 26,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 32213,
+   "cache_read_input_tokens": 164769,
+   "output_tokens": 1164,
+   "output_tokens_details": {
+    "thinking_tokens": 57
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32213,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 561,
+     "cache_read_input_tokens": 40024,
+     "cache_creation_input_tokens": 397,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 397
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.31397780000000003,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:51:51.056Z"
+ },
+ "41": {
+  "tc": 41,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "No alert dialog opened after searching for <script>alert(1)</script>, and the heading showed \"Searched for: <script>alert(1)</script>\" as escaped plain text, with no script element added to the page.",
+  "note": "The search request (/products/search) returned HTTP 500, yet the page showed \"26 products found\" with an unfiltered product list, which is a likely defect for the functional search TCs. The search button is labelled \"Serch\" (typo). The console also showed a broken.png 404 and 401s from /users/me.",
+  "harness_error": null,
+  "turns": 10,
+  "seconds": 32,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 32883,
+   "cache_read_input_tokens": 283401,
+   "output_tokens": 1377,
+   "output_tokens_details": {
+    "thinking_tokens": 84
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32883,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 574,
+     "cache_read_input_tokens": 41007,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3473482,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:52:22.964Z"
+ },
+ "42": {
+  "tc": 42,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "Page showed \"Searched for: ' OR '1'='1\" and \"9 products found for '' OR '1'='1'\" as plain text, with no error or database message (the search request returned 200). Only 9 of the 26 products came back, and a nonsense keyword returns 0.",
+  "note": "The search button says \"Serch\" (typo, a separate cosmetic defect). The search box is cleared after submitting. The 4 console errors were already there when the Home page loaded, before the search.",
+  "harness_error": null,
+  "turns": 11,
+  "seconds": 39,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 34140,
+   "cache_read_input_tokens": 286615,
+   "output_tokens": 2006,
+   "output_tokens_details": {
+    "thinking_tokens": 295
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 34140,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 579,
+     "cache_read_input_tokens": 42018,
+     "cache_creation_input_tokens": 330,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 330
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.37062700000000004,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:53:01.988Z"
+ },
+ "43": {
+  "tc": 43,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "The password input is type=\"password\" (masked). Login sent POST https://api-with-bugs.practicesoftwaretesting.com/users/login with the credentials in a JSON body and nothing in the URL. It returned 401 {\"error\":\"Unauthorized\"} and the page showed the generic message \"Invalid email or password\".",
+  "note": "Out of scope but seen on the page: the nav link \"Home\" points to #/contact, the contact link is misspelled \"Contakt\", and the console showed 5 errors after the Login click (4 were already there before it). These may need separate TCs.",
+  "harness_error": null,
+  "turns": 11,
+  "seconds": 31,
+  "usage": {
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 33559,
+   "cache_read_input_tokens": 329248,
+   "output_tokens": 1390,
+   "output_tokens_details": {
+    "thinking_tokens": 69
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 33559,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 577,
+     "cache_read_input_tokens": 41683,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3621936,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:53:33.419Z"
+ },
+ "44": {
+  "tc": 44,
+  "env": "rc",
+  "verdict": "PASS",
+  "actual": "Opening https://with-bugs.practicesoftwaretesting.com/#/account while not logged in redirected to /#/auth/login, which showed the \"Login\" form; no account content was visible afterwards.",
+  "note": "The browser console showed `GET /users/me` → 401 twice and `/users/refresh` → 500 (a 401 would be expected), plus a 404 for `broken.png`. Unrelated issues seen in the menu: the \"Home\" link points to `#/contact`, and the Contact menu item is misspelled \"Contakt\". The page snapshot taken right after loading was not reviewed, so I can't rule out account content showing briefly before the redirect.",
+  "harness_error": null,
+  "turns": 6,
+  "seconds": 27,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 32864,
+   "cache_read_input_tokens": 166449,
+   "output_tokens": 870,
+   "output_tokens_details": {
+    "thinking_tokens": 110
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32864,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 488,
+     "cache_read_input_tokens": 40988,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.31364179999999997,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:54:00.038Z"
+ },
+ "45": {
+  "tc": 45,
+  "env": "rc",
+  "verdict": "FAIL",
+  "actual": "The unknown route shows a generic \"404 Error / Page Not Found\" page. The unknown product id shows only an empty \"Reltded products\" heading and no not-found message, while the API returned 404 \"Requested item not found\" and 500 \"Server Error\". Nothing sensitive was exposed in either step.",
+  "note": "More defects found along the way: the app turned the product id into `NaN` before calling the API (`/products/NaN`); the related-products call returns HTTP 500 instead of 404; \"Reltded\" is misspelled. Unrelated UI bugs seen: the nav link reads \"Contakt\", the \"Home\" link goes to `#/contact`, and the logo image is broken (`broken.png` returns 404).",
+  "harness_error": null,
+  "turns": 11,
+  "seconds": 26,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 35290,
+   "cache_read_input_tokens": 251049,
+   "output_tokens": 1406,
+   "output_tokens_details": {
+    "thinking_tokens": 96
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 35290,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 610,
+     "cache_read_input_tokens": 43361,
+     "cache_creation_input_tokens": 137,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 137
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.36070579999999997,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:54:26.507Z"
+ }
+}

@@ -1,0 +1,30 @@
+﻿,,,,,,,,,
+,,,,,,,,,
+,,,,,,,Milestone,M1,
+,,,,,,,Total T.C,12,
+,,,,,,,PASS,0,
+,,,,,,,FAIL,0,
+,,,,,,,N/A,0,
+,,,,,,,N/T,0,
+,,,,,,,Remaining TC,12,
+TC-No,1 Depth,2 Depth,3 Depth,Pre-condition,Test Step,Expect result,Test Result,Jira Link,QA comment
+1,Product list,Listing,9 products · name · price,,1. Open Home,"9 products are listed, each with a name and a price in $0.00 format",,,Basis: US-TS-1 AC-1.1 / Automation: TS-1
+2,Product list,Menu,Menu · button labels,,"1. Open Home
+2. Check the top menu and the search button labels",The menu reads Home · Categories · Contact · Sign in and the search button reads Search,,,Basis: US-TS-1 AC-1.2 / Automation: TS-2
+3,Product list,Search,Keyword Hammer,,"1. Enter Hammer in the search field
+2. Click Search","""Searched for: Hammer"" is shown and only products with Hammer in the name are listed",,,Basis: US-TS-2 AC-2.1 / Automation: TS-3
+4,Product list,Sorting,Price low to high,,1. Select Price (Low - High) in the sort menu,Product prices are listed in ascending order,,,Basis: US-TS-2 AC-2.2 / Automation: TS-4
+5,Product list,Sorting,Name A to Z,,1. Select Name (A - Z) in the sort menu,Product names are listed in ascending order,,,Basis: US-TS-2 AC-2.3 / Automation: TS-5
+6,Product detail,Detail info,Name · unit price · description,,1. Click the first product on Home,"The name, unit price and description of the selected product are shown",,,Basis: US-TS-3 AC-3.1 / Automation: TS-6
+7,Cart,Add,Add quantity 2,Detail page of the first product on Home is open,"1. Click the + button (quantity 2)
+2. Click Add to cart","1. The quantity becomes 2
+2. ""Product added to shopping cart."" is shown and the cart badge shows 2",,,"Basis: US-TS-3 AC-3.2, US-TS-4 AC-4.1 / Automation: TS-7"
+8,Cart,Amounts,Line price · total,Detail page of the first product on Home is open,"1. Click Add to cart with quantity 2
+2. Open the cart
+3. Check product name, quantity, line price and total","The product name and quantity (2) are shown as added, line price = unit price × 2, total = line price",,,Basis: US-TS-4 AC-4.2~4.3 / Automation: TS-8
+9,Login,Input validation,Empty email · password,,1. Click Login on the login page without entering anything,"""Email is required"" and ""Password is required"" are each shown",,,Basis: US-TS-5 AC-5.1 / Automation: TS-9
+10,Login,Login,Unregistered account,,"1. Enter an unregistered email and any password
+2. Click Login","""Invalid email or password"" is shown and the user stays on the login page",,,Basis: US-TS-5 AC-5.2 / Automation: TS-10
+11,Contact,Input validation,All fields empty,,1. Click Send on the contact page without entering anything,All 5 required-field messages are shown: First name · Last name · Email · Subject · Message,,,Basis: US-TS-6 AC-6.1 / Automation: TS-11
+12,Login,Login,Public customer account,Environment where the shared account is not locked (self-hosted recommended),"1. Enter the email and password of the public customer account
+2. Click Login","Moves to My account (/account, title My account)",,,Basis: US-TS-5 AC-5.3 · automation runs only when TOOLSHOP_LOGIN=1 / Automation: TS-12

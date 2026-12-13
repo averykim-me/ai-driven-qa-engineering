@@ -1,0 +1,10 @@
+# dependencies and generated run output
+node_modules/
+skills/automation/test-results/
+skills/automation/playwright-report*/
+skills/automation/blob-report/
+# agent-cli work folders (absolute paths, hook state; regenerated on every run)
+skills/results/toolshop-m1-release/_build/agent-cli/*/_work/
+# local files
+.env
+*.local.*

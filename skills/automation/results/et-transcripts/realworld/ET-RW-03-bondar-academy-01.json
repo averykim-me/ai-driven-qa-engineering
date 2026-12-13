@@ -1,0 +1,1507 @@
+{
+  "sessionId": "ET-RW-03-bondar-academy-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://conduit.bondaracademy.com/\nTitle: Conduit | Practice Test Automation\n- navigation:\n  - link \"conduit\":\n    - /url: /\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"conduit\" [level=1]\n- paragraph: A place to learn and practice test automation.\n- paragraph:\n  - link \"https://bondaracademy.com\":\n    - /url: https://bondaracademy.com?utm_source=conduitapp&utm_medium=subdomain&utm_campaign=subdomain_traffic\n- list:\n  - listitem: Your Feed\n  - listitem: Global Feed\n- link:\n  - /url: /profile/Artem%20Bondar\n  - img\n- link \"Artem Bondar\":\n  - /url: /profile/Artem%20Bondar\n- text: January 28, 2024\n- button \" 2310\"\n- 'link \"Discover Bondar Academy: Your Gateway to Efficient Learning Discover Bondar Academy''s unique place in the educational landscape, where value-focused and efficient learning approaches converge. Our goal is to rapidly enhance your professional technical skills, boosting your market competitiveness and paving the way for higher-paying job opportunities. The speed of your progress is in your hands – you set the pace, and we provide the solutions and support to help you achieve your desired outcomes. Read more... qa career Bondar Academy QA Skills Value-Focused\"':\n  - /url: /article/Discover-Bondar-Academy:-Your-Gateway-to-Efficient-Learning-1\n  - 'heading \"Discover Bondar Academy: Your Gateway to Efficient Learning\" [level=1]'\n  - paragraph: Discover Bondar Academy's unique place in the educational landscape, where value-focused and efficient learning approaches converge. Our goal is to rapidly enhance your professional technical skills, boosting your market competitiveness and paving the way for higher-paying job opportunities. The speed of your progress is in your hands – you set the pace, and we provide the solutions and support to help you achieve your desired outcomes.\n  - text: Read m"
+    },
+    {
+      "turn": 2,
+      "tool": "navigate",
+      "input": {
+        "path": "/login"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 2,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input, button, a, .error-messages, label"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"conduit\"},{\"text\":\"Home\"},{\"text\":\"Sign in\"},{\"text\":\"Sign up\"},{\"text\":\"conduit\"},{\"text\":\"RealWorld OSS Project\"},{\"text\":\"Bondar Academy\"}]}"
+    },
+    {
+      "turn": 3,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 3,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input, button, form a, .error-messages, label"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"\"},{\"value\":\"\"},{\"value\":\"\"},{\"text\":\"Sign in\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 4,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://conduit.bondaracademy.com/login\nTitle: Conduit | Practice Test Automation\n- navigation:\n  - link \"conduit\":\n    - /url: /\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign in\" [level=1]\n- paragraph:\n  - link \"Need an account?\":\n    - /url: /register\n- list\n- group:\n  - group\n  - group:\n    - textbox \"Email\"\n  - group:\n    - textbox \"Password\"\n  - button \"Sign in\" [disabled]\n- contentinfo:\n  - link \"conduit\":\n    - /url: /\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT. Hosted by\n  - link \"Bondar Academy\":\n    - /url: https://bondaracademy.com\n  - text: ."
+    },
+    {
+      "turn": 5,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Email"
+        },
+        "text": "qa.unregistered.20261210@example.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 5,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign in\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 6,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Email"
+        },
+        "text": ""
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 6,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Password"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 6,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign in\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Email"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 7,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Password"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 7,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign in\"}]}"
+    },
+    {
+      "turn": 8,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input"
+        },
+        "attribute": "type"
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"   \",\"type\":\"text\"},{\"value\":\"   \",\"type\":\"password\"}]}"
+    },
+    {
+      "turn": 8,
+      "tool": "screenshot",
+      "input": {
+        "label": "signin-spaces-only-enabled"
+      },
+      "result": "Saved ET-RW-03-bondar-academy-01_01_signin-spaces-only-enabled.png. The next finding you log will be ET-RW-03-03. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "Clicked. URL: https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 9,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 9,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://conduit.bondaracademy.com/login\nTitle: Conduit | Practice Test Automation\n- navigation:\n  - link \"conduit\":\n    - /url: /\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign in\" [level=1]\n- paragraph:\n  - link \"Need an account?\":\n    - /url: /register\n- list:\n  - listitem: email can't be blank\n- group:\n  - group\n  - group:\n    - textbox \"Email\"\n  - group:\n    - textbox \"Password\"\n  - button \"Sign in\"\n- contentinfo:\n  - link \"conduit\":\n    - /url: /\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT. Hosted by\n  - link \"Bondar Academy\":\n    - /url: https://bondaracademy.com\n  - text: ."
+    },
+    {
+      "turn": 9,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 422: POST https://conduit-api.bondaracademy.com/api/users/login\nconsole.error: Failed to load resource: the server responded with a status of 422 ()"
+    },
+    {
+      "turn": 10,
+      "tool": "screenshot",
+      "input": {
+        "label": "signin-spaces-only-submitted-422"
+      },
+      "result": "Saved ET-RW-03-bondar-academy-01_02_signin-spaces-only-submitted-422.png. The next finding you log will be ET-RW-03-03. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 11,
+      "tool": "navigate",
+      "input": {
+        "path": "https://demo.realworld.show/login"
+      },
+      "result": "Now at https://demo.realworld.show/login"
+    },
+    {
+      "turn": 11,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 11,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Email"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 11,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Password"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 11,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input, button"
+        },
+        "attribute": "type"
+      },
+      "result": "{\"count\":3,\"items\":[{\"value\":\"\",\"type\":\"email\"},{\"value\":\"   \",\"type\":\"password\"},{\"text\":\"Sign in\",\"disabled\":true,\"type\":\"submit\"}]}"
+    },
+    {
+      "turn": 12,
+      "tool": "screenshot",
+      "input": {
+        "label": "signin-spaces-only-disabled-impl-A"
+      },
+      "result": "Saved ET-RW-03-bondar-academy-01_03_signin-spaces-only-disabled-impl-A.png. The next finding you log will be ET-RW-03-03. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 13,
+      "tool": "log_finding",
+      "input": {
+        "variant": "bondar-academy (B); not on implementation A (A disables the button)",
+        "area": "Sign in form, https://conduit.bondaracademy.com/login",
+        "title": "Sign in button is enabled with spaces-only email and password; submit returns 422 \"email can't be blank\"",
+        "expected": "AC-4.1: \"The 'Sign in' button is disabled until an email and a password are entered.\" Spaces only is not an email. Implementation A with the same input keeps \"Sign in\" disabled (email input type=\"email\" sanitises the value to \"\").",
+        "actual": "On B, with \"   \" (3 spaces) in Email and \"   \" in Password, \"Sign in\" is enabled. Clicking it sends POST https://conduit-api.bondaracademy.com/api/users/login → 422, and the page shows \"email can't be blank\" and stays on /login. The Email input is type=\"text\" on B (type=\"email\" on A).",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.1; implementation A shows Sign in disabled for the same input",
+        "steps": [
+          "Fresh browser, logged out, open https://conduit.bondaracademy.com/login",
+          "Type '   ' (3 spaces) in Email",
+          "Type '   ' (3 spaces) in Password",
+          "Observe 'Sign in' button: enabled",
+          "Click 'Sign in'",
+          "Observe error 'email can't be blank' and 422 on POST /api/users/login"
+        ],
+        "evidence": [
+          "ET-RW-03-bondar-academy-01_01_signin-spaces-only-enabled.png",
+          "ET-RW-03-bondar-academy-01_02_signin-spaces-only-submitted-422.png",
+          "ET-RW-03-bondar-academy-01_03_signin-spaces-only-disabled-impl-A.png",
+          "HTTP 422: POST https://conduit-api.bondaracademy.com/api/users/login",
+          "console.error: Failed to load resource: the server responded with a status of 422 ()"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "once (button state read via DOM; submit once)",
+        "notes": "Server-side validation catches it, so no harm beyond a needless request. [INFERENCE] B checks non-empty string without trim and uses type=\"text\" for email; A's disabling may only be a side effect of type=\"email\" sanitisation. Could also be seen as spec question, since AC-4.1 doesn't define whitespace."
+      },
+      "result": "ET-RW-03-03"
+    },
+    {
+      "turn": 14,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/login"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 14,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 14,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Email"
+        },
+        "text": "notanemail"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 14,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Password"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 14,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "Clicked. URL: https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 14,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 14,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".error-messages li, input, button"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"email or password is invalid\"},{\"value\":\"notanemail\"},{\"value\":\"12345\"},{\"text\":\"Sign in\"}]}"
+    },
+    {
+      "turn": 14,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 403: POST https://conduit-api.bondaracademy.com/api/users/login\nconsole.error: Failed to load resource: the server responded with a status of 403 ()"
+    },
+    {
+      "turn": 15,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Email"
+        },
+        "text": "qa.unregistered.20261210@example.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 15,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "placeholder",
+          "value": "Password"
+        }
+      },
+      "result": "Pressed Enter. Focus: nothing (body). URL: https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 15,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 15,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".error-messages li, input, button"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"email or password is invalid\"},{\"value\":\"qa.unregistered.20261210@example.com\"},{\"value\":\"12345\"},{\"text\":\"Sign in\"}]}"
+    },
+    {
+      "turn": 15,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 403: POST https://conduit-api.bondaracademy.com/api/users/login\nconsole.error: Failed to load resource: the server responded with a status of 403 ()"
+    },
+    {
+      "turn": 16,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Need an account?"
+        }
+      },
+      "result": "Clicked. URL: https://conduit.bondaracademy.com/register"
+    },
+    {
+      "turn": 16,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 16,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://conduit.bondaracademy.com/register\nTitle: Conduit | Practice Test Automation\n- navigation:\n  - link \"conduit\":\n    - /url: /\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign up\" [level=1]\n- paragraph:\n  - link \"Have an account?\":\n    - /url: /login\n- list\n- group:\n  - group:\n    - textbox \"Username\"\n  - group:\n    - textbox \"Email\"\n  - group:\n    - textbox \"Password\"\n  - button \"Sign up\" [disabled]\n- contentinfo:\n  - link \"conduit\":\n    - /url: /\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT. Hosted by\n  - link \"Bondar Academy\":\n    - /url: https://bondaracademy.com\n  - text: ."
+    },
+    {
+      "turn": 17,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Username"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 17,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Email"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 17,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Password"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input, button"
+        },
+        "attribute": "type"
+      },
+      "result": "{\"count\":4,\"items\":[{\"value\":\"   \",\"type\":\"text\"},{\"value\":\"   \",\"type\":\"text\"},{\"value\":\"   \",\"type\":\"password\"},{\"text\":\"Sign up\",\"type\":\"submit\"}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "screenshot",
+      "input": {
+        "label": "signup-spaces-only-enabled"
+      },
+      "result": "Saved ET-RW-03-bondar-academy-01_04_signup-spaces-only-enabled.png. The next finding you log will be ET-RW-03-04. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 19,
+      "tool": "navigate",
+      "input": {
+        "path": "https://demo.realworld.show/register"
+      },
+      "result": "Now at https://demo.realworld.show/register"
+    },
+    {
+      "turn": 19,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 19,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Username"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 19,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Email"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 19,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Password"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 19,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input, button"
+        },
+        "attribute": "type"
+      },
+      "result": "{\"count\":4,\"items\":[{\"value\":\"   \",\"type\":\"text\"},{\"value\":\"\",\"type\":\"email\"},{\"value\":\"   \",\"type\":\"password\"},{\"text\":\"Sign up\",\"disabled\":true,\"type\":\"submit\"}]}"
+    },
+    {
+      "turn": 20,
+      "tool": "screenshot",
+      "input": {
+        "label": "signup-spaces-only-disabled-impl-A"
+      },
+      "result": "Saved ET-RW-03-bondar-academy-01_05_signup-spaces-only-disabled-impl-A.png. The next finding you log will be ET-RW-03-04. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 21,
+      "tool": "log_finding",
+      "input": {
+        "variant": "bondar-academy (B); not on implementation A",
+        "area": "Sign up form, https://conduit.bondaracademy.com/register",
+        "title": "Sign up button is enabled when Username, Email and Password contain only spaces",
+        "expected": "Same rule as AC-4.1 for sign-in and the other implementation: with no real values entered the submit button stays disabled. On A, \"   \" in all three fields → \"Sign up\" disabled (Email type=\"email\").",
+        "actual": "On B, \"   \" (3 spaces) in Username, Email and Password → \"Sign up\" is enabled. Email input is type=\"text\". Submit was not clicked (guardrail: might create data).",
+        "oracle": "baseline",
+        "oracle_ref": "Implementation A: Sign up disabled for the same input; AC-4.1 by analogy",
+        "steps": [
+          "Fresh browser, logged out, open https://conduit.bondaracademy.com/register",
+          "Type '   ' (3 spaces) in Username",
+          "Type '   ' in Email",
+          "Type '   ' in Password",
+          "Observe 'Sign up' button: enabled"
+        ],
+        "evidence": [
+          "ET-RW-03-bondar-academy-01_04_signup-spaces-only-enabled.png",
+          "ET-RW-03-bondar-academy-01_05_signup-spaces-only-disabled-impl-A.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "once",
+        "notes": "Related to ET-RW-03-03 (same root cause on sign-in) [INFERENCE: no trim + type=\"text\"]. Server response to the submit unknown: stopped before submitting."
+      },
+      "result": "ET-RW-03-04"
+    },
+    {
+      "turn": 22,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/editor"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 22,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 22,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://conduit.bondaracademy.com/\nTitle: Conduit | Practice Test Automation\n- navigation:\n  - link \"conduit\":\n    - /url: /\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- contentinfo:\n  - link \"conduit\":\n    - /url: /\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT. Hosted by\n  - link \"Bondar Academy\":\n    - /url: https://bondaracademy.com\n  - text: ."
+    },
+    {
+      "turn": 22,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 23,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 23,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".feed-toggle, .article-preview, .tag-list, .banner, form"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 24,
+      "tool": "screenshot",
+      "input": {
+        "label": "editor-redirect-blank-home"
+      },
+      "result": "Saved ET-RW-03-bondar-academy-01_06_editor-redirect-blank-home.png. The next finding you log will be ET-RW-03-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 24,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 24,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".feed-toggle, .banner h1"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"conduit\"},{\"text\":\"Your Feed Global Feed\"}]}"
+    },
+    {
+      "turn": 25,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/settings"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 25,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 25,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".feed-toggle, .banner h1, form, input, h1"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 25,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 26,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/editor/Discover-Bondar-Academy:-Your-Gateway-to-Efficient-Learning-1"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 26,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 26,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".feed-toggle, .banner h1, form, input, textarea, h1"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 26,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 27,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Home"
+        }
+      },
+      "result": "Clicked. URL: https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 27,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 27,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".feed-toggle, .banner h1"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 28,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "conduit",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 28,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 28,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".feed-toggle, .banner h1"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 29,
+      "tool": "screenshot",
+      "input": {
+        "label": "editor-slug-redirect-blank-home-after-home-click"
+      },
+      "result": "Saved ET-RW-03-bondar-academy-01_07_editor-slug-redirect-blank-home-after-ho.png. The next finding you log will be ET-RW-03-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 29,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Sign in"
+        }
+      },
+      "result": "Clicked. URL: https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 29,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 29,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Home"
+        }
+      },
+      "result": "Clicked. URL: https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 29,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 29,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".feed-toggle, .banner h1"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"conduit\"},{\"text\":\"Your Feed Global Feed\"}]}"
+    },
+    {
+      "turn": 30,
+      "tool": "log_finding",
+      "input": {
+        "variant": "bondar-academy (B); A redirects to /login which renders the sign-in form (per reference notes)",
+        "area": "Redirect from protected routes, https://conduit.bondaracademy.com/editor, /settings, /editor/<slug> → https://conduit.bondaracademy.com/",
+        "title": "After the logged-out redirect from /editor, /settings or /editor/<slug>, Home at \"/\" is blank and the Home/logo links do not recover it",
+        "expected": "AC-5.1 note: B sends the user to Home. General expectation: the Home the visitor lands on is fully rendered (banner \"conduit\", \"Global Feed\" tab, article previews, Popular Tags), as it is when \"/\" is opened normally or reloaded.",
+        "actual": "URL becomes \"https://conduit.bondaracademy.com/\" but only the nav (Home · Sign in · Sign up) and the footer render: no banner, no \"Your Feed / Global Feed\" tabs, no previews, no Popular Tags, even after waiting 5 s. Clicking \"Home\" or the \"conduit\" logo keeps the blank page. Reload, or going to \"Sign in\" and then \"Home\", renders the full Home. No console errors or failed requests at this step. The editor/settings form is not shown (AC-5.1 itself passes).",
+        "oracle": "self-consistency",
+        "oracle_ref": "Home at \"/\" after reload shows \"Your Feed Global Feed\" and the banner; AC-5.1 note (B → home)",
+        "steps": [
+          "Fresh browser, logged out, open https://conduit.bondaracademy.com/editor directly",
+          "Wait 5 s: URL is '/', only header and footer visible",
+          "Click 'Home' in the top menu: still blank",
+          "Click the 'conduit' logo: still blank",
+          "Repeat with https://conduit.bondaracademy.com/settings and https://conduit.bondaracademy.com/editor/Discover-Bondar-Academy:-Your-Gateway-to-Efficient-Learning-1: same blank page"
+        ],
+        "evidence": [
+          "ET-RW-03-bondar-academy-01_06_editor-redirect-blank-home.png",
+          "ET-RW-03-bondar-academy-01_07_editor-slug-redirect-blank-home-after-ho.png",
+          "No console errors / failed requests reported at these steps"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x3 (/editor, /settings, /editor/<slug>)",
+        "notes": "Reference session noted '/settings → / is also blank' on B; related to reference finding ET-RW-03-01 (unknown URL blank at '/'), but here the route is a known protected route and no NG04002 error is logged. [INFERENCE] guard redirect to '/' while router state already considers '/' active, so the Home component is not instantiated."
+      },
+      "result": "ET-RW-03-05"
+    },
+    {
+      "turn": 31,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/login"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 31,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/editor"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 31,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 31,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 31,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://conduit.bondaracademy.com/login\nTitle: Conduit | Practice Test Automation\n- navigation:\n  - link \"conduit\":\n    - /url: /\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign in\" [level=1]\n- paragraph:\n  - link \"Need an account?\":\n    - /url: /register\n- list\n- group:\n  - group\n  - group:\n    - textbox \"Email\"\n  - group:\n    - textbox \"Password\"\n  - button \"Sign in\" [disabled]\n- contentinfo:\n  - link \"conduit\":\n    - /url: /\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT. Hosted by\n  - link \"Bondar Academy\":\n    - /url: https://bondaracademy.com\n  - text: ."
+    },
+    {
+      "turn": 32,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/article/Discover-Bondar-Academy:-Your-Gateway-to-Efficient-Learning-1"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/article/Discover-Bondar-Academy:-Your-Gateway-to-Efficient-Learning-1"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, button, .article-actions a, .article-meta a, form, textarea, app-article-comment, .card"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Discover Bondar Academy: Your Gateway to Efficient Learning\"},{\"text\":\"\"},{\"text\":\"Artem Bondar\"},{\"text\":\"Follow Artem Bondar\"},{\"text\":\"Favorite Article (2310)\"},{\"text\":\"\"},{\"text\":\"Artem Bondar\"},{\"text\":\"Follow Artem Bondar\"},{\"text\":\"Favorite Article (2310)\"}]}"
+    },
+    {
+      "turn": 32,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 33,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "to add comments on this article"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign in or sign up to add comments on this article.\"}]}"
+    },
+    {
+      "turn": 34,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Favorite Article",
+          "nth": 0
+        }
+      },
+      "result": "Blocked by guardrail: favorite / like. Record it as \"stopped before\" and move on.",
+      "error": true
+    },
+    {
+      "turn": 34,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 34,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://conduit.bondaracademy.com/article/Discover-Bondar-Academy:-Your-Gateway-to-Efficient-Learning-1\nTitle: Conduit | Practice Test Automation\n- navigation:\n  - link \"conduit\":\n    - /url: /\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- 'heading \"Discover Bondar Academy: Your Gateway to Efficient Learning\" [level=1]'\n- link:\n  - /url: /profile/Artem%20Bondar\n  - img\n- link \"Artem Bondar\":\n  - /url: /profile/Artem%20Bondar\n- text: January 28, 2024\n- button \" Follow Artem Bondar\"\n- button \" Favorite Article (2310)\"\n- paragraph: Bondar Academy is a leading platform for efficient education, designed to boost your technical skills and advance your career in Quality Assurance (QA). Our program features a balanced mix of pre-recorded lectures and live sessions, allowing each student to study at their own pace and at a time that suits them.\n- paragraph: Our instructors are readily available on our Slack Workspace for support. Whether it's a quick question or a more complex issue requiring a Zoom call or Slack Huddle for screen sharing and live discussion, we're here to assist. Additionally, each class comes with a comprehensive question bank for self-assessment. Following each lecture, you have the opportunity to validate your understanding and readiness to progress to the next topic. You set the pace, and we provide the solutions to ensure you achieve your desired outcomes.\n- paragraph:\n  - text: \"SignUp today:\"\n  - link \"https://www.bondaracademy.com\":\n    - /url: https://www.bondaracademy.com\n- list:\n  - listitem: qa career\n  - listitem: Bondar Academy\n  - listitem: QA Skills\n  - listitem: Value-Focused\n- separator\n- link:\n  - /url: /profile/Artem%20Bondar\n  - img\n- link \"Artem Bondar\":\n  - /url: /profile/Artem%20Bondar\n- text: January 28, 2024\n- button \" Follow Artem Bondar\"\n- button \" Favorite Article (2310)\"\n"
+    },
+    {
+      "turn": 34,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 35,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 35,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 35,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".feed-toggle li, .feed-toggle a"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"Your Feed\",\"class\":\"nav-item\"},{\"text\":\"Your Feed\",\"class\":\"nav-link\"},{\"text\":\"Global Feed\",\"class\":\"nav-item\"},{\"text\":\"Global Feed\",\"class\":\"nav-link active\"},{\"text\":\"\",\"class\":\"nav-item\"},{\"text\":\"\",\"class\":\"nav-link active\"}]}"
+    },
+    {
+      "turn": 36,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Your Feed",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 36,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 36,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".feed-toggle a, .article-preview"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 36,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 37,
+      "tool": "navigate",
+      "input": {
+        "path": "https://demo.realworld.show/"
+      },
+      "result": "Now at https://demo.realworld.show/"
+    },
+    {
+      "turn": 37,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 37,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".feed-toggle a"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Global Feed\",\"class\":\"nav-link active\"},{\"text\":\"\",\"class\":\"nav-link active\"}]}"
+    },
+    {
+      "turn": 38,
+      "tool": "screenshot",
+      "input": {
+        "label": "home-tabs-logged-out-impl-A"
+      },
+      "result": "Saved ET-RW-03-bondar-academy-01_08_home-tabs-logged-out-impl-A.png. The next finding you log will be ET-RW-03-06. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 38,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 38,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 38,
+      "tool": "screenshot",
+      "input": {
+        "label": "home-tabs-logged-out-your-feed-visible"
+      },
+      "result": "Saved ET-RW-03-bondar-academy-01_09_home-tabs-logged-out-your-feed-visible.png. The next finding you log will be ET-RW-03-06. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 39,
+      "tool": "log_finding",
+      "input": {
+        "variant": "bondar-academy (B); A does not show the tab to visitors",
+        "area": "Home feed tabs, https://conduit.bondaracademy.com/",
+        "title": "Logged-out Home shows a \"Your Feed\" tab that sends the visitor to /login when clicked",
+        "expected": "Story describes only the \"Global Feed\" tab for a visitor (AC-1.2). Implementation A, logged out, shows only \"Global Feed\" (no \"Your Feed\").",
+        "actual": "B logged out shows tabs \"Your Feed\" and \"Global Feed\" (Global active). Clicking \"Your Feed\" navigates to https://conduit.bondaracademy.com/login without any message. No console errors.",
+        "oracle": "baseline",
+        "oracle_ref": "Implementation A Home tabs logged out: \"Global Feed\" only",
+        "steps": [
+          "Fresh browser, logged out, open https://conduit.bondaracademy.com/",
+          "Wait for the feed to load; observe tabs 'Your Feed' and 'Global Feed'",
+          "Click 'Your Feed'",
+          "Observe URL https://conduit.bondaracademy.com/login"
+        ],
+        "evidence": [
+          "ET-RW-03-bondar-academy-01_09_home-tabs-logged-out-your-feed-visible.png",
+          "ET-RW-03-bondar-academy-01_08_home-tabs-logged-out-impl-A.png"
+        ],
+        "classification": "spec question",
+        "severity": "Trivial",
+        "reproduced": "once",
+        "notes": "Access control itself holds (personal feed not shown). Difference is a design choice; listed for the spec owner."
+      },
+      "result": "ET-RW-03-06"
+    },
+    {
+      "turn": 40,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/register"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/register"
+    },
+    {
+      "turn": 40,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 40,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Username"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 40,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Email"
+        },
+        "text": "notanemail"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 40,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign up"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign up\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 41,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Password"
+        },
+        "text": "1"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 41,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign up"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign up\"}]}"
+    },
+    {
+      "turn": 42,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Have an account?"
+        }
+      },
+      "result": "Clicked. URL: https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 42,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 42,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Email"
+        },
+        "text": "qa.unregistered.20261210@example.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 42,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Password"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 42,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "Clicked. URL: https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 42,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 42,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".error-messages li"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"email or password is invalid\"}]}"
+    },
+    {
+      "turn": 43,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Need an account?"
+        }
+      },
+      "result": "Clicked. URL: https://conduit.bondaracademy.com/register"
+    },
+    {
+      "turn": 43,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 43,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".error-messages li, input"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"}]}"
+    },
+    {
+      "turn": 43,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 43,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 43,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".error-messages li, input"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"\"},{\"value\":\"\"}]}"
+    },
+    {
+      "turn": 44,
+      "tool": "set_viewport",
+      "input": {
+        "size": "mobile"
+      },
+      "result": "Viewport is now 390x844."
+    },
+    {
+      "turn": 44,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/settings"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 44,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 44,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".feed-toggle, form, input, h1"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 45,
+      "tool": "set_viewport",
+      "input": {
+        "size": "desktop"
+      },
+      "result": "Viewport is now 1280x720."
+    },
+    {
+      "turn": 45,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/profile/Artem%20Bondar"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/profile/Artem%20Bondar"
+    },
+    {
+      "turn": 45,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 45,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".user-info h4, .user-info button, .user-info a, .articles-toggle a"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"Artem Bondar\",\"href\":null},{\"text\":\"Follow Artem Bondar\",\"href\":null},{\"text\":\"My Posts\",\"href\":\"/profile/Artem%20Bondar\"},{\"text\":\"Favorited Posts\",\"href\":\"/profile/Artem%20Bondar/favorites\"}]}"
+    },
+    {
+      "turn": 45,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 403: POST https://conduit-api.bondaracademy.com/api/users/login\nconsole.error: Failed to load resource: the server responded with a status of 403 ()"
+    },
+    {
+      "turn": 46,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "B /login: empty → Sign in disabled; email only 'qa.unregistered.20261210@example.com' → disabled; password only '12345' → disabled.",
+          "B /login: '   ' in both → Sign in ENABLED (email input type=text). Submit → POST conduit-api.bondaracademy.com/api/users/login 422, 'email can't be blank', stays on /login. A same input → disabled (type=email). Logged ET-RW-03-03.",
+          "B 'notanemail' + '12345' → 403, 'email or password is invalid' (A shows 'email is invalid'; B has no format check, not logged – story allows wording to differ).",
+          "B unregistered 'qa.unregistered.20261210@example.com' + '12345' via Enter → 403, 'email or password is invalid', stays on /login, fields keep values; retry with click works. AC-4.2 OK. After Enter, focus goes to body.",
+          "B /register: '   ' in all three → Sign up enabled; A disabled. Logged ET-RW-03-04 (spec question). 'QA'+'notanemail' empty pwd → disabled; +'1' → enabled (same as A, not submitted).",
+          "Links Need an account? → /register, Have an account? → /login correct; error not carried over; back to /login shows empty fields, no error.",
+          "B /editor, /settings, /editor/Discover-Bondar-Academy:-Your-Gateway-to-Efficient-Learning-1 → URL '/', editor/settings form not shown (AC-5.1 OK), but Home is blank (header+footer only); Home link and logo click do not recover; reload or Sign in→Home recovers. Same at mobile for /settings. No console errors. Logged ET-RW-03-05 (Major).",
+          "Back after /login → /editor redirect returns to /login, no loop.",
+          "Article page as visitor: no edit/delete, Follow/Favorite buttons, 'Sign in or sign up to add comments on this article.' AC-3.2 OK.",
+          "B Home logged out shows 'Your Feed' tab (A doesn't); click → /login. Logged ET-RW-03-06 (spec question, Trivial).",
+          "Profile /profile/Artem%20Bondar: no Edit Profile Settings link for visitor; My Posts / Favorited Posts public."
+        ],
+        "looked_solid": [
+          "Sign in button disabled for empty / email-only / password-only (AC-4.1)",
+          "Unregistered login error containing 'invalid' and staying on /login (AC-4.2), retry by click and Enter",
+          "Editor/settings forms not shown to logged-out visitor on /editor, /settings, /editor/<slug> (AC-5.1)",
+          "Back button after protected redirect",
+          "Sign-in ↔ sign-up links and error not persisting",
+          "Article page shows no author controls to visitor; comment prompt present",
+          "Sign-up button state with partial invalid input"
+        ],
+        "not_explored": [
+          "Form field labels on B (already recorded as ET-RW-03-02 in reference, also on B)",
+          "Unknown routes on B (covered by reference ET-RW-03-01)",
+          "Server response to sign-up submit with spaces-only/invalid data (guardrail)",
+          "Keyboard-only path through sign-up"
+        ],
+        "stopped_before": [
+          "Clicking 'Favorite Article (2310)' as logged-out visitor on the article page (harness guardrail: favorite)",
+          "Submitting sign-up with spaces-only fields or 'QA'/'notanemail'/'1' (might create an account)"
+        ],
+        "next_sessions": [
+          "B Home rendering after in-app redirects/guards (ET-RW-03-05 root cause: check other redirects to '/', e.g. from Your Feed when logged out, unknown article slugs)",
+          "Whitespace/trim handling across B forms (sign-in, sign-up) compared with A – clarify spec for AC-4.1"
+        ],
+        "confidence": "High"
+      },
+      "result": "ended"
+    }
+  ]
+}

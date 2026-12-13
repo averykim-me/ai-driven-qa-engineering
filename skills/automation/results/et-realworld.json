@@ -1,0 +1,577 @@
+{
+  "app": "realworld",
+  "sessions": [
+    {
+      "sessionId": "ET-RW-01-angular-demo-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [],
+      "wrapUp": {
+        "notes": [
+          "Home (A, logged out): top menu Home · Sign in · Sign up (AC-1.1 ok). Global Feed shows 4 previews: 'Introduction to Machine Learning for Developers' (sarahchen, December 9, 2026, 1 like, tags ai datascience machinelearning python), 'Building Scalable APIs with Node.js' (mikewilson, 1, api architecture backend nodejs), 'React Hooks: Best Practices and Common Pitfalls' (janesmith, 2, frontend hooks javascript react), 'How to Learn JavaScript Efficiently' (johndoe, 2, beginners javascript programming webdev). Each preview has author, title, summary and tags (AC-1.2 ok). Pagination: one page, button '1' has the active class.",
+          "Popular Tags: 15 tags (ai … webdev). Clicked all 15. Each time the second tab was named after the tag and had the 'active' class, and every preview carried that tag (AC-2.1/2.2 ok). Counts: ai 1, api 1, architecture 1, backend 1, beginners 1, datascience 1, frontend 1, hooks 1, javascript 2, machinelearning 1, nodejs 1, programming 1, python 1, react 1, webdev 1. All match the tag lists on the Global Feed.",
+          "Reload on /tag/react keeps the react tab active with the right list. Browser back from /tag/react to /tag/python restores the python tab and its list. Global Feed link and the Home link go back to the full list with 4 previews.",
+          "Clicking 'architecture' and then 'beginners' quickly ended on beginners with the right list (no race seen).",
+          "Direct URLs: /tag/nonexistenttag and /tag/JavaScript (wrong letter case) show the tab name and 'No articles are here... yet.'. The match is case-sensitive, which is plausible. /tag/<b>hi</b> shows the tag as escaped text in the tab and no console errors.",
+          "In the DOM, .feed-toggle has a second empty nav-item/nav-link (marked active on Home). It is not in the accessibility tree, so it is not visible to users. B has the same empty element. Not logged.",
+          "Spot checks of preview vs article for React Hooks and How to Learn JavaScript: title, author, date (December 9, 2026), like count (2) and tags match.",
+          "Compared with B (conduit.bondaracademy.com): B shows 'Your Feed' + 'Global Feed' tabs to logged-out users, has 10 previews on one page, and its popular tags are not exposed as links in the accessibility tree. These are differences on B's side and outside this variant session. Noted for B's session.",
+          "Console errors: none at any check. Mobile screenshot of /tag/javascript taken (ET-RW-01-angular-demo-01_02); I could not view the image, so the layout is not verified visually."
+        ],
+        "looked_solid": [
+          "AC-1.1 top menu",
+          "AC-1.2 preview contents",
+          "AC-2.1/2.2 on all 15 popular tags",
+          "Reload and back button on tag tabs",
+          "Fast tag switching",
+          "Empty state for unknown or wrong-case tag",
+          "HTML-like tag in the URL is escaped",
+          "Preview vs article consistency (date, author, likes, tags) for 2 articles",
+          "Active page marker on pagination"
+        ],
+        "not_explored": [
+          "Multi-page pagination: A has only 4 articles (1 page), so moving between pages, repeated or missing previews and the page count could not be checked",
+          "Clicking a tag inside a preview: tags in A's previews are plain list items, not links, so this could not be compared with Popular Tags",
+          "Visual layout at mobile width: a screenshot was taken but images were not viewable"
+        ],
+        "stopped_before": [
+          "Pressing like/favorite buttons (guardrail)"
+        ],
+        "next_sessions": [
+          "ET-RW-01 on implementation B: it has a 'Your Feed' tab shown to logged-out users and popular tags that may not be links. Check AC-2.1 and the tab behaviour there",
+          "Pagination on an implementation or tag with more than 10 articles (B Global Feed may grow), because A's data set is too small"
+        ],
+        "confidence": "High"
+      },
+      "blockedActions": [],
+      "screenshots": [
+        "ET-RW-01-angular-demo-01_01_global-feed-after-tag.png",
+        "ET-RW-01-angular-demo-01_02_tag-javascript-mobile.png"
+      ],
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 35,
+        "maxTurns": 70,
+        "maxWallMin": 35,
+        "maxUsd": 3
+      },
+      "turns": 35,
+      "toolCalls": 105,
+      "durationMs": 205088,
+      "tokens": {
+        "input": 140,
+        "output": 9153,
+        "cacheRead": 786875,
+        "cacheWrite": 37955
+      },
+      "estimatedCostUsd": 0.5308,
+      "peakContextTokens": 37959,
+      "charter": "ET-RW-01",
+      "mission": "Explore the **home feed, tag filter and pagination** with several tags and pages to discover wrong filtering, wrong tabs and inconsistent previews",
+      "priority": "P1",
+      "variant": "angular-demo",
+      "baseline": "none (other implementation)",
+      "referenceSession": null,
+      "run": 1,
+      "startedAt": "2026-12-09T09:32:03.877Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-RW-03-angular-demo-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [
+        {
+          "id": "ET-RW-03-01",
+          "seq": 1,
+          "turn": 24,
+          "variant": "angular-demo (A) and bondaracademy (B), both show it",
+          "area": "Unknown route, e.g. https://demo.realworld.show/no-such-page → ends at https://demo.realworld.show/",
+          "title": "Unknown URL shows a blank page at \"/\" (header and footer only, no feed) and logs Angular router error NG04002",
+          "expected": "General expectation: an unknown route shows a \"not found\" page, or redirects to a fully rendered Home with Global Feed and Popular Tags. The story has no AC for unknown routes.",
+          "actual": "The address bar shows \"/\" but the main area is empty. Only the nav (Home · Sign in · Sign up) and the footer render. There is no \"Global Feed\" tab, no article previews and no Popular Tags, even after waiting 3 s. Console: \"ERROR y: NG04002: 'no-such-page' at Df.noMatchError …\". Opening \"/\" from a normal link renders the full Home.",
+          "oracle": "general",
+          "oracle_ref": "",
+          "steps": [
+            "Fresh browser context, logged out.",
+            "Open https://demo.realworld.show/no-such-page",
+            "Wait 3 s.",
+            "Look: the URL is https://demo.realworld.show/ and the page body is empty apart from the header and footer.",
+            "Open the console: NG04002 'no-such-page' error.",
+            "Repeat on https://conduit.bondaracademy.com/no-such-page: same result (\"ERROR w: NG04002: 'no-such-page'\")."
+          ],
+          "evidence": [
+            "ET-RW-03-angular-demo-01_01_unknown-route-blank-home-A.png",
+            "unknown-route-blank-home-B screenshot",
+            "console.error: ERROR y: NG04002: 'no-such-page' (A, chunk-JC6VLHRF.js)",
+            "console.error: ERROR w: NG04002: 'no-such-page' (B, chunk-SZXAI6IQ.js)"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "yes x2 on A, x1 on B",
+          "notes": "Both implementations behave the same, so this is probably shared base code, not specific to one side [INFERENCE]. The URL may be rewritten to \"/\" by the host before the SPA router fails [INFERENCE]."
+        },
+        {
+          "id": "ET-RW-03-02",
+          "seq": 2,
+          "turn": 35,
+          "variant": "angular-demo (A); also on bondaracademy (B)",
+          "area": "Sign in https://demo.realworld.show/login (Sign up /register uses the same pattern)",
+          "title": "Sign-in form fields have no visible or programmatic label; the placeholder is the only label",
+          "expected": "General accessibility expectation: each form field has a <label> or aria-label that stays visible or available after typing.",
+          "actual": "No <label> elements and no aria-label on the inputs (CSS query \"label, input[aria-label]\" finds 0). The inputs only have placeholder=\"Email\" and placeholder=\"Password\". The visible hint disappears as soon as the user types.",
+          "oracle": "general",
+          "oracle_ref": "",
+          "steps": [
+            "Fresh context, logged out.",
+            "Open https://demo.realworld.show/login",
+            "Inspect the Email and Password inputs: no label element and no aria-label; only placeholders \"Email\" and \"Password\".",
+            "Same check on https://conduit.bondaracademy.com/login: 0 labels."
+          ],
+          "evidence": [
+            "ET-RW-03-angular-demo-01_04_login-form-no-labels-A.png",
+            "ET-RW-03-angular-demo-01_03_login-form-no-labels-B.png"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "yes, A and B",
+          "notes": "Likely inherited from the shared RealWorld HTML template [INFERENCE]. The register form (Username/Email/Password) looked the same in the snapshot but its DOM was not inspected separately."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "A /login, empty: Sign in disabled. Email only: disabled. Password only: disabled. Spaces only in both: disabled. AC-4.1 OK.",
+          "Malformed email 'notanemail' + '12345': button enabled; submit shows 'email is invalid' and stays on /login.",
+          "Unregistered 'qa.unregistered.20261210@example.com' + '12345': 'credentials invalid', stays on /login, POST api.realworld.show/api/users/login 401. Fields keep their values; retry works with click and with Enter. Enter with an empty password does not submit. AC-4.2 OK.",
+          "Input types are email/password. No labels or aria-label, placeholders only (ET-RW-03-02, also on B).",
+          "Sign-up: all empty, spaces only, or username + bad email with empty password → disabled. Username 'QA' + 'notanemail' + '1' → enabled; the harness blocked the submit.",
+          "Links 'Need an account?' → /register and 'Have an account?' → /login are correct. The error is not carried over when moving between them or on back.",
+          "Logged out on A: /editor → /login, /settings → /login, /editor/how-to-learn-javascript-efficiently → /login. No editor or settings form seen in the snapshots. AC-5.1 OK. Same redirect at mobile viewport.",
+          "Back after the /editor redirect returns to Home with no redirect loop.",
+          "/profile/johndoe/favorites is public, as expected. Article page for a visitor shows no edit/delete, only Follow/Favorite and the sign-in prompt for comments.",
+          "/no-such-page → URL '/' with blank content and NG04002 error, on A and B (ET-RW-03-01). On B, /settings → '/' is also blank.",
+          "Out of scope, noted only: /article/no-such-article-qa on A renders a blank body with no 'not found' message (API 404s)."
+        ],
+        "looked_solid": [
+          "Sign-in button state for every empty/spaces combination (AC-4.1)",
+          "Unregistered login error and staying on /login (AC-4.2)",
+          "Server-side email format validation on login",
+          "Direct access to /editor, /settings and /editor/<slug> while logged out (AC-5.1)",
+          "Back button after the protected-route redirect",
+          "Sign-in ↔ sign-up links",
+          "Error state not persisting across navigation",
+          "Sign-up button state with empty or space-only fields"
+        ],
+        "not_explored": [
+          "Sign-up server validation messages: the submit with invalid data was blocked by the guardrail",
+          "Brief flash of protected content during the redirect: only snapshots after the redirect were checked, no frame-level check",
+          "Full A/B comparison of sign-in button states on B (only labels and unknown routes were checked on B)"
+        ],
+        "stopped_before": [
+          "Sign-up submit with Username 'QA', Email 'notanemail', Password '1' (blocked by harness guardrail)"
+        ],
+        "next_sessions": [
+          "Error handling for non-existent article and profile slugs on A and B: blank page and no 'not found' message seen on A",
+          "Accessibility session: keyboard path, focus visibility and labels on the register and article pages",
+          "B direct-load rendering: the redirect to '/' rendered blank on B for /settings and unknown routes"
+        ],
+        "confidence": "High"
+      },
+      "blockedActions": [
+        "sign-up submit"
+      ],
+      "screenshots": [
+        "ET-RW-03-angular-demo-01_01_unknown-route-blank-home-A.png",
+        "ET-RW-03-angular-demo-01_02_unknown-route-blank-home-B.png",
+        "ET-RW-03-angular-demo-01_03_login-form-no-labels-B.png",
+        "ET-RW-03-angular-demo-01_04_login-form-no-labels-A.png"
+      ],
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 30,
+        "maxTurns": 60,
+        "maxWallMin": 30,
+        "maxUsd": 3
+      },
+      "turns": 38,
+      "toolCalls": 127,
+      "durationMs": 213940,
+      "tokens": {
+        "input": 152,
+        "output": 11538,
+        "cacheRead": 959270,
+        "cacheWrite": 44045
+      },
+      "estimatedCostUsd": 0.6434,
+      "peakContextTokens": 44049,
+      "charter": "ET-RW-03",
+      "mission": "Explore **sign-in, sign-up forms and access restriction** without creating data to discover validation gaps and protected pages reachable while logged out",
+      "priority": "P1",
+      "variant": "angular-demo",
+      "baseline": "none (other implementation)",
+      "referenceSession": null,
+      "run": 1,
+      "startedAt": "2026-12-09T09:35:31.688Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-RW-01-bondar-academy-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [
+        {
+          "id": "ET-RW-01-01",
+          "seq": 1,
+          "turn": 24,
+          "variant": "bondar-academy (B) · on A the same steps keep the tag (/tag/<name> route; per reference session)",
+          "area": "Home, tag tab · https://conduit.bondaracademy.com/ (and /tag/YouTube)",
+          "title": "Selected tag filter is not in the URL: reload drops it, and a direct /tag/<name> link shows a blank page",
+          "expected": "Story does not define the URL. On implementation A, selecting a tag moves to /tag/<tag>; reload keeps the tag tab active with the filtered list, and browser back goes back to the previous tag (reference session ET-RW-01-angular-demo-01).",
+          "actual": "On B, clicking a Popular Tag (\"YouTube\") keeps the URL at https://conduit.bondaracademy.com/. After reload, the \"YouTube\" tab is gone and \"Global Feed\" is active with all 10 previews. Opening https://conduit.bondaracademy.com/tag/YouTube directly shows only the header and footer (no banner, no feed, no tags) and logs console error \"ERROR w: NG04002: 'tag/YouTube'\" (Angular no route match).",
+          "oracle": "baseline",
+          "oracle_ref": "Implementation A behaviour: /tag/<name> route kept on reload (reference notes)",
+          "steps": [
+            "Open https://conduit.bondaracademy.com/ logged out",
+            "In Popular Tags click \"YouTube\"; see tab \"YouTube\" active, 2 previews; URL still /",
+            "Reload the page: \"Global Feed\" is active with 10 previews, the YouTube tab is gone",
+            "Open https://conduit.bondaracademy.com/tag/YouTube directly: blank content area, console NG04002 error"
+          ],
+          "evidence": [
+            "ET-RW-01-bondar-academy-01_01_youtube-tag-tab-before-reload.png",
+            "ET-RW-01-bondar-academy-01_02_after-reload-global-feed.png",
+            "ET-RW-01-bondar-academy-01_03_tag-youtube-direct-blank.png",
+            "console.error: ERROR w: NG04002: 'tag/YouTube' at il.noMatchError (chunk-SZXAI6IQ.js)"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "yes (reload x1, direct URL x1)",
+          "notes": "AC-2.1/2.2 themselves pass on B. The blank page for unknown routes also happens on A (/nonexistent-page blank + NG04002 on both), see separate note; the B-specific part is that tag filters have no route at all."
+        },
+        {
+          "id": "ET-RW-01-02",
+          "seq": 2,
+          "turn": 31,
+          "variant": "bondar-academy (B) · not on A (A's tags and Global Feed tab are links with href /tag/<name> and /)",
+          "area": "Home, Popular Tags and feed tabs · https://conduit.bondaracademy.com/",
+          "title": "Popular Tags and the Your Feed / Global Feed tabs cannot be reached with the keyboard (anchors without href)",
+          "expected": "Tags and feed tabs are focusable links that can be used with the keyboard and are exposed as links (general accessibility; on A they are links: \"ai\" href \"/tag/ai\", \"Global Feed\" href \"/\").",
+          "actual": "On B all 10 Popular Tags (\"Test\" … \"Zoom\") and the \"Your Feed\"/\"Global Feed\" tabs are <a> elements with no href. They show as plain text in the accessibility tree. Pressing Tab from the pagination button \"1\" moves focus to the footer link \"conduit\", so the tags are skipped. Pressing Tab from the banner link \"https://bondaracademy.com\" moves to the first preview's avatar link, so the feed tabs are skipped. Mouse click works.",
+          "oracle": "general",
+          "oracle_ref": "Implementation A exposes tags as links (/tag/<name>)",
+          "steps": [
+            "Open https://conduit.bondaracademy.com/ logged out",
+            "Focus the pagination button \"1\" and press Tab: focus goes to the footer \"conduit\" link, not to the tag \"Test\"",
+            "Focus the banner link \"https://bondaracademy.com\" and press Tab: focus goes to the first avatar link, not to \"Your Feed\"/\"Global Feed\""
+          ],
+          "evidence": [
+            "ET-RW-01-bondar-academy-01_04_tags-skipped-by-tab-focus-on-footer.png",
+            "DOM read: .sidebar .tag-list a href = null for all 10 tags; no console errors"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x2",
+          "notes": "Related to ET-RW-01-01 (no tag route). Avatar images in previews also have no alt (not checked on A)."
+        },
+        {
+          "id": "ET-RW-01-03",
+          "seq": 3,
+          "turn": 32,
+          "variant": "bondar-academy (B) · not on A (A shows only \"Global Feed\" to logged-out visitors)",
+          "area": "Home feed tabs · https://conduit.bondaracademy.com/ → /login",
+          "title": "\"Your Feed\" tab is shown to logged-out visitors and clicking it redirects to Sign in",
+          "expected": "Story does not define feed tabs for visitors. On A, a logged-out visitor sees only \"Global Feed\" (plus tag tab).",
+          "actual": "B shows tabs \"Your Feed\" and \"Global Feed\" to a logged-out visitor. Clicking \"Your Feed\" goes to https://conduit.bondaracademy.com/login (heading \"Sign in\"). Browser back returns to Home with Global Feed.",
+          "oracle": "baseline",
+          "oracle_ref": "Implementation A: no \"Your Feed\" tab when logged out",
+          "steps": [
+            "Open https://conduit.bondaracademy.com/ logged out",
+            "Click the \"Your Feed\" tab",
+            "Observe redirect to /login"
+          ],
+          "evidence": [
+            "Snapshot after click: URL https://conduit.bondaracademy.com/login, heading \"Sign in\"; no console errors"
+          ],
+          "classification": "spec question",
+          "severity": "Trivial",
+          "reproduced": "once",
+          "notes": "Also mentioned in the reference session notes as a B difference. No screenshot was taken at the moment of the redirect."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "B home (logged out): top menu Home · Sign in · Sign up (AC-1.1 ok). Tabs 'Your Feed' and 'Global Feed' (active). 10 previews on 1 page, all by Artem Bondar, January 28, 2024, like counts 2310/505/236/113/111/75/78/65/66/66. Each preview has author, title, summary and tags (AC-1.2 ok). Pagination: one button '1'.",
+          "Popular Tags (10): Test, Git, Blog, YouTube, Coding, Value-Focused, Bondar Academy, GitHub, Slack, Zoom. Clicked all 10: the active tab is named after the tag each time and every preview carries that tag (AC-2.1/2.2 ok). Counts: Test 1, Git 1, Blog 1, YouTube 2, Coding 1, Value-Focused 1, Bondar Academy 2, GitHub 1, Slack 1, Zoom 1. All match the Global Feed tag lists. The tag with a space ('Bondar Academy') works.",
+          "The URL stays at / after a tag is chosen. Reload and browser back (from an article) both return to Global Feed. A direct /tag/YouTube shows a blank content area plus console NG04002 -> ET-RW-01-01.",
+          "Tags and feed tabs are anchors without href, so keyboard Tab skips them -> ET-RW-01-02.",
+          "Clicking 'Your Feed' while logged out redirects to /login -> ET-RW-01-03 (spec question).",
+          "Unknown route /nonexistent-page gives a blank content area plus NG04002 on BOTH A and B (same behaviour, not logged separately; mentioned in ET-RW-01-01 notes).",
+          "Tags inside a preview are part of the preview link, so clicking one opens the article (not a tag filter).",
+          "Spot checks of preview vs article: Discover Bondar Academy (2310, Jan 28 2024, 4 tags) and Take the Next Step (66, tags Enroll/Start for Free) match.",
+          "Fast switch Git -> Slack ended on Slack with the right list. No console errors except on the unknown routes. Mobile full-page screenshot taken (05) but I could not view it, so the layout is not verified.",
+          "Data note: the title contains the typo 'tranfer' (content, not app)."
+        ],
+        "looked_solid": [
+          "AC-1.1 top menu",
+          "AC-1.2 preview contents",
+          "AC-2.1/2.2 on all 10 popular tags",
+          "Global Feed tab returns the full list",
+          "Fast tag switching",
+          "Preview vs article consistency for 2 articles",
+          "No console errors in normal flows"
+        ],
+        "not_explored": [
+          "Pagination across several pages: only 1 page of data exists on B",
+          "Empty-state message for a tag with no articles: no tag route on B, and every popular tag has articles",
+          "Mobile layout visual check: the screenshot could not be viewed"
+        ],
+        "stopped_before": [
+          "Like/favorite buttons not pressed (guardrail)"
+        ],
+        "next_sessions": [
+          "ET-RW-02 article page on B: comment-box message AC-3.2, article navigation",
+          "Accessibility pass on B: avatar images lack alt; check the article page and the login form",
+          "Visual check of the mobile layout by a human (screenshot 05)"
+        ],
+        "confidence": "High"
+      },
+      "blockedActions": [],
+      "screenshots": [
+        "ET-RW-01-bondar-academy-01_01_youtube-tag-tab-before-reload.png",
+        "ET-RW-01-bondar-academy-01_02_after-reload-global-feed.png",
+        "ET-RW-01-bondar-academy-01_03_tag-youtube-direct-blank.png",
+        "ET-RW-01-bondar-academy-01_04_tags-skipped-by-tab-focus-on-footer.png",
+        "ET-RW-01-bondar-academy-01_05_home-mobile.png"
+      ],
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 35,
+        "maxTurns": 70,
+        "maxWallMin": 35,
+        "maxUsd": 3
+      },
+      "turns": 38,
+      "toolCalls": 104,
+      "durationMs": 235726,
+      "tokens": {
+        "input": 152,
+        "output": 12014,
+        "cacheRead": 994734,
+        "cacheWrite": 39625
+      },
+      "estimatedCostUsd": 0.638,
+      "peakContextTokens": 39629,
+      "charter": "ET-RW-01",
+      "mission": "Explore the **home feed, tag filter and pagination** with several tags and pages to discover wrong filtering, wrong tabs and inconsistent previews",
+      "priority": "P1",
+      "variant": "bondar-academy",
+      "baseline": "none (other implementation)",
+      "referenceSession": "ET-RW-01-angular-demo-01",
+      "run": 1,
+      "startedAt": "2026-12-09T09:39:12.688Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-RW-03-bondar-academy-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [
+        {
+          "id": "ET-RW-03-03",
+          "seq": 1,
+          "turn": 13,
+          "variant": "bondar-academy (B); not on implementation A (A disables the button)",
+          "area": "Sign in form, https://conduit.bondaracademy.com/login",
+          "title": "Sign in button is enabled with spaces-only email and password; submit returns 422 \"email can't be blank\"",
+          "expected": "AC-4.1: \"The 'Sign in' button is disabled until an email and a password are entered.\" Spaces only is not an email. Implementation A with the same input keeps \"Sign in\" disabled (email input type=\"email\" sanitises the value to \"\").",
+          "actual": "On B, with \"   \" (3 spaces) in Email and \"   \" in Password, \"Sign in\" is enabled. Clicking it sends POST https://conduit-api.bondaracademy.com/api/users/login → 422, and the page shows \"email can't be blank\" and stays on /login. The Email input is type=\"text\" on B (type=\"email\" on A).",
+          "oracle": "AC",
+          "oracle_ref": "AC-4.1; implementation A shows Sign in disabled for the same input",
+          "steps": [
+            "Fresh browser, logged out, open https://conduit.bondaracademy.com/login",
+            "Type '   ' (3 spaces) in Email",
+            "Type '   ' (3 spaces) in Password",
+            "Observe 'Sign in' button: enabled",
+            "Click 'Sign in'",
+            "Observe error 'email can't be blank' and 422 on POST /api/users/login"
+          ],
+          "evidence": [
+            "ET-RW-03-bondar-academy-01_01_signin-spaces-only-enabled.png",
+            "ET-RW-03-bondar-academy-01_02_signin-spaces-only-submitted-422.png",
+            "ET-RW-03-bondar-academy-01_03_signin-spaces-only-disabled-impl-A.png",
+            "HTTP 422: POST https://conduit-api.bondaracademy.com/api/users/login",
+            "console.error: Failed to load resource: the server responded with a status of 422 ()"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "once (button state read via DOM; submit once)",
+          "notes": "Server-side validation catches it, so no harm beyond a needless request. [INFERENCE] B checks non-empty string without trim and uses type=\"text\" for email; A's disabling may only be a side effect of type=\"email\" sanitisation. Could also be seen as spec question, since AC-4.1 doesn't define whitespace."
+        },
+        {
+          "id": "ET-RW-03-04",
+          "seq": 2,
+          "turn": 21,
+          "variant": "bondar-academy (B); not on implementation A",
+          "area": "Sign up form, https://conduit.bondaracademy.com/register",
+          "title": "Sign up button is enabled when Username, Email and Password contain only spaces",
+          "expected": "Same rule as AC-4.1 for sign-in and the other implementation: with no real values entered the submit button stays disabled. On A, \"   \" in all three fields → \"Sign up\" disabled (Email type=\"email\").",
+          "actual": "On B, \"   \" (3 spaces) in Username, Email and Password → \"Sign up\" is enabled. Email input is type=\"text\". Submit was not clicked (guardrail: might create data).",
+          "oracle": "baseline",
+          "oracle_ref": "Implementation A: Sign up disabled for the same input; AC-4.1 by analogy",
+          "steps": [
+            "Fresh browser, logged out, open https://conduit.bondaracademy.com/register",
+            "Type '   ' (3 spaces) in Username",
+            "Type '   ' in Email",
+            "Type '   ' in Password",
+            "Observe 'Sign up' button: enabled"
+          ],
+          "evidence": [
+            "ET-RW-03-bondar-academy-01_04_signup-spaces-only-enabled.png",
+            "ET-RW-03-bondar-academy-01_05_signup-spaces-only-disabled-impl-A.png"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "once",
+          "notes": "Related to ET-RW-03-03 (same root cause on sign-in) [INFERENCE: no trim + type=\"text\"]. Server response to the submit unknown: stopped before submitting."
+        },
+        {
+          "id": "ET-RW-03-05",
+          "seq": 3,
+          "turn": 30,
+          "variant": "bondar-academy (B); A redirects to /login which renders the sign-in form (per reference notes)",
+          "area": "Redirect from protected routes, https://conduit.bondaracademy.com/editor, /settings, /editor/<slug> → https://conduit.bondaracademy.com/",
+          "title": "After the logged-out redirect from /editor, /settings or /editor/<slug>, Home at \"/\" is blank and the Home/logo links do not recover it",
+          "expected": "AC-5.1 note: B sends the user to Home. General expectation: the Home the visitor lands on is fully rendered (banner \"conduit\", \"Global Feed\" tab, article previews, Popular Tags), as it is when \"/\" is opened normally or reloaded.",
+          "actual": "URL becomes \"https://conduit.bondaracademy.com/\" but only the nav (Home · Sign in · Sign up) and the footer render: no banner, no \"Your Feed / Global Feed\" tabs, no previews, no Popular Tags, even after waiting 5 s. Clicking \"Home\" or the \"conduit\" logo keeps the blank page. Reload, or going to \"Sign in\" and then \"Home\", renders the full Home. No console errors or failed requests at this step. The editor/settings form is not shown (AC-5.1 itself passes).",
+          "oracle": "self-consistency",
+          "oracle_ref": "Home at \"/\" after reload shows \"Your Feed Global Feed\" and the banner; AC-5.1 note (B → home)",
+          "steps": [
+            "Fresh browser, logged out, open https://conduit.bondaracademy.com/editor directly",
+            "Wait 5 s: URL is '/', only header and footer visible",
+            "Click 'Home' in the top menu: still blank",
+            "Click the 'conduit' logo: still blank",
+            "Repeat with https://conduit.bondaracademy.com/settings and https://conduit.bondaracademy.com/editor/Discover-Bondar-Academy:-Your-Gateway-to-Efficient-Learning-1: same blank page"
+          ],
+          "evidence": [
+            "ET-RW-03-bondar-academy-01_06_editor-redirect-blank-home.png",
+            "ET-RW-03-bondar-academy-01_07_editor-slug-redirect-blank-home-after-ho.png",
+            "No console errors / failed requests reported at these steps"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x3 (/editor, /settings, /editor/<slug>)",
+          "notes": "Reference session noted '/settings → / is also blank' on B; related to reference finding ET-RW-03-01 (unknown URL blank at '/'), but here the route is a known protected route and no NG04002 error is logged. [INFERENCE] guard redirect to '/' while router state already considers '/' active, so the Home component is not instantiated."
+        },
+        {
+          "id": "ET-RW-03-06",
+          "seq": 4,
+          "turn": 39,
+          "variant": "bondar-academy (B); A does not show the tab to visitors",
+          "area": "Home feed tabs, https://conduit.bondaracademy.com/",
+          "title": "Logged-out Home shows a \"Your Feed\" tab that sends the visitor to /login when clicked",
+          "expected": "Story describes only the \"Global Feed\" tab for a visitor (AC-1.2). Implementation A, logged out, shows only \"Global Feed\" (no \"Your Feed\").",
+          "actual": "B logged out shows tabs \"Your Feed\" and \"Global Feed\" (Global active). Clicking \"Your Feed\" navigates to https://conduit.bondaracademy.com/login without any message. No console errors.",
+          "oracle": "baseline",
+          "oracle_ref": "Implementation A Home tabs logged out: \"Global Feed\" only",
+          "steps": [
+            "Fresh browser, logged out, open https://conduit.bondaracademy.com/",
+            "Wait for the feed to load; observe tabs 'Your Feed' and 'Global Feed'",
+            "Click 'Your Feed'",
+            "Observe URL https://conduit.bondaracademy.com/login"
+          ],
+          "evidence": [
+            "ET-RW-03-bondar-academy-01_09_home-tabs-logged-out-your-feed-visible.png",
+            "ET-RW-03-bondar-academy-01_08_home-tabs-logged-out-impl-A.png"
+          ],
+          "classification": "spec question",
+          "severity": "Trivial",
+          "reproduced": "once",
+          "notes": "Access control itself holds (personal feed not shown). Difference is a design choice; listed for the spec owner."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "B /login: empty → Sign in disabled; email only 'qa.unregistered.20261210@example.com' → disabled; password only '12345' → disabled.",
+          "B /login: '   ' in both → Sign in ENABLED (email input type=text). Submit → POST conduit-api.bondaracademy.com/api/users/login 422, 'email can't be blank', stays on /login. A same input → disabled (type=email). Logged ET-RW-03-03.",
+          "B 'notanemail' + '12345' → 403, 'email or password is invalid' (A shows 'email is invalid'; B has no format check, not logged – story allows wording to differ).",
+          "B unregistered 'qa.unregistered.20261210@example.com' + '12345' via Enter → 403, 'email or password is invalid', stays on /login, fields keep values; retry with click works. AC-4.2 OK. After Enter, focus goes to body.",
+          "B /register: '   ' in all three → Sign up enabled; A disabled. Logged ET-RW-03-04 (spec question). 'QA'+'notanemail' empty pwd → disabled; +'1' → enabled (same as A, not submitted).",
+          "Links Need an account? → /register, Have an account? → /login correct; error not carried over; back to /login shows empty fields, no error.",
+          "B /editor, /settings, /editor/Discover-Bondar-Academy:-Your-Gateway-to-Efficient-Learning-1 → URL '/', editor/settings form not shown (AC-5.1 OK), but Home is blank (header+footer only); Home link and logo click do not recover; reload or Sign in→Home recovers. Same at mobile for /settings. No console errors. Logged ET-RW-03-05 (Major).",
+          "Back after /login → /editor redirect returns to /login, no loop.",
+          "Article page as visitor: no edit/delete, Follow/Favorite buttons, 'Sign in or sign up to add comments on this article.' AC-3.2 OK.",
+          "B Home logged out shows 'Your Feed' tab (A doesn't); click → /login. Logged ET-RW-03-06 (spec question, Trivial).",
+          "Profile /profile/Artem%20Bondar: no Edit Profile Settings link for visitor; My Posts / Favorited Posts public."
+        ],
+        "looked_solid": [
+          "Sign in button disabled for empty / email-only / password-only (AC-4.1)",
+          "Unregistered login error containing 'invalid' and staying on /login (AC-4.2), retry by click and Enter",
+          "Editor/settings forms not shown to logged-out visitor on /editor, /settings, /editor/<slug> (AC-5.1)",
+          "Back button after protected redirect",
+          "Sign-in ↔ sign-up links and error not persisting",
+          "Article page shows no author controls to visitor; comment prompt present",
+          "Sign-up button state with partial invalid input"
+        ],
+        "not_explored": [
+          "Form field labels on B (already recorded as ET-RW-03-02 in reference, also on B)",
+          "Unknown routes on B (covered by reference ET-RW-03-01)",
+          "Server response to sign-up submit with spaces-only/invalid data (guardrail)",
+          "Keyboard-only path through sign-up"
+        ],
+        "stopped_before": [
+          "Clicking 'Favorite Article (2310)' as logged-out visitor on the article page (harness guardrail: favorite)",
+          "Submitting sign-up with spaces-only fields or 'QA'/'notanemail'/'1' (might create an account)"
+        ],
+        "next_sessions": [
+          "B Home rendering after in-app redirects/guards (ET-RW-03-05 root cause: check other redirects to '/', e.g. from Your Feed when logged out, unknown article slugs)",
+          "Whitespace/trim handling across B forms (sign-in, sign-up) compared with A – clarify spec for AC-4.1"
+        ],
+        "confidence": "High"
+      },
+      "blockedActions": [
+        "favorite / like"
+      ],
+      "screenshots": [
+        "ET-RW-03-bondar-academy-01_01_signin-spaces-only-enabled.png",
+        "ET-RW-03-bondar-academy-01_02_signin-spaces-only-submitted-422.png",
+        "ET-RW-03-bondar-academy-01_03_signin-spaces-only-disabled-impl-A.png",
+        "ET-RW-03-bondar-academy-01_04_signup-spaces-only-enabled.png",
+        "ET-RW-03-bondar-academy-01_05_signup-spaces-only-disabled-impl-A.png",
+        "ET-RW-03-bondar-academy-01_06_editor-redirect-blank-home.png",
+        "ET-RW-03-bondar-academy-01_07_editor-slug-redirect-blank-home-after-ho.png",
+        "ET-RW-03-bondar-academy-01_08_home-tabs-logged-out-impl-A.png",
+        "ET-RW-03-bondar-academy-01_09_home-tabs-logged-out-your-feed-visible.png"
+      ],
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 30,
+        "maxTurns": 60,
+        "maxWallMin": 30,
+        "maxUsd": 3
+      },
+      "turns": 46,
+      "toolCalls": 142,
+      "durationMs": 235607,
+      "tokens": {
+        "input": 184,
+        "output": 15712,
+        "cacheRead": 1307058,
+        "cacheWrite": 43490
+      },
+      "estimatedCostUsd": 0.7938,
+      "peakContextTokens": 43494,
+      "charter": "ET-RW-03",
+      "mission": "Explore **sign-in, sign-up forms and access restriction** without creating data to discover validation gaps and protected pages reachable while logged out",
+      "priority": "P1",
+      "variant": "bondar-academy",
+      "baseline": "none (other implementation)",
+      "referenceSession": "ET-RW-03-angular-demo-01",
+      "run": 1,
+      "startedAt": "2026-12-09T09:43:09.770Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    }
+  ]
+}

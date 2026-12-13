@@ -1,0 +1,147 @@
+﻿TC-No,1 Depth,2 Depth,3 Depth,Pre-condition,Test Step,Expect result,Test Result,Jira Link,QA comment
+1,Product list,Listing,9 products · name · price,,1. Open Home,"9 products are listed, each with a name and a price in $0.00 format",,,Basis: US-TS-1 AC-1.1 / Automation: TS-1 / Source: human TC 1
+2,Product list,Listing,Second page shows the next products,,"1. Open Home
+2. Note the 9 product names on page 1
+3. Click page 2 in the pagination","1. Page 2 shows at most 9 products
+2. None of them repeats a product from page 1
+3. Each has a name and a $0.00-format price",,,Basis: US-TS-1 AC-1.1 / Technique: BVA / Source: LLM TC 3
+3,Product list,Menu,Menu · button labels,,"1. Open Home
+2. Check the top menu and the search button labels",The menu reads Home · Categories · Contact · Sign in and the search button reads Search,,TSBUG-11,Basis: US-TS-1 AC-1.2 / Automation: TS-2 / Source: human TC 2
+4,Product list,Search,Keyword Hammer,,"1. Enter Hammer in the search field
+2. Click Search","""Searched for: Hammer"" is shown and only products with Hammer in the name are listed",,TSBUG-01,"Basis: US-TS-2 AC-2.1 / Automation: TS-3 / Source: human TC 3 / Search is case-insensitive (TC 6): ""contains Hammer"" is checked case-insensitively, e.g. Sledgehammer matches"
+5,Product list,Search,Keyword that matches no product,,"1. Open Home
+2. Enter zzqxv in the search field
+3. Click the [Search] button","1. ""Searched for: zzqxv"" is shown
+2. No product is listed",,TSBUG-01,Basis: US-TS-2 AC-2.1 / Technique: EP / Source: LLM TC 5
+6,Product list,Search,Lower-case keyword,,"1. Open Home
+2. Enter hammer in the search field
+3. Click the [Search] button","1. ""Searched for: hammer"" is shown
+2. The same products as the search for Hammer are listed",,TSBUG-01,Basis: US-TS-2 AC-2.1 (beyond AC: case handling of keyword is not defined; assumes case-insensitive) / Technique: EG / Source: LLM TC 6 · expected result confirmed on LIVE 2026-12-11
+7,Product list,Sorting,Price low to high,,1. Select Price (Low - High) in the sort menu,Product prices are listed in ascending order,,"TSBUG-07, TSBUG-01",Basis: US-TS-2 AC-2.2 / Automation: TS-4 / Source: human TC 4
+8,Product list,Sorting,Name A to Z,,1. Select Name (A - Z) in the sort menu,Product names are listed in ascending order,,"TSBUG-07, TSBUG-01",Basis: US-TS-2 AC-2.3 / Automation: TS-5 / Source: human TC 5
+9,Product list,Sorting,Sort after search keeps the search result,,"1. Open Home
+2. Search for Hammer
+3. Select ""Price (Low - High)"" in the sort dropdown","1. Only products whose name contains Hammer are listed
+2. Their prices are in ascending order",,"TSBUG-07, TSBUG-01","Basis: US-TS-2 AC-2.1, US-TS-2 AC-2.2 / Technique: DT / Source: LLM TC 10 / Search is case-insensitive (TC 6): ""contains Hammer"" is checked case-insensitively, e.g. Sledgehammer matches"
+10,Product list,Sorting,Price order continues on page 2,,"1. Open Home
+2. Select ""Price (Low - High)""
+3. Note the last price on page 1
+4. Click page 2","1. The first price on page 2 is greater than or equal to the last price on page 1
+2. Prices on page 2 are in ascending order",,"TSBUG-07, TSBUG-01","Basis: US-TS-1 AC-1.1, US-TS-2 AC-2.2 / Technique: BVA / Source: LLM TC 11 · expected result confirmed on LIVE 2026-12-11"
+11,Product detail,Detail info,Name · unit price · description,,1. Click the first product on Home,"The name, unit price and description of the selected product are shown",,,Basis: US-TS-3 AC-3.1 / Automation: TS-6 / Source: human TC 6
+12,Product detail,Detail info,Detail matches the picked product,,"1. Open Home
+2. Note the name and price of the first product
+3. Click that product","1. The detail page shows the same product name
+2. The unit price equals the price shown in the list
+3. A description is shown",,,Basis: US-TS-3 AC-3.1 / Technique: UC / Source: LLM TC 12 · expected result confirmed on LIVE 2026-12-11
+13,Product detail,Quantity,+ clicked three times,,"1. Open Home and click any product
+2. Click the [+] button 3 times",The quantity changes 1 -> 2 -> 3 -> 4 (one step per click),,TSBUG-02,Basis: US-TS-3 AC-3.2 / Technique: BVA / Source: LLM TC 14
+14,Product detail,Quantity,Quantity cannot go below 1,,"1. Open Home and click any product
+2. With quantity 1, try to lower it (click [-] if present, or type 0 in the quantity field)
+3. Click [Add to cart]","1. The quantity does not go below 1 ([-] at 1 keeps 1; typing 0 resets the field to 1)
+2. Add to cart adds 1 item and the cart badge shows 1",,,Basis: US-TS-3 (beyond AC: minimum quantity is not specified) / Technique: BVA / Source: LLM TC 15 · expected result confirmed on LIVE 2026-12-11
+15,Cart,Add,Add quantity 2,Detail page of the first product on Home is open,"1. Click the + button (quantity 2)
+2. Click Add to cart","1. The quantity becomes 2
+2. ""Product added to shopping cart."" is shown and the cart badge shows 2",,"TSBUG-02, TSBUG-04","Basis: US-TS-3 AC-3.2, US-TS-4 AC-4.1 / Automation: TS-7 / Source: human TC 7"
+16,Cart,Add,Second product added to non-empty cart,Product A added with quantity 1,"1. Open Home and click product B
+2. Click [+] once so the quantity is 2
+3. Click [Add to cart]","1. ""Product added to shopping cart."" is shown
+2. The cart badge increases from 1 to 3",,TSBUG-04,Basis: US-TS-4 AC-4.1 / Technique: ST / Source: LLM TC 20
+17,Cart,Add,Same product added twice,Cart is empty,"1. Open Home and click product A
+2. Click [Add to cart] (quantity 1)
+3. Click [+] once so the quantity is 2, then click [Add to cart] again
+4. Click the cart icon","1. The cart badge shows 3
+2. The cart shows product A in one line with quantity 3
+3. Line price of A = unit price × 3",,TSBUG-02,"Basis: US-TS-4 AC-4.1, US-TS-4 AC-4.3 (beyond AC: merge rule for repeated adds is not defined) / Technique: EG / Source: LLM TC 21 · expected result confirmed on LIVE 2026-12-11"
+18,Cart,Amounts,Line price · total,Detail page of the first product on Home is open,"1. Click Add to cart with quantity 2
+2. Open the cart
+3. Check product name, quantity, line price and total","The product name and quantity (2) are shown as added, line price = unit price × 2, total = line price",,"TSBUG-02, TSBUG-03",Basis: US-TS-4 AC-4.2~4.3 / Automation: TS-8 / Source: human TC 8
+19,Cart,Amounts,Line price and total for two products,Product A added with quantity 2 and product B with quantity 1,"1. Click the cart icon
+2. Read each line's unit price, quantity and line price, and the total","1. Line price of A = unit price of A x 2
+2. Line price of B = unit price of B x 1
+3. Total = line price of A + line price of B",,"TSBUG-02, TSBUG-03",Basis: US-TS-4 AC-4.3 / Technique: UC / Source: LLM TC 19
+20,Login,Input validation,Empty email · password,,1. Click Login on the login page without entering anything,"""Email is required"" and ""Password is required"" are each shown",,TSBUG-05,Basis: US-TS-5 AC-5.1 / Automation: TS-9 / Source: human TC 9
+21,Login,Input validation,Only email empty,,"1. Open Home and click Sign in
+2. Leave Email empty and enter Test1234! in Password
+3. Click the [Login] button","1. ""Email is required"" is shown
+2. ""Password is required"" is not shown
+3. The page stays on the login page",,TSBUG-05,Basis: US-TS-5 AC-5.1 / Technique: DT / Source: LLM TC 24
+22,Login,Input validation,Only password empty,,"1. Open Home and click Sign in
+2. Enter nobody-qa-0001@example.com in Email and leave Password empty
+3. Click the [Login] button","1. ""Password is required"" is shown
+2. ""Email is required"" is not shown
+3. The page stays on the login page",,TSBUG-05,Basis: US-TS-5 AC-5.1 / Technique: DT / Source: LLM TC 25
+23,Login,Login,Unregistered account,,"1. Enter an unregistered email and any password
+2. Click Login","""Invalid email or password"" is shown and the user stays on the login page",,,Basis: US-TS-5 AC-5.2 / Automation: TS-10 / Source: human TC 10
+24,Login,Login,Public customer account,The shared public customer account is used with its published password only,"1. Enter the email and password of the public customer account
+2. Click Login","Moves to My account (/account, title My account)",,,"Basis: US-TS-5 AC-5.3 / Automation: TS-12 / Source: human TC 12 / Run decided 2026-12-11: published password, one attempt per environment, no retry; after the first failure the other environments are N/T (protects the shared account from locking)"
+25,Login,Login,Email without domain,,"1. Open Home and click Sign in
+2. Enter nobody-qa@ in Email and Test1234! in Password
+3. Click the [Login] button","1. The user is not logged in and stays on the login page
+2. ""Email format is invalid"" is shown",,TSBUG-05,Basis: US-TS-5 (beyond AC: email format rule not specified; wording unknown) / Technique: EP / Source: LLM TC 27 · expected result confirmed on LIVE 2026-12-11
+26,Contact,Input validation,All fields empty,,1. Click Send on the contact page without entering anything,All 5 required-field messages are shown: First name · Last name · Email · Subject · Message,,,Basis: US-TS-6 AC-6.1 / Automation: TS-11 / Source: human TC 11
+27,Contact,Input validation,Only First name empty,Run by automation with the send guard only (no manual run on the hosted site),"1. Open Home and click Contact
+2. Leave First name empty; enter Doe, qa@example.com, pick any Subject, enter a message of at least 50 characters
+3. Click the [Send] button","1. Only ""First name is required"" is shown
+2. The form is not sent",,"TSBUG-08, TSBUG-13","Basis: US-TS-6 AC-6.1 / Technique: DT / Source: LLM TC 29 / Test data fixed 2026-12-11: LIVE requires a message of at least 50 characters (""Message must be minimal 50 characters"")"
+28,Contact,Input validation,Only Last name empty,Run by automation with the send guard only (no manual run on the hosted site),"1. Open Home and click Contact
+2. Leave Last name empty; enter John, qa@example.com, pick any Subject, enter a message of at least 50 characters
+3. Click the [Send] button","1. Only ""Last name is required"" is shown
+2. The form is not sent",,"TSBUG-08, TSBUG-13","Basis: US-TS-6 AC-6.1 / Technique: DT / Source: LLM TC 30 / Test data fixed 2026-12-11: LIVE requires a message of at least 50 characters (""Message must be minimal 50 characters"")"
+29,Contact,Input validation,Only Email empty,Run by automation with the send guard only (no manual run on the hosted site),"1. Open Home and click Contact
+2. Leave Email empty; enter John, Doe, pick any Subject, enter a message of at least 50 characters
+3. Click the [Send] button","1. Only ""Email is required"" is shown
+2. The form is not sent",,"TSBUG-08, TSBUG-13","Basis: US-TS-6 AC-6.1 / Technique: DT / Source: LLM TC 31 / Test data fixed 2026-12-11: LIVE requires a message of at least 50 characters (""Message must be minimal 50 characters"")"
+30,Contact,Input validation,Only Subject not selected,Run by automation with the send guard only (no manual run on the hosted site),"1. Open Home and click Contact
+2. Leave Subject unselected; enter John, Doe, qa@example.com, a message of at least 50 characters
+3. Click the [Send] button","1. Only ""Subject is required"" is shown
+2. The form is not sent",,,"Basis: US-TS-6 AC-6.1 / Technique: DT / Source: LLM TC 32 / Test data fixed 2026-12-11: LIVE requires a message of at least 50 characters (""Message must be minimal 50 characters"")"
+31,Contact,Input validation,Only Message empty,Run by automation with the send guard only (no manual run on the hosted site),"1. Open Home and click Contact
+2. Leave Message empty; enter John, Doe, qa@example.com, pick any Subject
+3. Click the [Send] button","1. Only ""Message is required"" is shown
+2. The form is not sent",,TSBUG-08,Basis: US-TS-6 AC-6.1 / Technique: DT / Source: LLM TC 33
+32,Contact,Input validation,Error clears after filling the field,,"1. Open Home and click Contact
+2. Click [Send] with all fields empty
+3. Enter John in First name (leave the other fields empty; do not complete the form)
+4. Click [Send] again","1. ""First name is required"" is no longer shown
+2. The other 4 required messages are still shown
+3. The form is not sent",,,Basis: US-TS-6 AC-6.1 (beyond AC: error-message clearing is not specified) / Technique: ST / Source: LLM TC 34 · expected result confirmed on LIVE 2026-12-11
+33,Performance,Page load,Home,"Cold browser context (no cache), one user, desktop 1280x720 or the mobile profile of the column. Run 3 times, use the median. No load or stress on the hosted site","1. Open Home
+2. Record LCP (Largest Contentful Paint) and CLS (Cumulative Layout Shift) after the product list is shown","1. LCP ≤ 2.5 s
+2. CLS ≤ 0.1",,"TSBUG-10, TSBUG-15","No AC; thresholds = Core Web Vitals ""good"" (ISO 25010 time behaviour) / Mac Safari · iOS: if the browser does not expose the metric, N/A with the reason / Source: QA (added 2026-12-11)"
+34,Performance,Page load,Product detail,"Cold browser context (no cache), one user, desktop 1280x720 or the mobile profile of the column. Run 3 times, use the median. No load or stress on the hosted site","1. Open Home
+2. Open the first product (new page load of its URL)
+3. Record LCP and CLS of the detail page","1. LCP ≤ 2.5 s
+2. CLS ≤ 0.1",,"TSBUG-10, TSBUG-15","No AC; thresholds = Core Web Vitals ""good"" / Mac Safari · iOS: if the browser does not expose the metric, N/A with the reason / Source: QA (added 2026-12-11)"
+35,Performance,Response time,Search,"Cold browser context (no cache), one user, desktop 1280x720 or the mobile profile of the column. Run 3 times, use the median. No load or stress on the hosted site","1. Open Home
+2. Enter Hammer and click Search
+3. Measure the time from the click until the result list is shown",The result list is shown within 2 s,,"TSBUG-09, TSBUG-01","No AC; QA-defined threshold / Mac Safari · iOS: if the browser does not expose the metric, N/A with the reason / Source: QA (added 2026-12-11)"
+36,Performance,Response time,Sort,"Cold browser context (no cache), one user, desktop 1280x720 or the mobile profile of the column. Run 3 times, use the median. No load or stress on the hosted site","1. Open Home
+2. Select Price (Low - High)
+3. Measure the time from the selection until the sorted list is shown",The sorted list is shown within 2 s,,TSBUG-01,"No AC; QA-defined threshold / Mac Safari · iOS: if the browser does not expose the metric, N/A with the reason / Source: QA (added 2026-12-11)"
+37,Performance,Response time,Add to cart · open cart,"Cold browser context (no cache), one user, desktop 1280x720 or the mobile profile of the column. Run 3 times, use the median. No load or stress on the hosted site","1. Open a product detail
+2. Click Add to cart and measure until the toast is shown
+3. Click the cart and measure until the total is shown","1. The toast is shown within 2 s
+2. The cart total is shown within 2 s",,,"No AC; QA-defined threshold / Mac Safari · iOS: if the browser does not expose the metric, N/A with the reason / Source: QA (added 2026-12-11)"
+38,Performance,RC vs LIVE,Same measurements on both builds,"Cold browser context (no cache), one user, desktop 1280x720 or the mobile profile of the column. Run 3 times, use the median. No load or stress on the hosted site","1. Run Performance TCs above on the LIVE (normal) build in the same session
+2. Compare each RC median with the LIVE median",No RC metric is more than 20% worse than LIVE,,"TSBUG-09, TSBUG-01","No AC; regression check against the current LIVE / Mac Safari · iOS: if the browser does not expose the metric, N/A with the reason / Source: QA (added 2026-12-11)"
+39,Security,Transport,HTTPS,"Non-destructive checks only (approved 2026-12-11): no scanners, no brute force, no repeated logins, no data left on the server","1. Open the site with http://
+2. Check the address bar and the console","1. http:// redirects to https://
+2. No mixed-content warning in the console",,,"OWASP A02 Cryptographic Failures; server-side / Server-side check: same for every client, run on PC Chrome only; other columns N/A / Source: QA (added 2026-12-11)"
+40,Security,Configuration,Security response headers,"Non-destructive checks only (approved 2026-12-11): no scanners, no brute force, no repeated logins, no data left on the server","1. Open Home
+2. Read the response headers of the page and of one API call","Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options and X-Frame-Options (or CSP frame-ancestors) are present",,TSBUG-14,"OWASP A05 Security Misconfiguration; server-side / Server-side check: same for every client, run on PC Chrome only; other columns N/A / Source: QA (added 2026-12-11)"
+41,Security,Injection,Script tag in search keyword,"Non-destructive checks only (approved 2026-12-11): no scanners, no brute force, no repeated logins, no data left on the server","1. Enter <script>alert(1)</script> in the search field
+2. Click Search","1. No alert dialog opens
+2. The keyword is shown as plain text after ""Searched for:""",,TSBUG-01,OWASP A03 Injection (XSS); client-side. Source: LLM TC 7 / Source: QA (added 2026-12-11)
+42,Security,Injection,SQL meta characters in search keyword,"Non-destructive checks only (approved 2026-12-11): no scanners, no brute force, no repeated logins, no data left on the server","1. Enter ' OR '1'='1 in the search field
+2. Click Search","1. The keyword is shown as plain text
+2. No server error, stack trace or database message is shown
+3. The list is not widened to all products",,TSBUG-06,"OWASP A03 Injection; server-side / Server-side check: same for every client, run on PC Chrome only; other columns N/A / Source: QA (added 2026-12-11)"
+43,Security,Authentication,Password handling on the login page,"Non-destructive checks only (approved 2026-12-11): no scanners, no brute force, no repeated logins, no data left on the server","1. Open the login page
+2. Enter an unregistered email and a password
+3. Click Login and watch the request","1. The password field is masked
+2. Credentials are sent in the body over HTTPS, not in the URL
+3. The failure message does not say whether the email exists",,,OWASP A07 Identification and Authentication Failures. Uses an unregistered address only / Source: QA (added 2026-12-11)
+44,Security,Access control,Account page without login,"Non-destructive checks only (approved 2026-12-11): no scanners, no brute force, no repeated logins, no data left on the server","1. In a new browser context (not logged in), open /account directly",The account page is not shown; the user is sent to the login page,,,"OWASP A01 Broken Access Control; server-side / Server-side check: same for every client, run on PC Chrome only; other columns N/A / Source: QA (added 2026-12-11)"
+45,Security,Error handling,Unknown page and API errors,"Non-destructive checks only (approved 2026-12-11): no scanners, no brute force, no repeated logins, no data left on the server","1. Open an unknown route (e.g. /no-such-page)
+2. Request an unknown product id through the product page URL","A generic not-found message is shown; no stack trace, framework version or server path is exposed",,,"OWASP A05 Security Misconfiguration; server-side / Server-side check: same for every client, run on PC Chrome only; other columns N/A / Source: QA (added 2026-12-11)"

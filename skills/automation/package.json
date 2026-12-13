@@ -1,0 +1,38 @@
+{
+  "name": "public-sample-web-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright automation for public sample apps (Sauce Demo · Toolshop · RealWorld) — Project 1 experiments",
+  "scripts": {
+    "test:saucedemo": "playwright test --config=playwright.config.saucedemo.ts",
+    "test:saucedemo:standard": "playwright test --config=playwright.config.saucedemo.ts --project=standard_user",
+    "test:toolshop": "playwright test --config=playwright.config.toolshop.ts",
+    "test:toolshop:normal": "playwright test --config=playwright.config.toolshop.ts --project=normal",
+    "test:toolshop:bugs": "playwright test --config=playwright.config.toolshop.ts --project=with-bugs",
+    "test:realworld": "playwright test --config=playwright.config.realworld.ts",
+    "test:all": "npm run test:saucedemo; npm run test:toolshop; npm run test:realworld",
+    "m1": "playwright test --config=playwright.config.toolshop-m1.ts",
+    "m1:live": "playwright test --config=playwright.config.toolshop-m1.ts --project=live-chrome --project=live-safari --project=live-android --project=live-ios",
+    "m1:rc": "playwright test --config=playwright.config.toolshop-m1.ts --project=rc-chrome --project=rc-safari --project=rc-android --project=rc-ios",
+    "agent:saucedemo": "cross-env AGENT_SUITE=saucedemo playwright test --config=playwright.config.agent.ts",
+    "agent:toolshop": "cross-env AGENT_SUITE=toolshop playwright test --config=playwright.config.agent.ts",
+    "agent:realworld": "cross-env AGENT_SUITE=realworld playwright test --config=playwright.config.agent.ts",
+    "et:saucedemo": "cross-env AGENT_SUITE=saucedemo playwright test --config=playwright.config.et.ts",
+    "et:toolshop": "cross-env AGENT_SUITE=toolshop playwright test --config=playwright.config.et.ts",
+    "et:realworld": "cross-env AGENT_SUITE=realworld playwright test --config=playwright.config.et.ts",
+    "et:adhoc:saucedemo": "cross-env AGENT_SUITE=saucedemo ET_MODE=adhoc playwright test --config=playwright.config.et.ts",
+    "et:adhoc:toolshop": "cross-env AGENT_SUITE=toolshop ET_MODE=adhoc playwright test --config=playwright.config.et.ts",
+    "et:adhoc:realworld": "cross-env AGENT_SUITE=realworld ET_MODE=adhoc playwright test --config=playwright.config.et.ts",
+    "explore": "node tools/explore.mjs",
+    "score": "node tools/score.mjs",
+    "report": "playwright show-report"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "@playwright/test": "1.61.1",
+    "@types/node": "^22.0.0",
+    "cross-env": "^10.1.0",
+    "typescript": "^5.0.0"
+  }
+}

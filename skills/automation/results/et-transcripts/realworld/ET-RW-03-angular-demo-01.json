@@ -1,0 +1,1256 @@
+{
+  "sessionId": "ET-RW-03-angular-demo-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Conduit\" [level=1]:\n  - img \"Conduit\"\n- paragraph:\n  - text: This is the\n  - link \"Angular frontend\":\n    - /url: https://github.com/realworld-apps/angular-realworld-example-app\n  - text: demo from the\n  - link \"Realworld\":\n    - /url: https://github.com/realworld-apps/realworld\n  - text: project. This demo is connected to a demo backend that enforces session isolation.\n- list:\n  - listitem:\n    - link \"Global Feed\":\n      - /url: /\n- link:\n  - /url: /profile/sarahchen\n  - img\n- link \"sarahchen\":\n  - /url: /profile/sarahchen\n- text: December 9, 2026\n- button \" 1\"\n- link \"Introduction to Machine Learning for Developers Getting started with ML concepts and practical applications for software developers Read more... ai datascience machinelearning python\":\n  - /url: /article/introduction-to-machine-learning-for-developers\n  - heading \"Introduction to Machine Learning for Developers\" [level=1]\n  - paragraph: Getting started with ML concepts and practical applications for software developers\n  - text: Read more...\n  - list:\n    - listitem: ai\n    - listitem: datascience\n    - listitem: machinelearning\n    - listitem: python\n- link:\n  - /url: /profile/mikewilson\n  - img\n- link \"mikewilson\":\n  - /url: /profile/mikewilson\n- text: December 9, 2026\n- button \" 1\"\n- link \"Building Scalable APIs with Node.js Architectural patterns and best practices for creating robust backend services Read more... api architecture backend nodejs\":\n  - /url: /article/building-scalable-apis-with-node-js\n  - heading \"Building Scalable APIs with Node.js\" [level=1]\n  - paragraph: Architectural patterns and best practices for creating robust backend services\n  - text: Read more...\n  "
+    },
+    {
+      "turn": 2,
+      "tool": "navigate",
+      "input": {
+        "path": "/login"
+      },
+      "result": "Now at https://demo.realworld.show/login"
+    },
+    {
+      "turn": 2,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/login\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 3,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 3,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/login\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign in\" [level=1]\n- paragraph:\n  - link \"Need an account?\":\n    - /url: /register\n- list\n- group:\n  - group\n  - group:\n    - textbox \"Email\"\n  - group:\n    - textbox \"Password\"\n  - button \"Sign in\" [disabled]\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 4,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Email"
+        },
+        "text": "qa.unregistered@example.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 4,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign in\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 5,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Email"
+        },
+        "text": ""
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 5,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 5,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign in\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 6,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Email"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 6,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 6,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign in\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Email"
+        },
+        "text": "notanemail"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 7,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 7,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign in\"}]}"
+    },
+    {
+      "turn": 8,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "Clicked. URL: https://demo.realworld.show/login"
+    },
+    {
+      "turn": 8,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 8,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/login\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign in\" [level=1]\n- paragraph:\n  - link \"Need an account?\":\n    - /url: /register\n- list:\n  - listitem: email is invalid\n- group:\n  - group\n  - group:\n    - textbox \"Email\": notanemail\n  - group:\n    - textbox \"Password\": \"12345\"\n  - button \"Sign in\"\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 8,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 9,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Email"
+        },
+        "text": "qa.unregistered.20261210@example.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "Clicked. URL: https://demo.realworld.show/login"
+    },
+    {
+      "turn": 9,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 9,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/login\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign in\" [level=1]\n- paragraph:\n  - link \"Need an account?\":\n    - /url: /register\n- list:\n  - listitem: credentials invalid\n- group:\n  - group\n  - group:\n    - textbox \"Email\": qa.unregistered.20261210@example.com\n  - group:\n    - textbox \"Password\": \"12345\"\n  - button \"Sign in\"\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 9,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: POST https://api.realworld.show/api/users/login\nconsole.error: Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "turn": 10,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Need an account?"
+        }
+      },
+      "result": "Clicked. URL: https://demo.realworld.show/register"
+    },
+    {
+      "turn": 10,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 10,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/register\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign up\" [level=1]\n- paragraph:\n  - link \"Have an account?\":\n    - /url: /login\n- list\n- group:\n  - group:\n    - textbox \"Username\"\n  - group:\n    - textbox \"Email\"\n  - group:\n    - textbox \"Password\"\n  - button \"Sign up\" [disabled]\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 11,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Username"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 11,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Email"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 11,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 11,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign up"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign up\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 12,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Username"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 12,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign up"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign up\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 12,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Email"
+        },
+        "text": "notanemail"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 12,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": ""
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 12,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign up"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign up\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 13,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "1"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 13,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign up"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Sign up\"}]}"
+    },
+    {
+      "turn": 14,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign up"
+        }
+      },
+      "result": "Blocked by guardrail: sign-up submit. Record it as \"stopped before\" and move on.",
+      "error": true
+    },
+    {
+      "turn": 14,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 14,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/register\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign up\" [level=1]\n- paragraph:\n  - link \"Have an account?\":\n    - /url: /login\n- list\n- group:\n  - group:\n    - textbox \"Username\": QA\n  - group:\n    - textbox \"Email\": notanemail\n  - group:\n    - textbox \"Password\": \"1\"\n  - button \"Sign up\"\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 14,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 15,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Have an account?"
+        }
+      },
+      "result": "Clicked. URL: https://demo.realworld.show/login"
+    },
+    {
+      "turn": 15,
+      "tool": "navigate",
+      "input": {
+        "path": "/editor"
+      },
+      "result": "Now at https://demo.realworld.show/login"
+    },
+    {
+      "turn": 15,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 15,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/login\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign in\" [level=1]\n- paragraph:\n  - link \"Need an account?\":\n    - /url: /register\n- list\n- group:\n  - group\n  - group:\n    - textbox \"Email\"\n  - group:\n    - textbox \"Password\"\n  - button \"Sign in\" [disabled]\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 16,
+      "tool": "navigate",
+      "input": {
+        "path": "/settings"
+      },
+      "result": "Now at https://demo.realworld.show/login"
+    },
+    {
+      "turn": 16,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 16,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/login\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign in\" [level=1]\n- paragraph:\n  - link \"Need an account?\":\n    - /url: /register\n- list\n- group:\n  - group\n  - group:\n    - textbox \"Email\"\n  - group:\n    - textbox \"Password\"\n  - button \"Sign in\" [disabled]\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 17,
+      "tool": "navigate",
+      "input": {
+        "path": "/editor/how-to-learn-javascript-efficiently"
+      },
+      "result": "Now at https://demo.realworld.show/login"
+    },
+    {
+      "turn": 17,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 17,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/login\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign in\" [level=1]\n- paragraph:\n  - link \"Need an account?\":\n    - /url: /register\n- list\n- group:\n  - group\n  - group:\n    - textbox \"Email\"\n  - group:\n    - textbox \"Password\"\n  - button \"Sign in\" [disabled]\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 17,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 18,
+      "tool": "navigate",
+      "input": {
+        "path": "/profile/johndoe/favorites"
+      },
+      "result": "Now at https://demo.realworld.show/profile/johndoe/favorites"
+    },
+    {
+      "turn": 18,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 18,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/profile/johndoe/favorites\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- img\n- heading \"johndoe\" [level=4]\n- paragraph: Full-stack developer passionate about clean code and innovative solutions. Love working with modern web technologies.\n- button \" Follow johndoe\"\n- list:\n  - listitem:\n    - link \"My Posts\":\n      - /url: /profile/johndoe\n  - listitem:\n    - link \"Favorited Posts\":\n      - /url: /profile/johndoe/favorites\n- link:\n  - /url: /profile/sarahchen\n  - img\n- link \"sarahchen\":\n  - /url: /profile/sarahchen\n- text: December 9, 2026\n- button \" 1\"\n- link \"Introduction to Machine Learning for Developers Getting started with ML concepts and practical applications for software developers Read more... ai datascience machinelearning python\":\n  - /url: /article/introduction-to-machine-learning-for-developers\n  - heading \"Introduction to Machine Learning for Developers\" [level=1]\n  - paragraph: Getting started with ML concepts and practical applications for software developers\n  - text: Read more...\n  - list:\n    - listitem: ai\n    - listitem: datascience\n    - listitem: machinelearning\n    - listitem: python\n- link:\n  - /url: /profile/janesmith\n  - img\n- link \"janesmith\":\n  - /url: /profile/janesmith\n- text: December 9, 2026\n- button \" 2\"\n- 'link \"React Hooks: Best Practices and Common Pitfalls Essential patterns and anti-patterns when working with React Hooks Read more... frontend hooks javascript react\"':\n  - /url: /article/react-hooks-best-practices\n  - 'heading \"React Hooks: Best Practices and Common Pitfalls\" [level=1]'\n  - paragraph: Essential patterns and anti-patterns when working with React Hooks\n  - text: Read more...\n  - list:\n    - listitem: frontend\n    - listitem: hooks\n    - listitem: java"
+    },
+    {
+      "turn": 18,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 19,
+      "tool": "navigate",
+      "input": {
+        "path": "/no-such-page"
+      },
+      "result": "Now at https://demo.realworld.show/"
+    },
+    {
+      "turn": 19,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 19,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 20,
+      "tool": "navigate",
+      "input": {
+        "path": "/"
+      },
+      "result": "Now at https://demo.realworld.show/"
+    },
+    {
+      "turn": 20,
+      "tool": "navigate",
+      "input": {
+        "path": "/editor"
+      },
+      "result": "Now at https://demo.realworld.show/login"
+    },
+    {
+      "turn": 20,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://demo.realworld.show/"
+    },
+    {
+      "turn": 20,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 20,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Conduit\" [level=1]:\n  - img \"Conduit\"\n- paragraph:\n  - text: This is the\n  - link \"Angular frontend\":\n    - /url: https://github.com/realworld-apps/angular-realworld-example-app\n  - text: demo from the\n  - link \"Realworld\":\n    - /url: https://github.com/realworld-apps/realworld\n  - text: project. This demo is connected to a demo backend that enforces session isolation.\n- list:\n  - listitem:\n    - link \"Global Feed\":\n      - /url: /\n- link:\n  - /url: /profile/sarahchen\n  - img\n- link \"sarahchen\":\n  - /url: /profile/sarahchen\n- text: December 9, 2026\n- button \" 1\"\n- link \"Introduction to Machine Learning for Developers Getting started with ML concepts and practical applications for software developers Read more... ai datascience machinelearning python\":\n  - /url: /article/introduction-to-machine-learning-for-developers\n  - heading \"Introduction to Machine Learning for Developers\" [level=1]\n  - paragraph: Getting started with ML concepts and practical applications for software developers\n  - text: Read more...\n  - list:\n    - listitem: ai\n    - listitem: datascience\n    - listitem: machinelearning\n    - listitem: python\n- link:\n  - /url: /profile/mikewilson\n  - img\n- link \"mikewilson\":\n  - /url: /profile/mikewilson\n- text: December 9, 2026\n- button \" 1\"\n- link \"Building Scalable APIs with Node.js Architectural patterns and best practices for creating robust backend services Read more... api architecture backend nodejs\":\n  - /url: /article/building-scalable-apis-with-node-js\n  - heading \"Building Scalable APIs with Node.js\" [level=1]\n  - paragraph: Architectural patterns and best practices for creating robust backend services\n  - text: Read more...\n  "
+    },
+    {
+      "turn": 21,
+      "tool": "navigate",
+      "input": {
+        "path": "/article/how-to-learn-javascript-efficiently"
+      },
+      "result": "Now at https://demo.realworld.show/article/how-to-learn-javascript-efficiently"
+    },
+    {
+      "turn": 21,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 21,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/article/how-to-learn-javascript-efficiently\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"How to Learn JavaScript Efficiently\" [level=1]\n- link:\n  - /url: /profile/johndoe\n  - img\n- link \"johndoe\":\n  - /url: /profile/johndoe\n- text: December 9, 2026\n- button \" Follow johndoe\"\n- button \" Favorite Article (2)\"\n- paragraph: Learning JavaScript can be overwhelming with so many resources available. Here's a structured approach that has helped thousands of developers master this essential language.\n- heading \"Start with the Fundamentals\" [level=2]\n- paragraph: \"Before diving into frameworks, master the core concepts: variables, functions, objects, and arrays. Understanding these building blocks is crucial for writing clean, maintainable code.\"\n- heading \"Practice with Real Projects\" [level=2]\n- paragraph: The best way to learn is by building actual applications. Start with simple projects like a todo list or calculator, then gradually increase complexity.\n- heading \"Join the Community\" [level=2]\n- paragraph: Engage with other developers through forums, Discord servers, and local meetups. The JavaScript community is incredibly welcoming and helpful.\n- list:\n  - listitem: beginners\n  - listitem: javascript\n  - listitem: programming\n  - listitem: webdev\n- separator\n- link:\n  - /url: /profile/johndoe\n  - img\n- link \"johndoe\":\n  - /url: /profile/johndoe\n- text: December 9, 2026\n- button \" Follow johndoe\"\n- button \" Favorite Article (2)\"\n- link \"Sign in\":\n  - /url: /login\n- text: or\n- link \"sign up\":\n  - /url: /register\n- text: to add comments on this article.\n- list\n- paragraph: The project-based approach really works. I built three projects following this guide and learned so much!\n- link:\n  - /url: /p"
+    },
+    {
+      "turn": 21,
+      "tool": "console_errors",
+      "input": {},
+      "result": "console.error: ERROR y: NG04002: 'no-such-page'\n    at Df.noMatchError (https://demo.realworld.show/chunk-JC6VLHRF.js:5:60083)\n    at Df.match (https://demo.realworld.show/chunk-JC6VLHRF.js:5:60825)\n    at async Df.recognize (https://demo.realworld.show/chunk-JC6VLHRF.js:5:60222)\n    at async https://demo.realworl"
+    },
+    {
+      "turn": 22,
+      "tool": "navigate",
+      "input": {
+        "path": "/no-such-page"
+      },
+      "result": "Now at https://demo.realworld.show/"
+    },
+    {
+      "turn": 22,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 22,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 22,
+      "tool": "console_errors",
+      "input": {},
+      "result": "console.error: ERROR y: NG04002: 'no-such-page'\n    at Df.noMatchError (https://demo.realworld.show/chunk-JC6VLHRF.js:5:60083)\n    at Df.match (https://demo.realworld.show/chunk-JC6VLHRF.js:5:60825)\n    at async Df.recognize (https://demo.realworld.show/chunk-JC6VLHRF.js:5:60222)\n    at async https://demo.realworl"
+    },
+    {
+      "turn": 23,
+      "tool": "screenshot",
+      "input": {
+        "label": "unknown-route-blank-home-A"
+      },
+      "result": "Saved ET-RW-03-angular-demo-01_01_unknown-route-blank-home-A.png. The next finding you log will be ET-RW-03-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 23,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/no-such-page"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 23,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 23,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://conduit.bondaracademy.com/\nTitle: Conduit | Practice Test Automation\n- navigation:\n  - link \"conduit\":\n    - /url: /\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- contentinfo:\n  - link \"conduit\":\n    - /url: /\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT. Hosted by\n  - link \"Bondar Academy\":\n    - /url: https://bondaracademy.com\n  - text: ."
+    },
+    {
+      "turn": 23,
+      "tool": "console_errors",
+      "input": {},
+      "result": "console.error: ERROR w: NG04002: 'no-such-page'\n    at il.noMatchError (https://conduit.bondaracademy.com/chunk-SZXAI6IQ.js:8:69029)\n    at https://conduit.bondaracademy.com/chunk-SZXAI6IQ.js:8:69768\n    at https://conduit.bondaracademy.com/chunk-SZXAI6IQ.js:3:12221\n    at _s._error (https://conduit.bondaracademy."
+    },
+    {
+      "turn": 24,
+      "tool": "screenshot",
+      "input": {
+        "label": "unknown-route-blank-home-B"
+      },
+      "result": "Saved ET-RW-03-angular-demo-01_02_unknown-route-blank-home-B.png. The next finding you log will be ET-RW-03-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 24,
+      "tool": "log_finding",
+      "input": {
+        "variant": "angular-demo (A) and bondaracademy (B), both show it",
+        "area": "Unknown route, e.g. https://demo.realworld.show/no-such-page → ends at https://demo.realworld.show/",
+        "title": "Unknown URL shows a blank page at \"/\" (header and footer only, no feed) and logs Angular router error NG04002",
+        "expected": "General expectation: an unknown route shows a \"not found\" page, or redirects to a fully rendered Home with Global Feed and Popular Tags. The story has no AC for unknown routes.",
+        "actual": "The address bar shows \"/\" but the main area is empty. Only the nav (Home · Sign in · Sign up) and the footer render. There is no \"Global Feed\" tab, no article previews and no Popular Tags, even after waiting 3 s. Console: \"ERROR y: NG04002: 'no-such-page' at Df.noMatchError …\". Opening \"/\" from a normal link renders the full Home.",
+        "oracle": "general",
+        "oracle_ref": "",
+        "steps": [
+          "Fresh browser context, logged out.",
+          "Open https://demo.realworld.show/no-such-page",
+          "Wait 3 s.",
+          "Look: the URL is https://demo.realworld.show/ and the page body is empty apart from the header and footer.",
+          "Open the console: NG04002 'no-such-page' error.",
+          "Repeat on https://conduit.bondaracademy.com/no-such-page: same result (\"ERROR w: NG04002: 'no-such-page'\")."
+        ],
+        "evidence": [
+          "ET-RW-03-angular-demo-01_01_unknown-route-blank-home-A.png",
+          "unknown-route-blank-home-B screenshot",
+          "console.error: ERROR y: NG04002: 'no-such-page' (A, chunk-JC6VLHRF.js)",
+          "console.error: ERROR w: NG04002: 'no-such-page' (B, chunk-SZXAI6IQ.js)"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes x2 on A, x1 on B",
+        "notes": "Both implementations behave the same, so this is probably shared base code, not specific to one side [INFERENCE]. The URL may be rewritten to \"/\" by the host before the SPA router fails [INFERENCE]."
+      },
+      "result": "ET-RW-03-01"
+    },
+    {
+      "turn": 25,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/settings"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 25,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 25,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://conduit.bondaracademy.com/\nTitle: Conduit | Practice Test Automation\n- navigation:\n  - link \"conduit\":\n    - /url: /\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- contentinfo:\n  - link \"conduit\":\n    - /url: /\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT. Hosted by\n  - link \"Bondar Academy\":\n    - /url: https://bondaracademy.com\n  - text: ."
+    },
+    {
+      "turn": 26,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/"
+    },
+    {
+      "turn": 26,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 26,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://conduit.bondaracademy.com/\nTitle: Conduit | Practice Test Automation\n- navigation:\n  - link \"conduit\":\n    - /url: /\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"conduit\" [level=1]\n- paragraph: A place to learn and practice test automation.\n- paragraph:\n  - link \"https://bondaracademy.com\":\n    - /url: https://bondaracademy.com?utm_source=conduitapp&utm_medium=subdomain&utm_campaign=subdomain_traffic\n- list:\n  - listitem: Your Feed\n  - listitem: Global Feed\n- link:\n  - /url: /profile/Artem%20Bondar\n  - img\n- link \"Artem Bondar\":\n  - /url: /profile/Artem%20Bondar\n- text: January 28, 2024\n- button \" 2310\"\n- 'link \"Discover Bondar Academy: Your Gateway to Efficient Learning Discover Bondar Academy''s unique place in the educational landscape, where value-focused and efficient learning approaches converge. Our goal is to rapidly enhance your professional technical skills, boosting your market competitiveness and paving the way for higher-paying job opportunities. The speed of your progress is in your hands – you set the pace, and we provide the solutions and support to help you achieve your desired outcomes. Read more... qa career Bondar Academy QA Skills Value-Focused\"':\n  - /url: /article/Discover-Bondar-Academy:-Your-Gateway-to-Efficient-Learning-1\n  - 'heading \"Discover Bondar Academy: Your Gateway to Efficient Learning\" [level=1]'\n  - paragraph: Discover Bondar Academy's unique place in the educational landscape, where value-focused and efficient learning approaches converge. Our goal is to rapidly enhance your professional technical skills, boosting your market competitiveness and paving the way for higher-paying job opportunities. The speed of your progress is in your hands – you set the pace, and we provide the solutions and support to help you achieve your desired outcomes.\n  - text: Read m"
+    },
+    {
+      "turn": 27,
+      "tool": "navigate",
+      "input": {
+        "path": "/login"
+      },
+      "result": "Now at https://demo.realworld.show/login"
+    },
+    {
+      "turn": 27,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 27,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input"
+        },
+        "attribute": "type"
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"\",\"type\":\"email\"},{\"value\":\"\",\"type\":\"password\"}]}"
+    },
+    {
+      "turn": 28,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Email"
+        },
+        "text": "qa.unregistered.20261210@example.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 28,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Email"
+        }
+      },
+      "result": "Pressed Enter. Focus: input \"Email\". URL: https://demo.realworld.show/login"
+    },
+    {
+      "turn": 28,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 28,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".error-messages li"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 28,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 29,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 29,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        }
+      },
+      "result": "Pressed Enter. Focus: nothing (body). URL: https://demo.realworld.show/login"
+    },
+    {
+      "turn": 29,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 29,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".error-messages li"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"credentials invalid\"}]}"
+    },
+    {
+      "turn": 29,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input, button"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"value\":\"qa.unregistered.20261210@example.com\"},{\"value\":\"12345\"},{\"text\":\"Sign in\"}]}"
+    },
+    {
+      "turn": 30,
+      "tool": "navigate",
+      "input": {
+        "path": "/article/no-such-article-qa"
+      },
+      "result": "Now at https://demo.realworld.show/article/no-such-article-qa"
+    },
+    {
+      "turn": 30,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 30,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/article/no-such-article-qa\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- list\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 30,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: POST https://api.realworld.show/api/users/login\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 404: GET https://api.realworld.show/api/articles/no-such-article-qa/comments\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 404: GET https://api.realworld.show/api/articles/no-such-article-qa\nconsole.error: Failed to load resource: the server responded with a status of 404 ()"
+    },
+    {
+      "turn": 31,
+      "tool": "set_viewport",
+      "input": {
+        "size": "mobile"
+      },
+      "result": "Viewport is now 390x844."
+    },
+    {
+      "turn": 31,
+      "tool": "navigate",
+      "input": {
+        "path": "/editor"
+      },
+      "result": "Now at https://demo.realworld.show/login"
+    },
+    {
+      "turn": 31,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 31,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://demo.realworld.show/login\nTitle: Conduit\n- navigation:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - list:\n    - listitem:\n      - link \"Home\":\n        - /url: /\n    - listitem:\n      - link \"Sign in\":\n        - /url: /login\n    - listitem:\n      - link \"Sign up\":\n        - /url: /register\n- heading \"Sign in\" [level=1]\n- paragraph:\n  - link \"Need an account?\":\n    - /url: /register\n- list\n- group:\n  - group\n  - group:\n    - textbox \"Email\"\n  - group:\n    - textbox \"Password\"\n  - button \"Sign in\" [disabled]\n- contentinfo:\n  - link \"Conduit\":\n    - /url: /\n    - img \"Conduit\"\n  - text: © 2026. An interactive learning project from\n  - link \"RealWorld OSS Project\":\n    - /url: https://github.com/gothinkster/realworld\n  - text: . Code licensed under MIT."
+    },
+    {
+      "turn": 32,
+      "tool": "set_viewport",
+      "input": {
+        "size": "desktop"
+      },
+      "result": "Viewport is now 1280x720."
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "label, input[aria-label]"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input"
+        },
+        "attribute": "placeholder"
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"\",\"placeholder\":\"Email\"},{\"value\":\"\",\"placeholder\":\"Password\"}]}"
+    },
+    {
+      "turn": 33,
+      "tool": "navigate",
+      "input": {
+        "path": "https://conduit.bondaracademy.com/login"
+      },
+      "result": "Now at https://conduit.bondaracademy.com/login"
+    },
+    {
+      "turn": 33,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 33,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "label, input[aria-label]"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 34,
+      "tool": "screenshot",
+      "input": {
+        "label": "login-form-no-labels-B"
+      },
+      "result": "Saved ET-RW-03-angular-demo-01_03_login-form-no-labels-B.png. The next finding you log will be ET-RW-03-02. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 34,
+      "tool": "navigate",
+      "input": {
+        "path": "/login"
+      },
+      "result": "Now at https://demo.realworld.show/login"
+    },
+    {
+      "turn": 34,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 34,
+      "tool": "screenshot",
+      "input": {
+        "label": "login-form-no-labels-A"
+      },
+      "result": "Saved ET-RW-03-angular-demo-01_04_login-form-no-labels-A.png. The next finding you log will be ET-RW-03-02. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 35,
+      "tool": "log_finding",
+      "input": {
+        "variant": "angular-demo (A); also on bondaracademy (B)",
+        "area": "Sign in https://demo.realworld.show/login (Sign up /register uses the same pattern)",
+        "title": "Sign-in form fields have no visible or programmatic label; the placeholder is the only label",
+        "expected": "General accessibility expectation: each form field has a <label> or aria-label that stays visible or available after typing.",
+        "actual": "No <label> elements and no aria-label on the inputs (CSS query \"label, input[aria-label]\" finds 0). The inputs only have placeholder=\"Email\" and placeholder=\"Password\". The visible hint disappears as soon as the user types.",
+        "oracle": "general",
+        "oracle_ref": "",
+        "steps": [
+          "Fresh context, logged out.",
+          "Open https://demo.realworld.show/login",
+          "Inspect the Email and Password inputs: no label element and no aria-label; only placeholders \"Email\" and \"Password\".",
+          "Same check on https://conduit.bondaracademy.com/login: 0 labels."
+        ],
+        "evidence": [
+          "ET-RW-03-angular-demo-01_04_login-form-no-labels-A.png",
+          "ET-RW-03-angular-demo-01_03_login-form-no-labels-B.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes, A and B",
+        "notes": "Likely inherited from the shared RealWorld HTML template [INFERENCE]. The register form (Username/Email/Password) looked the same in the snapshot but its DOM was not inspected separately."
+      },
+      "result": "ET-RW-03-02"
+    },
+    {
+      "turn": 36,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Email"
+        },
+        "text": "qa.unregistered.20261210@example.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 36,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 36,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Sign in"
+        }
+      },
+      "result": "Clicked. URL: https://demo.realworld.show/login"
+    },
+    {
+      "turn": 36,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 36,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Need an account?"
+        }
+      },
+      "result": "Clicked. URL: https://demo.realworld.show/register"
+    },
+    {
+      "turn": 36,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 36,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".error-messages li, input"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"}]}"
+    },
+    {
+      "turn": 37,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://demo.realworld.show/login"
+    },
+    {
+      "turn": 37,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 37,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".error-messages li, input, button"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"value\":\"\"},{\"value\":\"\"},{\"text\":\"Sign in\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 38,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "A /login, empty: Sign in disabled. Email only: disabled. Password only: disabled. Spaces only in both: disabled. AC-4.1 OK.",
+          "Malformed email 'notanemail' + '12345': button enabled; submit shows 'email is invalid' and stays on /login.",
+          "Unregistered 'qa.unregistered.20261210@example.com' + '12345': 'credentials invalid', stays on /login, POST api.realworld.show/api/users/login 401. Fields keep their values; retry works with click and with Enter. Enter with an empty password does not submit. AC-4.2 OK.",
+          "Input types are email/password. No labels or aria-label, placeholders only (ET-RW-03-02, also on B).",
+          "Sign-up: all empty, spaces only, or username + bad email with empty password → disabled. Username 'QA' + 'notanemail' + '1' → enabled; the harness blocked the submit.",
+          "Links 'Need an account?' → /register and 'Have an account?' → /login are correct. The error is not carried over when moving between them or on back.",
+          "Logged out on A: /editor → /login, /settings → /login, /editor/how-to-learn-javascript-efficiently → /login. No editor or settings form seen in the snapshots. AC-5.1 OK. Same redirect at mobile viewport.",
+          "Back after the /editor redirect returns to Home with no redirect loop.",
+          "/profile/johndoe/favorites is public, as expected. Article page for a visitor shows no edit/delete, only Follow/Favorite and the sign-in prompt for comments.",
+          "/no-such-page → URL '/' with blank content and NG04002 error, on A and B (ET-RW-03-01). On B, /settings → '/' is also blank.",
+          "Out of scope, noted only: /article/no-such-article-qa on A renders a blank body with no 'not found' message (API 404s)."
+        ],
+        "looked_solid": [
+          "Sign-in button state for every empty/spaces combination (AC-4.1)",
+          "Unregistered login error and staying on /login (AC-4.2)",
+          "Server-side email format validation on login",
+          "Direct access to /editor, /settings and /editor/<slug> while logged out (AC-5.1)",
+          "Back button after the protected-route redirect",
+          "Sign-in ↔ sign-up links",
+          "Error state not persisting across navigation",
+          "Sign-up button state with empty or space-only fields"
+        ],
+        "not_explored": [
+          "Sign-up server validation messages: the submit with invalid data was blocked by the guardrail",
+          "Brief flash of protected content during the redirect: only snapshots after the redirect were checked, no frame-level check",
+          "Full A/B comparison of sign-in button states on B (only labels and unknown routes were checked on B)"
+        ],
+        "stopped_before": [
+          "Sign-up submit with Username 'QA', Email 'notanemail', Password '1' (blocked by harness guardrail)"
+        ],
+        "next_sessions": [
+          "Error handling for non-existent article and profile slugs on A and B: blank page and no 'not found' message seen on A",
+          "Accessibility session: keyboard path, focus visibility and labels on the register and article pages",
+          "B direct-load rendering: the redirect to '/' rendered blank on B for /settings and unknown routes"
+        ],
+        "confidence": "High"
+      },
+      "result": "ended"
+    }
+  ]
+}

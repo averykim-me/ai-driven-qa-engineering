@@ -1,0 +1,2525 @@
+{
+  "sessionId": "ET-TS-02-normal-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/\nTitle: Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Practice Software Testing - Toolshop\" [level=1]\n- paragraph:\n  - img \"Banner\"\n- separator\n- text: Enjoyed testing this app? Level up with hands-on software testing courses.\n- link \"Explore courses\":\n  - /url: https://onlinecourses.testsmith.io/?utm_source=pst&utm_medium=homepage&utm_campaign=app_promo\n- heading \"Sort\" [level=4]\n- separator\n- combobox \"sort\":\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (A - E)\"\n  - option \"CO₂ Rating (E - A)\"\n- heading \"Price Range\" [level=4]\n- separator\n- slider \"ngx-slider\"\n- slider \"ngx-slider-max\"\n- text: 0 200 1 100\n- heading \"Search\" [level=4]\n- separator\n- text: Search\n- textbox \"Search\"\n- button \"X\"\n- button \"Search\"\n- heading \"Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- group \"Categories\":\n  - text: Categories\n  - checkbox \"Hand Tools\"\n  - text: Hand Tools\n  - list:\n    - group \"Categories\":\n      - text: Categories\n      - checkbox \"Hammer\"\n      - text: Hammer\n      - checkbox \"Hand Saw\"\n      - text: Hand Saw\n      - checkbox \"Wrench\"\n      - text: Wrench\n      - checkbox \"Screwdriver\"\n      - text: Screwdriver\n      - checkbox \"Pliers\"\n      -"
+    },
+    {
+      "turn": 2,
+      "tool": "navigate",
+      "input": {
+        "path": "/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7"
+    },
+    {
+      "turn": 2,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7\nTitle: Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- separator\n- heading \"Related products\" [level=2]\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-11-26 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\""
+    },
+    {
+      "turn": 3,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 3,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7\nTitle: Combination Pliers - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- figure \"Photo by Helinton Fantin on Unsplash.\":\n  - img \"Combination Pliers\"\n  - text: Photo by\n  - link \"Helinton Fantin\":\n    - /url: https://unsplash.com/@fantin\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/W8BNwvOvW4M\n  - text: .\n- heading \"Combination Pliers\" [level=1]\n- paragraph: Pliers ForgeFlex Tools\n- text: \"$14.15 CO₂: A B C D E\"\n- paragraph: Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. The precision-machined jaws combine flat gripping surfaces with a pipe-grip section and integrated wire cutter for true multi-purpose functionality. Ergonomic bi-component handles reduce hand fatigue during extended use and provide a secure hold even with oily or gloved hands. The joint is precisely fitted to eliminate play and ensure smooth operation over thousands of cycles. Ideal for electricians, mechanics, and DIY enthusiasts tackling everyday projects around the workshop or job site.\n- button \"Decrease quantity\"\n- text: Quantity\n- spinbutton \"Quantity\""
+    },
+    {
+      "turn": 4,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Increase quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7"
+    },
+    {
+      "turn": 4,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7"
+    },
+    {
+      "turn": 4,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 4,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='cart-quantity'], #toast-container"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"2\"},{\"text\":\"Product added to shopping cart.\"}]}"
+    },
+    {
+      "turn": 5,
+      "tool": "navigate",
+      "input": {
+        "path": "/product/01M9D0GJJEAA41V4J8566N3358"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01M9D0GJJEAA41V4J8566N3358"
+    },
+    {
+      "turn": 5,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 5,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJEAA41V4J8566N3358"
+    },
+    {
+      "turn": 5,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 5,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test='unit-price'], [data-test='cart-quantity'], #toast-container"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"3\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"48.41\"},{\"text\":\"Product added to shopping cart.\"}]}"
+    },
+    {
+      "turn": 6,
+      "tool": "navigate",
+      "input": {
+        "path": "/product/01M9D0GJJQ1CMBSXE7H3BCK1B7"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01M9D0GJJQ1CMBSXE7H3BCK1B7"
+    },
+    {
+      "turn": 6,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 6,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        },
+        "text": "3"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 6,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJQ1CMBSXE7H3BCK1B7"
+    },
+    {
+      "turn": 6,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 6,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test='unit-price'], [data-test='cart-quantity'], #toast-container"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"6\"},{\"text\":\"Hammer\"},{\"text\":\"12.58\"},{\"text\":\"Product added to shopping cart.\"}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 7,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 7,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"6\"\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- table:\n  - rowgroup:\n    - row \"Item Quantity Price Total\":\n      - columnheader \"Item\"\n      - columnheader \"Quantity\"\n      - columnheader \"Price\"\n      - columnheader \"Total\"\n      - columnheader\n  - rowgroup:\n    - row \"Combination Pliers Quantity for Combination Pliers $14.15 $28.30\":\n      - cell \"Combination Pliers\"\n      - cell \"Quantity for Combination Pliers\":\n        - text: Quantity for Combination Pliers\n        - spinbutton \"Quantity for Combination Pliers\": \"2\"\n      - cell \"$14.15\"\n      - cell \"$28.30\"\n      - cell\n    - row \"Bolt Cutters Quantity for Bolt Cutters $48.41 $48.41\":\n      - cell \"Bolt Cutters\"\n      - cell \"Quantity for Bolt Cutters\":\n        - text: Quantity for Bolt Cutters\n        - spinbutton \"Quantity for Bolt Cutters\": \"1\"\n      - cell \"$48.41\"\n      - cell \"$48.41\"\n      - cell\n    - row \"Hammer Quantity for Hammer $12.58 $37.74\":\n      - cell \"Hammer\"\n      - cell \"Quantity for Hammer\":\n        - text: Quantity for Hammer\n        - spinbutton \"Quantity for Hammer\": \"3\"\n      - cell \""
+    },
+    {
+      "turn": 8,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-step1-reference"
+      },
+      "result": "Saved ET-TS-02-normal-01_01_cart-step1-reference.png. The next finding you log will be ET-TS-02-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 8,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6c80h2v9184871799za208zd9184871799xf1&_p=1796809026002&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1798458897.1796809026&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=0~115938466~115938468~120213116~120385422~124664542&dp=%2Fproduct%2F01M9D0GJJ5JCD72H0ZGQ1N1DC7&dl=https%3A%2F%2Fpracticesoftwaretesting.com%2Fproduct%2F01M9D0GJJ5JCD72H0ZGQ1N1DC7&sid=1796809026&sct=1&seg=0&dt=Practice%20Software%20Testing%20-%20Toolshop%20-%20v5.0&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1072 (net::ERR_ABORTED)\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6c80h2v9184871799za200zd9184871799xf1&_p=1796809026002&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1798458897.1796809026&frm=0&ngs=1&pscdl=noapi&rcb=10&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=2&tag_exp=0~115938466~115938468~120213116~1"
+    },
+    {
+      "turn": 8,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Proceed to checkout"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 8,
+      "tool": "wait",
+      "input": {
+        "ms": 1200
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 8,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"6\"\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- tablist:\n  - listitem:\n    - tab \"Sign in\"\n  - listitem:\n    - tab \"Continue as Guest\"\n- tabpanel:\n  - heading \"Login\" [level=3]\n  - text: Email address *\n  - textbox \"Email address *\":\n    - /placeholder: Your email\n  - text: Password *\n  - textbox \"Password *\":\n    - /placeholder: Your password\n  - button \"Login\"\n  - paragraph:\n    - text: Not yet an account?\n    - link \"Register your account\":\n      - /url: /auth/register\n    - link \"Forgot your Password?\":\n      - /url: /auth/forgot-password\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\""
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "tab",
+          "name": "Continue as Guest"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 9,
+      "tool": "wait",
+      "input": {
+        "ms": 800
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 9,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"6\"\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- tablist:\n  - tab \"Sign in\"\n  - tab \"Continue as Guest\" [selected]\n- tabpanel:\n  - heading \"Continue as Guest\" [level=3]\n  - paragraph: Checkout without creating an account\n  - text: Email address *\n  - textbox \"Email address *\":\n    - /placeholder: Your email\n  - text: First name *\n  - textbox \"First name *\":\n    - /placeholder: Your first name\n  - text: Last name *\n  - textbox \"Last name *\":\n    - /placeholder: Your last name\n  - button \"Continue as Guest\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Ban"
+    },
+    {
+      "turn": 10,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue as Guest"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 10,
+      "tool": "wait",
+      "input": {
+        "ms": 800
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 10,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".tab-pane.active .alert, .tab-pane.active .invalid-feedback, [role=tabpanel] .alert, [role=tabpanel] [class*=error]"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Email is required\"},{\"text\":\"First name is required\"},{\"text\":\"Last name is required\"}]}"
+    },
+    {
+      "turn": 11,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Your email",
+          "nth": 0
+        },
+        "text": "qa@"
+      },
+      "result": "locator.fill: Timeout 5000ms exceeded.",
+      "error": true
+    },
+    {
+      "turn": 11,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Your first name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 11,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Your last name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 11,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue as Guest"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 11,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 11,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=tabpanel] .alert, [role=tabpanel] [class*=error], [role=tabpanel] .invalid-feedback"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Email is required\"}]}"
+    },
+    {
+      "turn": 12,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=tabpanel] input[type=email], [role=tabpanel] input[placeholder='Your email']"
+        },
+        "text": "qa@"
+      },
+      "result": "2 elements match the target. Add \"nth\" or make the target more specific.",
+      "error": true
+    },
+    {
+      "turn": 12,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue as Guest"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 12,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 12,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=tabpanel] .alert, [role=tabpanel] [class*=error], [role=tabpanel] .invalid-feedback"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Email is required\"}]}"
+    },
+    {
+      "turn": 13,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Your email",
+          "nth": 1
+        },
+        "text": "qa@"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 13,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue as Guest"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 13,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 13,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=tabpanel] .alert, [role=tabpanel] [class*=error], [role=tabpanel] .invalid-feedback"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Email format is invalid\"}]}"
+    },
+    {
+      "turn": 14,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Your email",
+          "nth": 1
+        },
+        "text": "qa@example.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 14,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue as Guest"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 14,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 14,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"6\"\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- paragraph: \"Continuing as guest: Test QA (qa@example.com)\"\n- button \"Proceed to checkout\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-11-26 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\""
+    },
+    {
+      "turn": 15,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Proceed to checkout"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 15,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 15,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"6\"\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- heading \"Billing Address\" [level=3]\n- text: Country\n- combobox \"Country\":\n  - option \"Albania\"\n  - option \"Åland Islands\"\n  - option \"Algeria\"\n  - option \"American Samoa\"\n  - option \"Andorra\"\n  - option \"Angola\"\n  - option \"Anguilla\"\n  - option \"Antarctica\"\n  - option \"Antigua and Barbuda\"\n  - option \"Argentina\"\n  - option \"Armenia\"\n  - option \"Aruba\"\n  - option \"Australia\"\n  - option \"Austria\"\n  - option \"Azerbaijan\"\n  - option \"Bahamas (the)\"\n  - option \"Bahrain\"\n  - option \"Bangladesh\"\n  - option \"Barbados\"\n  - option \"Belarus\"\n  - option \"Belgium\"\n  - option \"Belize\"\n  - option \"Benin\"\n  - option \"Bermuda\"\n  - option \"Bhutan\"\n  - option \"Bolivia (Plurinational State of)\"\n  - option \"Bonaire, Sint Eustatius and Saba\"\n  - option \"Bosnia and Herzegovina\"\n  - option \"Botswana\"\n  - option \"Bouvet Island\"\n  - option \"Brazil\"\n  - option \"British Indian Ocean Territory (the)\"\n  - option \"Brunei Darussalam\"\n  - option \"Bulgaria\"\n  - option \"Burkina Faso\"\n  - option \"Burundi\"\n  - option \"Cabo Verde\"\n  - option \"Cambodia\"\n  - op"
+    },
+    {
+      "turn": 16,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "select, input"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"value\":\"2\"},{\"value\":\"1\"},{\"value\":\"3\"},{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"}]}"
+    },
+    {
+      "turn": 16,
+      "tool": "screenshot",
+      "input": {
+        "label": "billing-empty-proceed-disabled"
+      },
+      "result": "Saved ET-TS-02-normal-01_02_billing-empty-proceed-disabled.png. The next finding you log will be ET-TS-02-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 17,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Country"
+        },
+        "label": "Netherlands (the)"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 17,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Postal code"
+        },
+        "text": "1234AB"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 17,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "House number"
+        },
+        "text": "42"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 17,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#street \"Your Street *\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 17,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-address input, app-address select, button.btn-success, .invalid-feedback, .alert"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"Proceed to checkout\"},{\"text\":\"Proceed to checkout\"},{\"value\":\"NL\"},{\"value\":\"1234AB\"},{\"value\":\"42\"},{\"value\":\"Gerritsenstraat\"},{\"value\":\"Oosthuizen\"},{\"value\":\"Groningen\"},{\"text\":\"Proceed to checkout\"},{\"text\":\"Check payment\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Street"
+        },
+        "text": ""
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 18,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#city \"Your City *\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 18,
+      "tool": "wait",
+      "input": {
+        "ms": 500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 18,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"6\"\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- heading \"Billing Address\" [level=3]\n- text: Country\n- combobox \"Country\":\n  - option \"Albania\"\n  - option \"Åland Islands\"\n  - option \"Algeria\"\n  - option \"American Samoa\"\n  - option \"Andorra\"\n  - option \"Angola\"\n  - option \"Anguilla\"\n  - option \"Antarctica\"\n  - option \"Antigua and Barbuda\"\n  - option \"Argentina\"\n  - option \"Armenia\"\n  - option \"Aruba\"\n  - option \"Australia\"\n  - option \"Austria\"\n  - option \"Azerbaijan\"\n  - option \"Bahamas (the)\"\n  - option \"Bahrain\"\n  - option \"Bangladesh\"\n  - option \"Barbados\"\n  - option \"Belarus\"\n  - option \"Belgium\"\n  - option \"Belize\"\n  - option \"Benin\"\n  - option \"Bermuda\"\n  - option \"Bhutan\"\n  - option \"Bolivia (Plurinational State of)\"\n  - option \"Bonaire, Sint Eustatius and Saba\"\n  - option \"Bosnia and Herzegovina\"\n  - option \"Botswana\"\n  - option \"Bouvet Island\"\n  - option \"Brazil\"\n  - option \"British Indian Ocean Territory (the)\"\n  - option \"Brunei Darussalam\"\n  - option \"Bulgaria\"\n  - option \"Burkina Faso\"\n  - option \"Burundi\"\n  - option \"Cabo Verde\"\n  - option \"Cambodia\"\n  - op"
+    },
+    {
+      "turn": 19,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Street"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 19,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#city \"Your City *\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 19,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-address button, .invalid-feedback, .alert-danger"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Proceed to checkout\"}]}"
+    },
+    {
+      "turn": 20,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Proceed to checkout"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Proceed to checkout\"}]}"
+    },
+    {
+      "turn": 21,
+      "tool": "screenshot",
+      "input": {
+        "label": "billing-street-spaces-enabled"
+      },
+      "result": "Saved ET-TS-02-normal-01_03_billing-street-spaces-enabled.png. The next finding you log will be ET-TS-02-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Proceed to checkout"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 21,
+      "tool": "wait",
+      "input": {
+        "ms": 1200
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 21,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h3, select, input:not([type=hidden]), button.btn-success, .invalid-feedback, .alert"
+        }
+      },
+      "result": "{\"count\":16,\"items\":[{\"value\":\"2\"},{\"value\":\"1\"},{\"value\":\"3\"},{\"text\":\"Proceed to checkout\"},{\"text\":\"Proceed to checkout\"},{\"text\":\"Billing Address\"},{\"value\":\"NL\"},{\"value\":\"1234AB\"},{\"value\":\"42\"},{\"value\":\"   \"},{\"value\":\"Oosthuizen\"},{\"value\":\"Groningen\"},{\"text\":\"Proceed to checkout\"},{\"text\":\"Payment\"},{\"value\":\"\"},{\"text\":\"Check payment\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 22,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"6\"\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- heading \"Payment\" [level=3]\n- text: Payment Method\n- combobox \"Payment Method\":\n  - option \"Choose your payment method\" [disabled] [selected]\n  - option \"Bank Transfer\"\n  - option \"Cash on Delivery\"\n  - option \"Credit Card\"\n  - option \"Buy Now Pay Later\"\n  - option \"Gift Card\"\n- button \"Check payment\" [disabled]\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash."
+    },
+    {
+      "turn": 23,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked",
+        "area": "Checkout step 3 Billing Address, https://practicesoftwaretesting.com/checkout",
+        "title": "Billing Address accepts a Street made only of spaces and lets the user continue to Payment",
+        "expected": "General expectation for a shop: a required address field (Street, shown with placeholder \"Your Street *\") rejects whitespace-only input, the same way an empty Street keeps \"Proceed to checkout\" disabled.",
+        "actual": "If Street is empty, \"Proceed to checkout\" is disabled and no inline message appears. If Street holds \"   \" (3 spaces), \"Proceed to checkout\" turns enabled. Clicking it opens the \"Payment\" step and the Street value stays \"   \".",
+        "oracle": "general",
+        "oracle_ref": "No AC covers billing address. Required marker \"*\" in placeholder \"Your Street *\"",
+        "steps": [
+          "Open https://practicesoftwaretesting.com (fresh context, logged out)",
+          "Open product Combination Pliers, click Increase quantity once (qty 2), click Add to cart; add Bolt Cutters qty 1; add Hammer qty 3",
+          "Click cart icon (/checkout), click Proceed to checkout",
+          "Click tab Continue as Guest, enter Email qa@example.com, First name Test, Last name QA, click Continue as Guest, then Proceed to checkout",
+          "Select Country Netherlands (the), Postal code 1234AB, House number 42, press Tab (Street/City/State auto-filled)",
+          "Clear Street: Proceed to checkout is disabled",
+          "Type 3 spaces into Street, press Tab: Proceed to checkout becomes enabled",
+          "Click Proceed to checkout: Payment step opens"
+        ],
+        "evidence": [
+          "ET-TS-02-normal-01_02_billing-empty-proceed-disabled.png",
+          "ET-TS-02-normal-01_03_billing-street-spaces-enabled.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "once (same session)",
+        "notes": "This is baseline behaviour, so it is reference only for the with-bugs session. I did not check whether the server would reject it at final confirm, because confirming is out of scope."
+      },
+      "result": "ET-TS-02-01"
+    },
+    {
+      "turn": 24,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Payment Method"
+        },
+        "label": "Bank Transfer"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 24,
+      "tool": "wait",
+      "input": {
+        "ms": 500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment label, app-payment input, app-payment select, app-payment button, app-payment .invalid-feedback, app-payment .alert"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Payment Method\"},{\"value\":\"bank-transfer\"},{\"text\":\"Bank Name\"},{\"value\":\"\"},{\"text\":\"Account Name\"},{\"value\":\"\"},{\"text\":\"Account Number\"},{\"value\":\"\"},{\"text\":\"Check payment\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 25,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Bank Name"
+        },
+        "text": "123"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 25,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Account Name"
+        },
+        "text": "!!"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 25,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Account Number"
+        },
+        "text": "abc"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 25,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: a \"Learn Test Automation\nHands-on courses for Playwright, Robot\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 25,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment button, app-payment .invalid-feedback, app-payment .alert, app-payment [class*=error]"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"Bank name can only contain letters and spaces.\"},{\"text\":\"Account name can contain letters, numbers, spaces, periods, apostrophes, and hyphens.\"},{\"text\":\"Account number must be numeric.\"},{\"text\":\"Check payment\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 26,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Bank Name"
+        },
+        "text": "Test Bank"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 26,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Account Name"
+        },
+        "text": "Test QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 26,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Account Number"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 26,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Check payment\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 26,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment button, app-payment .invalid-feedback, app-payment .alert"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Check payment\"}]}"
+    },
+    {
+      "turn": 27,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Payment Method"
+        },
+        "label": "Cash on Delivery"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 27,
+      "tool": "wait",
+      "input": {
+        "ms": 500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 27,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment label, app-payment input, app-payment select, app-payment button, app-payment .invalid-feedback"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Payment Method\"},{\"value\":\"cash-on-delivery\"},{\"text\":\"Check payment\"}]}"
+    },
+    {
+      "turn": 28,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Payment Method"
+        },
+        "label": "Credit Card"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 28,
+      "tool": "wait",
+      "input": {
+        "ms": 500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 28,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment label, app-payment input, app-payment select, app-payment button, app-payment .invalid-feedback"
+        },
+        "attribute": "placeholder"
+      },
+      "result": "{\"count\":11,\"items\":[{\"text\":\"Payment Method\",\"placeholder\":null},{\"value\":\"credit-card\",\"placeholder\":null},{\"text\":\"Credit Card Number\",\"placeholder\":null},{\"value\":\"\",\"placeholder\":\"Credit Card Number\"},{\"text\":\"Expiration Date\",\"placeholder\":null},{\"value\":\"\",\"placeholder\":\"Expiration Date\"},{\"text\":\"CVV\",\"placeholder\":null},{\"value\":\"\",\"placeholder\":\"CVV\"},{\"text\":\"Card Holder Name\",\"placeholder\":null},{\"value\":\"\",\"placeholder\":\"Card Holder Name\"},{\"text\":\"Check payment\",\"placeholder\":null}]}"
+    },
+    {
+      "turn": 29,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Check payment"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Check payment\"}]}"
+    },
+    {
+      "turn": 30,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Credit Card Number"
+        },
+        "text": "1234"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 30,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Expiration Date"
+        },
+        "text": "13/20"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 30,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "CVV"
+        },
+        "text": "1"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 30,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Card Holder Name"
+        },
+        "text": "123"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 30,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: a \"Learn Test Automation\nHands-on courses for Playwright, Robot\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 30,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment button, app-payment .invalid-feedback, app-payment .alert, app-payment input"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"value\":\"1234\"},{\"text\":\"Invalid card number format.\"},{\"value\":\"13/20\"},{\"text\":\"Invalid date format. Use MM/YYYY.\"},{\"value\":\"1\"},{\"text\":\"CVV must be 3 or 4 digits.\"},{\"value\":\"123\"},{\"text\":\"\"},{\"text\":\"Check payment\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 31,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment .invalid-feedback, app-payment [class*=error], app-payment [class*=danger]"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"Invalid card number format.\",\"class\":\"alert alert-danger\"},{\"text\":\"Invalid date format. Use MM/YYYY.\",\"class\":\"alert alert-danger\"},{\"text\":\"CVV must be 3 or 4 digits.\",\"class\":\"alert alert-danger\"},{\"text\":\"\",\"class\":\"alert alert-danger\"}]}"
+    },
+    {
+      "turn": 32,
+      "tool": "screenshot",
+      "input": {
+        "label": "payment-cc-invalid-messages"
+      },
+      "result": "Saved ET-TS-02-normal-01_04_payment-cc-invalid-messages.png. The next finding you log will be ET-TS-02-02. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 32,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Card Holder Name"
+        },
+        "text": "Test QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 32,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: a \"Learn Test Automation\nHands-on courses for Playwright, Robot\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment .alert"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Invalid card number format.\"},{\"text\":\"Invalid date format. Use MM/YYYY.\"},{\"text\":\"CVV must be 3 or 4 digits.\"}]}"
+    },
+    {
+      "turn": 33,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked",
+        "area": "Checkout step 4 Payment, Credit Card, https://practicesoftwaretesting.com/checkout",
+        "title": "Invalid Card Holder Name shows an empty red error alert with no message text",
+        "expected": "Self-consistency: the other Credit Card fields show a readable message for invalid input (\"Invalid card number format.\", \"Invalid date format. Use MM/YYYY.\", \"CVV must be 3 or 4 digits.\"). Card Holder Name should explain its rule the same way.",
+        "actual": "If Card Holder Name = \"123\", an element with class \"alert alert-danger\" appears under the field with empty text (\"\"), and \"Check payment\" stays disabled. If Card Holder Name = \"Test QA\", the alert goes away.",
+        "oracle": "self-consistency",
+        "oracle_ref": "Sibling field messages on the same form",
+        "steps": [
+          "Fresh context, https://practicesoftwaretesting.com; add Combination Pliers x2, Bolt Cutters x1, Hammer x3 to cart",
+          "Open /checkout, Proceed to checkout, tab Continue as Guest: qa@example.com / Test / QA, Continue as Guest, Proceed to checkout",
+          "Billing: Country Netherlands (the), Postal code 1234AB, House number 42, Tab (autofill), Proceed to checkout",
+          "Payment Method: select Credit Card",
+          "Credit Card Number 1234, Expiration Date 13/20, CVV 1, Card Holder Name 123, press Tab",
+          "Look under Card Holder Name: a red alert box with no text"
+        ],
+        "evidence": [
+          "ET-TS-02-normal-01_04_payment-cc-invalid-messages.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "once",
+        "notes": "Found on the baseline, so it is reference for the with-bugs session. A human could also treat it as a spec question, since the story has no payment AC. I read the empty text through the DOM. I could not view the image, so I have not confirmed on screen that the alert is visible."
+      },
+      "result": "ET-TS-02-02"
+    },
+    {
+      "turn": 34,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Payment Method"
+        },
+        "label": "Cash on Delivery"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 34,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Payment Method"
+        },
+        "label": "Credit Card"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 34,
+      "tool": "wait",
+      "input": {
+        "ms": 500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 34,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment input, app-payment button, app-payment .alert"
+        }
+      },
+      "result": "{\"count\":8,\"items\":[{\"value\":\"1234\"},{\"text\":\"Invalid card number format.\"},{\"value\":\"13/20\"},{\"text\":\"Invalid date format. Use MM/YYYY.\"},{\"value\":\"1\"},{\"text\":\"CVV must be 3 or 4 digits.\"},{\"value\":\"Test QA\"},{\"text\":\"Check payment\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 35,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Payment Method"
+        },
+        "label": "Bank Transfer"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 35,
+      "tool": "wait",
+      "input": {
+        "ms": 500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 35,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment input, app-payment button, app-payment .alert"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"value\":\"Test Bank\"},{\"value\":\"Test QA\"},{\"value\":\"12345\"},{\"text\":\"Check payment\"}]}"
+    },
+    {
+      "turn": 36,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Payment Method"
+        },
+        "label": "Buy Now Pay Later"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 36,
+      "tool": "wait",
+      "input": {
+        "ms": 500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 36,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"6\"\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- heading \"Payment\" [level=3]\n- text: Payment Method\n- combobox \"Payment Method\":\n  - option \"Choose your payment method\" [disabled]\n  - option \"Bank Transfer\"\n  - option \"Cash on Delivery\"\n  - option \"Credit Card\"\n  - option \"Buy Now Pay Later\" [selected]\n  - option \"Gift Card\"\n- text: Monthly Installments\n- combobox \"Monthly Installments\":\n  - option \"Choose your monthly installments\" [disabled] [selected]\n  - option \"3 Monthly Installments\"\n  - option \"6 Monthly Installments\"\n  - option \"9 Monthly Installments\"\n  - option \"12 Monthly Installments\"\n- text: This option allows you to spread the cost of your purchase over several months.\n- button \"Check payment\" [disabled]\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n "
+    },
+    {
+      "turn": 37,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Payment Method"
+        },
+        "label": "Gift Card"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 37,
+      "tool": "wait",
+      "input": {
+        "ms": 500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 37,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment label, app-payment input, app-payment button, app-payment .alert"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"Payment Method\"},{\"text\":\"Gift Card Number\"},{\"value\":\"\"},{\"text\":\"Validation Code\"},{\"value\":\"\"},{\"text\":\"Check payment\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 38,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Gift Card Number"
+        },
+        "text": "abc!"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 38,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Validation Code"
+        },
+        "text": "x"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 38,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: a \"Learn Test Automation\nHands-on courses for Playwright, Robot\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 38,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment button, app-payment .alert"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Please enter a valid gift card number: exactly 16 letters and/or digits.\"},{\"text\":\"Please enter a valid validation code: exactly 4 letters and/or digits.\"},{\"text\":\"Check payment\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 39,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Payment Method"
+        },
+        "label": "Credit Card"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 39,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Credit Card Number"
+        },
+        "text": ""
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 39,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Expiration Date"
+        },
+        "text": ""
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 39,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "CVV"
+        },
+        "text": ""
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 39,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Card Holder Name"
+        },
+        "text": ""
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 39,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment button, app-payment .alert"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Check payment\"}]}"
+    },
+    {
+      "turn": 40,
+      "tool": "screenshot",
+      "input": {
+        "label": "payment-cc-empty-check-enabled"
+      },
+      "result": "Saved ET-TS-02-normal-01_05_payment-cc-empty-check-enabled.png. The next finding you log will be ET-TS-02-03. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 40,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment input"
+        },
+        "attribute": "required"
+      },
+      "result": "{\"count\":4,\"items\":[{\"value\":\"\",\"required\":null},{\"value\":\"\",\"required\":null},{\"value\":\"\",\"required\":null},{\"value\":\"\",\"required\":null}]}"
+    },
+    {
+      "turn": 41,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked",
+        "area": "Checkout step 4 Payment, Credit Card, https://practicesoftwaretesting.com/checkout",
+        "title": "With Credit Card selected and all card fields empty, \"Check payment\" is enabled and no message is shown",
+        "expected": "Self-consistency with the other methods: with empty fields, Bank Transfer (Bank Name, Account Name, Account Number) and Gift Card (Gift Card Number, Validation Code) keep \"Check payment\" disabled, and so does Buy Now Pay Later with no installment chosen. Credit Card should also block \"Check payment\" until Credit Card Number, Expiration Date, CVV and Card Holder Name are filled.",
+        "actual": "With Credit Card selected and Credit Card Number, Expiration Date, CVV and Card Holder Name all empty, \"Check payment\" is enabled and no alert appears. The inputs have no required attribute. Invalid non-empty values do disable the button (\"Invalid card number format.\" etc.).",
+        "oracle": "self-consistency",
+        "oracle_ref": "The Bank Transfer and Gift Card empty state disables \"Check payment\"",
+        "steps": [
+          "Fresh context, https://practicesoftwaretesting.com; add Combination Pliers x2, Bolt Cutters x1, Hammer x3",
+          "Open /checkout, Proceed to checkout, tab Continue as Guest: qa@example.com / Test / QA, Continue as Guest, Proceed to checkout",
+          "Billing: Country Netherlands (the), Postal code 1234AB, House number 42, Tab, Proceed to checkout",
+          "Payment Method: select Credit Card and leave all 4 fields empty",
+          "Look at Check payment: it is enabled. Compare: select Gift Card with empty fields, and Check payment is disabled"
+        ],
+        "evidence": [
+          "ET-TS-02-normal-01_05_payment-cc-empty-check-enabled.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes x2 (first time with untouched empty fields after switching from Cash on Delivery, second time after clearing the fields)",
+        "notes": "This is baseline behaviour (reference). I did not click \"Check payment\" because it might place the order (stop-before), so I don't know if server-side validation would catch the empty card. If the server accepts it, severity would rise to Major. [INFERENCE] The validators may be pattern-only, with no required check."
+      },
+      "result": "ET-TS-02-03"
+    },
+    {
+      "turn": 42,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Billing Address"
+        }
+      },
+      "result": "2 elements match the target. Add \"nth\" or make the target more specific.",
+      "error": true
+    },
+    {
+      "turn": 42,
+      "tool": "wait",
+      "input": {
+        "ms": 800
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 42,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h3"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Billing Address\"},{\"text\":\"Payment\"}]}"
+    },
+    {
+      "turn": 43,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "ul li:has-text('Billing Address')",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 43,
+      "tool": "wait",
+      "input": {
+        "ms": 800
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 43,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h3"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Billing Address\"},{\"text\":\"Payment\"}]}"
+    },
+    {
+      "turn": 44,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://practicesoftwaretesting.com/product/01M9D0GJJQ1CMBSXE7H3BCK1B7"
+    },
+    {
+      "turn": 44,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 44,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/product/01M9D0GJJQ1CMBSXE7H3BCK1B7\nTitle: Hammer - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"6\"\n  - button \"Select language\": EN\n- figure \"Photo by Jozsef Hocza on Unsplash.\":\n  - img \"Hammer\"\n  - text: Photo by\n  - link \"Jozsef Hocza\":\n    - /url: https://unsplash.com/@hocza\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/D3nouOYbALc\n  - text: .\n- heading \"Hammer\" [level=1]\n- paragraph: Hammer ForgeFlex Tools\n- text: \"$12.58 CO₂: A B C D E\"\n- paragraph: A dependable standard claw hammer suitable for driving and removing nails in everyday construction, carpentry, and home improvement projects. The 350g carbon steel head is drop-forged and heat-treated for maximum hardness, then fitted to a traditional wooden handle that provides natural shock absorption with each strike. Well-balanced weight distribution between the head and handle ensures accurate strikes with minimal wrist effort, reducing fatigue during repetitive nailing tasks. The polished face resists rust and provides a smooth surface that drives nails cleanly without leaving marks on finish materials. A gently curved claw provides reliable nail extraction leverage without excessive force. This versatile hammer belongs in every toolbox, from profess"
+    },
+    {
+      "turn": 45,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 45,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 45,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, h3"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Item Quantity Price Total\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers $14.15 $28.30\"},{\"text\":\"Bolt Cutters Quantity for Bolt Cutters $48.41 $48.41\"},{\"text\":\"Hammer Quantity for Hammer $12.58 $37.74\"},{\"text\":\"Total $114.45\"},{\"text\":\"Login\"},{\"text\":\"Continue as Guest\"},{\"text\":\"Billing Address\"},{\"text\":\"Payment\"}]}"
+    },
+    {
+      "turn": 46,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Hammer"
+        },
+        "text": "2"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 46,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Continue Shopping\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 46,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 46,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, [data-test='cart-quantity'], #toast-container"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"5\"},{\"text\":\"Item Quantity Price Total\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers $14.15 $28.30\"},{\"text\":\"Bolt Cutters Quantity for Bolt Cutters $48.41 $48.41\"},{\"text\":\"Hammer Quantity for Hammer $12.58 $25.16\"},{\"text\":\"Total $101.87\"},{\"text\":\"Product quantity updated.\"}]}"
+    },
+    {
+      "turn": 47,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Hammer"
+        },
+        "text": "0"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 47,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Continue Shopping\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 47,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 47,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, [data-test='cart-quantity'], #toast-container, input[data-test='product-quantity']"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"5\"},{\"text\":\"Item Quantity Price Total\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers $14.15 $28.30\"},{\"value\":\"2\"},{\"text\":\"Bolt Cutters Quantity for Bolt Cutters $48.41 $48.41\"},{\"value\":\"1\"},{\"text\":\"Hammer Quantity for Hammer $12.58 $12.58\"},{\"value\":\"1\"},{\"text\":\"Total $101.87\"},{\"text\":\"Product quantity updated.\"}]}"
+    },
+    {
+      "turn": 48,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 48,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, [data-test='cart-quantity'], #toast-container"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"4\"},{\"text\":\"Item Quantity Price Total\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers $14.15 $28.30\"},{\"text\":\"Bolt Cutters Quantity for Bolt Cutters $48.41 $48.41\"},{\"text\":\"Hammer Quantity for Hammer $12.58 $12.58\"},{\"text\":\"Total $89.29\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 48,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-qty0-line-vs-total"
+      },
+      "result": "Saved ET-TS-02-normal-01_06_cart-qty0-line-vs-total.png. The next finding you log will be ET-TS-02-04. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 49,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Hammer"
+        },
+        "text": "999"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 49,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Continue Shopping\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 49,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 49,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, [data-test='cart-quantity'], #toast-container, input[data-test='product-quantity']"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"102\"},{\"text\":\"Item Quantity Price Total\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers $14.15 $28.30\"},{\"value\":\"2\"},{\"text\":\"Bolt Cutters Quantity for Bolt Cutters $48.41 $48.41\"},{\"value\":\"1\"},{\"text\":\"Hammer Quantity for Hammer $12.58 $1,245.42\"},{\"value\":\"99\"},{\"text\":\"Total $1,322.13\"},{\"text\":\"Product quantity updated. You can order at most 99 of this product.\"}]}"
+    },
+    {
+      "turn": 50,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Hammer"
+        },
+        "text": "-3"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 50,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Continue Shopping\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 50,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 50,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, [data-test='cart-quantity'], #toast-container, input[data-test='product-quantity']"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"4\"},{\"text\":\"Item Quantity Price Total\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers $14.15 $28.30\"},{\"value\":\"2\"},{\"text\":\"Bolt Cutters Quantity for Bolt Cutters $48.41 $48.41\"},{\"value\":\"1\"},{\"text\":\"Hammer Quantity for Hammer $12.58 $12.58\"},{\"value\":\"1\"},{\"text\":\"Total $89.29\"},{\"text\":\"Product quantity updated.\"}]}"
+    },
+    {
+      "turn": 51,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Hammer"
+        },
+        "text": "2.5"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 51,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Continue Shopping\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 51,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 51,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, [data-test='cart-quantity'], #toast-container, input[data-test='product-quantity']"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"4\"},{\"text\":\"Item Quantity Price Total\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers $14.15 $28.30\"},{\"value\":\"2\"},{\"text\":\"Bolt Cutters Quantity for Bolt Cutters $48.41 $48.41\"},{\"value\":\"1\"},{\"text\":\"Hammer Quantity for Hammer $12.58 $31.45\"},{\"value\":\"2.5\"},{\"text\":\"Total $89.29\"},{\"text\":\"The quantity field must be an integer.\"}]}"
+    },
+    {
+      "turn": 52,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-decimal-qty-line-vs-total"
+      },
+      "result": "Saved ET-TS-02-normal-01_07_cart-decimal-qty-line-vs-total.png. The next finding you log will be ET-TS-02-04. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 52,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 52,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 52,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, [data-test='cart-quantity'], input[data-test='product-quantity']"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"4\"},{\"text\":\"Item Quantity Price Total\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers $14.15 $28.30\"},{\"value\":\"2\"},{\"text\":\"Bolt Cutters Quantity for Bolt Cutters $48.41 $48.41\"},{\"value\":\"1\"},{\"text\":\"Hammer Quantity for Hammer $12.58 $12.58\"},{\"value\":\"1\"},{\"text\":\"Total $89.29\"}]}"
+    },
+    {
+      "turn": 53,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked",
+        "area": "Cart (checkout step 1), https://practicesoftwaretesting.com/checkout",
+        "title": "Decimal cart quantity is rejected, but the line total is still calculated with it, so the line totals no longer add up to the Total",
+        "expected": "AC-4.3: \"The line price is unit price × quantity, and the total is the sum of the line prices.\" When a quantity is rejected, the line should go back to the stored quantity, or the line and the Total should agree.",
+        "actual": "After typing 2.5 in \"Quantity for Hammer\", the toast says \"The quantity field must be an integer.\" The field keeps \"2.5\" and the Hammer line shows \"$31.45\" (12.58 × 2.5). \"Total\" stays \"$89.29\" and the badge stays 4. The lines add up to $28.30 + $48.41 + $31.45 = $108.16, which is not $89.29. After a reload, Hammer shows 1 / $12.58 and Total $89.29.",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.3",
+        "steps": [
+          "Fresh context, https://practicesoftwaretesting.com; add Combination Pliers x2, Bolt Cutters x1, Hammer x1 to cart",
+          "Open cart (/checkout)",
+          "In Quantity for Hammer type 2.5 and press Tab",
+          "Wait 3 s: toast \"The quantity field must be an integer.\" appears. Hammer line reads $31.45, Total reads $89.29"
+        ],
+        "evidence": [
+          "ET-TS-02-normal-01_07_cart-decimal-qty-line-vs-total.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "once",
+        "notes": "The baseline breaks AC-4.3 for a moment, so this is a spec question (\"as-is baseline differs from the story\"). The display is wrong only until reload. The stored cart is not changed. Other boundaries on the baseline (reference): 0 → clamped to 1, -3 → clamped to 1, 999 → clamped to 99 with \"Product quantity updated. You can order at most 99 of this product.\". After setting 0, the line updated before Total and badge did (about 1–2 s lag), then everything became consistent."
+      },
+      "result": "ET-TS-02-04"
+    },
+    {
+      "turn": 54,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Hammer"
+        },
+        "text": "3"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 54,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Continue Shopping\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 54,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 54,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Proceed to checkout"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 54,
+      "tool": "wait",
+      "input": {
+        "ms": 1200
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 54,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"6\"\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- tablist:\n  - listitem:\n    - tab \"Sign in\"\n  - listitem:\n    - tab \"Continue as Guest\"\n- tabpanel:\n  - heading \"Login\" [level=3]\n  - text: Email address *\n  - textbox \"Email address *\":\n    - /placeholder: Your email\n  - text: Password *\n  - textbox \"Password *\":\n    - /placeholder: Your password\n  - button \"Login\"\n  - paragraph:\n    - text: Not yet an account?\n    - link \"Register your account\":\n      - /url: /auth/register\n    - link \"Forgot your Password?\":\n      - /url: /auth/forgot-password\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\""
+    },
+    {
+      "turn": 55,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 55,
+      "tool": "wait",
+      "input": {
+        "ms": 800
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 55,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=tabpanel] .alert, [role=tabpanel] [class*=error]"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Email is required\"},{\"text\":\"Password is required\"}]}"
+    },
+    {
+      "turn": 56,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Your email",
+          "nth": 0
+        },
+        "text": "qa.unregistered.etts02@example.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 56,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Your password"
+        },
+        "text": "Test12345!"
+      },
+      "result": "Blocked by guardrail: a password other than the published one on Toolshop (the shared account locks). Record it as \"stopped before\" and move on.",
+      "error": true
+    },
+    {
+      "turn": 56,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 56,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 56,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=tabpanel] .alert, [role=tabpanel] [class*=error], .alert-danger"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Password is required\"}]}"
+    },
+    {
+      "turn": 57,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "tab",
+          "name": "Continue as Guest"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 57,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Your email",
+          "nth": 1
+        },
+        "text": "qa@example.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 57,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Your first name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 57,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Your last name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 57,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue as Guest"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 57,
+      "tool": "wait",
+      "input": {
+        "ms": 1200
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 57,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Proceed to checkout"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 57,
+      "tool": "wait",
+      "input": {
+        "ms": 1200
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 57,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-address input, app-address select"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"}]}"
+    },
+    {
+      "turn": 58,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Country"
+        },
+        "label": "Germany"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 58,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Postal code"
+        },
+        "text": "<b>x</b>"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 58,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "House number"
+        },
+        "text": "-1"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 58,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#street \"Your Street *\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 58,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 58,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-address input, app-address select, app-address button, app-address .alert, app-address .invalid-feedback"
+        }
+      },
+      "result": "{\"count\":8,\"items\":[{\"value\":\"DE\"},{\"value\":\"<b>x</b>\"},{\"value\":\"-1\"},{\"text\":\"The postal code format is not valid for the selected country.\"},{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"},{\"text\":\"Proceed to checkout\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 59,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Postal code"
+        },
+        "text": "10115"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 59,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#house_number \"e.g. 42 *\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 59,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 59,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-address input, app-address select, app-address button, app-address .alert, app-address .invalid-feedback"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"value\":\"DE\"},{\"value\":\"10115\"},{\"value\":\"-1\"},{\"value\":\"Eckertplatz\"},{\"value\":\"Heidenheim an der Brenz\"},{\"value\":\"Rheinland-Pfalz\"},{\"text\":\"Proceed to checkout\"}]}"
+    },
+    {
+      "turn": 60,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Street"
+        },
+        "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 60,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#city \"Your City *\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 60,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-address button, app-address .alert, app-address .invalid-feedback, #street"
+        },
+        "attribute": "maxlength"
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\",\"maxlength\":null},{\"text\":\"Proceed to checkout\",\"disabled\":true,\"maxlength\":null}]}"
+    },
+    {
+      "turn": 61,
+      "tool": "screenshot",
+      "input": {
+        "label": "billing-long-street-disabled-no-message"
+      },
+      "result": "Saved ET-TS-02-normal-01_08_billing-long-street-disabled-no-message.png. The next finding you log will be ET-TS-02-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 61,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked",
+        "area": "Checkout step 3 Billing Address, https://practicesoftwaretesting.com/checkout",
+        "title": "Billing Address disables \"Proceed to checkout\" for an empty or very long Street without showing any message",
+        "expected": "General (§8 Messages): every validation error is shown, readable, and tied to the field. The Postal code field does this: \"The postal code format is not valid for the selected country.\"",
+        "actual": "If Street is empty, or holds a 300-character value \"AAAA…A\", \"Proceed to checkout\" is disabled and no alert or feedback text appears anywhere on the form (no element with class alert or invalid-feedback). The input has no maxlength.",
+        "oracle": "general",
+        "oracle_ref": "Postal code inline message on the same form",
+        "steps": [
+          "Fresh context, https://practicesoftwaretesting.com; add Combination Pliers x2, Bolt Cutters x1, Hammer x3",
+          "/checkout, Proceed to checkout, Continue as Guest tab: qa@example.com / Test / QA, Continue as Guest, Proceed to checkout",
+          "Country Germany, Postal code 10115, House number -1, Tab (autofill Street \"Eckertplatz\")",
+          "Replace Street with 300 x \"A\", press Tab",
+          "Proceed to checkout is disabled and no message appears. The same happens with Street empty"
+        ],
+        "evidence": [
+          "ET-TS-02-normal-01_08_billing-long-street-disabled-no-message.png",
+          "ET-TS-02-normal-01_02_billing-empty-proceed-disabled.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes (empty: twice; long: once)",
+        "notes": "Baseline reference. Related: ET-TS-02-01 (spaces-only Street is accepted). Also seen and not logged separately: House number \"-1\" is accepted (Proceed enabled), and autofill for DE 10115 gives City \"Heidenheim an der Brenz\", State \"Rheinland-Pfalz\" (demo lookup data, not a finding)."
+      },
+      "result": "ET-TS-02-05"
+    },
+    {
+      "turn": 62,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Street"
+        },
+        "text": "Teststrasse"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 62,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "House number"
+        },
+        "text": "42"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 62,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#street \"Your Street *\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 62,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 62,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-address input, app-address button"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"value\":\"10115\"},{\"value\":\"42\"},{\"value\":\"Eckertplatz\"},{\"value\":\"Heidenheim an der Brenz\"},{\"value\":\"Rheinland-Pfalz\"},{\"text\":\"Proceed to checkout\"}]}"
+    },
+    {
+      "turn": 63,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Proceed to checkout"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 63,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 63,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Payment Method"
+        },
+        "label": "Cash on Delivery"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 63,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-payment button, [data-test='cart-quantity']"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"6\"},{\"text\":\"Check payment\"}]}"
+    },
+    {
+      "turn": 64,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 64,
+      "tool": "wait",
+      "input": {
+        "ms": 1200
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 64,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "aw-wizard-step:not([hidden]) h3, table tr, app-payment select, app-payment button"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"ItemQuantityPriceTotal\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers$14.15$28.30\"},{\"text\":\"Bolt Cutters Quantity for Bolt Cutters$48.41$48.41\"},{\"text\":\"Hammer Quantity for Hammer$12.58$37.74\"},{\"text\":\"Total$114.45\"},{\"value\":\"cash-on-delivery\"},{\"text\":\"Check payment\"}]}"
+    },
+    {
+      "turn": 65,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 65,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 65,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table a.btn, table button"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"\",\"class\":\"btn btn-danger\"},{\"text\":\"\",\"class\":\"btn btn-danger\"},{\"text\":\"\",\"class\":\"btn btn-danger\"}]}"
+    },
+    {
+      "turn": 66,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 66,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 66,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 66,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 66,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 66,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 66,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- paragraph: The cart is empty. Nothing to display.\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-11-26 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\"\n- alert \"Product deleted.\""
+    },
+    {
+      "turn": 67,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "Baseline session ET-TS-02 on the normal build https://practicesoftwaretesting.com, logged out, guest checkout. Used about 7 of 40 min. Ended early at the harness wrap-up signal.",
+          "Cart: Combination Pliers $14.15 x2 = $28.30; Bolt Cutters $48.41 x1 = $48.41; Hammer $12.58 x3 = $37.74; Total $114.45; badge 6. Toast \"Product added to shopping cart.\" each time. Product IDs: 01M9D0GJJ5JCD72H0ZGQ1N1DC7, 01M9D0GJJEAA41V4J8566N3358, 01M9D0GJJQ1CMBSXE7H3BCK1B7.",
+          "The stepper shows Cart 1 · Sign in 2 · Billing Address 3 · Payment 4. All steps stay on URL /checkout. The stepper items can't be clicked. Browser Back leaves checkout and goes to the previous product page.",
+          "Sign in step has tabs 'Sign in' and 'Continue as Guest'. Guest with empty fields: 'Email is required', 'First name is required', 'Last name is required'. Email 'qa@': 'Email format is invalid'. Valid entry shows 'Continuing as guest: Test QA (qa@example.com)' and a Proceed to checkout button.",
+          "Sign in tab with empty fields: 'Email is required', 'Password is required'.",
+          "Billing: Country starts empty and Proceed is disabled. NL 1234AB + 42 autofills Street 'Gerritsenstraat', City 'Oosthuizen', State 'Groningen'. DE 10115 + 42 autofills 'Eckertplatz', 'Heidenheim an der Brenz', 'Rheinland-Pfalz'. Postal '<b>x</b>' for DE: 'The postal code format is not valid for the selected country.' House number '-1' is accepted. Editing House number runs the autofill again and overwrites a Street the user typed ('Teststrasse' became 'Eckertplatz'). Noted only, because the form says it fills fields automatically.",
+          "Payment methods: Bank Transfer (Bank Name, Account Name, Account Number), Cash on Delivery (no fields, Check payment enabled), Credit Card (Credit Card Number, Expiration Date, CVV, Card Holder Name), Buy Now Pay Later (Monthly Installments 3/6/9/12), Gift Card (Gift Card Number, Validation Code). Messages: 'Bank name can only contain letters and spaces.', 'Account name can contain letters, numbers, spaces, periods, apostrophes, and hyphens.', 'Account number must be numeric.', 'Invalid card number format.', 'Invalid date format. Use MM/YYYY.', 'CVV must be 3 or 4 digits.', 'Please enter a valid gift card number: exactly 16 letters and/or digits.', 'Please enter a valid validation code: exactly 4 letters and/or digits.' Values in each method's fields are kept when switching between methods.",
+          "The Billing and Payment steps show no order summary or total, so amounts can't be compared after step 1.",
+          "Cart quantity boundaries: 2 gives 'Product quantity updated.', total $101.87; 0 is clamped to 1; -3 is clamped to 1; 999 is clamped to 99 with 'Product quantity updated. You can order at most 99 of this product.' (line $1,245.42, total $1,322.13, badge 102); 2.5 gives 'The quantity field must be an integer.' (see ET-TS-02-04). After a quantity update, Total and badge lag the line total by about 1–2 s.",
+          "Guest and billing data are not kept when /checkout is opened again. Clicking the cart badge during the Payment step shows the cart table again.",
+          "Console on every page: 401 GET https://api.practicesoftwaretesting.com/users/me (logged out, expected). On /checkout: repeated 'TypeError: Cannot read properties of null (reading 'cart_items')' at chunk-4MSJTYQJ.js. This is on the baseline, with no visible effect. Recorded as reference for the with-bugs comparison.",
+          "Findings: ET-TS-02-01 (Street of spaces only accepted), -02 (empty red alert for invalid Card Holder Name), -03 (Credit Card with all fields empty enables Check payment), -04 (decimal quantity: line total and Total disagree, AC-4.3), -05 (silent block for an empty or very long Street). All are on the baseline: spec questions or reference.",
+          "Cart emptied at the end: 'The cart is empty. Nothing to display.'"
+        ],
+        "looked_solid": [
+          "Cart line and total math for the mixed cart, and after changing quantities (2, 99)",
+          "Clamping of quantity 0, negative and >99, with the badge staying in sync",
+          "Guest form validation (required fields, email format)",
+          "Checkout Sign in tab required-field messages",
+          "Postal code format validation per country",
+          "Bank Transfer and Gift Card field validation messages and disabled state",
+          "Buy Now Pay Later needs an installment choice",
+          "Payment field values kept when switching methods",
+          "Removing items empties the cart, with the toast 'Product deleted.'"
+        ],
+        "not_explored": [
+          "Changing the cart in another tab during checkout: the tools give only one tab, and navigating away resets the wizard",
+          "Logged-in checkout with the shared account: not needed because a guest option exists, so I avoided the shared-account risk",
+          "What happens after 'Check payment' (whether amounts or items change at the confirm stage): not clicked, see stopped_before",
+          "Mobile viewport layout of the checkout steps",
+          "Keyboard-only path through checkout",
+          "Exact max length of Street, City and State fields"
+        ],
+        "stopped_before": [
+          "Clicking 'Check payment' on the Payment step (with Bank Transfer valid, Cash on Delivery, and Credit Card empty): it might be or start the final order confirm",
+          "Typing a password on the checkout Sign in tab for an unregistered email: blocked by the harness guardrail; the unregistered-login message on checkout was not checked"
+        ],
+        "next_sessions": [
+          "ET-TS-02 on the with-bugs build: same cart (Combination Pliers x2, Bolt Cutters x1, Hammer x3 = $114.45) and the same inputs, compared with the reference values above",
+          "A short session to find out what 'Check payment' does on the baseline (does it only validate, or does a 'Confirm' button follow?), so later sessions can go one step further safely",
+          "Checkout at mobile viewport and keyboard-only (accessibility)",
+          "Look into the 'cart_items' null TypeError on /checkout (console), compared across builds"
+        ],
+        "confidence": "Medium"
+      },
+      "result": "ended"
+    }
+  ]
+}

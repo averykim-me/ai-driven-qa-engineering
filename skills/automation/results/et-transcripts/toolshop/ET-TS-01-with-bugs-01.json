@@ -1,0 +1,2222 @@
+{
+  "sessionId": "ET-TS-01-with-bugs-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- paragraph:\n  - img\n- separator\n- heading \" Sorth\" [level=4]\n- separator\n- combobox:\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (Best First)\"\n  - option \"CO₂ Rating (Worst First)\"\n- heading \" Price Range\" [level=4]\n- separator\n- slider \"ngx-slider\"\n- slider \"ngx-slider-max\"\n- text: 0 200 1 100\n- heading \"Search\" [level=4]:\n  - img\n  - text: Search\n- separator\n- textbox\n- button \"X\"\n- button \"Serch\"\n- heading \" Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- text: Hand Tools\n- list:\n  - checkbox \"Hammer\"\n  - text: Hammer\n  - checkbox \"Hand Saw\"\n  - text: Hand Saw\n  - checkbox \"Wrench\"\n  - text: Wrench\n  - checkbox \"Screwdriver\"\n  - text: Screwdriver\n  - checkbox \"Pliers\"\n  - text: Pliers\n- text: Power Tools\n- list:\n  - checkbox \"Grinder\"\n  - text: Grinder\n  - checkbox \"Sander\"\n  - text: Sander\n  - checkbox \"Saw\"\n  - text: Saw\n  - checkbox \"Drill\"\n  - text: Drill\n- checkbox \"Other\"\n- text: Other\n- heading \"By brand:\" [level=4]\n- checkbox \"Brand name 1\"\n- text: Brand name 1\n- checkbox \"Brand name 2\"\n- text: Brand name 2\n- checkbox \"Brand name 3\"\n- text: Brand name 3\n- checkbox \"Brand name 4\"\n- text: Brand name 4\n- ch"
+    },
+    {
+      "turn": 2,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Combination Pliers"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/1"
+    },
+    {
+      "turn": 2,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 2,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/product/1\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- figure \"Photo by Helinton Fantin on Unsplash.\":\n  - img \"A generic square placeholder image with rounded corners in a figure.\"\n  - text: ECO Photo by\n  - link \"Helinton Fantin\":\n    - /url: https://unsplash.com/@fantin\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/W8BNwvOvW4M\n  - text: .\n- heading \"Combination Pliers\" [level=1]\n- paragraph: \"Pliers Brand name 1 CO₂: A B C D E\"\n- text: $14.15\n- paragraph: Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. The precision-machined jaws combine flat gripping surfaces with a pipe-grip section and integrated wire cutter for true multi-purpose functionality. Ergonomic bi-component handles reduce hand fatigue during extended use and provide a secure hold even with oily or gloved hands. The joint is precisely fitted to eliminate play and ensure smooth operation over thousands of cycles. Ideal for electricians, mechanics, and DIY enthusiasts tackling everyday projects around the workshop or job site.\n- button \"\"\n- spinbutton: \"1\"\n- button \"+\"\n- button \" Add to cart\"\n- button \""
+    },
+    {
+      "turn": 3,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/1"
+    },
+    {
+      "turn": 3,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 3,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/product/1\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  1\n- figure \"Photo by Helinton Fantin on Unsplash.\":\n  - img \"A generic square placeholder image with rounded corners in a figure.\"\n  - text: ECO Photo by\n  - link \"Helinton Fantin\":\n    - /url: https://unsplash.com/@fantin\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/W8BNwvOvW4M\n  - text: .\n- heading \"Combination Pliers\" [level=1]\n- paragraph: \"Pliers Brand name 1 CO₂: A B C D E\"\n- text: $14.15\n- paragraph: Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. The precision-machined jaws combine flat gripping surfaces with a pipe-grip section and integrated wire cutter for true multi-purpose functionality. Ergonomic bi-component handles reduce hand fatigue during extended use and provide a secure hold even with oily or gloved hands. The joint is precisely fitted to eliminate play and ensure smooth operation over thousands of cycles. Ideal for electricians, mechanics, and DIY enthusiasts tackling everyday projects around the workshop "
+    },
+    {
+      "turn": 4,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "turn": 4,
+      "tool": "screenshot",
+      "input": {
+        "label": "add-to-cart-toast-error"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_01_add-to-cart-toast-error.png. The next finding you log will be ET-TS-01-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 5,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/1"
+    },
+    {
+      "turn": 5,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 5,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"1\"},{\"text\":\"Oeps, something went wrong.\"}]}"
+    },
+    {
+      "turn": 6,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 6,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"1\"}]}"
+    },
+    {
+      "turn": 6,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 7,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/checkout"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 7,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 7,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/checkout\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  1\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Address 3\n  - listitem: Payment 4\n- table:\n  - rowgroup:\n    - row \"Item Quantity Price Total Total\":\n      - columnheader \"Item\"\n      - columnheader\n      - columnheader \"Quantity\"\n      - columnheader \"Price\"\n      - columnheader \"Total\"\n      - columnheader \"Total\"\n  - rowgroup:\n    - row \"Combination Pliers $14.15 $00.00 \":\n      - cell \"Combination Pliers\"\n      - cell\n      - cell:\n        - spinbutton: \"1\"\n      - cell \"$14.15\"\n      - cell \"$00.00\"\n      - cell \"\"\n  - rowgroup:\n    - row \"Total $14.15\":\n      - cell\n      - cell\n      - cell\n      - cell \"Total\":\n        - strong: Total\n      - cell \"$14.15\"\n      - cell\n- button \"Proceed to checkout\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - par"
+    },
+    {
+      "turn": 8,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-line-total-zero"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_02_cart-line-total-zero.png. The next finding you log will be ET-TS-01-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 8,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}"
+    },
+    {
+      "turn": 9,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/product/3"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/product/3"
+    },
+    {
+      "turn": 9,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "+"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/3"
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "+"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/3"
+    },
+    {
+      "turn": 9,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 10,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/product/3\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  1\n- figure \"Photo by Michael Dziedzic on Unsplash.\":\n  - img \"A generic square placeholder image with rounded corners in a figure.\"\n  - text: ECO Photo by\n  - link \"Michael Dziedzic\":\n    - /url: https://unsplash.com/@lazycreekimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/pM9pkc9J918\n  - text: .\n- heading \"Bolt Cutters\" [level=1]\n- paragraph: \"Pliers Brand name 2 CO₂: A B C D E\"\n- text: $48.41\n- paragraph: Heavy-duty bolt cutters engineered to slice through hardened bolts, chains, padlocks, and wire fencing with minimal effort. The compound leverage mechanism multiplies your cutting force by a factor of 30, enabling clean cuts through materials up to 10mm in diameter. Hardened alloy steel blades are precisely ground and heat-treated to maintain a sharp edge through years of repeated use on tough materials. Ergonomic rubber grips and the generous 750mm handle length provide excellent control, leverage, and reach during overhead or awkward-angle cuts. An adjustable blade tension screw lets you fine-tune the jaw alignment for optimal cutting performance. Built for demolition crews, locksmiths, fencing contractors, and mai"
+    },
+    {
+      "turn": 11,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "+"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/3"
+    },
+    {
+      "turn": 11,
+      "tool": "wait",
+      "input": {
+        "ms": 800
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 11,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 12,
+      "tool": "screenshot",
+      "input": {
+        "label": "detail-plus-no-effect"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_03_detail-plus-no-effect.png. The next finding you log will be ET-TS-01-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 12,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 13,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        },
+        "text": "3"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 13,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/3"
+    },
+    {
+      "turn": 13,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 13,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=alert], #lblCartCount, [data-test=cart-quantity], input[type=number]"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"4\"},{\"value\":\"3\"},{\"text\":\"Oeps, something went wrong.\"}]}"
+    },
+    {
+      "turn": 13,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 14,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/checkout"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 14,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 14,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"text\":\"Total $159.38\"}]}"
+    },
+    {
+      "turn": 14,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table input"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"1\"},{\"value\":\"3\"}]}"
+    },
+    {
+      "turn": 15,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7"
+    },
+    {
+      "turn": 15,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 15,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7"
+    },
+    {
+      "turn": 15,
+      "tool": "wait",
+      "input": {
+        "ms": 1200
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 15,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"1\"},{\"text\":\"Product added to shopping cart.\"}]}"
+    },
+    {
+      "turn": 16,
+      "tool": "screenshot",
+      "input": {
+        "label": "add-to-cart-toast-baseline"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_04_add-to-cart-toast-baseline.png. The next finding you log will be ET-TS-01-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 16,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7"
+    },
+    {
+      "turn": 16,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 16,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"2\"}]}"
+    },
+    {
+      "turn": 17,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/product/01M9D0GJJEAA41V4J8566N3358"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01M9D0GJJEAA41V4J8566N3358"
+    },
+    {
+      "turn": 17,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 17,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "+"
+        }
+      },
+      "result": "No element matches the target. Take a snapshot and check the role and name.",
+      "error": true
+    },
+    {
+      "turn": 17,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "+"
+        }
+      },
+      "result": "No element matches the target. Take a snapshot and check the role and name.",
+      "error": true
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-increase-quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJEAA41V4J8566N3358"
+    },
+    {
+      "turn": 18,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-increase-quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJEAA41V4J8566N3358"
+    },
+    {
+      "turn": 18,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"3\"}]}"
+    },
+    {
+      "turn": 19,
+      "tool": "screenshot",
+      "input": {
+        "label": "detail-plus-baseline"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_05_detail-plus-baseline.png. The next finding you log will be ET-TS-01-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 19,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-add-to-cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJEAA41V4J8566N3358"
+    },
+    {
+      "turn": 19,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 19,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/checkout"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 19,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 19,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"Item Quantity Price Total\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers $14.15 $28.30\"},{\"text\":\"Bolt Cutters Quantity for Bolt Cutters $48.41 $145.23\"},{\"text\":\"Total $173.53\"}]}"
+    },
+    {
+      "turn": 20,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-lines-baseline"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_06_cart-lines-baseline.png. The next finding you log will be ET-TS-01-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 21,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (normal shows \"Product added to shopping cart.\")",
+        "area": "Product detail, https://with-bugs.practicesoftwaretesting.com/#/product/1 and /#/product/3",
+        "title": "Successful Add to cart shows error toast \"Oeps, something went wrong.\" instead of \"Product added to shopping cart.\"",
+        "expected": "AC-4.1: Clicking \"Add to cart\" shows \"Product added to shopping cart.\" (baseline shows exactly this toast, badge 1).",
+        "actual": "Toast/alert reads \"Oeps, something went wrong.\" each time, although the add succeeds: badge goes from none to \"1\" (Combination Pliers qty 1) and from \"1\" to \"4\" (Bolt Cutters qty 3), and the items are in the cart. No failed add request in console (only the expected 401 GET /users/me).",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.1; baseline toast \"Product added to shopping cart.\"",
+        "steps": [
+          "Fresh browser, open https://with-bugs.practicesoftwaretesting.com/#/",
+          "Click product \"Combination Pliers\" ($14.15) -> /#/product/1",
+          "Click \"Add to cart\"",
+          "Observe the toast text and cart badge"
+        ],
+        "evidence": [
+          "ET-TS-01-with-bugs-01_01_add-to-cart-toast-error.png",
+          "ET-TS-01-with-bugs-01_04_add-to-cart-toast-baseline.png",
+          "console: only HTTP 401 GET https://api-with-bugs.practicesoftwaretesting.com/users/me (logged-out, expected)"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x3 (2 products)",
+        "notes": "Misleading message may make users add again. Related: repeated add of same product does not increase quantity (separate finding)."
+      },
+      "result": "ET-TS-01-05"
+    },
+    {
+      "turn": 22,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (baseline line Totals $28.30 / $145.23)",
+        "area": "Cart, https://with-bugs.practicesoftwaretesting.com/#/checkout",
+        "title": "Cart line Total column shows \"$00.00\" for every line",
+        "expected": "AC-4.3: line price = unit price × quantity. Baseline same path: \"Bolt Cutters $48.41 $145.23\", \"Total $173.53\".",
+        "actual": "Rows read \"Combination Pliers [1] $14.15 $00.00\" and \"Bolt Cutters [3] $48.41 $00.00\"; cart Total \"$159.38\" (correct sum 14.15 + 145.23, so lines do not sum to the Total). Also the header row reads \"Item Quantity Price Total Total\" (Total column header duplicated, baseline \"Item Quantity Price Total\").",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.3; baseline line $145.23",
+        "steps": [
+          "Fresh browser, open https://with-bugs.practicesoftwaretesting.com/#/product/1 (Combination Pliers), click \"Add to cart\"",
+          "Open /#/product/3 (Bolt Cutters), type 3 in the quantity field, click \"Add to cart\"",
+          "Open cart /#/checkout",
+          "Read the Total column of each line"
+        ],
+        "evidence": [
+          "ET-TS-01-with-bugs-01_02_cart-line-total-zero.png",
+          "ET-TS-01-with-bugs-01_06_cart-lines-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Critical",
+        "reproduced": "yes x2 (1 line and 2 lines)",
+        "notes": "Wrong money display per §6.3. Baseline differs in the quantity cell accessible name (\"Quantity for Combination Pliers\") too; not checked further."
+      },
+      "result": "ET-TS-01-06"
+    },
+    {
+      "turn": 23,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/product/5"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/product/5"
+    },
+    {
+      "turn": 23,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 23,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "button[id*=quantity], button[data-test*=quantity]"
+        },
+        "attribute": "id"
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"\",\"id\":\"btn-decrease-quantity\"},{\"text\":\"\",\"id\":\"btn-increase-quantity\"}]}"
+    },
+    {
+      "turn": 24,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-increase-quantity"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/5"
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "button"
+        },
+        "attribute": "id"
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"Bug Hunting Guide\",\"id\":null},{\"text\":\"\",\"id\":null},{\"text\":\"\",\"id\":\"btn-decrease-quantity\"},{\"text\":\"\",\"id\":\"btn-increase-quantity\"},{\"text\":\"Add to cart\",\"id\":\"btn-add-to-cart\"},{\"text\":\"Add to favourites\",\"id\":\"btn-add-to-favorites\"},{\"text\":\"\",\"id\":null}]}"
+    },
+    {
+      "turn": 25,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (baseline: two clicks on + give 3)",
+        "area": "Product detail, https://with-bugs.practicesoftwaretesting.com/#/product/3 and /#/product/5",
+        "title": "\"+\" (increase quantity) button on product detail does not change the quantity",
+        "expected": "AC-3.2: Clicking the + button increases the quantity by 1. Baseline Bolt Cutters: 1 → two clicks → \"3\".",
+        "actual": "Quantity field stays \"1\" after 3 clicks on \"+\" (Bolt Cutters, /#/product/3) and after 1 click on #btn-increase-quantity (Slip Joint Pliers, /#/product/5). No console error. Typing a value works (typed 3, added 3).",
+        "oracle": "AC",
+        "oracle_ref": "AC-3.2",
+        "steps": [
+          "Fresh browser, open https://with-bugs.practicesoftwaretesting.com/#/product/3 (Bolt Cutters $48.41)",
+          "Wait for the page to render",
+          "Click \"+\" next to the quantity field twice",
+          "Read the quantity field"
+        ],
+        "evidence": [
+          "ET-TS-01-with-bugs-01_03_detail-plus-no-effect.png",
+          "ET-TS-01-with-bugs-01_05_detail-plus-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2 (2 products)",
+        "notes": "Workaround: type the quantity."
+      },
+      "result": "ET-TS-01-07"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-add-to-cart"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/5"
+    },
+    {
+      "turn": 26,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 26,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"5\"}]}"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-add-to-cart"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/5"
+    },
+    {
+      "turn": 26,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 26,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"5\"}]}"
+    },
+    {
+      "turn": 27,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nrequest failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6c71v9184871799za208zd9184871799xf1&_p=1796809527220&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1494606917.1796809527&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=0~115938466~115938469~119404697~120213116~120385423&dp=%2Fproduct%2F01M9D0GJJ5JCD72H0ZGQ1N1DC7&dl=https%3A%2F%2Fpracticesoftwaretesting.com%2Fproduct%2F01M9D0GJJ5JCD72H0ZGQ1N1DC7&sid=1796809527&sct=1&seg=0&dt=Practice%20Software%20Testing%20-%20Toolshop%20-%20v5.0&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1617 (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6c71v9184871799za200zd9184871799xf1&_p=1796809527220&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1494606917.1796809527&frm=0&ngs=1&pscdl=noapi&rcb=2&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=2&tag_exp=0~115938466~115938469~119404697~120213116~120385423&dp=%2Fproduct%2F01M9D0GJJ5JCD72H0ZGQ1N1DC7&dl=https%3A%2F%2Fpracticesoftwaretesting.com%2Fproduct%2F01M9D0GJJ5JCD72H0ZGQ1N1DC7&sid=1796809527&sct=1&seg=0&dt=Practice%20Software%20Testing%20-%20Toolshop%20-%20v5.0&en=scroll&epn.percent_scrolled=90&_et=11&tfd=2262 "
+    },
+    {
+      "turn": 27,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/checkout"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 27,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 27,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr"
+        }
+      },
+      "result": "{\"count\":5,\"items\":[{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"text\":\"Total $168.55\"}]}"
+    },
+    {
+      "turn": 27,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table input"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"value\":\"1\"},{\"value\":\"3\"},{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 28,
+      "tool": "screenshot",
+      "input": {
+        "label": "repeat-add-qty-stays-1"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_07_repeat-add-qty-stays-1.png. The next finding you log will be ET-TS-01-08. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 28,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (baseline: 2nd add of Combination Pliers → badge 2, cart qty 2, $28.30)",
+        "area": "Product detail → Cart, https://with-bugs.practicesoftwaretesting.com/#/product/5, /#/checkout",
+        "title": "Adding a product already in the cart again does not increase badge or cart quantity",
+        "expected": "AC-4.1: the cart badge increases by the added quantity; AC-4.2: cart shows quantity as added. Baseline: Combination Pliers added twice → badge \"2\", line qty 2 \"$28.30\".",
+        "actual": "Combination Pliers added twice: badge stays \"1\", cart qty \"1\". Slip Joint Pliers added twice: badge \"4\" → \"5\" after 1st add, stays \"5\" after 2nd; cart qty \"1\", Total \"$168.55\" (= 14.15 + 145.23 + 9.17). The 2nd add is silently lost (toast still shows \"Oeps, something went wrong.\", see ET-TS-01-05). No failed request in console.",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.1, AC-4.2; baseline badge 2 / $28.30",
+        "steps": [
+          "Fresh browser, open https://with-bugs.practicesoftwaretesting.com/#/product/1 (Combination Pliers $14.15)",
+          "Click \"Add to cart\", wait 2 s (badge 1)",
+          "Click \"Add to cart\" again, wait 2 s",
+          "Read badge; open /#/checkout and read the quantity of the line"
+        ],
+        "evidence": [
+          "ET-TS-01-with-bugs-01_07_repeat-add-qty-stays-1.png",
+          "ET-TS-01-with-bugs-01_06_cart-lines-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2 (2 products)",
+        "notes": "Related ET-TS-01-05 (toast). Not checked whether adding qty >1 a second time behaves the same."
+      },
+      "result": "ET-TS-01-08"
+    },
+    {
+      "turn": 29,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table input",
+          "nth": 0
+        },
+        "text": "4"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 29,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: nothing (body). URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 29,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 29,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, [role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"8\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"3\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"1\"},{\"text\":\"Total $210.99\"}]}"
+    },
+    {
+      "turn": 30,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 30,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 30,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"8\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"3\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"1\"},{\"text\":\"Total $210.99\"}]}"
+    },
+    {
+      "turn": 31,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-total-off-by-cent"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_08_cart-total-off-by-cent.png. The next finding you log will be ET-TS-01-09. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 31,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table input",
+          "nth": 2
+        },
+        "text": "2"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 31,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Proceed to checkout\". URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 31,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 31,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, [role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"9\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"3\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"2\"},{\"text\":\"Total $220.17\"}]}"
+    },
+    {
+      "turn": 32,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Slip Joint Pliers"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJM2A5112W0YN2DQPQF"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-add-to-cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJM2A5112W0YN2DQPQF"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/checkout"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table input",
+          "nth": 0
+        },
+        "text": "4"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 32,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#quantity-01m9d3428vrp8jyddrchbk9msz \"product-quantity\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"8\"},{\"text\":\"Item Quantity Price Total\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers $14.15 $56.60\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters Quantity for Bolt Cutters $48.41 $145.23\"},{\"value\":\"3\"},{\"text\":\"Slip Joint Pliers Quantity for Slip Joint Pliers $9.17 $9.17\"},{\"value\":\"1\"},{\"text\":\"Total $211.00\"}]}"
+    },
+    {
+      "turn": 33,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-total-211-baseline"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_09_cart-total-211-baseline.png. The next finding you log will be ET-TS-01-09. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 33,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (baseline Total \"$211.00\" for the same cart)",
+        "area": "Cart, https://with-bugs.practicesoftwaretesting.com/#/checkout",
+        "title": "Cart Total is one cent short: \"$210.99\" instead of $211.00 (truncation instead of rounding)",
+        "expected": "AC-4.3: total = sum of line prices: 4 × $14.15 = $56.60 + 3 × $48.41 = $145.23 + 1 × $9.17 = $9.17 → $211.00. Baseline same cart shows \"Total $211.00\".",
+        "actual": "Total \"$210.99\" (badge \"8\"), still after reload. Other combinations were correct: $159.38, $168.55, $220.17 (Slip Joint qty 2).",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.3; baseline $211.00",
+        "steps": [
+          "Fresh browser, https://with-bugs.practicesoftwaretesting.com/#/product/1 (Combination Pliers), click \"Add to cart\"",
+          "/#/product/3 (Bolt Cutters): type 3 in quantity, click \"Add to cart\"",
+          "/#/product/5 (Slip Joint Pliers): click \"Add to cart\"",
+          "Open /#/checkout, type 4 into the Combination Pliers quantity, press Tab, wait 2 s",
+          "Read Total"
+        ],
+        "evidence": [
+          "ET-TS-01-with-bugs-01_08_cart-total-off-by-cent.png",
+          "ET-TS-01-with-bugs-01_09_cart-total-211-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Critical",
+        "reproduced": "yes x2 (before and after reload)",
+        "notes": "[INFERENCE] floating-point sum 210.9999… truncated to 2 decimals instead of rounded. Line totals themselves show $00.00 (ET-TS-01-06)."
+      },
+      "result": "ET-TS-01-09"
+    },
+    {
+      "turn": 34,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/checkout"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 34,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 34,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table input",
+          "nth": 2
+        },
+        "text": "0"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 34,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Proceed to checkout\". URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 34,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 34,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, [role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"7\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"3\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"0\"},{\"text\":\"Total $201.83\"}]}"
+    },
+    {
+      "turn": 35,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 35,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 35,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"7\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"3\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"0\"},{\"text\":\"Total $201.83\"}]}"
+    },
+    {
+      "turn": 35,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nrequest failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6c71v9184871799za208zd9184871799xf1&_p=1796809650343&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=1494606917.1796809527&frm=0&ngs=1&pscdl=noapi&rcb=18&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=0~115616985~115938466~115938468~120213116~120385423~123785234~124664542&dp=%2Fproduct%2F01M9D0GJJM2A5112"
+    },
+    {
+      "turn": 36,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-qty-zero-accepted"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_10_cart-qty-zero-accepted.png. The next finding you log will be ET-TS-01-10. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 36,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table input",
+          "nth": 2
+        },
+        "text": "-2"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 36,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Proceed to checkout\". URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 36,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 36,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, [role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"7\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"3\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"-2\"},{\"text\":\"Total $201.83\"}]}"
+    },
+    {
+      "turn": 37,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 37,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 37,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"7\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"3\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"0\"},{\"text\":\"Total $201.83\"}]}"
+    },
+    {
+      "turn": 38,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (reference: baseline clamps typed 0 and -2 to 1)",
+        "area": "Cart, https://with-bugs.practicesoftwaretesting.com/#/checkout",
+        "title": "Cart accepts and saves quantity 0: line stays in cart with qty 0; typed -2 stays shown without message",
+        "expected": "Baseline (reference session ET-TS-01-normal-01): typed 0 → clamps to 1 and is saved; typed -2 → clamps to 1. A cart line should not have quantity 0.",
+        "actual": "Typing \"0\" in Slip Joint Pliers qty + Tab: field \"0\", badge 9 → \"7\", Total \"$201.83\"; after reload the line \"Slip Joint Pliers $9.17\" is still listed with quantity \"0\". Typing \"-2\" + Tab: field shows \"-2\", no toast seen, badge \"7\", Total \"$201.83\"; after reload it shows \"0\" again (negative not saved, but no feedback).",
+        "oracle": "baseline",
+        "oracle_ref": "baseline: 0 → 1, -2 → 1",
+        "steps": [
+          "Fresh browser, https://with-bugs.practicesoftwaretesting.com/#/product/5 (Slip Joint Pliers $9.17), click \"Add to cart\"",
+          "Open /#/checkout",
+          "Type 0 into the Slip Joint Pliers quantity field, press Tab, wait 2 s",
+          "Read badge, Total; reload and read the line",
+          "Type -2 into the same field, press Tab; reload"
+        ],
+        "evidence": [
+          "ET-TS-01-with-bugs-01_10_cart-qty-zero-accepted.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes (persisted after 2 reloads)",
+        "notes": "Baseline not re-run this session for 0/-2; reference notes used as baseline. A qty-0 line may reach checkout (out of scope, ET-TS-02)."
+      },
+      "result": "ET-TS-01-10"
+    },
+    {
+      "turn": 39,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table input",
+          "nth": 1
+        },
+        "text": "99999"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 39,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: nothing (body). URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 39,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 39,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, [role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"14\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"10\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"0\"},{\"text\":\"Total $540.69\"}]}"
+    },
+    {
+      "turn": 40,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-qty-99999-clamped-10"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_11_cart-qty-99999-clamped-10.png. The next finding you log will be ET-TS-01-11. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 40,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table input",
+          "nth": 1
+        },
+        "text": "11"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 40,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: nothing (body). URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 40,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 40,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, [role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"14\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"10\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"0\"},{\"text\":\"Total $540.69\"}]}"
+    },
+    {
+      "turn": 41,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (reference: baseline clamps 99999 to 99 with toast \"You can order at most 99 of this product.\")",
+        "area": "Cart, https://with-bugs.practicesoftwaretesting.com/#/checkout",
+        "title": "Cart quantity silently capped at 10 (typed 99999 or 11 → 10) without any message",
+        "expected": "Baseline: typed 99999 → clamps to 99 with toasts \"Product quantity updated.\" + \"You can order at most 99 of this product.\"",
+        "actual": "Bolt Cutters: typed \"99999\" + Tab → field \"10\", badge \"14\", Total \"$540.69\", no toast read. Typed \"11\" + Tab → field stays \"10\", no message.",
+        "oracle": "baseline",
+        "oracle_ref": "baseline max 99 + message",
+        "steps": [
+          "Fresh browser, https://with-bugs.practicesoftwaretesting.com/#/product/3 (Bolt Cutters $48.41), click \"Add to cart\"",
+          "Open /#/checkout",
+          "Type 99999 into the Bolt Cutters quantity field, press Tab, wait 2 s",
+          "Read quantity, badge, Total",
+          "Type 11, press Tab"
+        ],
+        "evidence": [
+          "ET-TS-01-with-bugs-01_11_cart-qty-99999-clamped-10.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2 (99999, 11)",
+        "notes": "Also a second instance of ET-TS-01-09: Total \"$540.69\" but 4 × 14.15 = 56.60 + 10 × 48.41 = 484.10 (+ 0 × 9.17) = $540.70."
+      },
+      "result": "ET-TS-01-11"
+    },
+    {
+      "turn": 42,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table input",
+          "nth": 1
+        },
+        "text": "2.5"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 42,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: nothing (body). URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 42,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 42,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, [role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"6\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"2\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"0\"},{\"text\":\"Total $153.41\"}]}"
+    },
+    {
+      "turn": 42,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}"
+    },
+    {
+      "turn": 43,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-qty-decimal-truncated"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_12_cart-qty-decimal-truncated.png. The next finding you log will be ET-TS-01-12. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 43,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; differs from baseline (reference: baseline rejects with \"The quantity field must be an integer.\")",
+        "area": "Cart, https://with-bugs.practicesoftwaretesting.com/#/checkout",
+        "title": "Decimal cart quantity \"2.5\" silently saved as 2 without message",
+        "expected": "Baseline: typed 2.5 → toast \"The quantity field must be an integer.\" and the stored quantity is kept (reference ET-TS-01-normal-01).",
+        "actual": "Bolt Cutters qty 10 → typed \"2.5\" + Tab: field \"2\", badge \"6\", Total \"$153.41\", no message, no failed request.",
+        "oracle": "baseline",
+        "oracle_ref": "baseline 422 + \"The quantity field must be an integer.\"",
+        "steps": [
+          "Fresh browser, https://with-bugs.practicesoftwaretesting.com/#/product/3 (Bolt Cutters), click \"Add to cart\"",
+          "Open /#/checkout",
+          "Type 2.5 into the Bolt Cutters quantity, press Tab, wait 1.5 s",
+          "Read quantity, badge, Total"
+        ],
+        "evidence": [
+          "ET-TS-01-with-bugs-01_12_cart-qty-decimal-truncated.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "once",
+        "notes": "Third instance of ET-TS-01-09: 4 × 14.15 = 56.60 + 2 × 48.41 = 96.82 → $153.42 expected, shown \"$153.41\". Console on this page also shows HTTP 404 GET https://with-bugs.practicesoftwaretesting.com/broken.png (source not identified)."
+      },
+      "result": "ET-TS-01-12"
+    },
+    {
+      "turn": 44,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "img"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"src\":\"broken.png\"}]}"
+    },
+    {
+      "turn": 45,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "nav img, a.navbar-brand img, a.navbar-brand svg"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"src\":\"broken.png\"}]}"
+    },
+    {
+      "turn": 46,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; baseline not checked for this element (baseline logs no broken.png 404)",
+        "area": "Header logo on every page incl. Cart, https://with-bugs.practicesoftwaretesting.com/#/checkout",
+        "title": "Header logo image is broken: src \"broken.png\" returns 404",
+        "expected": "Header logo loads (general / no failed requests, §8); baseline console showed no 404 for the logo.",
+        "actual": "The only img in the navigation link \"Practice Software Testing - Toolshop\" has src \"broken.png\"; console: \"HTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\".",
+        "oracle": "general",
+        "oracle_ref": "",
+        "steps": [
+          "Fresh browser, open https://with-bugs.practicesoftwaretesting.com/#/checkout (or any page)",
+          "Inspect the header logo image / open console"
+        ],
+        "evidence": [
+          "ET-TS-01-with-bugs-01_12_cart-qty-decimal-truncated.png",
+          "HTTP 404 GET https://with-bugs.practicesoftwaretesting.com/broken.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes (seen on several page loads)",
+        "notes": "Edge of charter scope (cart page header). Other out-of-scope header oddities seen: menu \"Contakt\", Home link points to \"#/contact\", \"Sorth\", \"Serch\", \"Reltded products\" — left for the US-TS-1/2 charter."
+      },
+      "result": "ET-TS-01-13"
+    },
+    {
+      "turn": 47,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger, table a.btn, table button"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"\",\"class\":\"btn btn-danger\"},{\"text\":\"\",\"class\":\"btn btn-danger\"},{\"text\":\"\",\"class\":\"btn btn-danger\"}]}"
+    },
+    {
+      "turn": 48,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 48,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 48,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, [role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"6\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"2\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"0\"},{\"text\":\"Total $153.41\"}]}"
+    },
+    {
+      "turn": 49,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 49,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 49,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"6\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"text\":\"Total $153.41\"}]}"
+    },
+    {
+      "turn": 50,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger svg, table .btn-danger i, table .btn-danger fa-icon",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 50,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 50,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, [role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"6\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"text\":\"Total $153.41\"}]}"
+    },
+    {
+      "turn": 51,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 51,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 51,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"6\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"text\":\"Total $153.41\"}]}"
+    },
+    {
+      "turn": 52,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger",
+          "nth": 1
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 52,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 52,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, [role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"6\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"text\":\"Total $153.41\"}]}"
+    },
+    {
+      "turn": 52,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}"
+    },
+    {
+      "turn": 53,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger",
+          "nth": 2
+        }
+      },
+      "result": "Pressed Enter. Focus: nothing (body). URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 53,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 53,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, [role=alert], #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"6\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"text\":\"Total $153.41\"}]}"
+    },
+    {
+      "turn": 54,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-delete-no-effect"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_13_cart-delete-no-effect.png. The next finding you log will be ET-TS-01-14. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 54,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (reference: baseline delete → toast \"Product deleted.\", total and badge update)",
+        "area": "Cart, https://with-bugs.practicesoftwaretesting.com/#/checkout",
+        "title": "Cart line delete (red X) button does nothing: line, Total and badge unchanged, also after reload",
+        "expected": "Baseline: clicking the delete button removes the line, toast \"Product deleted.\", Total and badge update; empty cart shows \"The cart is empty. Nothing to display.\"",
+        "actual": "Clicking the \"btn btn-danger\" button on line 1 (Combination Pliers), on its icon, on line 2 (Bolt Cutters) and Enter on line 3 (Slip Joint Pliers): no toast, no request error, rows remain \"Combination Pliers / Bolt Cutters / Slip Joint Pliers\", \"Total $153.41\", badge \"6\"; same after reload. The cart cannot be emptied.",
+        "oracle": "baseline",
+        "oracle_ref": "baseline toast \"Product deleted.\"",
+        "steps": [
+          "Fresh browser, https://with-bugs.practicesoftwaretesting.com/#/product/1, click \"Add to cart\"",
+          "Open /#/checkout",
+          "Click the red X button at the end of the Combination Pliers row, wait 2–4 s",
+          "Read rows, Total, badge; reload"
+        ],
+        "evidence": [
+          "ET-TS-01-with-bugs-01_13_cart-delete-no-effect.png",
+          "console: no error for the click (only 401 /users/me and 404 broken.png)"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x4 (3 lines, mouse and keyboard)",
+        "notes": "Blocks the guardrail \"empty the cart at the end of the session\" on this build. Delete button also has no accessible name (as on baseline, reference finding)."
+      },
+      "result": "ET-TS-01-14"
+    },
+    {
+      "turn": 55,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/contact"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 55,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 55,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 55,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"6\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"2\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"0\"},{\"text\":\"Total $153.41\"}]}"
+    },
+    {
+      "turn": 56,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/product/2"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/product/2"
+    },
+    {
+      "turn": 56,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 56,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-add-to-cart"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/2"
+    },
+    {
+      "turn": 56,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-add-to-cart"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/2"
+    },
+    {
+      "turn": 56,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 56,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=alert], #lblCartCount, [data-test=cart-quantity], h1, [data-test=unit-price]"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"7\"},{\"text\":\"Pliers\"},{\"text\":\"12.01\"},{\"text\":\"Reltded products\"}]}"
+    },
+    {
+      "turn": 57,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/checkout"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 57,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 57,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":11,\"items\":[{\"text\":\"7\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"2\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"0\"},{\"text\":\"Pliers $12.01 $00.00\"},{\"value\":\"1\"},{\"text\":\"Total $165.42\"}]}"
+    },
+    {
+      "turn": 58,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/product/6"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/product/6"
+    },
+    {
+      "turn": 58,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 58,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        },
+        "text": "150"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 58,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-increase-quantity \"increase-quantity\". URL: https://with-bugs.practicesoftwaretesting.com/#/product/6"
+    },
+    {
+      "turn": 58,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"99\"}]}"
+    },
+    {
+      "turn": 59,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-add-to-cart"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/6"
+    },
+    {
+      "turn": 59,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 59,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/checkout"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 59,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 59,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, table input, #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":13,\"items\":[{\"text\":\"106\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"value\":\"4\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"value\":\"2\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"value\":\"0\"},{\"text\":\"Pliers $12.01 $00.00\"},{\"value\":\"1\"},{\"text\":\"Claw Hammer with Shock Reduction Grip $13.41 $00.00\"},{\"value\":\"99\"},{\"text\":\"Total $1,493.02\"}]}"
+    },
+    {
+      "turn": 60,
+      "tool": "set_viewport",
+      "input": {
+        "size": "mobile"
+      },
+      "result": "Viewport is now 390x844."
+    },
+    {
+      "turn": 60,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 60,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 60,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":8,\"items\":[{\"text\":\"106\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"text\":\"Pliers $12.01 $00.00\"},{\"text\":\"Claw Hammer with Shock Reduction Grip $13.41 $00.00\"},{\"text\":\"Total $1,493.02\"}]}"
+    },
+    {
+      "turn": 60,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-mobile"
+      },
+      "result": "Saved ET-TS-01-with-bugs-01_14_cart-mobile.png. The next finding you log will be ET-TS-01-15. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 61,
+      "tool": "set_viewport",
+      "input": {
+        "size": "desktop"
+      },
+      "result": "Viewport is now 1280x720."
+    },
+    {
+      "turn": 61,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger",
+          "nth": 4
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 61,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 61,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":8,\"items\":[{\"text\":\"106\"},{\"text\":\"Item Quantity Price Total Total\"},{\"text\":\"Combination Pliers $14.15 $00.00\"},{\"text\":\"Bolt Cutters $48.41 $00.00\"},{\"text\":\"Slip Joint Pliers $9.17 $00.00\"},{\"text\":\"Pliers $12.01 $00.00\"},{\"text\":\"Claw Hammer with Shock Reduction Grip $13.41 $00.00\"},{\"text\":\"Total $1,493.02\"}]}"
+    },
+    {
+      "turn": 62,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/checkout"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 62,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 62,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 62,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 62,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 62,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 62,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 62,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 62,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- paragraph: The cart is empty. Nothing to display.\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-11-26 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\"\n- alert \"Product deleted.\""
+    },
+    {
+      "turn": 63,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "With-bugs build https://with-bugs.practicesoftwaretesting.com, desktop 1280x720. Products: Combination Pliers $14.15 (/#/product/1), Pliers $12.01 (/#/product/2), Bolt Cutters $48.41 (/#/product/3), Slip Joint Pliers $9.17 (/#/product/5), Claw Hammer with Shock Reduction Grip $13.41 (/#/product/6).",
+          "Add Combination Pliers x1: toast 'Oeps, something went wrong.' but badge 1 (ET-TS-01-05). Same again: badge stays 1, cart qty 1 (ET-TS-01-08). Baseline: 'Product added to shopping cart.', badge 2.",
+          "Detail '+' does nothing (qty stays 1) on products 3 and 5 (ET-TS-01-07); baseline + works (1 → 3). Typed 3 on Bolt Cutters, add: badge 4.",
+          "Cart: every line Total shows '$00.00', header 'Item Quantity Price Total Total' (ET-TS-01-06). Total $159.38 correct.",
+          "Typed qty 4 for Combination Pliers: Total '$210.99' vs expected $211.00; baseline same cart '$211.00' (ET-TS-01-09). More cent-short totals: $540.69 (exp 540.70), $153.41 (exp 153.42), $165.42 (exp 165.43). Correct ones: $159.38, $168.55, $220.17, $1,493.02.",
+          "Typed 0 → saved as 0, line remains, badge drops (ET-TS-01-10). Typed -2 → shown, not saved, no message.",
+          "Typed 99999 / 11 → silently capped at 10 (ET-TS-01-11). Detail page typed 150 → 99 (as baseline), 99 added OK, line shows qty 99 in cart.",
+          "Typed 2.5 → saved as 2, no message (ET-TS-01-12).",
+          "Header logo src 'broken.png' 404 (ET-TS-01-13).",
+          "Delete X does nothing on any line, mouse or Enter, also after reload (ET-TS-01-14); baseline delete with same selector works ('Product deleted.', 'The cart is empty. Nothing to display.').",
+          "Double-click Add to cart on Pliers: badge +1 only (same behaviour as ET-TS-01-08).",
+          "Navigate to /#/contact and back: cart kept. Reload keeps cart. Mobile 390x844 cart: same values.",
+          "Baseline cart emptied at end. With-bugs cart could NOT be emptied (delete broken); it remains in this anonymous browser-session cart: 5 lines, badge 106.",
+          "Out-of-scope oddities noticed on with-bugs: 'Contakt', Home link → #/contact, 'Sorth', 'Serch', 'Reltded products', all products tagged ECO."
+        ],
+        "looked_solid": [
+          "Unit price consistent list ↔ detail ↔ cart for 5 products",
+          "Detail page quantity clamps 150 → 99",
+          "Cart persists across reload and navigation/back",
+          "Badge follows typed cart quantity changes (4, 2, 0, 10, 2)",
+          "$ thousands separator: '$1,493.02'",
+          "Mobile cart values identical to desktop"
+        ],
+        "not_explored": [
+          "Eco-Friendly Discount behaviour on with-bugs (all products show ECO; no discount row seen) – not reached in depth",
+          "Out-of-stock product (Long Nose Pliers) add disabled check on with-bugs",
+          "Opening cart in a new tab (tool has no tab control)",
+          "Long product names layout in cart (visual only, screenshots not visible to me)"
+        ],
+        "stopped_before": [
+          "Empty the with-bugs cart: not possible because delete button is broken (ET-TS-01-14); cart left with 5 lines in the anonymous session cart"
+        ],
+        "next_sessions": [
+          "ET-TS-02 checkout on with-bugs: check whether qty-0 lines and cent-short totals carry into checkout",
+          "Eco discount rule on with-bugs vs baseline (all products tagged ECO on with-bugs)",
+          "US-TS-1/2 charter: menu text/link errors ('Contakt', Home → #/contact, 'Serch', 'Sorth')"
+        ],
+        "confidence": "High"
+      },
+      "result": "ended"
+    }
+  ]
+}

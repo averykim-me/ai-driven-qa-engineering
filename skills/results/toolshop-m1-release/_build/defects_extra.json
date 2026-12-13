@@ -1,0 +1,12 @@
+[
+ {
+  "id": "35",
+  "title": "LIVE footer shows the app version, build date and Angular version",
+  "sev": "Minor",
+  "pri": "P3",
+  "found": "LIVE only",
+  "src": "Agent TC run 2026-12-12",
+  "sev_confirmed": "Minor",
+  "cls": "Risk — record only"
+ }
+]

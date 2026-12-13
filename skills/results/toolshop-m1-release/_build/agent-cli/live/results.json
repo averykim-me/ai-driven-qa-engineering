@@ -1,0 +1,1922 @@
+{
+ "1": {
+  "tc": 1,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "Home listed 9 product cards (Combination Pliers $14.15 … Thor Hammer $11.14), each with a name and a price like \"$14.15\"; none were missing a name or price.",
+  "note": "Card 4 \"Long Nose Pliers\" is marked \"Out of stock\" but still shows its name and price. The browser console showed 3 errors when the page loaded; I did not look into them. I read the names and prices from the page content, not from a screenshot.",
+  "harness_error": null,
+  "turns": 4,
+  "seconds": 18,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 31116,
+   "cache_read_input_tokens": 123778,
+   "output_tokens": 805,
+   "output_tokens_details": {
+    "thinking_tokens": 51
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 31116,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 434,
+     "cache_read_input_tokens": 39188,
+     "cache_creation_input_tokens": 136,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 136
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.2898156,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:58:55.956Z"
+ },
+ "2": {
+  "tc": 2,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "Page 2 shows 9 products (Sledgehammer $17.75 … Mini Screwdriver $13.96). None of them appears among the 9 page-1 products, and every card has a name and a price in $0.00 format.",
+  "note": "The URL stays \"https://practicesoftwaretesting.com/\" after the page change, so the page number is not in the URL. The browser console showed 3 errors when Home loaded; I did not look into them. The pagination shows 6 pages.",
+  "harness_error": null,
+  "turns": 9,
+  "seconds": 27,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 33150,
+   "cache_read_input_tokens": 166952,
+   "output_tokens": 1181,
+   "output_tokens_details": {
+    "thinking_tokens": 21
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 33150,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 508,
+     "cache_read_input_tokens": 41274,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.32225039999999994,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:59:23.237Z"
+ },
+ "3": {
+  "tc": 3,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "The top menu on Home reads \"Home\", \"Categories\", \"Contact\", \"Sign in\" in that order, and the search button reads \"Search\".",
+  "note": "The page logged 3 console errors on load; I didn't look into them because they're outside this test case. The category filter contains test data left by other users (e.g. \"qa-rmxj8oykl Computers\"), which doesn't affect this check.",
+  "harness_error": null,
+  "turns": 5,
+  "seconds": 17,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 32397,
+   "cache_read_input_tokens": 124686,
+   "output_tokens": 596,
+   "output_tokens_details": {
+    "thinking_tokens": 38
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32397,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 184,
+     "cache_read_input_tokens": 40056,
+     "cache_creation_input_tokens": 549,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 549
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.29606520000000003,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T17:59:40.330Z"
+ },
+ "4": {
+  "tc": 4,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After entering Hammer and clicking Search, the page showed \"Searched for: Hammer\" and listed 6 products: Claw Hammer with Shock Reduction Grip, Hammer, Claw Hammer, Thor Hammer, Claw Hammer with Fiberglass Handle and Court Hammer.",
+  "note": "The browser console already showed 3 errors right after the Home page loaded, before I clicked Search. They did not affect the search. The URL stayed https://practicesoftwaretesting.com/ (no hash route).",
+  "harness_error": null,
+  "turns": 9,
+  "seconds": 22,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 31998,
+   "cache_read_input_tokens": 282061,
+   "output_tokens": 927,
+   "output_tokens_details": {
+    "thinking_tokens": 21
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 31998,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 256,
+     "cache_read_input_tokens": 40122,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3310002,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:00:02.367Z"
+ },
+ "5": {
+  "tc": 5,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After searching for \"zzqxv\", the page showed \"Searched for: zzqxv\", \"0 products found for 'zzqxv'\" and \"There are no products found.\", with 0 product cards listed.",
+  "note": "The browser console logged 4 errors during page load and search (not opened). The category and brand filters contain leftover test data from other users (\"qa-rmxj8…\", \"sluggish\"); this does not affect this test case.",
+  "harness_error": null,
+  "turns": 7,
+  "seconds": 20,
+  "usage": {
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 32613,
+   "cache_read_input_tokens": 203556,
+   "output_tokens": 871,
+   "output_tokens_details": {
+    "thinking_tokens": 32
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32613,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 384,
+     "cache_read_input_tokens": 40706,
+     "cache_creation_input_tokens": 115,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 115
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.31908320000000007,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:00:22.356Z"
+ },
+ "6": {
+  "tc": 6,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "Searching \"hammer\" showed \"Searched for: hammer\" and listed 6 products, identical in names and order to the 6 listed for \"Hammer\" (Claw Hammer with Shock Reduction Grip, Hammer, Claw Hammer, Thor Hammer, Claw Hammer with Fiberglass Handle, Court Hammer).",
+  "note": "The browser console already showed 1 error when Home loaded and 3 after I typed in the search field. I didn't look into them, and they had no visible effect on this test.",
+  "harness_error": null,
+  "turns": 8,
+  "seconds": 28,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 32213,
+   "cache_read_input_tokens": 242893,
+   "output_tokens": 1164,
+   "output_tokens_details": {
+    "thinking_tokens": 93
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32213,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 384,
+     "cache_read_input_tokens": 40337,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3296186,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:00:50.670Z"
+ },
+ "7": {
+  "tc": 7,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "Page 1 showed $3.55, $3.95, $4.65, $4.92, $5.55, $6.25, $7.23, $7.99, $9.17, and page 2 continued $10.07, $11.14, $11.48, $12.01, $12.18, $12.58, $12.91, $12.96, $13.41, all in ascending order.",
+  "note": "I only checked pages 1 and 2, not the later pages. The console showed 3 errors when the Home page loaded; I didn't look into them, and they didn't affect sorting.",
+  "harness_error": null,
+  "turns": 9,
+  "seconds": 28,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 32245,
+   "cache_read_input_tokens": 281935,
+   "output_tokens": 1039,
+   "output_tokens_details": {
+    "thinking_tokens": 64
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32245,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 249,
+     "cache_read_input_tokens": 40369,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.33519100000000007,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:01:18.299Z"
+ },
+ "8": {
+  "tc": 8,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After I picked \"Name (A - Z)\", the 9 products on page 1 were in ascending order, from \"Adjustable Wrench\" to \"Claw Hammer with Shock Reduction Grip\".",
+  "note": "Only page 1 was checked; later pages were not. The browser console logged 3 errors (1 on page load, 2 after sorting), which I didn't investigate; they didn't affect the result.",
+  "harness_error": null,
+  "turns": 8,
+  "seconds": 21,
+  "usage": {
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 31874,
+   "cache_read_input_tokens": 202583,
+   "output_tokens": 997,
+   "output_tokens_details": {
+    "thinking_tokens": 35
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 31874,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 398,
+     "cache_read_input_tokens": 39941,
+     "cache_creation_input_tokens": 141,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 141
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.31549659999999996,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:01:38.914Z"
+ },
+ "9": {
+  "tc": 9,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After sorting by \"Price (Low - High)\", the list still read \"Searched for: Hammer\" and showed 7 products with \"Hammer\" in the name, priced in ascending order from Thor Hammer $11.14 to Claw Hammer with Fiberglass Handle $20.14.",
+  "note": "Worth a look: the plain search showed 6 results without Sledgehammer ($17.75), which appeared only after sorting, so the search may miss a match. The Search box was empty after sorting and the console had 3 errors on page load.",
+  "harness_error": null,
+  "turns": 10,
+  "seconds": 33,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 33673,
+   "cache_read_input_tokens": 286135,
+   "output_tokens": 1733,
+   "output_tokens_details": {
+    "thinking_tokens": 189
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 33673,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 594,
+     "cache_read_input_tokens": 41649,
+     "cache_creation_input_tokens": 232,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 232
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3613349999999999,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:02:11.778Z"
+ },
+ "10": {
+  "tc": 10,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "The last price on page 1 was $9.17 (Slip Joint Pliers), and page 2 started at $10.07 (Measuring Tape). Page 2 prices ran in ascending order from $10.07 to $13.41 across 9 products, with the sort still set to \"Price (Low - High)\".",
+  "note": "The browser console showed 3 errors from page load onward. I did not look into them because nothing on screen was affected. The page address stayed at #/ on page 2, so the page number and sort are not saved in the URL.",
+  "harness_error": null,
+  "turns": 11,
+  "seconds": 29,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 33506,
+   "cache_read_input_tokens": 245325,
+   "output_tokens": 1416,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 33506,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 444,
+     "cache_read_input_tokens": 41630,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.34548900000000005,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:02:40.972Z"
+ },
+ "11": {
+  "tc": 11,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "Clicking \"Combination Pliers\" opened /product/01M9K46PW53ESC2GMCSHYBFF50 showing name \"Combination Pliers\", unit price \"14.15\" (matches $14.15 on Home), and a full description starting \"Versatile combination pliers designed for gripping, bending, and cutting wire with ease…\".",
+  "note": "Home showed 3 console errors on page load and 2 more after the click; they did not affect this test and were not investigated.",
+  "harness_error": null,
+  "turns": 7,
+  "seconds": 20,
+  "usage": {
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 32999,
+   "cache_read_input_tokens": 206697,
+   "output_tokens": 892,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32999,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 370,
+     "cache_read_input_tokens": 41123,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3232194,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:03:00.589Z"
+ },
+ "12": {
+  "tc": 12,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "The first in-stock Home product was \"Combination Pliers\" at $14.15. Its detail page showed the name \"Combination Pliers\", unit price \"14.15\" and a description starting \"Versatile combination pliers designed for gripping, bending, and cutting wire with ease...\".",
+  "note": "The browser console showed 3 errors when Home loaded, and they were still there after opening the detail page. I didn't look into them, and they had no visible effect on this test. The detail page opened at /product/01M9K46PW53ESC2GMCSHYBFF50, a normal path rather than a hash route (#/).",
+  "harness_error": null,
+  "turns": 8,
+  "seconds": 27,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 32454,
+   "cache_read_input_tokens": 244437,
+   "output_tokens": 1007,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32454,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 402,
+     "cache_read_input_tokens": 40578,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.32871540000000005,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:03:27.612Z"
+ },
+ "13": {
+  "tc": 13,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "On the Combination Pliers product page, the Quantity field showed \"1\" at first, then \"2\", \"3\" and \"4\" after each of the three clicks on [+] (\"Increase quantity\").",
+  "note": "The console already showed 3 errors when the Home page loaded, before I did anything. I didn't look into them and they didn't affect this test. I clicked [+] through a short Playwright script that read the Quantity field after each click.",
+  "harness_error": null,
+  "turns": 7,
+  "seconds": 21,
+  "usage": {
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 32969,
+   "cache_read_input_tokens": 206073,
+   "output_tokens": 802,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32969,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 227,
+     "cache_read_input_tokens": 41093,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3210546000000001,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:03:48.571Z"
+ },
+ "14": {
+  "tc": 14,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "On Combination Pliers, clicking [-] at quantity 1 kept \"1\", and typing 0 then clicking elsewhere reset the field to \"1\". Add to cart showed \"Product added to shopping cart.\" and the cart badge showed \"1\".",
+  "note": "The field reset to 1 only after it lost focus; I did not check the value while the field was still being edited. The site logged 3 console errors from the moment Home loaded, before any test step; I did not look into them. Test cart state is left with 1 item in the browser session, and the browser is closed.",
+  "harness_error": null,
+  "turns": 15,
+  "seconds": 34,
+  "usage": {
+   "input_tokens": 22,
+   "cache_creation_input_tokens": 36043,
+   "cache_read_input_tokens": 423645,
+   "output_tokens": 1591,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 36043,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 374,
+     "cache_read_input_tokens": 44167,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.40498100000000004,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:04:22.425Z"
+ },
+ "15": {
+  "tc": 15,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After clicking + the quantity changed from \"1\" to \"2\". After clicking Add to cart the alert \"Product added to shopping cart.\" appeared and the cart badge showed \"2\".",
+  "note": "The page showed 3 console errors from the moment Home loaded, before any test steps; they had no visible effect on the test. This session's cart now holds 2 × Combination Pliers, so later TCs in the same session should start with an empty cart.",
+  "harness_error": null,
+  "turns": 11,
+  "seconds": 28,
+  "usage": {
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 34996,
+   "cache_read_input_tokens": 331450,
+   "output_tokens": 1072,
+   "output_tokens_details": {
+    "thinking_tokens": 38
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 34996,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 327,
+     "cache_read_input_tokens": 43089,
+     "cache_creation_input_tokens": 115,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 115
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.36777,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:04:50.725Z"
+ },
+ "16": {
+  "tc": 16,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After adding product B (\"Pliers\") with quantity 2, the message \"Product added to shopping cart.\" appeared and the cart badge went from 1 to 3.",
+  "note": "The page showed 3 console errors from the first page load onward, before the cart steps, so they don't appear related to this test. The message text was found twice in the page each time, probably the message element and the container around it. A tester should check on screen that only one message is visible.",
+  "harness_error": null,
+  "turns": 16,
+  "seconds": 42,
+  "usage": {
+   "input_tokens": 26,
+   "cache_creation_input_tokens": 37925,
+   "cache_read_input_tokens": 520188,
+   "output_tokens": 1694,
+   "output_tokens_details": {
+    "thinking_tokens": 27
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 37925,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 403,
+     "cache_read_input_tokens": 46018,
+     "cache_creation_input_tokens": 115,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 115
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.4414215999999999,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:05:32.576Z"
+ },
+ "17": {
+  "tc": 17,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "Cart badge showed 3 after adding Combination Pliers with qty 1 and then qty 2; the cart showed a single line \"Combination Pliers\", quantity 3, unit $14.15, line total $42.45 (= 14.15 × 3).",
+  "note": "The console showed JS errors from page load onward (2 on Home, 12 on the cart page). I didn't open the log to see what they were, and nothing visible went wrong. Worth a look by dev.",
+  "harness_error": null,
+  "turns": 18,
+  "seconds": 42,
+  "usage": {
+   "input_tokens": 24,
+   "cache_creation_input_tokens": 38619,
+   "cache_read_input_tokens": 483377,
+   "output_tokens": 2076,
+   "output_tokens_details": {
+    "thinking_tokens": 120
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 38619,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 488,
+     "cache_read_input_tokens": 46706,
+     "cache_creation_input_tokens": 121,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 121
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.4472434,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:06:14.761Z"
+ },
+ "18": {
+  "tc": 18,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "The cart shows \"Combination Pliers\" with quantity \"2\", line price $14.15 and line total $28.30 (= $14.15 × 2), and the cart Total is \"$28.30\". The \"Product added to shopping cart.\" message appeared and the cart badge showed \"2\".",
+  "note": "Console errors went from 3 to 108 when the cart/checkout page opened. Nothing visible broke, but someone should look at the console log.",
+  "harness_error": null,
+  "turns": 12,
+  "seconds": 32,
+  "usage": {
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 39026,
+   "cache_read_input_tokens": 352217,
+   "output_tokens": 1182,
+   "output_tokens_details": {
+    "thinking_tokens": 199
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 39026,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 393,
+     "cache_read_input_tokens": 47098,
+     "cache_creation_input_tokens": 136,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 136
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.4063634,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:06:47.237Z"
+ },
+ "19": {
+  "tc": 19,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "Cart shows Combination Pliers $14.15 × 2 = $28.30 and Pliers $12.01 × 1 = $12.01, with Total $40.31 ($28.30 + $12.01).",
+  "note": "While setting up, the products API was slow (product list empty, reload timed out) and the existing cart was lost: the cart icon vanished and the next add started a new cart. I rebuilt the pre-condition before running the steps. The cart page logged 18 console errors. This may be worth checking for cart persistence when the API is slow.",
+  "harness_error": null,
+  "turns": 32,
+  "seconds": 222,
+  "usage": {
+   "input_tokens": 48,
+   "cache_creation_input_tokens": 49450,
+   "cache_read_input_tokens": 1150752,
+   "output_tokens": 4862,
+   "output_tokens_details": {
+    "thinking_tokens": 307
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 49450,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 527,
+     "cache_read_input_tokens": 57529,
+     "cache_creation_input_tokens": 129,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 129
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.7231824000000002,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:10:28.931Z"
+ },
+ "20": {
+  "tc": 20,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After clicking Login with both fields empty, \"Email is required\" appeared under Email address and \"Password is required\" under Password, and both fields were marked invalid.",
+  "note": "The hash link #/auth/login shows the Home page, so the login form has to be reached through the \"Sign in\" menu (URL /auth/login). The console showed 401 errors from /users/me, which is normal before logging in.",
+  "harness_error": null,
+  "turns": 12,
+  "seconds": 25,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 40701,
+   "cache_read_input_tokens": 305858,
+   "output_tokens": 1044,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 40701,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 324,
+     "cache_read_input_tokens": 48825,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.4077236,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:10:54.320Z"
+ },
+ "21": {
+  "tc": 21,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "With Email left empty and \"Test1234!\" in Password, clicking Login showed \"Email is required\" and no \"Password is required\" message. The page stayed at https://practicesoftwaretesting.com/auth/login.",
+  "note": "The login URL is /auth/login, not a hash route. The browser console showed 3 errors when the login page loaded, before Login was clicked; they were not investigated.",
+  "harness_error": null,
+  "turns": 9,
+  "seconds": 21,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 32746,
+   "cache_read_input_tokens": 283390,
+   "output_tokens": 885,
+   "output_tokens_details": {
+    "thinking_tokens": 14
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32746,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 376,
+     "cache_read_input_tokens": 40870,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.33641,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:11:15.787Z"
+ },
+ "22": {
+  "tc": 22,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After clicking [Login], only \"Password is required\" was shown, under the Password field. \"Email is required\" did not appear and the page stayed on https://practicesoftwaretesting.com/auth/login.",
+  "note": "The app uses path routes (/auth/login), not the hash routes in the test brief. The console showed 3 errors on Home before the login step; I didn't open them.",
+  "harness_error": null,
+  "turns": 9,
+  "seconds": 22,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 34006,
+   "cache_read_input_tokens": 248337,
+   "output_tokens": 758,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 34006,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 300,
+     "cache_read_input_tokens": 42130,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.33693140000000005,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:11:37.313Z"
+ },
+ "23": {
+  "tc": 23,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After entering an unregistered email and a password and clicking Login, the page showed \"Invalid email or password\" and stayed at https://practicesoftwaretesting.com/auth/login on the \"Login\" page.",
+  "note": "The hash link https://practicesoftwaretesting.com/#/auth/login shows the Home page, not the login form; the app now uses /auth/login (no hash), so the hash-route URLs in the test setup need updating. The browser console showed 4 errors, which I did not investigate.",
+  "harness_error": null,
+  "turns": 10,
+  "seconds": 25,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 39730,
+   "cache_read_input_tokens": 309870,
+   "output_tokens": 1192,
+   "output_tokens_details": {
+    "thinking_tokens": 45
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 39730,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 463,
+     "cache_read_input_tokens": 47854,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.403718,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:12:02.216Z"
+ },
+ "24": {
+  "tc": 24,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After I clicked Login, the URL changed to https://practicesoftwaretesting.com/account and the page showed the heading \"My account\", the text \"Here you can manage your profile, favorites and orders.\", and the user \"Jane Doe\" in the nav bar.",
+  "note": "The browser tab title reads \"Overview - Practice Software Testing - Toolshop - v5.0\", not \"My account\"; the page heading is \"My account\". The app now uses plain paths, not hash routes: opening /#/auth/login showed the Home page, so I reached the login form through the \"Sign in\" link (/auth/login). Before login, the console showed expected 401 errors from /users/me.",
+  "harness_error": null,
+  "turns": 13,
+  "seconds": 37,
+  "usage": {
+   "input_tokens": 20,
+   "cache_creation_input_tokens": 40377,
+   "cache_read_input_tokens": 399851,
+   "output_tokens": 1232,
+   "output_tokens_details": {
+    "thinking_tokens": 77
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 40377,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 282,
+     "cache_read_input_tokens": 48423,
+     "cache_creation_input_tokens": 162,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 162
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.42770620000000004,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:12:39.336Z"
+ },
+ "25": {
+  "tc": 25,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After entering \"nobody-qa@\" / \"Test1234!\" and clicking Login, the URL stayed at /auth/login, \"Sign in\" was still in the menu, the Email field was marked invalid, and \"Email format is invalid\" appeared below it.",
+  "note": "The browser console showed 3 errors as soon as the login page loaded, before Login was clicked, so they aren't caused by this test. I didn't open the log to see what they were.",
+  "harness_error": null,
+  "turns": 8,
+  "seconds": 19,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 32644,
+   "cache_read_input_tokens": 242708,
+   "output_tokens": 733,
+   "output_tokens_details": {
+    "thinking_tokens": 12
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32644,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 191,
+     "cache_read_input_tokens": 40739,
+     "cache_creation_input_tokens": 113,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 113
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.32440959999999996,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:12:58.349Z"
+ },
+ "26": {
+  "tc": 26,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "Clicking Send on the empty contact form showed all 5 messages: \"First name is required\", \"Last name is required\", \"Email is required\", \"Subject is required\" and \"Message is required\".",
+  "note": "The address given, https://practicesoftwaretesting.com/#/contact, opened the Home page instead of the contact page; this version of the site uses normal paths. I reached the form by clicking Contact in the top menu, which goes to /contact. The test sheet's addresses may need updating. The console showed 401 errors from /users/me, which is expected when nobody is logged in.",
+  "harness_error": null,
+  "turns": 11,
+  "seconds": 23,
+  "usage": {
+   "input_tokens": 18,
+   "cache_creation_input_tokens": 39900,
+   "cache_read_input_tokens": 349531,
+   "output_tokens": 890,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 39900,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 232,
+     "cache_read_input_tokens": 48024,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.40697820000000007,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:13:21.103Z"
+ },
+ "32": {
+  "tc": 32,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After entering \"John\" in First name and clicking Send again, \"First name is required\" was gone and \"Last name is required\", \"Email is required\", \"Subject is required\" and \"Message is required\" were still shown. No success message appeared and no contact/message request was sent.",
+  "note": "The browser console showed 3 errors as soon as Home loaded and 4 after opening Contact, before any Send click. I did not open them, so it's unclear whether they matter.",
+  "harness_error": null,
+  "turns": 14,
+  "seconds": 27,
+  "usage": {
+   "input_tokens": 16,
+   "cache_creation_input_tokens": 37205,
+   "cache_read_input_tokens": 299994,
+   "output_tokens": 1183,
+   "output_tokens_details": {
+    "thinking_tokens": 45
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 37205,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 350,
+     "cache_read_input_tokens": 45329,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3813628,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:13:47.658Z"
+ },
+ "33": {
+  "tc": 33,
+  "env": "live",
+  "verdict": "FAIL",
+  "actual": "Over 3 cold runs, LCP was 2232 / 1844 / 2112 ms (median 2.112 s, passes ≤ 2.5 s) and CLS was 0.2583 / 0.2583 / 0.0475 (median 0.2583, fails ≤ 0.1).",
+  "note": "I measured with the browser's built-in LCP and layout-shift reporting in headless Chrome over a normal network, with no throttling. The changing CLS points to a timing-dependent layout jump while the product list loads, and the element that moves should be identified. Network speed and the shared public server may affect LCP.",
+  "harness_error": null,
+  "turns": 3,
+  "seconds": 37,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 31286,
+   "cache_read_input_tokens": 85771,
+   "output_tokens": 1211,
+   "output_tokens_details": {
+    "thinking_tokens": 126
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 31286,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 529,
+     "cache_read_input_tokens": 39376,
+     "cache_creation_input_tokens": 118,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 118
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.2916862,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:14:24.380Z"
+ },
+ "34": {
+  "tc": 34,
+  "env": "live",
+  "verdict": "FAIL",
+  "actual": "Over 3 cold loads of the Combination Pliers page, median LCP was 2788 ms (limit 2500 ms) and median CLS was 0.6613 (limit 0.1); no single run met either limit.",
+  "note": "I took the numbers in the browser with PerformanceObserver over about 5 s after page load, not with Lighthouse. CLS adds up every shift without user input, not just the worst 5 s window that Lighthouse reports. Even so, CLS is 3–6 times over the limit, so the result would very likely still be a fail. LCP depends on the network, so the margin of 0.29 s should be confirmed. The Home page showed 3 console errors, which I did not look into. I sent one page load per run, with no extra load on the site.",
+  "harness_error": null,
+  "turns": 5,
+  "seconds": 48,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 32400,
+   "cache_read_input_tokens": 164448,
+   "output_tokens": 1547,
+   "output_tokens_details": {
+    "thinking_tokens": 141
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32400,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 550,
+     "cache_read_input_tokens": 40458,
+     "cache_creation_input_tokens": 150,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 150
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.32306959999999996,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:15:11.914Z"
+ },
+ "35": {
+  "tc": 35,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "Over 3 cold-context runs the result list appeared in 714 / 666 / 629 ms after clicking Search, a median of 666 ms. Each time it showed \"Searched for: Hammer\" and the same 6 products: Claw Hammer with Shock Reduction Grip, Hammer, Claw Hammer, Thor Hammer, Claw Hammer with Fiberglass Handle, Court Hammer.",
+  "note": "The times are client-side wall-clock times taken from a scripted Playwright click. They include the network round trip from this tester's location, so results from other locations or networks may differ. Only the desktop 1280x720 profile was run; the mobile profile was not.",
+  "harness_error": null,
+  "turns": 3,
+  "seconds": 31,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 31476,
+   "cache_read_input_tokens": 85964,
+   "output_tokens": 1088,
+   "output_tokens_details": {
+    "thinking_tokens": 55
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 31476,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 441,
+     "cache_read_input_tokens": 39600,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.29078479999999995,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:15:42.913Z"
+ },
+ "36": {
+  "tc": 36,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "After \"Price (Low - High)\" was selected, the list was shown in ascending price order (starting $3.55, $3.95, $4.65…) in 620 / 664 / 616 ms; the median of 620 ms is under 2 s.",
+  "note": "Each run used a fresh browser context with no cache at 1280x720. The timer started at the selection and stopped when all 9 shown prices were ascending, so page load time is not included. Results are a snapshot of the public server's network conditions at the time.",
+  "harness_error": null,
+  "turns": 3,
+  "seconds": 32,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 31720,
+   "cache_read_input_tokens": 86213,
+   "output_tokens": 1255,
+   "output_tokens_details": {
+    "thinking_tokens": 71
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 31720,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 557,
+     "cache_read_input_tokens": 39844,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.2961266,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:16:14.605Z"
+ },
+ "37": {
+  "tc": 37,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "The median time from clicking Add to cart to the toast \"Product added to shopping cart.\" was 1419 ms (runs: 1461, 1419, 1393). The median time from clicking the cart to the total \"$14.15\" showing on /checkout was 1537 ms (runs: 1537, 1565, 1419). All are under 2 s.",
+  "note": "Timings were measured in the browser with a script, from the click until the item was visible on screen, on the public hosted site with normal network delay. The cart time is fairly close to the 2 s limit, with up to about 0.5 s to spare. The Home page logged 3 console errors that are not related to this test. Only the desktop profile was run, not the mobile one.",
+  "harness_error": null,
+  "turns": 5,
+  "seconds": 45,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 32720,
+   "cache_read_input_tokens": 164862,
+   "output_tokens": 1651,
+   "output_tokens_details": {
+    "thinking_tokens": 222
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32720,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 504,
+     "cache_read_input_tokens": 40844,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.32779240000000004,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:16:59.381Z"
+ },
+ "38": {
+  "tc": 38,
+  "env": "live",
+  "verdict": "BLOCKED",
+  "actual": "No RC build address or RC medians were provided, and the \"Performance TCs above\" were not included, so the RC-vs-LIVE comparison against the 20% limit could not be made. One LIVE Home load measured time to first byte 1035 ms, page load 3195 ms and first content on screen 3268 ms; this is one run, not a median.",
+  "note": "To run this test case we need the RC build address, the list of Performance TCs and their metrics, and the RC medians, or the RC measured in the same session. Separately, the browser reported 3 console errors on the LIVE Home page. I didn't look into them and they are not part of this test case.",
+  "harness_error": null,
+  "turns": 4,
+  "seconds": 20,
+  "usage": {
+   "input_tokens": 6,
+   "cache_creation_input_tokens": 31072,
+   "cache_read_input_tokens": 85472,
+   "output_tokens": 1037,
+   "output_tokens_details": {
+    "thinking_tokens": 230
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 31072,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 581,
+     "cache_read_input_tokens": 39084,
+     "cache_creation_input_tokens": 196,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 196
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.2864344,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:17:19.154Z"
+ },
+ "39": {
+  "tc": 39,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "Opening http://practicesoftwaretesting.com ended on https://practicesoftwaretesting.com/ through a \"307 Internal Redirect\". The console had 3 errors and 0 warnings, all 401 Unauthorized from /users/me, and no mixed-content warning.",
+  "note": "The 307 \"Internal Redirect\" usually comes from Chrome's HSTS handling rather than the server. If the server-side redirect needs proof, check it outside the browser (e.g. curl -I http://...). The 401 errors on /users/me are the normal not-logged-in check, not a transport issue.",
+  "harness_error": null,
+  "turns": 5,
+  "seconds": 19,
+  "usage": {
+   "input_tokens": 8,
+   "cache_creation_input_tokens": 30904,
+   "cache_read_input_tokens": 123631,
+   "output_tokens": 930,
+   "output_tokens_details": {
+    "thinking_tokens": 100
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 30904,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 562,
+     "cache_read_input_tokens": 38927,
+     "cache_creation_input_tokens": 185,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 185
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.2905902,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:17:37.677Z"
+ },
+ "40": {
+  "tc": 40,
+  "env": "live",
+  "verdict": "FAIL",
+  "actual": "Neither the Home page response nor the /brands API response has Strict-Transport-Security, Content-Security-Policy, X-Content-Type-Options or X-Frame-Options. Home sends only Cloudflare and caching headers; the API sends only CORS and caching headers.",
+  "note": "The API response reveals its server version (\"server: Apache/2.4.52 (Ubuntu)\") and allows requests from any site (\"access-control-allow-origin: *\"). The API headers come from the browser's network log, which may not show every header on a cross-site response; the Home page result alone is enough to fail the test. Only passive header reads were done, and the browser is closed.",
+  "harness_error": null,
+  "turns": 8,
+  "seconds": 21,
+  "usage": {
+   "input_tokens": 10,
+   "cache_creation_input_tokens": 32309,
+   "cache_read_input_tokens": 164364,
+   "output_tokens": 1205,
+   "output_tokens_details": {
+    "thinking_tokens": 189
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32309,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 479,
+     "cache_read_input_tokens": 40045,
+     "cache_creation_input_tokens": 472,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 472
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3154848,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:17:58.624Z"
+ },
+ "41": {
+  "tc": 41,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "No alert dialog opened after searching for `<script>alert(1)</script>`. The caption showed \"Searched for: <script>alert(1)</script>\" as plain text, stored in the page as `&lt;script&gt;alert(1)&lt;/script&gt;` with 0 script elements.",
+  "note": "The browser console showed 3 errors as soon as the Home page loaded, before I typed anything. I did not check what they were, and they are probably not related to this test case.",
+  "harness_error": null,
+  "turns": 11,
+  "seconds": 29,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 33324,
+   "cache_read_input_tokens": 246156,
+   "output_tokens": 1225,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 33324,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 335,
+     "cache_read_input_tokens": 41428,
+     "cache_creation_input_tokens": 104,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 104
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3403792,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:18:27.178Z"
+ },
+ "42": {
+  "tc": 42,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "Searching for ' OR '1'='1 showed \"Searched for: ' OR '1'='1\" and \"0 products found for '' OR '1'='1'\" with \"There are no products found.\". The API returned 200 and no server error, stack trace or database message appeared.",
+  "note": "The console already had 3 errors when Home first loaded, before the search, and the search added none. Only one non-destructive search request was sent.",
+  "harness_error": null,
+  "turns": 8,
+  "seconds": 23,
+  "usage": {
+   "input_tokens": 14,
+   "cache_creation_input_tokens": 32235,
+   "cache_read_input_tokens": 243463,
+   "output_tokens": 869,
+   "output_tokens_details": {
+    "thinking_tokens": 36
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 32235,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 346,
+     "cache_read_input_tokens": 40359,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.32400860000000004,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:18:49.814Z"
+ },
+ "43": {
+  "tc": 43,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "The password input is type=\"password\"; Login sent POST https://api.practicesoftwaretesting.com/users/login with the credentials only in the JSON body and none in the URL; the 401 response `{\"error\":\"Unauthorized\"}` showed the UI message \"Invalid email or password\".",
+  "note": "Opening /#/auth/login directly showed the Home product grid instead of the login form, so I used the \"Sign in\" nav link, which went to /auth/login. The hash route not loading the login page may be a small routing issue. The console had 3–4 errors from page load. The password field has no autocomplete attribute. The message was not compared against a registered email with a wrong password, because the shared-account rules forbid it.",
+  "harness_error": null,
+  "turns": 18,
+  "seconds": 43,
+  "usage": {
+   "input_tokens": 30,
+   "cache_creation_input_tokens": 40446,
+   "cache_read_input_tokens": 628084,
+   "output_tokens": 1940,
+   "output_tokens_details": {
+    "thinking_tokens": 21
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 40446,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 545,
+     "cache_read_input_tokens": 48570,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.4881047999999999,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:19:33.251Z"
+ },
+ "44": {
+  "tc": 44,
+  "env": "live",
+  "verdict": "PASS",
+  "actual": "While not logged in, opening https://practicesoftwaretesting.com/account redirected to /auth/login, showing the \"Login\" heading and the Email address / Password form; the account page was never shown.",
+  "note": "The app uses path routes, not hash routes, so /#/account just shows Home and the address stays at /#/account. The site note in the TC sheet (\"hash routes such as /#/contact\") is wrong and should be corrected. The console showed 4 errors during the redirect, which I did not look into and which don't affect the verdict.",
+  "harness_error": null,
+  "turns": 9,
+  "seconds": 27,
+  "usage": {
+   "input_tokens": 12,
+   "cache_creation_input_tokens": 39052,
+   "cache_read_input_tokens": 223447,
+   "output_tokens": 1229,
+   "output_tokens_details": {
+    "thinking_tokens": 157
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 39052,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 511,
+     "cache_read_input_tokens": 47145,
+     "cache_creation_input_tokens": 115,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 115
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.3817334,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:20:00.144Z"
+ },
+ "45": {
+  "tc": 45,
+  "env": "live",
+  "verdict": "FAIL",
+  "actual": "The unknown route (`/#/no-such-page`, `/no-such-page`) showed or redirected to the Home page with no not-found message, and the unknown product URL showed an empty page with only \"Related products\" and no message. The footer shows \"v2.5 | Built 2026-11-26 | Angular 20.0.5\" (framework version exposed), but no stack trace or server path was seen.",
+  "note": "Behind the scenes, `GET /products/{unknown id}` returned 404 `{\"message\":\"Requested item not found\"}` (generic, fine), but `GET /products/{unknown id}/related` returned 500 `{\"message\":\"Server Error\"}`, which should be a 404. The version footer appears on all pages, so it may need its own defect separate from the missing not-found page. The hash URL form is ignored by this build; the app uses plain path URLs.",
+  "harness_error": null,
+  "turns": 16,
+  "seconds": 40,
+  "usage": {
+   "input_tokens": 22,
+   "cache_creation_input_tokens": 39398,
+   "cache_read_input_tokens": 438664,
+   "output_tokens": 2285,
+   "output_tokens_details": {
+    "thinking_tokens": 269
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 39398,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 866,
+     "cache_read_input_tokens": 47522,
+     "cache_creation_input_tokens": 84,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 84
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "cost_usd_estimate": 0.44870480000000007,
+  "model": "claude-opus-5-5",
+  "cli": "claude -p",
+  "run_at": "2026-12-11T18:20:40.177Z"
+ }
+}

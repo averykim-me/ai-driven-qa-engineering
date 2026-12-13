@@ -1,0 +1,1518 @@
+{
+  "sessionId": "ET-SD-02-error_user-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/\nTitle: Swag Labs\n- text: Swag Labs\n- main:\n  - form \"Login\":\n    - textbox \"Username\"\n    - textbox \"Password\"\n    - button \"Login\"\n  - heading \"Accepted usernames are:\" [level=4]\n  - text: standard_user locked_out_user problem_user performance_glitch_user error_user visual_user\n  - heading \"Password for all users:\" [level=4]\n  - text: secret_sauce"
+    },
+    {
+      "turn": 2,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Username"
+        },
+        "text": "error_user"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 2,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "secret_sauce"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 2,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 3,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/inventory.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, empty\"\n  - text: Products Name (A to Z)\n  - combobox \"Sort products\":\n    - option \"Name (A to Z)\" [selected]\n    - option \"Name (Z to A)\"\n    - option \"Price (low to high)\"\n    - option \"Price (high to low)\"\n- main:\n  - button \"View details for Sauce Labs Backpack\":\n    - img \"Sauce Labs Backpack\"\n  - button \"View details for Sauce Labs Backpack\": Sauce Labs Backpack\n  - text: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. $29.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Bike Light\":\n    - img \"Sauce Labs Bike Light\"\n  - button \"View details for Sauce Labs Bike Light\": Sauce Labs Bike Light\n  - text: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. $9.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Bolt T-Shirt\":\n    - img \"Sauce Labs Bolt T-Shirt\"\n  - button \"View details for Sauce Labs Bolt T-Shirt\": Sauce Labs Bolt T-Shirt\n  - text: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt. $15.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Fleece Jacket\":\n    - img \"Sauce Labs Fleece Jacket\"\n  - button \"View details for Sauce Labs Fleece Jacket\": Sauce Labs Fleece Jacket\n  - text: It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office. $49.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Onesie\":\n    - img \"Sauce Labs Onesie\"\n  - button \"View details for Sauce Labs Onesie\": Sauce Labs Onesie\n  - text: Rib snap infant onesie for the junior au"
+    },
+    {
+      "turn": 4,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 4,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"1\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 5,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-bike-light"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 5,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"2\"},{\"text\":\"Remove\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 6,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-bolt-t-shirt"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 6,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"2\"},{\"text\":\"Remove\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: POST https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN\nconsole.error: Failed to load resource: the server responded with a status of 401 (Unauthorized)\nHTTP 401: POST https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN\nconsole.error: Failed to load resource: the server responded with a status of 401 (Unauthorized)\nHTTP 401: POST https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN\nconsole.error: Failed to load resource: the server responded with a status of 401 (Unauthorized)\nHTTP 401: POST https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN\nconsole.error: Failed to load resource: the server responded with a status of 401 (Unauthorized)\npageerror: Failed to add item to the cart."
+    },
+    {
+      "turn": 7,
+      "tool": "screenshot",
+      "input": {
+        "label": "bolt-add-no-effect"
+      },
+      "result": "Saved ET-SD-02-error_user-01_01_bolt-add-no-effect.png. The next finding you log will be ET-SD-02-10. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 8,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-bolt-t-shirt"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 8,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"2\"},{\"text\":\"Remove\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 8,
+      "tool": "console_errors",
+      "input": {},
+      "result": "pageerror: Failed to add item to the cart."
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-fleece-jacket"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 9,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"2\"},{\"text\":\"Remove\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 9,
+      "tool": "console_errors",
+      "input": {},
+      "result": "pageerror: Failed to add item to the cart.\nHTTP 401: POST https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN\nconsole.error: Failed to load resource: the server responded with a status of 401 (Unauthorized)\nHTTP 401: POST https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN\nconsole.error: Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "turn": 10,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-onesie"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 10,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"3\"},{\"text\":\"Remove\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 10,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)"
+    },
+    {
+      "turn": 11,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[id='add-to-cart-test.allthethings()-t-shirt-(red)']"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 11,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"3\"},{\"text\":\"Remove\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 11,
+      "tool": "console_errors",
+      "input": {},
+      "result": "pageerror: Failed to add item to the cart.\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)"
+    },
+    {
+      "turn": 12,
+      "tool": "screenshot",
+      "input": {
+        "label": "list-add-fails-bolt-fleece-red"
+      },
+      "result": "Saved ET-SD-02-error_user-01_02_list-add-fails-bolt-fleece-red.png. The next finding you log will be ET-SD-02-10. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 13,
+      "tool": "log_finding",
+      "input": {
+        "variant": "error_user (not on baseline: standard_user adds all 6, per reference notes)",
+        "area": "Product list, https://www.saucedemo.com/inventory.html",
+        "title": "\"Add to cart\" does nothing for Bolt T-Shirt, Fleece Jacket and Test.allTheThings() T-Shirt (Red); the user sees no message",
+        "expected": "AC-3.1: \"Clicking \"Add to cart\" increases the cart badge by 1 and changes the button to \"Remove\".\" Baseline: badge went 1,2,3,4,5,6 and each button became \"Remove\".",
+        "actual": "Backpack: badge \"1\", Remove. Bike Light: badge \"2\", Remove. Bolt T-Shirt: badge stays \"2\", button stays \"Add to cart\" (tried twice). Fleece Jacket: badge stays \"2\", button stays \"Add to cart\". Onesie: badge \"3\", Remove. Red T-Shirt: badge stays \"3\", button stays \"Add to cart\". Each failed click logs the page error \"Failed to add item to the cart.\" No message appears on screen.",
+        "oracle": "AC",
+        "oracle_ref": "AC-3.1",
+        "steps": [
+          "Open https://www.saucedemo.com, log in as error_user / secret_sauce",
+          "Click Add to cart on Sauce Labs Backpack, then on Sauce Labs Bike Light (badge 2)",
+          "Click Add to cart on Sauce Labs Bolt T-Shirt",
+          "Observe: badge still 2, button still 'Add to cart'",
+          "Repeat for Sauce Labs Fleece Jacket and Test.allTheThings() T-Shirt (Red): same result. Onesie adds normally."
+        ],
+        "evidence": [
+          "ET-SD-02-error_user-01_01_bolt-add-no-effect.png",
+          "ET-SD-02-error_user-01_02_list-add-fails-bolt-fleece-red.png",
+          "console: pageerror: Failed to add item to the cart."
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2 (Bolt T-Shirt clicked twice); 3 products affected",
+        "notes": "The user gets no feedback. The error appears only in the console."
+      },
+      "result": "ET-SD-02-10"
+    },
+    {
+      "turn": 14,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#remove-sauce-labs-backpack"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 14,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"3\"},{\"text\":\"Remove\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 14,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\npageerror: Failed to remove item from cart."
+    },
+    {
+      "turn": 15,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#remove-sauce-labs-bike-light"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 15,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"3\"},{\"text\":\"Remove\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 15,
+      "tool": "console_errors",
+      "input": {},
+      "result": "pageerror: Failed to remove item from cart."
+    },
+    {
+      "turn": 16,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#remove-sauce-labs-onesie"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 16,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"3\"},{\"text\":\"Remove\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 16,
+      "tool": "console_errors",
+      "input": {},
+      "result": "pageerror: Failed to remove item from cart."
+    },
+    {
+      "turn": 17,
+      "tool": "screenshot",
+      "input": {
+        "label": "list-remove-fails"
+      },
+      "result": "Saved ET-SD-02-error_user-01_03_list-remove-fails.png. The next finding you log will be ET-SD-02-11. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 17,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".shopping_cart_link"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_item, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"3\"},{\"text\":\"1 Sauce Labs Backpack carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. $29.99 Remove\"},{\"text\":\"1 Sauce Labs Bike Light A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. $9.99 Remove\"},{\"text\":\"1 Sauce Labs Onesie Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel. $7.99 Remove\"}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#remove-sauce-labs-bike-light"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 18,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_item .inventory_item_name, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"2\"},{\"text\":\"Sauce Labs Backpack\"},{\"text\":\"Sauce Labs Onesie\"}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)"
+    },
+    {
+      "turn": 19,
+      "tool": "log_finding",
+      "input": {
+        "variant": "error_user (not on baseline: standard_user removes one by one, badge 3,2,1, then gone)",
+        "area": "Product list, https://www.saucedemo.com/inventory.html",
+        "title": "\"Remove\" on the product list does nothing for any item; badge and button unchanged, no message",
+        "expected": "AC-3.2: \"Clicking \"Remove\" decreases the badge by 1 (the badge disappears at 0) and the button returns to \"Add to cart\".\"",
+        "actual": "With Backpack, Bike Light and Onesie in the cart (badge \"3\"), I clicked Remove on each on the list. The badge stayed \"3\" and each button still said \"Remove\". Each click logged the page error \"Failed to remove item from cart.\" The cart page still listed all 3. Remove on the cart page does work (Bike Light removed, badge \"2\").",
+        "oracle": "AC",
+        "oracle_ref": "AC-3.2",
+        "steps": [
+          "Open https://www.saucedemo.com, log in as error_user / secret_sauce",
+          "On the list, click Add to cart on Sauce Labs Backpack, Sauce Labs Bike Light and Sauce Labs Onesie (badge 3)",
+          "Click Remove on Sauce Labs Backpack",
+          "Observe: badge still 3, button still 'Remove'",
+          "Repeat for Bike Light and Onesie: same"
+        ],
+        "evidence": [
+          "ET-SD-02-error_user-01_03_list-remove-fails.png",
+          "console: pageerror: Failed to remove item from cart."
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x3 (3 different products)",
+        "notes": "Related to ET-SD-02-10 (list add fails for 3 products). Remove on the cart page works."
+      },
+      "result": "ET-SD-02-11"
+    },
+    {
+      "turn": 20,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#continue-shopping"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 20,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"2\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 21,
+      "tool": "navigate",
+      "input": {
+        "path": "/inventory-item.html?id=1"
+      },
+      "result": "Now at https://www.saucedemo.com/inventory-item.html?id=1"
+    },
+    {
+      "turn": 21,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/inventory-item.html?id=1\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 2 items\": \"2\"\n  - button \"Back to products\"\n- main:\n  - img \"Sauce Labs Bolt T-Shirt\"\n  - text: Sauce Labs Bolt T-Shirt $15.99\n  - button \"Add to cart\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 22,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory-item.html?id=1"
+    },
+    {
+      "turn": 22,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_details button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":5,\"items\":[{\"text\":\"Open Menu\"},{\"text\":\"Close Menu\"},{\"text\":\"2\"},{\"text\":\"Back to products\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 22,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nHTTP 404: GET https://www.saucedemo.com/inventory-item.html?id=1\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nconsole.error: Error: This component failed to render!\n    at af (https://www.saucedemo.com/assets/index-_YRElQXA.js:573:50559)\n    at So (https://www.saucedemo.com/assets/index-_YRElQXA.js:15:47499)\n    at mc (https://www.saucedemo.com/assets/index-_YRElQXA.js:15:69993)\n    at jc (https://www.saucedemo.com/assets\npageerror: Failed to add item to the cart."
+    },
+    {
+      "turn": 23,
+      "tool": "navigate",
+      "input": {
+        "path": "/inventory-item.html?id=0"
+      },
+      "result": "Now at https://www.saucedemo.com/inventory-item.html?id=0"
+    },
+    {
+      "turn": 23,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory-item.html?id=0"
+    },
+    {
+      "turn": 23,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/inventory-item.html?id=0\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 3 items\": \"3\"\n  - button \"Back to products\"\n- main:\n  - img \"Sauce Labs Bike Light\"\n  - text: Sauce Labs Bike Light $9.99\n  - button \"Remove\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 23,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 404: GET https://www.saucedemo.com/inventory-item.html?id=0\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nconsole.error: Error: This component failed to render!\n    at af (https://www.saucedemo.com/assets/index-_YRElQXA.js:573:50559)\n    at So (https://www.saucedemo.com/assets/index-_YRElQXA.js:15:47499)\n    at mc (https://www.saucedemo.com/assets/index-_YRElQXA.js:15:69993)\n    at jc (https://www.saucedemo.com/assets"
+    },
+    {
+      "turn": 24,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Remove"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory-item.html?id=0"
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_details_desc_container button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"3\"},{\"text\":\"Remove\"}]}"
+    },
+    {
+      "turn": 24,
+      "tool": "console_errors",
+      "input": {},
+      "result": "pageerror: Failed to remove item from cart."
+    },
+    {
+      "turn": 25,
+      "tool": "navigate",
+      "input": {
+        "path": "/cart.html"
+      },
+      "result": "Now at https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 25,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_item .inventory_item_name, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"3\"},{\"text\":\"Sauce Labs Backpack\"},{\"text\":\"Sauce Labs Onesie\"},{\"text\":\"Sauce Labs Bike Light\"}]}"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Open Menu"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 26,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/cart.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - navigation:\n    - button \"All Items\"\n    - button \"Dynamic Catalog\"\n    - link \"About\":\n      - /url: https://saucelabs.com/\n    - button \"Logout\"\n    - button \"Reset App State\"\n  - button \"Close Menu\"\n  - img \"Close Menu\"\n  - text: Swag Labs\n  - button \"Cart, 3 items\": \"3\"\n  - text: Your Cart\n- main:\n  - text: QTY Description 1\n  - button \"View details for Sauce Labs Backpack\": Sauce Labs Backpack\n  - text: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. $29.99\n  - button \"Remove\"\n  - text: \"1\"\n  - button \"View details for Sauce Labs Onesie\": Sauce Labs Onesie\n  - text: Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel. $7.99\n  - button \"Remove\"\n  - text: \"1\"\n  - button \"View details for Sauce Labs Bike Light\": Sauce Labs Bike Light\n  - text: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. $9.99\n  - button \"Remove\"\n  - button \"Continue Shopping\"\n  - button \"Checkout\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 27,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Logout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/"
+    },
+    {
+      "turn": 27,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Username"
+        },
+        "text": "error_user"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 27,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "secret_sauce"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 27,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 27,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"3\"},{\"text\":\"Remove\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 28,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Open Menu"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 28,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Reset App State"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 28,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"Remove\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 28,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 404: GET https://www.saucedemo.com/cart.html\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nconsole.error: Failed to load resource: the server responded with a status of 404 ()"
+    },
+    {
+      "turn": 29,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "Sort products"
+        },
+        "label": "Price (low to high)"
+      },
+      "result": "Selected.\n[Browser dialog appeared and was accepted] alert: Sorting is broken! This error has been reported to Backtrace."
+    },
+    {
+      "turn": 29,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item_name, .inventory_item button"
+        }
+      },
+      "result": "{\"count\":12,\"items\":[{\"text\":\"Sauce Labs Backpack\"},{\"text\":\"Remove\"},{\"text\":\"Sauce Labs Bike Light\"},{\"text\":\"Remove\"},{\"text\":\"Sauce Labs Bolt T-Shirt\"},{\"text\":\"Add to cart\"},{\"text\":\"Sauce Labs Fleece Jacket\"},{\"text\":\"Add to cart\"},{\"text\":\"Sauce Labs Onesie\"},{\"text\":\"Remove\"},{\"text\":\"Test.allTheThings() T-Shirt (Red)\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 29,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 30,
+      "tool": "screenshot",
+      "input": {
+        "label": "sort-broken-alert"
+      },
+      "result": "Saved ET-SD-02-error_user-01_04_sort-broken-alert.png. The next finding you log will be ET-SD-02-12. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 30,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".product_sort_container, .inventory_item_price"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"value\":\"az\"},{\"text\":\"$29.99\"},{\"text\":\"$9.99\"},{\"text\":\"$15.99\"},{\"text\":\"$49.99\"},{\"text\":\"$7.99\"},{\"text\":\"$15.99\"}]}"
+    },
+    {
+      "turn": 31,
+      "tool": "log_finding",
+      "input": {
+        "variant": "error_user (not on baseline: standard_user sorts Price (low to high) correctly, per reference notes)",
+        "area": "Product list, https://www.saucedemo.com/inventory.html",
+        "title": "Selecting \"Price (low to high)\" shows the alert \"Sorting is broken!\" and the list stays in A-Z order",
+        "expected": "AC-2.1: \"Selecting \"Price (low to high)\" lists prices in ascending order.\"",
+        "actual": "A browser alert appears: \"Sorting is broken! This error has been reported to Backtrace.\" The list stays $29.99, $9.99, $15.99, $49.99, $7.99, $15.99 (A-Z), and the select value goes back to \"az\".",
+        "oracle": "AC",
+        "oracle_ref": "AC-2.1",
+        "steps": [
+          "Open https://www.saucedemo.com, log in as error_user / secret_sauce",
+          "In the sort dropdown, select 'Price (low to high)'",
+          "Observe the alert and the price order"
+        ],
+        "evidence": [
+          "ET-SD-02-error_user-01_04_sort-broken-alert.png",
+          "alert text: Sorting is broken! This error has been reported to Backtrace."
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "once",
+        "notes": "Found by chance; sorting belongs to the sorting charter (US-SD-2). It blocks the charter idea \"button mapping after sorting\" on error_user. Other sort options were not tried."
+      },
+      "result": "ET-SD-02-12"
+    },
+    {
+      "turn": 32,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 33,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-fleece-jacket"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 33,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-backpack"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 33,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"1\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 34,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout-step-one.html"
+      },
+      "result": "Now at https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 34,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 34,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 34,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Zip/Postal Code"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 34,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"value\":\"Test\"},{\"value\":\"\"},{\"value\":\"12345\"},{\"value\":\"Continue\"}]}"
+    },
+    {
+      "turn": 35,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "placeholder",
+          "value": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 35,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"value\":\"Test\"},{\"value\":\"\"},{\"value\":\"12345\"},{\"value\":\"Continue\"}]}"
+    },
+    {
+      "turn": 35,
+      "tool": "screenshot",
+      "input": {
+        "label": "lastname-empty"
+      },
+      "result": "Saved ET-SD-02-error_user-01_05_lastname-empty.png. The next finding you log will be ET-SD-02-13. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 36,
+      "tool": "log_finding",
+      "input": {
+        "variant": "error_user (baseline not checked in this session)",
+        "area": "Checkout step one, https://www.saucedemo.com/checkout-step-one.html",
+        "title": "Text typed into Last Name does not stay; the field remains empty",
+        "expected": "AC-4.2: \"An entered value stays in the field it was typed into.\"",
+        "actual": "After typing \"QA\" into Last Name, the field value reads \"\" (tried twice). First Name \"Test\" and Zip \"12345\" keep their values.",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.2",
+        "steps": [
+          "Open https://www.saucedemo.com, log in as error_user / secret_sauce",
+          "Click Add to cart on Sauce Labs Backpack, open the cart, click Checkout",
+          "Type Test into First Name, QA into Last Name, 12345 into Zip/Postal Code",
+          "Observe: Last Name is empty"
+        ],
+        "evidence": [
+          "ET-SD-02-error_user-01_05_lastname-empty.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2",
+        "notes": "Found by chance; this belongs to the customer-information charter (US-SD-4). I reached step one by navigating directly to /checkout-step-one.html with Backpack in the cart."
+      },
+      "result": "ET-SD-02-13"
+    },
+    {
+      "turn": 37,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 37,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/checkout-step-two.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 1 items\": \"1\"\n  - text: \"Checkout: Overview\"\n- main:\n  - text: QTY Description 1\n  - button \"View details for Sauce Labs Backpack\": Sauce Labs Backpack\n  - text: \"carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. $29.99 Payment Information: SauceCard #31337 Shipping Information: Free Pony Express Delivery! Price Total Item total: $29.99 Tax: $2.40 Total: $32.39\"\n  - button \"Cancel\"\n  - button \"Finish\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 38,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Finish"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 38,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/checkout-step-two.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 1 items\": \"1\"\n  - text: \"Checkout: Overview\"\n- main:\n  - text: QTY Description 1\n  - button \"View details for Sauce Labs Backpack\": Sauce Labs Backpack\n  - text: \"carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. $29.99 Payment Information: SauceCard #31337 Shipping Information: Free Pony Express Delivery! Price Total Item total: $29.99 Tax: $2.40 Total: $32.39\"\n  - button \"Cancel\"\n  - button \"Finish\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 38,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 404: GET https://www.saucedemo.com/inventory.html\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\npageerror: Failed to add item to the cart.\nHTTP 404: GET https://www.saucedemo.com/checkout-step-one.html\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\npageerror: Cannot read properties of undefined (reading 'value')\npageerror: Cannot read properties of undefined (reading 'value')\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\npageerror: Da.cesetRart is not a function"
+    },
+    {
+      "turn": 39,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Finish"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 39,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".title, .complete-header, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"1\"},{\"text\":\"Checkout: Overview\"}]}"
+    },
+    {
+      "turn": 39,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\npageerror: Da.cesetRart is not a function"
+    },
+    {
+      "turn": 39,
+      "tool": "screenshot",
+      "input": {
+        "label": "finish-no-effect"
+      },
+      "result": "Saved ET-SD-02-error_user-01_06_finish-no-effect.png. The next finding you log will be ET-SD-02-14. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 40,
+      "tool": "log_finding",
+      "input": {
+        "variant": "error_user (not on baseline: on standard_user, Finish shows \"Thank you for your order!\" and empties the cart, per reference notes)",
+        "area": "Checkout overview, https://www.saucedemo.com/checkout-step-two.html",
+        "title": "\"Finish\" does nothing: the order cannot be completed and the cart is not emptied",
+        "expected": "AC-5.3: \"Clicking \"Finish\" shows \"Thank you for your order!\".\" Baseline: after Finish the cart is empty and all buttons are reset.",
+        "actual": "The page stays on \"Checkout: Overview\" (Backpack, Item total: $29.99, Tax: $2.40, Total: $32.39) and the badge stays \"1\" (tried twice). Each click logs the page error \"Da.cesetRart is not a function\". No message appears on screen.",
+        "oracle": "AC",
+        "oracle_ref": "AC-5.3",
+        "steps": [
+          "Open https://www.saucedemo.com, log in as error_user / secret_sauce",
+          "Click Add to cart on Sauce Labs Backpack, open the cart, click Checkout",
+          "Type First Name Test, Last Name QA, Zip 12345, click Continue",
+          "On Checkout: Overview, click Finish",
+          "Observe: the page stays on the overview, badge 1"
+        ],
+        "evidence": [
+          "ET-SD-02-error_user-01_06_finish-no-effect.png",
+          "console: pageerror: Da.cesetRart is not a function"
+        ],
+        "classification": "defect candidate",
+        "severity": "Critical",
+        "reproduced": "yes x2",
+        "notes": "Related to ET-SD-02-13: Continue on step one went through with an empty Last Name, so the required-field check is missing too (AC-4.1). Step one also logged \"Cannot read properties of undefined (reading 'value')\" twice. [INFERENCE] The reset-cart call after Finish is broken."
+      },
+      "result": "ET-SD-02-14"
+    },
+    {
+      "turn": 41,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Open Menu"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 41,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Reset App State"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 41,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Logout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/"
+    },
+    {
+      "turn": 41,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Username"
+        },
+        "text": "standard_user"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 41,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "secret_sauce"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 41,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 42,
+      "tool": "navigate",
+      "input": {
+        "path": "/inventory-item.html?id=1"
+      },
+      "result": "Now at https://www.saucedemo.com/inventory-item.html?id=1"
+    },
+    {
+      "turn": 42,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_details_name, .inventory_details_desc, .inventory_details_price, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Sauce Labs Bolt T-Shirt\"},{\"text\":\"Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.\"},{\"text\":\"$15.99\"}]}"
+    },
+    {
+      "turn": 42,
+      "tool": "screenshot",
+      "input": {
+        "label": "detail-id1-baseline"
+      },
+      "result": "Saved ET-SD-02-error_user-01_07_detail-id1-baseline.png. The next finding you log will be ET-SD-02-15. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 43,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Open Menu"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory-item.html?id=1"
+    },
+    {
+      "turn": 43,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Logout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/"
+    },
+    {
+      "turn": 43,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Username"
+        },
+        "text": "error_user"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 43,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "secret_sauce"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 43,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 43,
+      "tool": "navigate",
+      "input": {
+        "path": "/inventory-item.html?id=1"
+      },
+      "result": "Now at https://www.saucedemo.com/inventory-item.html?id=1"
+    },
+    {
+      "turn": 43,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_details_name, .inventory_details_desc, .inventory_details_price, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Sauce Labs Bolt T-Shirt\"},{\"text\":\"$15.99\"}]}"
+    },
+    {
+      "turn": 43,
+      "tool": "screenshot",
+      "input": {
+        "label": "detail-id1-error-user"
+      },
+      "result": "Saved ET-SD-02-error_user-01_08_detail-id1-error-user.png. The next finding you log will be ET-SD-02-15. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 43,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nHTTP 404: GET https://www.saucedemo.com/inventory-item.html?id=1\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 404: GET https://www.saucedemo.com/inventory-item.html?id=1\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nconsole.error: Error: This component failed to render!\n    at af (https://www.saucedemo.com/assets/index-_YRElQXA.js:573:50559)\n    at So (https://www.saucedemo.com/assets/index-_YRElQXA.js:15:47499)\n    at mc (https://www.saucedemo.com/assets/index-_YRElQXA.js:15:69993)\n    at jc (https://www.saucedemo.com/assets"
+    },
+    {
+      "turn": 44,
+      "tool": "log_finding",
+      "input": {
+        "variant": "error_user (not on baseline: standard_user shows the description)",
+        "area": "Product detail, https://www.saucedemo.com/inventory-item.html?id=1 (also seen on id=0)",
+        "title": "The detail page shows no product description; the console reports \"This component failed to render!\"",
+        "expected": "Baseline (standard_user) id=1: \"Sauce Labs Bolt T-Shirt\", \"Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.\", \"$15.99\"",
+        "actual": "error_user id=1 shows only \"Sauce Labs Bolt T-Shirt\" and \"$15.99\"; the description is missing. The console shows \"Error: This component failed to render!\" at assets/index-_YRElQXA.js:573. Same on id=0 (Bike Light).",
+        "oracle": "baseline",
+        "oracle_ref": "standard_user id=1 description text",
+        "steps": [
+          "Open https://www.saucedemo.com, log in as error_user / secret_sauce",
+          "Click the product name 'Sauce Labs Bolt T-Shirt' (or open /inventory-item.html?id=1)",
+          "Observe: no description under the name"
+        ],
+        "evidence": [
+          "ET-SD-02-error_user-01_08_detail-id1-error-user.png",
+          "ET-SD-02-error_user-01_07_detail-id1-baseline.png",
+          "console: Error: This component failed to render!"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x3 (id=1 twice, id=0 once)",
+        "notes": "Wrong or missing product data on the detail page. Name and price match the list."
+      },
+      "result": "ET-SD-02-15"
+    },
+    {
+      "turn": 45,
+      "tool": "navigate",
+      "input": {
+        "path": "/inventory-item.html?id=2"
+      },
+      "result": "Now at https://www.saucedemo.com/inventory-item.html?id=2"
+    },
+    {
+      "turn": 45,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory-item.html?id=2"
+    },
+    {
+      "turn": 45,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Back to products"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 45,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_item button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"1\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Remove\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 46,
+      "tool": "set_viewport",
+      "input": {
+        "size": "mobile"
+      },
+      "result": "Viewport is now 390x844."
+    },
+    {
+      "turn": 46,
+      "tool": "navigate",
+      "input": {
+        "path": "/cart.html"
+      },
+      "result": "Now at https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 46,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_item .inventory_item_name, .cart_item .inventory_item_price, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"1\"},{\"text\":\"Sauce Labs Onesie\"},{\"text\":\"$7.99\"}]}"
+    },
+    {
+      "turn": 46,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#remove-sauce-labs-onesie"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 46,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_item, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 47,
+      "tool": "set_viewport",
+      "input": {
+        "size": "desktop"
+      },
+      "result": "Viewport is now 1280x720."
+    },
+    {
+      "turn": 47,
+      "tool": "navigate",
+      "input": {
+        "path": "/inventory-item.html?id=6"
+      },
+      "result": "Now at https://www.saucedemo.com/inventory-item.html?id=6"
+    },
+    {
+      "turn": 47,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory-item.html?id=6"
+    },
+    {
+      "turn": 47,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".inventory_details_name, .inventory_details_price, .inventory_details button, .shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"Open Menu\"},{\"text\":\"Close Menu\"},{\"text\":\"1\"},{\"text\":\"Back to products\"},{\"text\":\"ITEM NOT FOUND\"},{\"text\":\"$√-1\"},{\"text\":\"Remove\"}]}"
+    },
+    {
+      "turn": 47,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 404: GET https://www.saucedemo.com/inventory-item.html?id=2\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nconsole.error: Error: This component failed to render!\n    at af (https://www.saucedemo.com/assets/index-_YRElQXA.js:573:50559)\n    at So (https://www.saucedemo.com/assets/index-_YRElQXA.js:15:47499)\n    at mc (https://www.saucedemo.com/assets/index-_YRElQXA.js:15:69993)\n    at jc (https://www.saucedemo.com/assets\nHTTP 404: GET https://www.saucedemo.com/cart.html\nrequest failed: POST https://submit.backtrace.io/UNIVERSE/TOKEN/json (net::ERR_ABORTED)\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 404: GET https://www.saucedemo.com/inventory-item.html?id=6\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nconsole.error: Error: This component failed to render!\n    at af (https://www.saucedemo.com/assets/index-_YRElQXA.js:573:50559)\n    at So (https://www.saucedemo.com/assets/index-_YRElQXA.js:15:47499)\n    at mc (https://www.saucedemo.com/assets/index-_YRElQXA.js:15:69993)\n    at jc (https://www.saucedemo.com/assets"
+    },
+    {
+      "turn": 48,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Open Menu"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory-item.html?id=6"
+    },
+    {
+      "turn": 48,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Reset App State"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory-item.html?id=6"
+    },
+    {
+      "turn": 48,
+      "tool": "navigate",
+      "input": {
+        "path": "/inventory.html"
+      },
+      "result": "Now at https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 48,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".shopping_cart_badge, .shopping_cart_link"
+        },
+        "attribute": "aria-label"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"aria-label\":\"Cart, empty\"}]}"
+    },
+    {
+      "turn": 49,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "Logged in as error_user at 1280x720. The list shows 6 products in A-Z order with the same prices as the baseline.",
+          "Adding from the list: Backpack (badge 1), Bike Light (2) and Onesie (3) worked. Bolt T-Shirt, Fleece Jacket and Red T-Shirt failed with no change and the page error 'Failed to add item to the cart.' The failure is deterministic: Fleece failed again after the reset (ET-SD-02-10).",
+          "Remove on the list failed for all 3 items with 'Failed to remove item from cart.' Remove on the detail page failed too (ET-SD-02-11). Remove on the cart page works.",
+          "Cart contents matched the badge. Continue Shopping: list buttons agreed with the cart.",
+          "Detail page: Bolt add fails (same as 10); Bike Light and Onesie add OK; the list agrees after Back to products. The description is missing, with 'This component failed to render!' (ET-SD-02-15, baseline compared).",
+          "The cart persists across reload and logout/login (3 items).",
+          "Reset App State: stale 'Remove' buttons until reload, same as the baseline finding ET-SD-02-01. Not logged again.",
+          "Sort Price (low to high): alert 'Sorting is broken! This error has been reported to Backtrace.' (ET-SD-02-12).",
+          "Checkout step one: Last Name does not keep its value (ET-SD-02-13). Continue still goes through with Last Name empty. The overview matches the cart: Backpack $29.99, Tax $2.40, Total $32.39.",
+          "Finish does nothing, with 'Da.cesetRart is not a function' (ET-SD-02-14, Critical).",
+          "id=6 ghost item: same as the baseline ET-SD-02-02. Not logged again.",
+          "Mobile 390x844: the cart shows the right item and badge.",
+          "Cleanup: Reset App State, cart 'Cart, empty' at the end."
+        ],
+        "looked_solid": [
+          "Cart page Remove and Continue Shopping state agreement",
+          "Persistence across reload, page change, logout/login",
+          "Add on the detail page reflected on the list (Bike Light, Onesie)",
+          "Each working button acts on its own product",
+          "Checkout overview items match the cart",
+          "Mobile cart view"
+        ],
+        "not_explored": [
+          "Button mapping after sorting: blocked, sorting is broken on error_user",
+          "Rapid toggling: not meaningful, since Remove from the list or detail page always fails",
+          "Add all 6 then remove all 6: not possible, since 3 products cannot be added",
+          "Other sort options (Z-A, high to low): out of charter scope",
+          "Baseline check of the Last Name behaviour (assumed fine per the stories)"
+        ],
+        "stopped_before": [],
+        "next_sessions": [
+          "ET-SD sorting charter on error_user: all 4 sort options",
+          "ET-SD checkout/customer-info charter on error_user: Last Name field, required-field validation, Finish",
+          "ET-SD-01 amounts on error_user: the overview totals looked right for 1 item; check several items"
+        ],
+        "confidence": "High"
+      },
+      "result": "ended"
+    }
+  ]
+}

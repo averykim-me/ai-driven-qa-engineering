@@ -1,0 +1,44 @@
+
+> public-sample-web-automation@1.0.0 et:saucedemo
+> cross-env AGENT_SUITE=saucedemo playwright test --config=playwright.config.et.ts --project=standard_user -g ET-SD-0[23] 
+
+
+Running 2 tests using 1 worker
+
+  ✓  1 [standard_user] › tests\agent\et.spec.ts:173:9 › ET-SD-02 [P1]: Explore cart integrity with add/remove from the list, the product detail page and the cart page to discover badge, button-state and cart-content mismatches (5.3m)
+  ✓  2 [standard_user] › tests\agent\et.spec.ts:173:9 › ET-SD-03 [P1]: Explore the customer information form with empty, partial, unusual and reordered inputs to discover validation gaps and values landing in the wrong place (2.5m)
+
+  Slow test file: [standard_user] › tests\agent\et.spec.ts (7.8m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  2 passed (7.8m)
+
+> public-sample-web-automation@1.0.0 et:saucedemo
+> cross-env AGENT_SUITE=saucedemo playwright test --config=playwright.config.et.ts --project=problem_user -g ET-SD-0[23] 
+
+
+Running 2 tests using 1 worker
+
+  ✓  1 [problem_user] › tests\agent\et.spec.ts:173:9 › ET-SD-02 [P1]: Explore cart integrity with add/remove from the list, the product detail page and the cart page to discover badge, button-state and cart-content mismatches (4.1m)
+  ✓  2 [problem_user] › tests\agent\et.spec.ts:173:9 › ET-SD-03 [P1]: Explore the customer information form with empty, partial, unusual and reordered inputs to discover validation gaps and values landing in the wrong place (1.7m)
+
+  Slow test file: [problem_user] › tests\agent\et.spec.ts (5.8m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  2 passed (5.9m)
+
+> public-sample-web-automation@1.0.0 et:saucedemo
+> cross-env AGENT_SUITE=saucedemo playwright test --config=playwright.config.et.ts --project=error_user --project=visual_user -g \[P1\]
+
+
+Running 6 tests using 1 worker
+
+  ✓  1 [error_user] › tests\agent\et.spec.ts:173:9 › ET-SD-01 [P1]: Explore checkout overview and order completion with carts of 1, several and all 6 products to discover wrong amounts, wrong items or a flow that cannot finish (4.1m)
+  ✓  2 [error_user] › tests\agent\et.spec.ts:173:9 › ET-SD-02 [P1]: Explore cart integrity with add/remove from the list, the product detail page and the cart page to discover badge, button-state and cart-content mismatches (4.2m)
+  ✓  3 [error_user] › tests\agent\et.spec.ts:173:9 › ET-SD-03 [P1]: Explore the customer information form with empty, partial, unusual and reordered inputs to discover validation gaps and values landing in the wrong place (1.9m)
+  ✓  4 [visual_user] › tests\agent\et.spec.ts:173:9 › ET-SD-01 [P1]: Explore checkout overview and order completion with carts of 1, several and all 6 products to discover wrong amounts, wrong items or a flow that cannot finish (3.0m)
+  ✓  5 [visual_user] › tests\agent\et.spec.ts:173:9 › ET-SD-02 [P1]: Explore cart integrity with add/remove from the list, the product detail page and the cart page to discover badge, button-state and cart-content mismatches (4.4m)
+  ✓  6 [visual_user] › tests\agent\et.spec.ts:173:9 › ET-SD-03 [P1]: Explore the customer information form with empty, partial, unusual and reordered inputs to discover validation gaps and values landing in the wrong place (2.6m)
+
+  Slow test file: [error_user] › tests\agent\et.spec.ts (10.3m)
+  Slow test file: [visual_user] › tests\agent\et.spec.ts (9.9m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  6 passed (20.2m)

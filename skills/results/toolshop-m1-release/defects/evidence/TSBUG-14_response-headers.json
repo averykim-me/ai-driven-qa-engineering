@@ -1,0 +1,61 @@
+{
+  "rc": {
+    "page": {
+      "url": "https://with-bugs.practicesoftwaretesting.com//",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "a685c311d9fd4a33-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Fri, 11 Dec 2026 16:10:53 GMT",
+        "last-modified": "Thu, 26 Nov 2026 11:23:27 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=iVlqz%2BotpxvgNYcOi%2FdsYvHOmvjzWww%2FW%2BsuPIJCND1yg9W9t0utsEYu%2FwQtkNMYF7kAwLIu9q8cyC32GValeTfqMlwHMq1Sbt%2Foww4B8EKg2I8eSNQrGPyeCVtLONffrtyVhM8gJVdZtefxMJ%2FuhS05W6%2BdB6lZ\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=17,cfOrigin;dur=435",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "api": {
+      "url": "https://api-with-bugs.practicesoftwaretesting.com/users/me",
+      "headers": {
+        "cache-control": "no-cache, private",
+        "access-control-allow-origin": "*",
+        "date": "Fri, 11 Dec 2026 16:10:55 GMT",
+        "content-type": "application/json",
+        "server": "Apache/2.4.52 (Ubuntu)"
+      }
+    }
+  },
+  "live": {
+    "page": {
+      "url": "https://practicesoftwaretesting.com/",
+      "headers": {
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "DYNAMIC",
+        "cf-ray": "a685c3269da408d8-LAX",
+        "content-encoding": "zstd",
+        "content-type": "text/html",
+        "date": "Fri, 11 Dec 2026 16:10:56 GMT",
+        "last-modified": "Thu, 26 Nov 2026 11:25:35 GMT",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=NAr%2BbzHN8kjSEZp%2BrQQaBoJMJJv57vIovB42lpDewH1NOWFsShMbdpuzRLKI%2BeEwD17%2Bptbuwg1252giJVdAh%2BKqQv7R%2Fs3QgGBPqpR9xU%2FMEqK6QM5mmJSiQPsCRl4di30r9zzue8t2x%2FkWEk0%3D\"}]}",
+        "server": "cloudflare",
+        "server-timing": "cfCacheStatus;desc=\"DYNAMIC\"\ncfEdge;dur=23,cfOrigin;dur=465",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "api": {
+      "url": "https://api.practicesoftwaretesting.com/users/me",
+      "headers": {
+        "access-control-expose-headers": "Content-Disposition",
+        "cache-control": "no-cache, private",
+        "access-control-allow-origin": "*",
+        "date": "Fri, 11 Dec 2026 16:10:58 GMT",
+        "content-type": "application/json",
+        "server": "Apache/2.4.52 (Ubuntu)"
+      }
+    }
+  }
+}

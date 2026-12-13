@@ -1,0 +1,68 @@
+﻿,,,,,,,,,
+,,,,,,,,,
+,,,,,,,Milestone,M1,
+,,,,,,,Total T.C,20,
+,,,,,,,PASS,0,
+,,,,,,,FAIL,0,
+,,,,,,,N/A,0,
+,,,,,,,N/T,0,
+,,,,,,,Remaining TC,20,
+TC-No,1 Depth,2 Depth,3 Depth,Pre-condition,Test Step,Expect result,Test Result,Jira Link,QA comment
+1,Home,Top menu,Logged-out menu items,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open Home
+2. Read the top menu items","The top menu shows Home, Sign in and Sign up",,,Basis: US-RW-1 AC-1.1 / Technique: EG
+2,Home,Top menu,Sign in menu opens login page,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open Home
+2. Click Sign in in the top menu",The login page is shown with Email and Password fields and a [Sign in] button,,,"Basis: US-RW-1 AC-1.1, US-RW-4 AC-4.1 / Technique: UC"
+3,Home,Global Feed,Article previews are listed,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open Home
+2. Click the Global Feed tab (if not already selected)
+3. Check the article previews","1. At least 1 article preview is listed
+2. Each preview shows author, title, summary and tags",,,Basis: US-RW-1 AC-1.2 / Technique: UC
+4,Home,Tag filter,Click a popular tag,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open Home
+2. Click the first tag in Popular Tags (note its name)",A new tab named after the clicked tag is shown and selected,,,Basis: US-RW-2 AC-2.1 / Technique: UC
+5,Home,Tag filter,List shows only that tag,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open Home
+2. Click a tag in Popular Tags
+3. Check the tags of every preview in the list",Every listed preview has the clicked tag among its tags,,,Basis: US-RW-2 AC-2.2 / Technique: EP
+6,Home,Tag filter,Switch from one tag to another,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open Home
+2. Click tag 1 in Popular Tags
+3. Click tag 2 (a different tag) in Popular Tags","1. The selected tab is now named after tag 2
+2. Every listed preview has tag 2",,,"Basis: US-RW-2 AC-2.1, US-RW-2 AC-2.2 / Technique: ST"
+7,Home,Tag filter,Back to Global Feed clears the tag filter,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open Home
+2. Click a tag in Popular Tags
+3. Click the Global Feed tab","1. Global Feed is selected
+2. The list is no longer limited to the clicked tag (previews without that tag can appear)",,,Basis: US-RW-2 AC-2.1 (beyond AC: returning to the unfiltered feed is not specified) / Technique: ST
+8,Article,Open article,Preview opens matching article,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open Home
+2. Note the title of the first preview in Global Feed
+3. Click that preview","1. The URL is /article/...
+2. The article title equals the noted preview title",,,Basis: US-RW-3 AC-3.1 / Technique: UC
+9,Article,Open article,Open article from a tag-filtered list,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open Home and click a tag in Popular Tags
+2. Note the title of the first preview
+3. Click that preview","1. The URL is /article/...
+2. The article title equals the noted preview title",,,"Basis: US-RW-2 AC-2.2, US-RW-3 AC-3.1 / Technique: UC"
+10,Article,Comments,Logged-out visitor sees sign-in prompt,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open any article from Global Feed
+2. Scroll to the comment area","1. ""Sign in or sign up to add comments on this article."" is shown
+2. No comment input box is shown",,,Basis: US-RW-3 AC-3.2 / Technique: EP
+11,Article,Open article,Reload article URL directly,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open any article from Global Feed and copy its /article/... URL
+2. Open the copied URL in a new tab",The same article (same title) is shown without logging in,,,Basis: US-RW-3 AC-3.1 (beyond AC: deep link to an article should work for visitors) / Technique: EG
+12,Login,Sign in button,Disabled with both fields empty,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open the login page (Sign in in the top menu)
+2. Leave Email and Password empty",The [Sign in] button is disabled,,,Basis: US-RW-4 AC-4.1 / Technique: DT
+13,Login,Sign in button,Disabled with only email entered,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open the login page
+2. Enter nobody-qa-0001@example.com in Email
+3. Leave Password empty",The [Sign in] button is disabled,,,Basis: US-RW-4 AC-4.1 / Technique: DT
+14,Login,Sign in button,Disabled with only password entered,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open the login page
+2. Leave Email empty
+3. Enter Test1234! in Password",The [Sign in] button is disabled,,,Basis: US-RW-4 AC-4.1 / Technique: DT
+15,Login,Sign in button,Enabled with both fields entered,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open the login page
+2. Enter nobody-qa-0001@example.com in Email
+3. Enter Test1234! in Password",The [Sign in] button is enabled (do not click it in this TC),,,Basis: US-RW-4 AC-4.1 / Technique: DT
+16,Login,Sign in button,Disabled again after clearing a field,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open the login page
+2. Enter nobody-qa-0001@example.com in Email and Test1234! in Password
+3. Clear the Email field",The [Sign in] button returns to disabled,,,Basis: US-RW-4 AC-4.1 / Technique: ST
+17,Login,Login failure,Unregistered account,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open the login page
+2. Enter nobody-qa-0001@example.com in Email and Test1234! in Password
+3. Click the [Sign in] button","1. An error message containing ""invalid"" is shown
+2. The page stays on the login page
+3. The top menu still shows Sign in and Sign up",,,Basis: US-RW-4 AC-4.2 / Technique: EP
+18,Access restriction,Editor,Direct access to /editor while logged out,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),1. Enter <base URL>/editor in the address bar,"1. The article editor (title/body inputs, publish button) is not shown
+2. The user ends on the login page or Home (either is acceptable)",,,Basis: US-RW-5 AC-5.1 / Technique: EP
+19,Access restriction,Editor,Direct access to /editor after visiting an article,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),"1. Open any article from Global Feed
+2. Enter <base URL>/editor in the address bar",The article editor is not shown; the user ends on the login page or Home,,,Basis: US-RW-5 AC-5.1 / Technique: ST
+20,Access restriction,Settings,Direct access to /settings while logged out,Logged out; testing on the implementation under test (A https://demo.realworld.show or B https://conduit.bondaracademy.com),1. Enter <base URL>/settings in the address bar,The account settings form is not shown; the user ends on the login page or Home,,,Basis: US-RW-5 (beyond AC: other member-only pages should be restricted like /editor) / Technique: EG

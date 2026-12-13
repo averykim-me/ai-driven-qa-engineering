@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Toolshop M1 release — QA completion report (2026-12-12)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:A4;margin:0}
+body{font-family:'Segoe UI',-apple-system,Arial,sans-serif;background:#fff;color:#1a1a2e;font-size:11px}
+.page{padding:0 0 6px}.pg{page-break-before:always}
+.header{color:#fff;padding:12px 26px 9px}.h-sum{background:#b71c1c}.h-dev{background:#1565a6}.h-eng{background:#37474f}
+.header-top{display:flex;justify-content:space-between;align-items:flex-start}
+.game-title{font-size:9.5px;letter-spacing:.1em;opacity:.85;margin-bottom:3px}
+.report-title{font-size:18px;font-weight:700}
+.badge{padding:6px 13px;border-radius:18px;font-size:11.5px;font-weight:700;background:#fff;color:#b71c1c;white-space:nowrap}
+.header-meta{margin-top:7px;font-size:10px;opacity:.92;display:flex;gap:13px;flex-wrap:wrap}
+.header-meta span::before{content:"\2022 "}
+.summary{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;padding:8px 26px}
+.card{background:#f7f8fa;border-radius:7px;padding:7px 10px;border-left:4px solid #ccc}
+.card.red{border-color:#c62828}.card.blue{border-color:#1e88e5}.card.purple{border-color:#8e5bc4}.card.orange{border-color:#fb8c00}
+.card-label{font-size:9.5px;color:#666;margin-bottom:3px}
+.card-value{font-size:19px;font-weight:700;line-height:1}
+.card-sub{font-size:9px;color:#777;margin-top:3px;line-height:1.3}
+section{margin:0 26px 7px}
+.section-title{font-size:11px;font-weight:700;color:#444;margin-bottom:4px;padding-bottom:2px;border-bottom:2px solid #e0e0e0}
+table{width:100%;border-collapse:collapse;border:1px solid #eee}
+th{background:#f8f9fa;font-size:9px;color:#666;padding:3px 6px;text-align:left;font-weight:600}
+td{padding:3px 6px;border-top:1px solid #f0f0f0;vertical-align:top;line-height:1.32;font-size:10px}
+td.num,th.num{text-align:right;white-space:nowrap}
+.tk{font-weight:700;color:#1565a6;white-space:nowrap}
+.tag{display:inline-block;padding:1px 6px;border-radius:9px;font-size:9px;font-weight:700;white-space:nowrap}
+.t-dec{background:#ffebee;color:#c62828}.t-rec{background:#eceff1;color:#546e7a}.t-live{background:#e3f2fd;color:#1565c0}
+.t-evc{background:#f3e5f5;color:#6a1b9a}.t-ask{background:#fff8e1;color:#8d6e00}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.note{border-radius:7px;padding:6px 9px;font-size:10px;line-height:1.42}
+.note.info{background:#eef3f8;border-left:4px solid #607d8b;color:#263238}
+.note.warn{background:#fff3e0;border-left:4px solid #fb8c00;color:#6d3c00}
+.note.bad{background:#ffebee;border-left:4px solid #c62828;color:#5d1010}
+.note>b{display:block;margin-bottom:2px}
+ul{margin:1px 0 0 13px}li{margin:1px 0}
+.verdict{margin:0 26px 8px;background:#ffebee;border:1.5px solid #c62828;border-radius:7px;padding:7px 11px;text-align:center;font-weight:700;color:#8e1a1a;font-size:12px}
+.verdict small{display:block;font-weight:600;font-size:9.6px;color:#9c2d2d;margin-top:2px}
+.foot{margin:4px 26px 0;font-size:9px;color:#888;line-height:1.45}
+code{background:#eef0f3;padding:0 3px;border-radius:3px;font-size:9.2px;font-family:Consolas,Menlo,monospace}
+.n{color:#888}
+.area{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.ar{background:#f7f8fa;border-radius:5px;padding:4px 3px;text-align:center;border-top:3px solid #c62828}
+.ar.y{border-top-color:#fb8c00}.ar.g{border-top-color:#43a047}
+.ar .an{font-size:8.8px;color:#555;font-weight:700}
+.ar .av{font-size:13px;font-weight:700;color:#c62828;margin-top:1px}
+.ar.y .av{color:#e65100}.ar.g .av{color:#2e7d32}
+.ar .as{font-size:8.3px;color:#888;margin-top:1px}
+td.k{white-space:nowrap;font-weight:700;color:#37474f;width:112px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.fl{background:#f7f8fa;border-radius:6px;padding:5px 7px;border-top:3px solid #1e88e5;font-size:9.6px;line-height:1.35}
+.fl.r{border-top-color:#c62828}.fl.g{border-top-color:#43a047}
+.fl b{display:block;color:#1565a6;font-size:10.2px;margin-bottom:1px}
+.fl.r b{color:#b71c1c}.fl.g b{color:#2e7d32}
+.maj{color:#c62828;font-weight:700}
+</style></head>
+<body>
+
+<!-- ===== Page 1: summary ===== -->
+<div class="page">
+ <div class="header h-sum">
+  <div class="header-top">
+   <div><div class="game-title">TOOLSHOP (PRACTICE SOFTWARE TESTING) · WEB · PUBLIC SAMPLE</div>
+   <div class="report-title">M1 release — QA completion report</div></div>
+   <div class="badge">🔴 RED · ⏸ Sign-off pending</div>
+  </div>
+  <div class="header-meta"><span>RC: with-bugs build</span><span>Baseline LIVE: normal build</span><span>Run 2026-12-12 KST</span><span>Defects TSBUG-01–35</span><span>Report 2026-12-12</span></div>
+ </div>
+
+ <div class="summary">
+  <div class="card red"><div class="card-label">TC result (45 rows)</div><div class="card-value" style="color:#c62828">PASS 15</div><div class="card-sub">FAIL 28 · BLOCK 2 · N/T 0<br>completion 100% · pass rate 34.9%</div></div>
+  <div class="card blue"><div class="card-label">Environment cells (180)</div><div class="card-value" style="color:#1565c0">68 / 165</div><div class="card-sub">PASS of target cells · FAIL 89 · BLOCK 8<br>N/A 15 (server-side checks)</div></div>
+  <div class="card purple"><div class="card-label">Open defects on the RC</div><div class="card-value" style="color:#6a3fb5">27</div><div class="card-sub">Critical 0 · Major 17 · Minor 8 · Trivial 2<br>+ 6 existing on LIVE · fixed: n/a</div></div>
+  <div class="card orange"><div class="card-label">LIVE baseline (same 45 TCs)</div><div class="card-value" style="color:#e65100">150 / 161</div><div class="card-sub">passed of executed · 11 failed = existing<br>87 RC failures do not occur on LIVE</div></div>
+ </div>
+
+ <div class="verdict">Status Red · Sign-off pending — agreement needed: PM, Dev lead (16 known issues) · no severity 1
+  <small>Pass rate 34.9% &lt; 85% and 17 open Major on the RC (01_signoff-criteria.md). Agreed as known issues with a post-release fix plan → Red sign-off (release with known issues). Not agreed → No-Go. QA recommendation: do not release this RC as is.</small></div>
+
+ <section>
+  <div class="section-title">Risk summary — agreement needed for sign-off: PM, Dev lead</div>
+  <table>
+   <thead><tr><th style="width:16px">#</th><th style="width:36px">Sev.</th><th style="width:205px">Item</th><th style="width:88px">State</th><th>User impact</th><th style="width:60px">Decision</th></tr></thead>
+   <tbody>
+    <tr><td>1</td><td class="maj">Major</td><td>Mobile Filters button does not open <span class="n">TSBUG-01 · TC#4–10, 35·36·38·41</span></td><td><span class="tag t-dec">decision needed</span></td><td>Phone users cannot search or sort at all; browsing still works</td><td>⬜</td></tr>
+    <tr><td>2</td><td class="maj">Major</td><td>Cart amounts: line price $00.00, total 1 cent short <span class="n">TSBUG-03 · 17</span></td><td><span class="tag t-dec">decision needed</span></td><td>Wrong amounts before paying ($60.41 for $60.42)</td><td>⬜</td></tr>
+    <tr><td>3</td><td class="maj">Major</td><td>Cart quantity: + does nothing, re-add lost, cap 10, 2.5→2, delete does nothing <span class="n">TSBUG-02 (Minor) · 16 · 19 · 20 · 21</span></td><td><span class="tag t-dec">decision needed</span></td><td>Shoppers cannot set or correct quantities or remove items</td><td>⬜</td></tr>
+    <tr><td>4</td><td class="maj">Major</td><td>Error toast on a successful add to cart <span class="n">TSBUG-04</span></td><td><span class="tag t-dec">decision needed</span></td><td>Shoppers think the add failed, add again or leave</td><td>⬜</td></tr>
+    <tr><td>5</td><td class="maj">Major</td><td>Payment step: same fields for every method, invalid bank data and "Errror 304" enable Confirm, menu "User Data not found", no way back to cart <span class="n">TSBUG-25–28 · 30</span></td><td><span class="tag t-dec">decision needed</span></td><td>Card, gift card and installment payments cannot be entered; invalid data reaches the final order button</td><td>⬜</td></tr>
+    <tr><td>6</td><td class="maj">Major</td><td>Empty card form enables Check payment <span class="n">SQ-04 · also on LIVE</span></td><td><span class="tag t-dec">decision needed</span></td><td>An empty card form can be submitted</td><td>⬜</td></tr>
+    <tr><td>7</td><td class="maj">Major</td><td>No "Continue as Guest" on RC checkout <span class="n">TSBUG-24 · LIVE has it</span></td><td><span class="tag t-dec">decision needed</span></td><td>Shoppers without an account cannot buy — planning team to confirm intent</td><td>⬜</td></tr>
+    <tr><td>8</td><td class="maj">Major</td><td>Search ' OR '1'='1 lists unrelated products <span class="n">TSBUG-06 · TC#42</span></td><td><span class="tag t-rec">record only</span></td><td>Possible injection (not proven); developer check recommended</td><td>record</td></tr>
+    <tr><td>9</td><td class="maj">Major</td><td>Contact form never sends · billing fields not validated <span class="n">TSBUG-08 · 31</span></td><td><span class="tag t-rec">record only</span></td><td>Customers cannot contact the shop; bad addresses accepted</td><td>record</td></tr>
+    <tr><td>10</td><td class="maj">Major</td><td>No security headers · decimal quantity breaks cart sum <span class="n">TSBUG-14 · 32</span></td><td><span class="tag t-live">existing on LIVE</span></td><td>Not introduced by this RC</td><td>record</td></tr>
+   </tbody>
+  </table>
+  <div class="note info" style="margin-top:5px"><b>Planning team to confirm — TSBUG-24 (no "Continue as Guest" on RC checkout)</b>LIVE offers guest checkout on 2026-12-12, the RC does not (row 7). Agreement needed with PM, Dev lead.</div>
+ </section>
+
+ <section>
+  <div class="section-title">TC rows by area (RC)</div>
+  <div class="area">
+   <div class="ar"><div class="an">Product list</div><div class="av">2 / 10</div><div class="as">FAIL 8</div></div>
+   <div class="ar y"><div class="an">Product detail</div><div class="av">3 / 4</div><div class="as">FAIL 1</div></div>
+   <div class="ar"><div class="an">Cart</div><div class="av">0 / 5</div><div class="as">FAIL 5</div></div>
+   <div class="ar"><div class="an">Login</div><div class="av">2 / 6</div><div class="as">FAIL 4</div></div>
+   <div class="ar y"><div class="an">Contact</div><div class="av">3 / 7</div><div class="as">FAIL 4</div></div>
+   <div class="ar"><div class="an">Performance</div><div class="av">1 / 6</div><div class="as">FAIL 4 · BLOCK 1</div></div>
+   <div class="ar y"><div class="an">Security</div><div class="av">4 / 7</div><div class="as">FAIL 2 · BLOCK 1</div></div>
+  </div>
+  <div class="foot" style="margin:3px 0 0">PASS / rows. Numbers from <code>tc_xlsx_results.py</code> on <code>TC_Web_Toolshop_M1.xlsx</code> (source of truth). Checkout and payment have no TC rows: covered by exploratory testing.</div>
+ </section>
+
+ <section>
+  <div class="section-title">Progress</div>
+  <table><tbody>
+   <tr><td class="k">2026-12-09</td><td>Exploratory testing ET-TS-01 (cart) · ET-TS-02 (checkout), RC and LIVE — 32 findings</td></tr>
+   <tr><td class="k">2026-12-11</td><td>TC sheet: 12 human + 20 merged LLM TCs + 13 performance / security TCs = 45; sign-off criteria and severity scale decided</td></tr>
+   <tr><td class="k">2026-12-12 00:07</td><td>Playwright run RC + LIVE, 4 environments, 360 tests; script fixes and re-runs to 00:50</td></tr>
+   <tr><td class="k">2026-12-12</td><td>34 defect reports with RC / LIVE screenshots; ET re-checks incl. payment (one approved shared-account login)</td></tr>
+   <tr><td class="k">2026-12-12</td><td>Same PC Chrome TCs run by an LLM agent on RC and LIVE (80 runs): 91% same verdict; 7 mismatches classified by the QA owner → TSBUG-10 reclassified, TSBUG-35 added</td></tr>
+   <tr><td class="k">2026-12-12</td><td><b>Risk classification by the QA owner (47 items) → this report · next: known-issue agreement (PM, Dev lead) → sign-off or No-Go</b></td></tr>
+  </tbody></table>
+ </section>
+ <div class="foot">Working report <code>release-report_Toolshop-M1_2026-12-12.md</code> · defects <code>defects/TSBUG-nn.md</code> · classification <code>06_risk-classification.xlsx</code> · both builds are third-party public demos: "fixed" and "deploy" do not apply.</div>
+</div>
+
+<!-- ===== Page 2: flows ===== -->
+<div class="page pg">
+ <div class="header h-dev">
+  <div class="header-top">
+   <div><div class="game-title">TOOLSHOP M1 · PAGE 2</div><div class="report-title">What was checked — by flow</div></div>
+   <div class="badge" style="background:#546e7a;color:#fff">RC vs LIVE, same TCs</div>
+  </div>
+  <div class="header-meta"><span>Functional TC#1–32</span><span>Non-functional TC#33–45</span><span>ET cart · checkout</span></div>
+ </div>
+
+ <section style="margin-top:8px">
+  <div class="section-title">Functional flows (user stories US-TS-1–6)</div>
+  <div class="flow">
+   <div class="fl r"><b>List · search · sort (TC#1–10)</b>PASS 2 / 10. Page list and pagination work. Search and sort cannot be opened on mobile (TSBUG-01). Sorting reversed on all environments (TSBUG-07). Menu "Contakt" (TSBUG-11).</div>
+   <div class="fl y" style="border-top-color:#fb8c00"><b>Product detail (TC#11–14)</b>PASS 3 / 4. Name, price, description and minimum quantity correct. The + button does not change the quantity (TSBUG-02).</div>
+   <div class="fl r"><b>Cart (TC#15–19)</b>PASS 0 / 5. Error toast on every add (TSBUG-04); re-add lost (16); line price $00.00 (03). ET: total 1 cent short (17), cap 10 (19), qty 0 kept (18), delete broken (21).</div>
+   <div class="fl r"><b>Login · contact (TC#20–32)</b>Login PASS 2 / 6: valid login and unregistered-account message work; field messages missing (TSBUG-05). Contact PASS 3 / 7: a selected Subject is ignored, the form never sends (08).</div>
+  </div>
+ </section>
+
+ <section>
+  <div class="section-title">Non-functional (performance · security)</div>
+  <table><tbody>
+   <tr><td class="k">Performance (TC#33–38)</td><td>PASS 1 / 6, BLOCK 1. Home / detail LCP and CLS over Core Web Vitals "good" on Chromium — also on LIVE (TSBUG-15). RC layout shift several times LIVE (TSBUG-10, record only). Search slower (TSBUG-09): expected-value change by the QA owner. Single-user measurement, median of 3 cold runs.</td></tr>
+   <tr><td class="k">Security (TC#39–45)</td><td>PASS 4 / 7, BLOCK 1. Search with SQL meta-characters lists 9 unrelated products on RC only (TSBUG-06, not proven). Security headers missing on both builds (TSBUG-14). http→https: RC redirects, LIVE does not (out of scope). XSS in search (TC#41): PASS on desktop, BLOCK on mobile (TSBUG-01); TC#43–45: PASS. Non-destructive checks only.</td></tr>
+  </tbody></table>
+ </section>
+
+ <section>
+  <div class="section-title">Exploratory testing — cart and checkout (2026-12-09, re-checked 2026-12-12)</div>
+  <div class="flow">
+   <div class="fl"><b>Sessions</b>4 sessions (RC + LIVE) × 2 charters, 28 min of 160 time-boxed. 32 findings → 26 distinct issues: 18 on RC, 8 LIVE behaviour.</div>
+   <div class="fl r"><b>Cart (ET-TS-01)</b>Amounts and quantities: $00.00 lines, 1-cent totals, re-add lost, qty 0 kept, cap 10, decimal cut, delete broken. All reproduced on 2026-12-12.</div>
+   <div class="fl r"><b>Checkout (ET-TS-02)</b>RC: no guest option, payment fields wrong for every method, invalid data and an error option enable Confirm. Re-checked after one approved login; Confirm never clicked.</div>
+   <div class="fl"><b>LIVE / spec questions</b>3 existing defects (TSBUG-32–34) and 5 spec questions for the PO (eco discount rule, empty card form, Street of spaces, …).</div>
+  </div>
+ </section>
+
+ <section>
+  <div class="section-title">Environments and LIVE baseline</div>
+  <table><tbody>
+   <tr><td class="k">PC Chrome</td><td>Playwright Chromium 1280 px — automated. FAIL 23 · PASS 22.</td></tr>
+   <tr><td class="k">Mac Safari</td><td>Playwright WebKit (Desktop Safari profile) <b>on Windows 11, not a MacBook</b> — automated. FAIL 20 · PASS 20 · N/A 5.</td></tr>
+   <tr><td class="k">Android / iOS</td><td>Emulation (Pixel 7 / iPhone 15, WebKit for iOS); no real devices. Android FAIL 24 · BLOCK 4 · PASS 12; iOS FAIL 22 · BLOCK 4 · PASS 14.</td></tr>
+   <tr><td class="k">LIVE baseline</td><td>Same 45 TCs on LIVE: 150 passed / 11 failed / 19 skipped. The 11 are existing issues (contact send attempt on Chromium, load metrics, http redirect, headers). <b>87 of 97 RC failures do not occur on LIVE</b> → regressions of this RC.</td></tr>
+  </tbody></table>
+ </section>
+
+ <section>
+  <div class="section-title">Automation — Playwright <code>npm run m1</code>, 2026-12-12 00:07–00:50 KST, retries 0</div>
+  <div class="grid2">
+   <table>
+    <thead><tr><th>Project</th><th class="num">Passed</th><th class="num">Failed</th><th class="num">Skipped</th></tr></thead>
+    <tbody>
+     <tr><td>rc-chrome</td><td class="num">22</td><td class="num">23</td><td class="num">0</td></tr>
+     <tr><td>rc-safari</td><td class="num">20</td><td class="num">20</td><td class="num">5</td></tr>
+     <tr><td>rc-android</td><td class="num">12</td><td class="num">28*</td><td class="num">5</td></tr>
+     <tr><td>rc-ios</td><td class="num">14</td><td class="num">26*</td><td class="num">5</td></tr>
+     <tr><td>live-chrome</td><td class="num">38</td><td class="num">6</td><td class="num">1</td></tr>
+     <tr><td>live-safari</td><td class="num">39</td><td class="num">0</td><td class="num">6</td></tr>
+     <tr><td>live-android</td><td class="num">34</td><td class="num">5</td><td class="num">6</td></tr>
+     <tr><td>live-ios</td><td class="num">39</td><td class="num">0</td><td class="num">6</td></tr>
+     <tr><td><b>Total 360</b></td><td class="num"><b>218</b></td><td class="num"><b>108</b></td><td class="num"><b>34</b></td></tr>
+    </tbody>
+   </table>
+   <div class="note info"><b>Reading the numbers</b>
+    <ul>
+     <li>All 34 skips are N/A by design: server-side checks run on PC Chrome only; RC-vs-LIVE comparison runs on RC only.</li>
+     <li>* 8 RC mobile failures are BLOCK in the sheet (TSBUG-01 hides search and sort).</li>
+     <li>Failed* TC#35·38 (search timing) = expected-value change (TSBUG-09), not a real FAIL.</li>
+     <li>Script defects found on the LIVE baseline (test data, in-stock product, mobile filters, RC pagination) were fixed before the re-runs.</li>
+     <li>The HTML report holds the last re-run only; the merged numbers come from <code>_build/*.json</code>.</li>
+    </ul></div>
+  </div>
+ </section>
+ <section>
+  <div class="section-title">Same TCs run by an LLM agent — PC Chrome, Claude Code CLI + Playwright MCP (no API key), 2026-12-12</div>
+  <div class="grid2">
+   <table>
+    <thead><tr><th></th><th class="num">RC</th><th class="num">LIVE</th></tr></thead>
+    <tbody>
+     <tr><td>Same verdict as Playwright</td><td class="num">36 / 40</td><td class="num">36 / 39</td></tr>
+     <tr><td>Bug the script missed</td><td class="num">2</td><td class="num">2</td></tr>
+     <tr><td>Agent error</td><td class="num">1</td><td class="num">1</td></tr>
+     <tr><td>Improvement</td><td class="num">1</td><td class="num">–</td></tr>
+     <tr><td>Time · est. cost</td><td class="num">23 min · $14</td><td class="num">22 min · $14</td></tr>
+    </tbody>
+   </table>
+   <div class="note info"><b>91% same verdict (72 / 79) — mismatches classified by the QA owner</b>
+    <ul>
+     <li>Script missed: sort reversed inside a timing TC (TC#36), layout shift CLS 0.94 RC / 0.26 LIVE (TC#33), version in the LIVE footer (TC#45 → TSBUG-35).</li>
+     <li>Agent errors: saw unrelated search results but judged PASS (TC#42); read the browser's HSTS redirect as a server redirect (TC#39).</li>
+     <li>No selectors given; send / order requests blocked; contact-send TCs not run. The sheet keeps the Playwright result.</li>
+    </ul></div>
+  </div>
+ </section>
+</div>
+
+<!-- ===== Page 3: defects and limits ===== -->
+<div class="page pg">
+ <div class="header h-eng">
+  <div class="header-top">
+   <div><div class="game-title">TOOLSHOP M1 · PAGE 3</div><div class="report-title">Open defects · limits · conditions</div></div>
+   <div class="badge" style="background:#c62828;color:#fff">Open on RC: Major 17 · Minor 8 · Trivial 2</div>
+  </div>
+  <div class="header-meta"><span>Severity confirmed by the QA owner</span><span>Fixed during QA: not applicable</span></div>
+ </div>
+
+ <section style="margin-top:8px">
+  <div class="section-title">Open defects on the RC (27)</div>
+  <div class="grid2">
+   <table>
+    <thead><tr><th>Ticket</th><th>Summary</th><th>Sev.</th><th>Class</th></tr></thead>
+    <tbody>
+     <tr><td class="tk">TSBUG-01</td><td>Mobile Filters do not open</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-02</td><td>+ does not increase quantity</td><td>Minor</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-03</td><td>Cart line price $00.00</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-04</td><td>Error toast on successful add</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-16</td><td>Re-adding a product is lost</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-17</td><td>Cart total one cent short</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-19</td><td>Quantity capped at 10</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-20</td><td>Quantity 2.5 saved as 2</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-21</td><td>Cart delete does nothing</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-25</td><td>Same payment fields for every method</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-26</td><td>Invalid bank data enables Confirm</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-27</td><td>"Errror 304" method selectable</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-28</td><td>Menu "User Data not found"</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+    </tbody>
+   </table>
+   <table>
+    <thead><tr><th>Ticket</th><th>Summary</th><th>Sev.</th><th>Class</th></tr></thead>
+    <tbody>
+     <tr><td class="tk">TSBUG-30</td><td>No way back to cart from Payment</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-24</td><td>No guest checkout (LIVE has it)</td><td class="maj">Major</td><td><span class="tag t-dec">decide</span></td></tr>
+     <tr><td class="tk">TSBUG-06</td><td>SQL meta-characters in search</td><td class="maj">Major</td><td><span class="tag t-rec">record</span></td></tr>
+     <tr><td class="tk">TSBUG-08</td><td>Contact form never sends</td><td class="maj">Major</td><td><span class="tag t-rec">record</span></td></tr>
+     <tr><td class="tk">TSBUG-31</td><td>Billing fields not validated</td><td class="maj">Major</td><td><span class="tag t-rec">record</span></td></tr>
+     <tr><td class="tk">TSBUG-05</td><td>Login field messages missing</td><td>Minor</td><td><span class="tag t-rec">record</span></td></tr>
+     <tr><td class="tk">TSBUG-07</td><td>Sorting reversed</td><td>Minor</td><td><span class="tag t-rec">record</span></td></tr>
+     <tr><td class="tk">TSBUG-10</td><td>Layout shift several times LIVE</td><td>Minor</td><td><span class="tag t-rec">record</span></td></tr>
+     <tr><td class="tk">TSBUG-18</td><td>Quantity 0 kept in cart</td><td>Minor</td><td><span class="tag t-rec">record</span></td></tr>
+     <tr><td class="tk">TSBUG-22</td><td>Header logo broken</td><td>Minor</td><td><span class="tag t-rec">record</span></td></tr>
+     <tr><td class="tk">TSBUG-23</td><td>Sorth / Serch / Reltded / Total Total</td><td>Minor</td><td><span class="tag t-rec">record</span></td></tr>
+     <tr><td class="tk">TSBUG-29</td><td>Empty alert, unlabelled button</td><td>Minor</td><td><span class="tag t-rec">record</span></td></tr>
+     <tr><td class="tk">TSBUG-11</td><td>Menu typo "Contakt"</td><td>Trivial</td><td><span class="tag t-rec">record</span></td></tr>
+     <tr><td class="tk">TSBUG-12</td><td>Error texts in Subject list</td><td>Trivial</td><td><span class="tag t-rec">record</span></td></tr>
+    </tbody>
+   </table>
+  </div>
+ </section>
+
+ <section>
+  <div class="grid2">
+   <div>
+    <div class="section-title">Existing on LIVE too (record only)</div>
+    <table><tbody>
+     <tr><td class="tk">TSBUG-14</td><td>No security headers</td><td class="maj">Major</td></tr>
+     <tr><td class="tk">TSBUG-32</td><td>Rejected decimal qty breaks the cart sum</td><td class="maj">Major</td></tr>
+     <tr><td class="tk">TSBUG-13 · 15 · 33 · 34</td><td>Contact send attempt · detail load metrics · console errors · empty card-holder alert</td><td>Minor</td></tr>
+     <tr><td class="tk">TSBUG-35</td><td><b>LIVE only</b>: footer shows app / Angular version (agent run)</td><td>Minor</td></tr>
+     <tr><td class="tk">SQ-01–05</td><td>Spec questions for the PO; SQ-04 (empty card form) is <b>decision needed</b>, Major</td><td>Minor / Major</td></tr>
+    </tbody></table>
+   </div>
+   <div>
+    <div class="section-title">Not a real FAIL · out of scope</div>
+    <table><tbody>
+     <tr><td><span class="tag t-evc">expected-value</span></td><td>TSBUG-09 search timing — QA owner judgement</td></tr>
+     <tr><td><span class="tag t-evc">expected-value</span></td><td>OBS-02 RC mobile pagination: Previous / Next instead of numbers — same meaning</td></tr>
+     <tr><td><span class="tag t-live">out of scope</span></td><td>OBS-01 http→https not redirected on LIVE only</td></tr>
+    </tbody></table>
+   </div>
+  </div>
+ </section>
+
+ <section>
+  <div class="section-title">Not verified — limits of this run</div>
+  <table>
+   <thead><tr><th style="width:230px">Item</th><th>Reason</th><th style="width:205px">Plan</th></tr></thead>
+   <tbody>
+    <tr><td>Real Safari on a MacBook</td><td>Mac Safari column ran on WebKit under Windows</td><td>QA · next cycle · re-run rc-safari on a Mac</td></tr>
+    <tr><td>Real Android / iOS devices</td><td>Emulation only</td><td>QA · next cycle · manual check</td></tr>
+    <tr><td>Order creation after Confirm</td><td>Would leave an order on the public demo</td><td>Needs a private instance</td></tr>
+    <tr><td>CLS on WebKit · load / stress tests</td><td>Not reported by the browser · not allowed on a public demo</td><td>—</td></tr>
+   </tbody>
+  </table>
+ </section>
+
+ <section>
+  <div class="section-title">Conditions for a better status · monitoring</div>
+  <div class="grid2">
+   <table>
+    <thead><tr><th>Condition</th><th style="width:70px">Owner</th></tr></thead>
+    <tbody>
+     <tr><td><b>Agree</b> the 16 "decision needed" items — known issue with a fix plan, or fix first. Needed for any sign-off; not agreed → No-Go</td><td>PM, Dev lead</td></tr>
+     <tr><td>Fix and re-test cart and payment defects (TSBUG-01·03·04·16·17·19–21·25–28·30): <code>npm run m1</code> + cart / checkout ET</td><td>Dev lead → QA</td></tr>
+     <tr><td>Confirm whether guest checkout was removed on purpose (TSBUG-24)</td><td>Planning team</td></tr>
+     <tr><td>Add TC rows for cart editing and checkout</td><td>QA</td></tr>
+    </tbody>
+   </table>
+   <div class="note bad"><b>If released with known issues — monitor in the first week</b>
+    <ul><li>Cart totals vs charged amounts (1-cent difference)</li><li>Mobile search / sort usage and bounce</li><li>Payment method errors, abandoned checkouts</li><li>Contact form failures, contacts via other channels</li></ul></div>
+  </div>
+ </section>
+ <div class="foot">Every number comes from the TC sheet (<code>tc_xlsx_results.py</code>) and the Playwright JSON results; if they disagree with this page, the TC sheet is right. Screenshots for every defect: <code>defects/evidence/</code>. Shared in this repository (no Slack thread for a public sample).</div>
+</div>
+</body></html>

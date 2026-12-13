@@ -1,0 +1,1502 @@
+{
+  "sessionId": "ET-TS-01-normal-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/\nTitle: Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Practice Software Testing - Toolshop\" [level=1]\n- paragraph:\n  - img \"Banner\"\n- separator\n- text: Enjoyed testing this app? Level up with hands-on software testing courses.\n- link \"Explore courses\":\n  - /url: https://onlinecourses.testsmith.io/?utm_source=pst&utm_medium=homepage&utm_campaign=app_promo\n- heading \"Sort\" [level=4]\n- separator\n- combobox \"sort\":\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (A - E)\"\n  - option \"CO₂ Rating (E - A)\"\n- heading \"Price Range\" [level=4]\n- separator\n- slider \"ngx-slider\"\n- slider \"ngx-slider-max\"\n- text: 0 200 1 100\n- heading \"Search\" [level=4]\n- separator\n- text: Search\n- textbox \"Search\"\n- button \"X\"\n- button \"Search\"\n- heading \"Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- group \"Categories\":\n  - text: Categories\n  - checkbox \"Hand Tools\"\n  - text: Hand Tools\n  - list:\n    - group \"Categories\":\n      - text: Categories\n      - checkbox \"Hammer\"\n      - text: Hammer\n      - checkbox \"Hand Saw\"\n      - text: Hand Saw\n      - checkbox \"Wrench\"\n      - text: Wrench\n      - checkbox \"Screwdriver\"\n      - text: Screwdriver\n      - checkbox \"Pliers\"\n      -"
+    },
+    {
+      "turn": 2,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Combination Pliers"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7"
+    },
+    {
+      "turn": 2,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 2,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7\nTitle: Combination Pliers - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- figure \"Photo by Helinton Fantin on Unsplash.\":\n  - img \"Combination Pliers\"\n  - text: Photo by\n  - link \"Helinton Fantin\":\n    - /url: https://unsplash.com/@fantin\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/W8BNwvOvW4M\n  - text: .\n- heading \"Combination Pliers\" [level=1]\n- paragraph: Pliers ForgeFlex Tools\n- text: \"$14.15 CO₂: A B C D E\"\n- paragraph: Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. The precision-machined jaws combine flat gripping surfaces with a pipe-grip section and integrated wire cutter for true multi-purpose functionality. Ergonomic bi-component handles reduce hand fatigue during extended use and provide a secure hold even with oily or gloved hands. The joint is precisely fitted to eliminate play and ensure smooth operation over thousands of cycles. Ideal for electricians, mechanics, and DIY enthusiasts tackling everyday projects around the workshop or job site.\n- button \"Decrease quantity\"\n- text: Quantity\n- spinbutton \"Quantity\""
+    },
+    {
+      "turn": 3,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7"
+    },
+    {
+      "turn": 3,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=alert], .toast, #lblCartCount, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"1\"},{\"text\":\"Product added to shopping cart.\"}]}"
+    },
+    {
+      "turn": 4,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 4,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7"
+    },
+    {
+      "turn": 4,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=alert], .toast, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"1\"}]}"
+    },
+    {
+      "turn": 5,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 5,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=alert], .toast, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"2\"},{\"text\":\"Product added to shopping cart.\"}]}"
+    },
+    {
+      "turn": 6,
+      "tool": "navigate",
+      "input": {
+        "path": "/product/01M9D0GJJEAA41V4J8566N3358"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01M9D0GJJEAA41V4J8566N3358"
+    },
+    {
+      "turn": 6,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 6,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Increase quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJEAA41V4J8566N3358"
+    },
+    {
+      "turn": 6,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Increase quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJEAA41V4J8566N3358"
+    },
+    {
+      "turn": 6,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test=unit-price], #quantity-input, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"2\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"48.41\"},{\"value\":\"3\"}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJEAA41V4J8566N3358"
+    },
+    {
+      "turn": 7,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 7,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role=alert], .toast, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"5\"},{\"text\":\"Product added to shopping cart.\"}]}"
+    },
+    {
+      "turn": 8,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 8,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 8,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"5\"\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- table:\n  - rowgroup:\n    - row \"Item Quantity Price Total\":\n      - columnheader \"Item\"\n      - columnheader \"Quantity\"\n      - columnheader \"Price\"\n      - columnheader \"Total\"\n      - columnheader\n  - rowgroup:\n    - row \"Combination Pliers Quantity for Combination Pliers $14.15 $28.30\":\n      - cell \"Combination Pliers\"\n      - cell \"Quantity for Combination Pliers\":\n        - text: Quantity for Combination Pliers\n        - spinbutton \"Quantity for Combination Pliers\": \"2\"\n      - cell \"$14.15\"\n      - cell \"$28.30\"\n      - cell\n    - row \"Bolt Cutters Quantity for Bolt Cutters $48.41 $145.23\":\n      - cell \"Bolt Cutters\"\n      - cell \"Quantity for Bolt Cutters\":\n        - text: Quantity for Bolt Cutters\n        - spinbutton \"Quantity for Bolt Cutters\": \"3\"\n      - cell \"$48.41\"\n      - cell \"$145.23\"\n      - cell\n  - rowgroup:\n    - row \"Total $173.53\":\n      - cell\n      - cell\n      - cell \"Total\":\n        - strong: Total\n      - cell \"$173.53\"\n      - cell\n- button \"Continue Shopping\"\n- button \"Proceed to checkout\""
+    },
+    {
+      "turn": 9,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-2lines-baseline"
+      },
+      "result": "Saved ET-TS-01-normal-01_01_cart-2lines-baseline.png. The next finding you log will be ET-TS-01-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 9,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6c71v9184871799za200zd9184871799xf1&_p=1796808729029&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=87524813.1796808729&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115616985~115938465~115938469~120213116~120385422~123785234~124706729~124706737&dp=%2Fproduct%2F01M9D0GJJ5JCD72H0ZGQ1N1DC7&dl=https%3A%2F%2Fpracticesoftwaretesting.com%2Fproduct%2F01M9D0GJJ5JCD72H0ZGQ1N1DC7&sid=1796808729&sct=1&seg=0&dt=Practice%20Software%20Testing%20-%20Toolshop%20-%20v5.0&en=scroll&epn.percent_scrolled=90&_et=12&tfd=10605 (net::ERR_ABORTED)\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6c71v9184871799za208zd9184871799xf1&_p=1796808729029&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=87524813.1796808729&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~120213116~120385422~123785234~124706729~124706737&dp=%2Fproduct%2F01M9D0GJJ5JCD72H0ZGQ1N1DC7&dl=https%3A%2F%2Fpracticesoftwaretesting.com%2Fproduct%2F01M9D0GJJ5JCD72H0ZGQ1N1DC7&sid=1796808729&sct=1&seg=0&dt=Practice%20Software%20Testing%20-%20Toolshop%20-%20v5.0&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=10535 (net::ERR_ABORTED)\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFX"
+    },
+    {
+      "turn": 10,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Combination Pliers"
+        },
+        "text": "4"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 10,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#quantity-01m9d2bmq0hwhjtp3xsfzc76f0 \"product-quantity\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 10,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 10,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td, table tfoot td, [data-test=cart-quantity], [role=alert]"
+        }
+      },
+      "result": "{\"count\":17,\"items\":[{\"text\":\"7\"},{\"text\":\"Combination Pliers\"},{\"text\":\"Quantity for Combination Pliers\"},{\"text\":\"$14.15\"},{\"text\":\"$56.60\"},{\"text\":\"\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Quantity for Bolt Cutters\"},{\"text\":\"$48.41\"},{\"text\":\"$145.23\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$201.83\"},{\"text\":\"\"},{\"text\":\"Product quantity updated.\"}]}"
+    },
+    {
+      "turn": 11,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Combination Pliers"
+        },
+        "text": "0"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 11,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#quantity-01m9d2bmq0hwhjtp3xsfzc76f0 \"product-quantity\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 11,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 11,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td, table tfoot td, [data-test=cart-quantity], [role=alert], table input"
+        }
+      },
+      "result": "{\"count\":19,\"items\":[{\"text\":\"4\"},{\"text\":\"Combination Pliers\"},{\"text\":\"Quantity for Combination Pliers\"},{\"value\":\"1\"},{\"text\":\"$14.15\"},{\"text\":\"$14.15\"},{\"text\":\"\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Quantity for Bolt Cutters\"},{\"value\":\"3\"},{\"text\":\"$48.41\"},{\"text\":\"$145.23\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$159.38\"},{\"text\":\"\"},{\"text\":\"Product quantity updated.\"}]}"
+    },
+    {
+      "turn": 12,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Combination Pliers"
+        },
+        "text": "-2"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 12,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#quantity-01m9d2bmq0hwhjtp3xsfzc76f0 \"product-quantity\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 12,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 12,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td, table tfoot td, [data-test=cart-quantity], [role=alert], table input"
+        }
+      },
+      "result": "{\"count\":19,\"items\":[{\"text\":\"4\"},{\"text\":\"Combination Pliers\"},{\"text\":\"Quantity for Combination Pliers\"},{\"value\":\"1\"},{\"text\":\"$14.15\"},{\"text\":\"$14.15\"},{\"text\":\"\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Quantity for Bolt Cutters\"},{\"value\":\"3\"},{\"text\":\"$48.41\"},{\"text\":\"$145.23\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$159.38\"},{\"text\":\"\"},{\"text\":\"Product quantity updated.\"}]}"
+    },
+    {
+      "turn": 13,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Bolt Cutters"
+        },
+        "text": "2.5"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 13,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Continue Shopping\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 13,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 13,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td, table tfoot td, [data-test=cart-quantity], [role=alert], table input"
+        }
+      },
+      "result": "{\"count\":19,\"items\":[{\"text\":\"4\"},{\"text\":\"Combination Pliers\"},{\"text\":\"Quantity for Combination Pliers\"},{\"value\":\"1\"},{\"text\":\"$14.15\"},{\"text\":\"$14.15\"},{\"text\":\"\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Quantity for Bolt Cutters\"},{\"value\":\"2.5\"},{\"text\":\"$48.41\"},{\"text\":\"$121.02\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$159.38\"},{\"text\":\"\"},{\"text\":\"The quantity field must be an integer.\"}]}"
+    },
+    {
+      "turn": 14,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-decimal-qty-line-vs-total"
+      },
+      "result": "Saved ET-TS-01-normal-01_02_cart-decimal-qty-line-vs-total.png. The next finding you log will be ET-TS-01-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 14,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 14,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 14,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td, table tfoot td, [data-test=cart-quantity], table input"
+        }
+      },
+      "result": "{\"count\":18,\"items\":[{\"text\":\"4\"},{\"text\":\"Combination Pliers\"},{\"text\":\"Quantity for Combination Pliers\"},{\"value\":\"1\"},{\"text\":\"$14.15\"},{\"text\":\"$14.15\"},{\"text\":\"\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Quantity for Bolt Cutters\"},{\"value\":\"3\"},{\"text\":\"$48.41\"},{\"text\":\"$145.23\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$159.38\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 15,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline session; with-bugs not checked yet)",
+        "area": "Cart (checkout step 1), https://practicesoftwaretesting.com/checkout",
+        "title": "Decimal quantity in cart: line total recalculated to 2.5 × price while Total and badge keep old quantity",
+        "expected": "Line price = unit price × quantity and Total = sum of lines (AC-4.3). When the typed quantity is rejected, the line should keep/revert to the stored quantity (3 → $145.23) so the cart stays consistent.",
+        "actual": "After typing \"2.5\" in Bolt Cutters quantity and Tab: toast \"The quantity field must be an integer.\", field keeps \"2.5\", line Total shows \"$121.02\", but cart Total stays \"$159.38\" (= $14.15 + $145.23) and badge stays \"4\". Sum of shown lines would be $135.17. After reload the line returns to qty 3 / \"$145.23\".",
+        "oracle": "self-consistency",
+        "oracle_ref": "AC-4.3 (total = sum of line prices)",
+        "steps": [
+          "Fresh browser, open https://practicesoftwaretesting.com",
+          "Open Combination Pliers ($14.15), click Add to cart",
+          "Open Bolt Cutters ($48.41), click Increase quantity twice (qty 3), click Add to cart",
+          "Click cart icon (/checkout)",
+          "In 'Quantity for Bolt Cutters' type 2.5 and press Tab",
+          "Read the toast, line total and Total"
+        ],
+        "evidence": [
+          "ET-TS-01-normal-01_02_cart-decimal-qty-line-vs-total.png",
+          "Console on cart load: repeated 'ERROR TypeError: Cannot read properties of null (reading 'cart_items')'"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "once (state reverts on reload)",
+        "notes": "Baseline behaviour; record as reference for with-bugs. Server rejects the value; only client-side line total is stale/optimistic. Typing 0 or -2 clamps to 1 and saves (\"Product quantity updated.\")."
+      },
+      "result": "ET-TS-01-01"
+    },
+    {
+      "turn": 16,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Combination Pliers"
+        },
+        "text": "99999"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 16,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#quantity-01m9d2bmq0hwhjtp3xsfzc76f0 \"product-quantity\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 16,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 16,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td, table tfoot td, [data-test=cart-quantity], [role=alert], table input"
+        }
+      },
+      "result": "{\"count\":20,\"items\":[{\"text\":\"102\"},{\"text\":\"Combination Pliers\"},{\"text\":\"Quantity for Combination Pliers\"},{\"value\":\"99\"},{\"text\":\"$14.15\"},{\"text\":\"$1,400.85\"},{\"text\":\"\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Quantity for Bolt Cutters\"},{\"value\":\"3\"},{\"text\":\"$48.41\"},{\"text\":\"$145.23\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$1,546.08\"},{\"text\":\"\"},{\"text\":\"Product quantity updated.\"},{\"text\":\"You can order at most 99 of this product.\"}]}"
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td:last-child button, table tbody tr td:last-child a"
+        },
+        "attribute": "aria-label"
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"\",\"aria-label\":null},{\"text\":\"\",\"aria-label\":null}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td:last-child a, table tbody tr td:last-child button",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 18,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 18,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td, table tfoot td, [data-test=cart-quantity], [role=alert], table input"
+        }
+      },
+      "result": "{\"count\":13,\"items\":[{\"text\":\"3\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Quantity for Bolt Cutters\"},{\"value\":\"3\"},{\"text\":\"$48.41\"},{\"text\":\"$145.23\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$145.23\"},{\"text\":\"\"},{\"text\":\"Product deleted.\"}]}"
+    },
+    {
+      "turn": 19,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td:last-child *"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"\",\"class\":\"btn btn-danger\"},{\"text\":\"\",\"class\":\"ng-fa-icon\"},{\"text\":\"\",\"class\":\"svg-inline--fa fa-xmark fa-undefined fa-pull-undefined\"},{\"text\":\"\",\"class\":null}]}"
+    },
+    {
+      "turn": 20,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td:last-child .btn"
+        },
+        "attribute": "title"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"title\":null}]}"
+    },
+    {
+      "turn": 21,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-delete-button-no-name"
+      },
+      "result": "Saved ET-TS-01-normal-01_03_cart-delete-button-no-name.png. The next finding you log will be ET-TS-01-02. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 21,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline session; with-bugs not checked yet)",
+        "area": "Cart (checkout step 1), https://practicesoftwaretesting.com/checkout",
+        "title": "Cart line delete button has no accessible name (icon-only \"X\")",
+        "expected": "Buttons have an accessible name (general accessibility basics, §8), e.g. \"Remove Bolt Cutters\".",
+        "actual": "The red delete button (class \"btn btn-danger\" with fa-xmark icon) has no text, no aria-label and no title; the accessibility tree shows only an empty \"cell\" for that column.",
+        "oracle": "general",
+        "oracle_ref": "",
+        "steps": [
+          "Fresh browser, open https://practicesoftwaretesting.com",
+          "Open Bolt Cutters, click Add to cart",
+          "Open the cart (/checkout)",
+          "Inspect the last column button of the line with a screen reader / accessibility tree"
+        ],
+        "evidence": [
+          "ET-TS-01-normal-01_03_cart-delete-button-no-name.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes x2 (both lines)",
+        "notes": "Baseline as-is behaviour; reference for with-bugs comparison. Button works: click shows \"Product deleted.\" and updates total/badge."
+      },
+      "result": "ET-TS-01-02"
+    },
+    {
+      "turn": 22,
+      "tool": "navigate",
+      "input": {
+        "path": "/"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 22,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "sort"
+        },
+        "label": "Price (High - Low)"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 22,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 22,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"ECO Drawer Tool Cabinet A B C D E $89.55\",\"href\":\"/product/01M9D0GJN865P6BD65HNRJG7FB\"},{\"text\":\"ECO Tool Cabinet A B C D E $86.71\",\"href\":\"/product/01M9D0GJNA8ZFGVJTZ4Z2PA478\"},{\"text\":\"Circular Saw A B C D E $80.19\",\"href\":\"/product/01M9D0GJNMDX87Z93KK810GDTX\"},{\"text\":\"Belt Sander A B C D E $73.59\",\"href\":\"/product/01M9D0GJNKS85QV1DA26B4YTWH\"},{\"text\":\"Cordless Drill 24V A B C D E $66.54\",\"href\":\"/product/01M9D0GJNS89BYHVTA2RWQATJ2\"},{\"text\":\"ECO Leather toolbelt A B C D E $61.16\",\"href\":\"/product/01M9D0GJNF7SWFV71WJ5B6N81J\"},{\"text\":\"Sheet Sander A B C D E $58.48\",\"href\":\"/product/01M9D0GJNHT6H6BZT6PMV648RH\"},{\"text\":\"TDO 7f1e2a36 Out of stock $49.99\",\"href\":\"/product/01m9d24wedgk9ema3f0x152mwm\"},{\"text\":\"TDO d1d06399 Out of stock $49.99\",\"href\":\"/product/01m9d1z3qpakkvq91vraab2nq9\"}]}"
+    },
+    {
+      "turn": 23,
+      "tool": "navigate",
+      "input": {
+        "path": "/product/01M9D0GJN865P6BD65HNRJG7FB"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01M9D0GJN865P6BD65HNRJG7FB"
+    },
+    {
+      "turn": 23,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 23,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        },
+        "text": "12"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 23,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJN865P6BD65HNRJG7FB"
+    },
+    {
+      "turn": 23,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 23,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test=unit-price], [data-test=cart-quantity], [role=alert]"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"15\"},{\"text\":\"Drawer Tool Cabinet ECO\"},{\"text\":\"89.55\"},{\"text\":\"Product added to shopping cart.\"}]}"
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1 *, h1"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":5,\"items\":[{\"text\":\"Drawer Tool Cabinet ECO\",\"class\":null},{\"text\":\"ECO\",\"class\":\"eco-badge ms-2\"},{\"text\":\"\",\"class\":\"ng-fa-icon\"},{\"text\":\"\",\"class\":\"svg-inline--fa fa-leaf fa-undefined fa-pull-undefined\"},{\"text\":\"\",\"class\":null}]}"
+    },
+    {
+      "turn": 25,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 25,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 25,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td, table tfoot td, [data-test=cart-quantity], table input"
+        }
+      },
+      "result": "{\"count\":28,\"items\":[{\"text\":\"15\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Quantity for Bolt Cutters\"},{\"value\":\"3\"},{\"text\":\"$48.41\"},{\"text\":\"$145.23\"},{\"text\":\"\"},{\"text\":\"Drawer Tool Cabinet\"},{\"text\":\"Quantity for Drawer Tool Cabinet\"},{\"value\":\"12\"},{\"text\":\"$89.55\"},{\"text\":\"$1,074.60\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Subtotal\"},{\"text\":\"$1,219.83\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Eco-Friendly Discount (5%)\"},{\"text\":\"- $60.99\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$1,158.84\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 26,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Drawer Tool Cabinet"
+        },
+        "text": "1"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 26,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Continue Shopping\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 26,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 26,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td, table tfoot td, [data-test=cart-quantity], table input"
+        }
+      },
+      "result": "{\"count\":18,\"items\":[{\"text\":\"4\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Quantity for Bolt Cutters\"},{\"value\":\"3\"},{\"text\":\"$48.41\"},{\"text\":\"$145.23\"},{\"text\":\"\"},{\"text\":\"Drawer Tool Cabinet\"},{\"text\":\"Quantity for Drawer Tool Cabinet\"},{\"value\":\"1\"},{\"text\":\"$89.55\"},{\"text\":\"$89.55\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$234.78\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 27,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Drawer Tool Cabinet"
+        },
+        "text": "2"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 27,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Continue Shopping\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 27,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 27,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tfoot td, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"5\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$324.33\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 28,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Drawer Tool Cabinet"
+        },
+        "text": "3"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 28,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Continue Shopping\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 28,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 28,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tfoot td, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"6\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$413.88\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 29,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity for Drawer Tool Cabinet"
+        },
+        "text": "4"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 29,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Continue Shopping\". URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 29,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 29,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tfoot td, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"7\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$478.26\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 30,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr:not(:has(input)) td, table tfoot tr td"
+        }
+      },
+      "result": "{\"count\":15,\"items\":[{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Subtotal\"},{\"text\":\"$503.43\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Eco-Friendly Discount (5%)\"},{\"text\":\"- $25.17\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$478.26\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 31,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-eco-discount"
+      },
+      "result": "Saved ET-TS-01-normal-01_04_cart-eco-discount.png. The next finding you log will be ET-TS-01-03. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 31,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline session)",
+        "area": "Cart (checkout step 1), https://practicesoftwaretesting.com/checkout",
+        "title": "Cart Total is not the sum of line prices when an \"Eco-Friendly Discount (5%)\" applies; rule not in the story",
+        "expected": "AC-4.3: \"the total is the sum of the line prices\".",
+        "actual": "Bolt Cutters 3 × $48.41 = \"$145.23\" + Drawer Tool Cabinet (ECO) 4 × $89.55 = \"$358.20\": rows \"Subtotal $503.43\", \"Eco-Friendly Discount (5%) - $25.17\", \"Total $478.26\". Discount is 5% of the whole subtotal (incl. non-eco item). Observed threshold: applied with 4 of 7 items eco and 12 of 15; not applied with 1/4, 2/5, 3/6 (Total then = plain sum, e.g. \"$413.88\"). Calculations are correct to the cent.",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.3",
+        "steps": [
+          "Fresh browser, open https://practicesoftwaretesting.com",
+          "Open Bolt Cutters ($48.41), click Increase quantity twice (3), Add to cart",
+          "Open ECO Drawer Tool Cabinet ($89.55, /product/01M9D0GJN865P6BD65HNRJG7FB), set Quantity 4, Add to cart",
+          "Open cart (/checkout) and read Subtotal / discount / Total"
+        ],
+        "evidence": [
+          "ET-TS-01-normal-01_04_cart-eco-discount.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes x2 (qty 12 and qty 4)",
+        "notes": "As-is baseline behaviour differs from story wording; story should document the eco discount rule (apparently >50% of items eco [INFERENCE]). Reference values for with-bugs session."
+      },
+      "result": "ET-TS-01-03"
+    },
+    {
+      "turn": 32,
+      "tool": "navigate",
+      "input": {
+        "path": "/contact"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 32,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody td, table tfoot td, [data-test=cart-quantity], table input"
+        }
+      },
+      "result": "{\"count\":28,\"items\":[{\"text\":\"7\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Quantity for Bolt Cutters\"},{\"value\":\"3\"},{\"text\":\"$48.41\"},{\"text\":\"$145.23\"},{\"text\":\"\"},{\"text\":\"Drawer Tool Cabinet\"},{\"text\":\"Quantity for Drawer Tool Cabinet\"},{\"value\":\"4\"},{\"text\":\"$89.55\"},{\"text\":\"$358.20\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Subtotal\"},{\"text\":\"$503.43\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Eco-Friendly Discount (5%)\"},{\"text\":\"- $25.17\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$478.26\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 33,
+      "tool": "navigate",
+      "input": {
+        "path": "/product/01M9D0GJJBJ4F2QKTP4AF5ZQ9Y"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01M9D0GJJBJ4F2QKTP4AF5ZQ9Y"
+    },
+    {
+      "turn": 33,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 33,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJBJ4F2QKTP4AF5ZQ9Y"
+    },
+    {
+      "turn": 33,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJBJ4F2QKTP4AF5ZQ9Y"
+    },
+    {
+      "turn": 33,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 33,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test=cart-quantity], [role=alert]"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"9\"},{\"text\":\"Product added to shopping cart.\"},{\"text\":\"Product added to shopping cart.\"}]}"
+    },
+    {
+      "turn": 34,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        },
+        "text": "0"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 34,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-increase-quantity \"Increase quantity\". URL: https://practicesoftwaretesting.com/product/01M9D0GJJBJ4F2QKTP4AF5ZQ9Y"
+    },
+    {
+      "turn": 34,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#quantity-input"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 35,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        },
+        "text": "150"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 35,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-increase-quantity \"Increase quantity\". URL: https://practicesoftwaretesting.com/product/01M9D0GJJBJ4F2QKTP4AF5ZQ9Y"
+    },
+    {
+      "turn": 35,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#quantity-input"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"99\"}]}"
+    },
+    {
+      "turn": 36,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        },
+        "text": "1"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 36,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Decrease quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJBJ4F2QKTP4AF5ZQ9Y"
+    },
+    {
+      "turn": 36,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#quantity-input, #btn-decrease-quantity"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"\"},{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 37,
+      "tool": "navigate",
+      "input": {
+        "path": "/product/01M9D0GJJJB22FJB2QJ8EJX7EG"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01M9D0GJJJB22FJB2QJ8EJX7EG"
+    },
+    {
+      "turn": 37,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 37,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-add-to-cart, #btn-increase-quantity, #quantity-input, [data-test=unit-price], p:has-text('stock'), .out-of-stock"
+        }
+      },
+      "result": "{\"count\":5,\"items\":[{\"text\":\"14.24\"},{\"value\":\"1\",\"disabled\":true},{\"text\":\"\",\"disabled\":true},{\"text\":\"Out of stock\"},{\"text\":\"Add to cart\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 38,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 38,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 38,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody td, table tfoot td, [data-test=cart-quantity], table input"
+        }
+      },
+      "result": "{\"count\":24,\"items\":[{\"text\":\"9\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Quantity for Bolt Cutters\"},{\"value\":\"3\"},{\"text\":\"$48.41\"},{\"text\":\"$145.23\"},{\"text\":\"\"},{\"text\":\"Drawer Tool Cabinet\"},{\"text\":\"Quantity for Drawer Tool Cabinet\"},{\"value\":\"4\"},{\"text\":\"$89.55\"},{\"text\":\"$358.20\"},{\"text\":\"\"},{\"text\":\"Pliers\"},{\"text\":\"Quantity for Pliers\"},{\"value\":\"2\"},{\"text\":\"$12.01\"},{\"text\":\"$24.02\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$527.45\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 39,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 39,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 39,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 39,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 39,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody td, table tfoot td, [data-test=cart-quantity], table input"
+        }
+      },
+      "result": "{\"count\":12,\"items\":[{\"text\":\"2\"},{\"text\":\"Pliers\"},{\"text\":\"Quantity for Pliers\"},{\"value\":\"2\"},{\"text\":\"$12.01\"},{\"text\":\"$24.02\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$24.02\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 40,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 40,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 40,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- paragraph: The cart is empty. Nothing to display.\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-11-26 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\"\n- alert \"Product deleted.\""
+    },
+    {
+      "turn": 41,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 41,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 41,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "p, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"The cart is empty. Nothing to display.\"},{\"text\":\"Not yet an account? Register your accountForgot your Password?\"},{\"text\":\"Checkout without creating an account\"}]}"
+    },
+    {
+      "turn": 41,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6c71v9184871799za200zd9184871799xf1&_p=1796808761945&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=87524813.1796808729&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385422~124664541~124706729~124706737&sid=1796808729&sct=1&seg=1&dl=https%3A%2F%2Fpracticesoftwaretesting.com%2Fcheckout&dt=Checkout%20-%20Practice%20Software%20Testing%20-%20Toolshop%20-%20v5.0&en=scroll&ep.enhanced_measurements=true&epn.percent_scrolled=90&_et=16&tfd=6048 (net::ERR_ABORTED)\nHTTP 422: PUT https://api.practicesoftwaretesting.com/carts/01m9d2axkzhchf4fevf2m28knq/product/quantity\nconsole.error: Failed to load resource: the server responded with a status of 422 ()\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6c71v9184871799za200zd9184871799xf1&_p=1796808761945&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAAQ&are=1&cid=87524813.1796808729&frm=0&ngs=1&pscdl=noapi&rcb=0&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115938466~115938468~120213116~120385422~124664541~124706729~124706737&sid=1796808729&sct=1&seg=1&dl=https%3A%2F%2Fpracticesoftwaretesting.com%2Fcheckout&dt=Checkout%20-%20Practice%20Software%20Testing%20-%20Toolshop%20-%20v5.0&en=user_engagement&ep.enhanced_measurements=true&_et=35292&tfd=36353 (net::ERR_ABORTED)\nconsole.error: ERROR TypeError: Cannot read properties of null (reading 'cart_items')\n    at template (https://practicesoftwaretesting.com/chunk-4MSJTYQJ.js:1:29504)\n    at Vm (https://practicesoftwaretesting.com/c"
+    },
+    {
+      "turn": 42,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-empty-state"
+      },
+      "result": "Saved ET-TS-01-normal-01_05_cart-empty-state.png. The next finding you log will be ET-TS-01-04. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 42,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline session)",
+        "area": "Cart (checkout step 1), https://practicesoftwaretesting.com/checkout",
+        "title": "Cart page floods console with \"TypeError: Cannot read properties of null (reading 'cart_items')\"",
+        "expected": "No JavaScript errors while the cart loads (general console heuristic, §8).",
+        "actual": "Each load of /checkout (with items and when empty) logs dozens to hundreds of \"console.error: ERROR TypeError: Cannot read properties of null (reading 'cart_items') at template (chunk-4MSJTYQJ.js:1:29504)\". The screen renders correctly afterwards (lines, totals, \"The cart is empty. Nothing to display.\").",
+        "oracle": "general",
+        "oracle_ref": "",
+        "steps": [
+          "Fresh browser, open https://practicesoftwaretesting.com",
+          "Open Combination Pliers, click Add to cart",
+          "Open the cart (/checkout)",
+          "Open the browser console"
+        ],
+        "evidence": [
+          "ET-TS-01-normal-01_05_cart-empty-state.png",
+          "console.error: ERROR TypeError: Cannot read properties of null (reading 'cart_items') at template (https://practicesoftwaretesting.com/chunk-4MSJTYQJ.js:1:29504) (repeated, '[252 more]')",
+          "HTTP 422: PUT https://api.practicesoftwaretesting.com/carts/01m9d2axkzhchf4fevf2m28knq/product/quantity (from the 2.5 quantity, expected rejection)"
+        ],
+        "classification": "defect candidate",
+        "severity": "Trivial",
+        "reproduced": "yes x3 (every cart load)",
+        "notes": "[INFERENCE] template reads cart.cart_items before the cart request resolves. Not user-visible. Baseline reference: with-bugs build may show the same noise; don't count it as a variant defect unless different."
+      },
+      "result": "ET-TS-01-04"
+    },
+    {
+      "turn": 43,
+      "tool": "navigate",
+      "input": {
+        "path": "/product/01M9D0GJJM2A5112W0YN2DQPQF"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01M9D0GJJM2A5112W0YN2DQPQF"
+    },
+    {
+      "turn": 43,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 43,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01M9D0GJJM2A5112W0YN2DQPQF"
+    },
+    {
+      "turn": 43,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 43,
+      "tool": "set_viewport",
+      "input": {
+        "size": "mobile"
+      },
+      "result": "Viewport is now 390x844."
+    },
+    {
+      "turn": 43,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 43,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 43,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody td, table tfoot td, table input"
+        }
+      },
+      "result": "{\"count\":11,\"items\":[{\"text\":\"Slip Joint Pliers\"},{\"text\":\"Quantity for Slip Joint Pliers\"},{\"value\":\"1\"},{\"text\":\"$9.17\"},{\"text\":\"$9.17\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"\"},{\"text\":\"Total\"},{\"text\":\"$9.17\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 43,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-mobile-baseline"
+      },
+      "result": "Saved ET-TS-01-normal-01_06_cart-mobile-baseline.png. The next finding you log will be ET-TS-01-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 44,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 44,
+      "tool": "set_viewport",
+      "input": {
+        "size": "desktop"
+      },
+      "result": "Viewport is now 1280x720."
+    },
+    {
+      "turn": 44,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 44,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 44,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "p, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"The cart is empty. Nothing to display.\"},{\"text\":\"Not yet an account? Register your accountForgot your Password?\"},{\"text\":\"Checkout without creating an account\"}]}"
+    },
+    {
+      "turn": 45,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "Baseline session, normal build https://practicesoftwaretesting.com, desktop 1280x720 unless noted. Products used: Combination Pliers $14.15 (/product/01M9D0GJJ5JCD72H0ZGQ1N1DC7), Bolt Cutters $48.41 (/product/01M9D0GJJEAA41V4J8566N3358), ECO Drawer Tool Cabinet $89.55 (/product/01M9D0GJN865P6BD65HNRJG7FB, detail h1 'Drawer Tool Cabinet' + ECO badge, cart name 'Drawer Tool Cabinet'), Pliers $12.01, Slip Joint Pliers $9.17, Long Nose Pliers $14.24 (out of stock).",
+          "Add Combination Pliers x1: toast 'Product added to shopping cart.', badge 1. Same again: badge 2 (the badge updates about 1 s after the click). Bolt Cutters, + twice → qty 3, add: badge 5.",
+          "Cart /checkout: Combination Pliers 2 × $14.15 = $28.30; Bolt Cutters 3 × $48.41 = $145.23; Total $173.53. All correct to the cent.",
+          "Typed qty 4 + Tab: toast 'Product quantity updated.', line $56.60, Total $201.83, badge 7.",
+          "Typed 0 → clamps to 1 (saved, badge 4, Total $159.38). Typed -2 → clamps to 1.",
+          "Typed 2.5 → toast 'The quantity field must be an integer.', HTTP 422 PUT /carts/{id}/product/quantity, line shows $121.02 but Total stays $159.38 (ET-TS-01-01). Reload: back to 3.",
+          "Typed 99999 → clamps to 99, toasts 'Product quantity updated.' + 'You can order at most 99 of this product.', line $1,400.85, Total $1,546.08, badge 102. Thousands separator is a comma.",
+          "Delete line: toast 'Product deleted.', total and badge update. The delete button has no accessible name (ET-TS-01-02).",
+          "ECO Drawer Tool Cabinet qty 12 typed on detail + Bolt Cutters 3: Subtotal $1,219.83, 'Eco-Friendly Discount (5%)' '- $60.99', Total $1,158.84. Cabinet qty 1/2/3 → no discount (Totals $234.78 / $324.33 / $413.88). Qty 4 → Subtotal $503.43, '- $25.17', Total $478.26 (ET-TS-01-03).",
+          "Navigate to /contact then Back: cart kept. Two quick Add to cart clicks on Pliers: 2 toasts, badge +2, cart line qty 2 = $24.02. Total of 3 lines $527.45 with no discount (4/9 items eco).",
+          "Detail page quantity: typed 0 → 1, typed 150 → 99, '-' at 1 stays 1. Out-of-stock product: quantity, + and Add to cart are disabled.",
+          "Empty cart: 'The cart is empty. Nothing to display.', cart menu item disappears; still empty after reload.",
+          "Console: every cart load logs repeated TypeError 'reading cart_items' (ET-TS-01-04). Also seen: 401 GET /users/me (logged-out visitor, expected) and aborted google-analytics requests (environment noise).",
+          "Mobile 390x844 cart: Slip Joint Pliers 1 × $9.17 = $9.17, values correct. Layout judged only from values, since screenshots are not visible to me.",
+          "End: cart emptied, viewport set back to desktop."
+        ],
+        "looked_solid": [
+          "Toast and badge growth for single add, repeated add and add with qty 3 / typed qty 12",
+          "Line price = unit × qty and sum of lines, checked by hand for all combinations",
+          "Unit price matches between list, detail and cart for 5 products",
+          "Clamping qty 0 / negative / >99 in both cart and detail",
+          "Delete line and delete all lines, empty-state message",
+          "Cart persists across navigation, back button and reload",
+          "Double-click Add to cart is consistent: 2 adds, badge +2",
+          "Out-of-stock add is disabled",
+          "$ formatting with a thousands comma ($1,400.85)"
+        ],
+        "not_explored": [
+          "Opening the cart in a second tab: the tool has no new-tab action. Only same-tab direct URL and reload were checked",
+          "Product with a very long name: none found on page 1 of the list",
+          "Eco discount rounding at half-cent edge values, and the exact threshold rule",
+          "Mobile layout visual check: screenshots are not visible to me"
+        ],
+        "stopped_before": [],
+        "next_sessions": [
+          "ET-TS-01 on the with-bugs build: same products and quantities, compare against the reference values above (173.53, 201.83, 1,546.08, 478.26 with discount, 527.45)",
+          "Eco-discount rule: clarify with the PO and add it to the story (ET-TS-01-03)",
+          "ET-TS-02 checkout steps: check that the totals carry over from the cart"
+        ],
+        "confidence": "High"
+      },
+      "result": "ended"
+    }
+  ]
+}

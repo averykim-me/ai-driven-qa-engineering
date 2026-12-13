@@ -1,0 +1,266 @@
+{
+  "suite": "saucedemo",
+  "generatedAt": "2026-12-09T07:37:59.300Z",
+  "projects": [
+    "standard_user",
+    "problem_user",
+    "error_user",
+    "visual_user"
+  ],
+  "results": [
+    {
+      "id": "SD-1",
+      "title": "Logging in with a valid account opens the product list",
+      "standard_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 4140
+      },
+      "problem_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 800
+      },
+      "error_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 922
+      },
+      "visual_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 959
+      }
+    },
+    {
+      "id": "SD-2",
+      "title": "A locked-out account cannot log in and sees the locked-out message",
+      "standard_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 699
+      }
+    },
+    {
+      "id": "SD-3",
+      "title": "Logging in with an empty username shows the required-field message",
+      "standard_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 710
+      }
+    },
+    {
+      "id": "SD-4",
+      "title": "A wrong password shows the mismatch message",
+      "standard_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 694
+      }
+    },
+    {
+      "id": "SD-5",
+      "title": "Sorting by price low to high lists prices in ascending order",
+      "standard_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 4166
+      },
+      "problem_user": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 986,
+        "error": "Error: expect(received).toEqual(expected) // deep equality / + Received  + 3 / Array [ / +   29.99,"
+      },
+      "error_user": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 1074,
+        "error": "Error: expect(received).toEqual(expected) // deep equality / + Received  + 3 / Array [ / +   29.99,"
+      },
+      "visual_user": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 937,
+        "error": "Error: expect(received).toEqual(expected) // deep equality / + Received  + 3 / Array [ / +   88.84,"
+      }
+    },
+    {
+      "id": "SD-6",
+      "title": "Sorting by name Z to A lists product names in descending order",
+      "standard_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 759
+      },
+      "problem_user": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 1055,
+        "error": "Error: expect(received).toEqual(expected) // deep equality / + Received  + 5 / Array [ / \"Sauce Labs Backpack\","
+      },
+      "error_user": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 1009,
+        "error": "Error: expect(received).toEqual(expected) // deep equality / + Received  + 5 / Array [ / \"Sauce Labs Backpack\","
+      },
+      "visual_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1021
+      }
+    },
+    {
+      "id": "SD-7",
+      "title": "Adding a product sets the cart badge to 1 and changes the button to Remove",
+      "standard_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 812
+      },
+      "problem_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1020
+      },
+      "error_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 877
+      },
+      "visual_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 826
+      }
+    },
+    {
+      "id": "SD-8",
+      "title": "Removing the added product clears the badge and restores the Add to cart button",
+      "standard_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 863
+      },
+      "problem_user": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 11189,
+        "error": "Error: expect(locator).toHaveCount(expected) failed / Locator:  getByTestId('shopping-cart-badge') / Expected: 0 / Received: 1"
+      },
+      "error_user": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 11183,
+        "error": "Error: expect(locator).toHaveCount(expected) failed / Locator:  getByTestId('shopping-cart-badge') / Expected: 0 / Received: 1"
+      },
+      "visual_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 891
+      }
+    },
+    {
+      "id": "SD-9",
+      "title": "The 6 products have 6 different images",
+      "standard_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 719
+      },
+      "problem_user": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 977,
+        "error": "Error: Image sources: /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg, /assets/sl-404-Cq1a9k9X.jpg / expect(received).toBe(expected) // Object.is equality / Expected: 6 / Received: 1"
+      },
+      "error_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 831
+      },
+      "visual_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 998
+      }
+    },
+    {
+      "id": "SD-10",
+      "title": "Continuing with an empty First Name shows the required-field message",
+      "standard_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1057
+      },
+      "problem_user": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 11304,
+        "error": "Error: expect(locator).toContainText(expected) failed / Locator: getByTestId('error') / Expected substring: \"First Name is required\" / Received string:    \"Error: Last Name is required\""
+      },
+      "error_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1104
+      },
+      "visual_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1130
+      }
+    },
+    {
+      "id": "SD-11",
+      "title": "The order overview amounts are correct and the order completes",
+      "standard_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1180
+      },
+      "problem_user": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 11335,
+        "error": "Error: expect(locator).toHaveValue(expected) failed / Locator:  getByTestId('firstName') / Expected: \"QA\" / Received: \"Tester\""
+      },
+      "error_user": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 11350,
+        "error": "Error: expect(locator).toHaveValue(expected) failed / Locator:  getByTestId('lastName') / Expected: \"Tester\" / Received: \"\""
+      },
+      "visual_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1159
+      }
+    },
+    {
+      "id": "SD-12",
+      "title": "Logging out returns to the login page and blocks direct access to the product list",
+      "standard_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1789
+      },
+      "problem_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1859
+      },
+      "error_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1853
+      },
+      "visual_user": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1811
+      }
+    }
+  ]
+}

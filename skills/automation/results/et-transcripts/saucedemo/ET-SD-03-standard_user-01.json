@@ -1,0 +1,1049 @@
+{
+  "sessionId": "ET-SD-03-standard_user-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/\nTitle: Swag Labs\n- text: Swag Labs\n- main:\n  - form \"Login\":\n    - textbox \"Username\"\n    - textbox \"Password\"\n    - button \"Login\"\n  - heading \"Accepted usernames are:\" [level=4]\n  - text: standard_user locked_out_user problem_user performance_glitch_user error_user visual_user\n  - heading \"Password for all users:\" [level=4]\n  - text: secret_sauce"
+    },
+    {
+      "turn": 2,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Username"
+        },
+        "text": "standard_user"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 2,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "secret_sauce"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 2,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 3,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-backpack"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 3,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout-step-one.html"
+      },
+      "result": "Now at https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 4,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/checkout-step-one.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 1 items\": \"1\"\n  - text: \"Checkout: Your Information\"\n- main:\n  - form \"Checkout information\":\n    - textbox \"First Name\"\n    - textbox \"Last Name\"\n    - textbox \"Zip/Postal Code\"\n    - button \"Cancel\"\n    - button \"Continue\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 5,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 5,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='error']"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Error: First Name is required\"}]}"
+    },
+    {
+      "turn": 5,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":4,\"items\":[{\"value\":\"\",\"class\":\"input_error form_input error\"},{\"value\":\"\",\"class\":\"input_error form_input error\"},{\"value\":\"\",\"class\":\"input_error form_input error\"},{\"value\":\"Continue\",\"class\":\"submit-button btn btn_primary cart_button btn_action\"}]}"
+    },
+    {
+      "turn": 6,
+      "tool": "screenshot",
+      "input": {
+        "label": "step-one-all-empty-baseline"
+      },
+      "result": "Saved ET-SD-03-standard_user-01_01_step-one-all-empty-baseline.png. The next finding you log will be ET-SD-03-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 6,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 6,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 6,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='error']"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Error: Last Name is required\"}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 7,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 7,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='error']"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Error: Postal Code is required\"}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":4,\"items\":[{\"value\":\"Test\",\"class\":\"input_error form_input error\"},{\"value\":\"QA\",\"class\":\"input_error form_input error\"},{\"value\":\"\",\"class\":\"input_error form_input error\"},{\"value\":\"Continue\",\"class\":\"submit-button btn btn_primary cart_button btn_action\"}]}"
+    },
+    {
+      "turn": 8,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='error-button']"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 8,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input, [data-test='error']"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":4,\"items\":[{\"value\":\"Test\",\"class\":\"input_error form_input\"},{\"value\":\"QA\",\"class\":\"input_error form_input\"},{\"value\":\"\",\"class\":\"input_error form_input\"},{\"value\":\"Continue\",\"class\":\"submit-button btn btn_primary cart_button btn_action\"}]}"
+    },
+    {
+      "turn": 9,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": ""
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 9,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 9,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='error']"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Error: First Name is required\"}]}"
+    },
+    {
+      "turn": 10,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 10,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 10,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 10,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 11,
+      "tool": "screenshot",
+      "input": {
+        "label": "spaces-only-accepted-step-two"
+      },
+      "result": "Saved ET-SD-03-standard_user-01_02_spaces-only-accepted-step-two.png. The next finding you log will be ET-SD-03-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 11,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: POST https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN\nconsole.error: Failed to load resource: the server responded with a status of 401 (Unauthorized)\nHTTP 401: POST https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN\nconsole.error: Failed to load resource: the server responded with a status of 401 (Unauthorized)\nHTTP 404: GET https://www.saucedemo.com/checkout-step-one.html\nconsole.error: Failed to load resource: the server responded with a status of 404 ()"
+    },
+    {
+      "turn": 12,
+      "tool": "log_finding",
+      "input": {
+        "variant": "standard_user (baseline; behaviour of the baseline itself)",
+        "area": "Checkout step one – https://www.saucedemo.com/checkout-step-one.html",
+        "title": "Whitespace-only First Name, Last Name and Zip are accepted and checkout moves to step two",
+        "expected": "AC-4.1: \"First Name, Last Name and Zip/Postal Code are all required.\" A value made of spaces only would be expected to count as empty (e.g. \"Error: First Name is required\").",
+        "actual": "With \"   \" (3 spaces) in all three fields, Continue goes to https://www.saucedemo.com/checkout-step-two.html with no error shown.",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.1",
+        "steps": [
+          "Open https://www.saucedemo.com, log in as standard_user / secret_sauce",
+          "Click \"Add to cart\" on Sauce Labs Backpack",
+          "Open the cart, click Checkout",
+          "Type 3 spaces in First Name, 3 spaces in Last Name, 3 spaces in Zip/Postal Code",
+          "Click Continue"
+        ],
+        "evidence": [
+          "ET-SD-03-standard_user-01_02_spaces-only-accepted-step-two.png",
+          "Console: only unrelated HTTP 401 POST events.backtrace.io telemetry"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "once (baseline session)",
+        "notes": "Baseline behaviour: record as reference for variant sessions; variants accepting spaces is not a variant defect. Story does not define whether whitespace counts as a value."
+      },
+      "result": "ET-SD-03-01"
+    },
+    {
+      "turn": 13,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 13,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input.form_input"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"}]}"
+    },
+    {
+      "turn": 14,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "ABC-12 äö"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 14,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "O'Brien-测试 <b>x</b>"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 14,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test123 José"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 14,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input.form_input"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"value\":\"Test123 José\"},{\"value\":\"O'Brien-测试 <b>x</b>\"},{\"value\":\"ABC-12 äö\"}]}"
+    },
+    {
+      "turn": 15,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        }
+      },
+      "result": "Pressed Enter. Focus: nothing (body). URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 15,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/cart.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 1 items\": \"1\"\n  - text: Your Cart\n- main:\n  - text: QTY Description 1\n  - button \"View details for Sauce Labs Backpack\": Sauce Labs Backpack\n  - text: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. $29.99\n  - button \"Remove\"\n  - button \"Continue Shopping\"\n  - button \"Checkout\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 16,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Checkout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 16,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 16,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 16,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 16,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        }
+      },
+      "result": "Pressed Enter. Focus: nothing (body). URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 17,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Checkout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "form button, form input[type=submit]"
+        },
+        "attribute": "type"
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Cancel\",\"type\":null},{\"value\":\"Continue\",\"type\":\"submit\"}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 18,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        }
+      },
+      "result": "Pressed Enter. Focus: nothing (body). URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 18,
+      "tool": "screenshot",
+      "input": {
+        "label": "enter-in-form-lands-on-cart"
+      },
+      "result": "Saved ET-SD-03-standard_user-01_03_enter-in-form-lands-on-cart.png. The next finding you log will be ET-SD-03-02. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 18,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 19,
+      "tool": "log_finding",
+      "input": {
+        "variant": "standard_user (baseline; behaviour of the baseline itself)",
+        "area": "Checkout step one – https://www.saucedemo.com/checkout-step-one.html",
+        "title": "Pressing Enter in any step-one field acts as Cancel and returns to the cart instead of submitting/validating",
+        "expected": "General form expectation (§8 keyboard): Enter in a text field submits the form like the primary \"Continue\" button, i.e. moves to checkout-step-two.html when all fields are filled, or shows \"Error: ... is required\" when not.",
+        "actual": "With First Name \"Test\", Last Name \"QA\", Zip \"12345\" filled, Enter in Zip navigates to https://www.saucedemo.com/cart.html (\"Your Cart\"). With only First Name \"Test\" filled, Enter also goes to cart.html with no validation message. Entered values are lost. Cart (1 item, Sauce Labs Backpack) is kept.",
+        "oracle": "general",
+        "oracle_ref": "",
+        "steps": [
+          "Open https://www.saucedemo.com, log in as standard_user / secret_sauce",
+          "Click \"Add to cart\" on Sauce Labs Backpack, open the cart, click Checkout",
+          "Type First Name \"Test\", Last Name \"QA\", Zip/Postal Code \"12345\"",
+          "With focus in Zip/Postal Code, press Enter"
+        ],
+        "evidence": [
+          "ET-SD-03-standard_user-01_03_enter-in-form-lands-on-cart.png",
+          "No console errors at this step"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes x3 (Enter in Zip twice, Enter in First Name once)",
+        "notes": "[INFERENCE] The Cancel <button> has no type attribute (defaults to submit) and precedes the Continue input[type=submit], so implicit form submission triggers Cancel. Baseline behaviour – reference for variant sessions."
+      },
+      "result": "ET-SD-03-02"
+    },
+    {
+      "turn": 20,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Checkout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 20,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab",
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        }
+      },
+      "result": "Pressed Tab. Focus: input#last-name \"Last Name\". URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 20,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#postal-code \"Zip/Postal Code\". URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 20,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#cancel \"Cancel\". URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 20,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#continue \"continue\". URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 21,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 21,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 21,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "abcde"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 21,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input.form_input"
+        },
+        "attribute": "maxlength"
+      },
+      "result": "{\"count\":3,\"items\":[{\"value\":\"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\",\"maxlength\":null},{\"value\":\"12345\",\"maxlength\":null},{\"value\":\"abcde\",\"maxlength\":null}]}"
+    },
+    {
+      "turn": 22,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 23,
+      "tool": "navigate",
+      "input": {
+        "path": "/cart.html"
+      },
+      "result": "Now at https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 23,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Checkout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 23,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 23,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Cancel"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 23,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".shopping_cart_badge, .inventory_item_name"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"1\"},{\"text\":\"Sauce Labs Backpack\"}]}"
+    },
+    {
+      "turn": 24,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Checkout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input.form_input"
+        },
+        "attribute": "placeholder"
+      },
+      "result": "{\"count\":3,\"items\":[{\"value\":\"\",\"placeholder\":\"First Name\"},{\"value\":\"\",\"placeholder\":\"Last Name\"},{\"value\":\"\",\"placeholder\":\"Zip/Postal Code\"}]}"
+    },
+    {
+      "turn": 25,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 25,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Tst"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 25,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": ""
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 25,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 25,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input.form_input, [data-test='error']"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":4,\"items\":[{\"value\":\"Test\",\"class\":\"input_error form_input error\"},{\"value\":\"\",\"class\":\"input_error form_input error\"},{\"value\":\"\",\"class\":\"input_error form_input error\"},{\"text\":\"Error: First Name is required\",\"class\":null}]}"
+    },
+    {
+      "turn": 26,
+      "tool": "screenshot",
+      "input": {
+        "label": "error-stays-after-fix-all-fields-red"
+      },
+      "result": "Saved ET-SD-03-standard_user-01_04_error-stays-after-fix-all-fields-red.png. The next finding you log will be ET-SD-03-03. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 27,
+      "tool": "log_finding",
+      "input": {
+        "variant": "standard_user (baseline; behaviour of the baseline itself)",
+        "area": "Checkout step one – https://www.saucedemo.com/checkout-step-one.html",
+        "title": "Validation error highlights all three fields, not only the missing one, and stays after the field is fixed",
+        "expected": "General (§8 Messages): an error is tied to the right field and goes away when fixed.",
+        "actual": "After Continue with First Name \"Test\", Last Name \"QA\" and empty Zip, the message is \"Error: Postal Code is required\" but all three inputs get class \"error\" (red highlight), including the filled First Name and Last Name. After Continue with all empty (\"Error: First Name is required\") and then typing \"Test\" into First Name, the message \"Error: First Name is required\" and all red highlights stay until the next Continue or the X button. The X button removes the message and the red highlight on all fields.",
+        "oracle": "general",
+        "oracle_ref": "",
+        "steps": [
+          "Open https://www.saucedemo.com, log in as standard_user / secret_sauce",
+          "Add Sauce Labs Backpack to cart, open the cart, click Checkout",
+          "Click Continue with all fields empty: \"Error: First Name is required\" shown, all three fields red",
+          "Type \"Test\" into First Name: message and red highlights remain",
+          "Type \"QA\" into Last Name, click Continue: \"Error: Postal Code is required\", First Name and Last Name still red"
+        ],
+        "evidence": [
+          "ET-SD-03-standard_user-01_01_step-one-all-empty-baseline.png",
+          "ET-SD-03-standard_user-01_04_error-stays-after-fix-all-fields-red.png"
+        ],
+        "classification": "spec question",
+        "severity": "Trivial",
+        "reproduced": "yes x2",
+        "notes": "Baseline reference behaviour; variants doing the same are not defects. Only one message shown at a time, in order First Name → Last Name → Postal Code."
+      },
+      "result": "ET-SD-03-03"
+    },
+    {
+      "turn": 28,
+      "tool": "set_viewport",
+      "input": {
+        "size": "mobile"
+      },
+      "result": "Viewport is now 390x844."
+    },
+    {
+      "turn": 28,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 28,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/checkout-step-one.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 1 items\": \"1\"\n  - text: \"Checkout: Your Information\"\n- main:\n  - form \"Checkout information\":\n    - textbox \"First Name\": Test\n    - textbox \"Last Name\"\n    - textbox \"Zip/Postal Code\"\n    - alert:\n      - button \"Dismiss error\"\n      - text: \"Error: Last Name is required\"\n    - button \"Cancel\"\n    - button \"Continue\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 29,
+      "tool": "screenshot",
+      "input": {
+        "label": "step-one-mobile-error-baseline"
+      },
+      "result": "Saved ET-SD-03-standard_user-01_05_step-one-mobile-error-baseline.png. The next finding you log will be ET-SD-03-04. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 29,
+      "tool": "set_viewport",
+      "input": {
+        "size": "desktop"
+      },
+      "result": "Viewport is now 1280x720."
+    },
+    {
+      "turn": 29,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 404: GET https://www.saucedemo.com/cart.html\nconsole.error: Failed to load resource: the server responded with a status of 404 ()"
+    },
+    {
+      "turn": 30,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 30,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 30,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 30,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Cancel"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 30,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"1\"}]}"
+    },
+    {
+      "turn": 31,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "Logged in standard_user/secret_sauce, added Sauce Labs Backpack ($29.99), badge 1.",
+          "Reference messages (step one): all empty -> \"Error: First Name is required\"; First only -> \"Error: Last Name is required\"; First+Last -> \"Error: Postal Code is required\"; Last+Zip, First empty -> \"Error: First Name is required\". One message at a time.",
+          "On any error all three inputs get class 'input_error form_input error' (red), filled ones included; X ('Dismiss error', data-test=error-button) removes message and all red highlights. Message does not clear while typing (ET-SD-03-03).",
+          "Spaces-only in all three fields accepted -> checkout-step-two.html (ET-SD-03-01).",
+          "Values stay in their own fields when typed Zip first: First 'Test123 José', Last \"O'Brien-测试 <b>x</b>\", Zip 'ABC-12 äö' read back exactly. No maxlength; 300-char First Name, digits in Last Name '12345', letters in Zip 'abcde' accepted -> step two.",
+          "Enter in any field triggers Cancel -> cart.html, values lost (ET-SD-03-02). Cancel is <button> without type, Continue is input[type=submit].",
+          "Tab order: First Name -> Last Name -> Zip -> Cancel -> Continue.",
+          "Cancel on step one -> cart.html, cart kept (1 item). Re-entering Checkout: fields empty. Browser Back from step two -> step one with fields empty. Cancel on step two -> inventory.html, badge 1.",
+          "Mobile 390x844: form and alert render in order First/Last/Zip/alert/Cancel/Continue (screenshot 05).",
+          "Console: HTTP 401 POST events.backtrace.io (telemetry) and HTTP 404 on direct navigation to /checkout-step-one.html and /cart.html (page still renders; SPA fallback) – environment noise, not findings."
+        ],
+        "looked_solid": [
+          "AC-4.1 First Name message exact",
+          "Last Name and Postal Code have own messages",
+          "AC-4.2 values stay in typed field incl. reordered typing, unicode, HTML-like text",
+          "Type/clear/retype",
+          "Dismiss X button",
+          "Cancel keeps cart",
+          "Tab order",
+          "Mobile layout of form"
+        ],
+        "not_explored": [
+          "Character-by-character keystroke typing (fill used) – worth doing on problem_user for AC-4.2",
+          "Visual pixel comparison of screenshots (images not viewable this session)"
+        ],
+        "stopped_before": [],
+        "next_sessions": [
+          "ET-SD-03 on problem_user, error_user, visual_user using these reference values, with per-key typing in Last Name and Zip",
+          "Checkout step two/Finish with whitespace-only data (ET-SD-05 area)"
+        ],
+        "confidence": "High"
+      },
+      "result": "ended"
+    }
+  ]
+}

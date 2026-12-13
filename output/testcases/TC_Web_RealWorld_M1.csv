@@ -1,0 +1,19 @@
+﻿,,,,,,,,,
+,,,,,,,,,
+,,,,,,,Milestone,M1,
+,,,,,,,Total T.C,7,
+,,,,,,,PASS,0,
+,,,,,,,FAIL,0,
+,,,,,,,N/A,0,
+,,,,,,,N/T,0,
+,,,,,,,Remaining TC,7,
+TC-No,1 Depth,2 Depth,3 Depth,Pre-condition,Test Step,Expect result,Test Result,Jira Link,QA comment
+1,Home,Article list,Menu · Global Feed,Logged out,1. Open Home,The menu has Home · Sign in · Sign up and the Global Feed tab lists at least 1 article preview,,,Basis: US-RW-1 AC-1.1~1.2 / Automation: RW-1
+2,Home,Tags,Select a popular tag,Logged out,1. Click the first tag in Popular Tags,A tab named after the tag is selected and only articles with that tag are listed,,,Basis: US-RW-2 AC-2.1~2.2 / Automation: RW-2
+3,Article,Navigation,Preview → article,Logged out,1. Click the first article preview on Home,Moves to /article/… and the article title equals the preview title,,,Basis: US-RW-3 AC-3.1 / Automation: RW-3
+4,Article,Comments,Logged-out hint,Logged out,"1. Open an article
+2. Check the comment area","""Sign in or sign up to add comments on this article."" is shown instead of the comment box",,,Basis: US-RW-3 AC-3.2 / Automation: RW-4
+5,Login,Input validation,Empty form,Logged out,1. Open the login page,The Sign in button is disabled,,,Basis: US-RW-4 AC-4.1 / Automation: RW-5
+6,Login,Login,Unregistered account,Logged out,"1. Enter an unregistered email and any password
+2. Click Sign in","An error message containing ""invalid"" is shown and the user stays on the login page",,,Basis: US-RW-4 AC-4.2 · wording differs per implementation / Automation: RW-6
+7,Access restriction,Editor,Direct access while logged out,Logged out,1. Go directly to /editor,The editor is not shown,,,Basis: US-RW-5 AC-5.1 · redirect target differs per implementation / Automation: RW-7

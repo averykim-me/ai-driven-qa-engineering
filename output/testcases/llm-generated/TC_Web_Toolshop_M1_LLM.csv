@@ -1,0 +1,152 @@
+﻿,,,,,,,,,
+,,,,,,,,,
+,,,,,,,Milestone,M1,
+,,,,,,,Total T.C,34,
+,,,,,,,PASS,0,
+,,,,,,,FAIL,0,
+,,,,,,,N/A,0,
+,,,,,,,N/T,0,
+,,,,,,,Remaining TC,34,
+TC-No,1 Depth,2 Depth,3 Depth,Pre-condition,Test Step,Expect result,Test Result,Jira Link,QA comment
+1,Home,Product list,9 products with name and price,,"1. Open https://practicesoftwaretesting.com
+2. Count the products on the first page and check each card","1. 9 products are listed
+2. Each product shows a name
+3. Each product shows a price in $0.00 format (e.g. $12.01)",,,Basis: US-TS-1 AC-1.1 / Technique: EP
+2,Home,Top menu,Menu labels and Search button,,"1. Open https://practicesoftwaretesting.com
+2. Read the top menu items and the search button label","1. The top menu reads Home, Categories, Contact, Sign in
+2. The search button reads Search",,,Basis: US-TS-1 AC-1.2 / Technique: EG
+3,Home,Product list,Second page shows the next products,,"1. Open https://practicesoftwaretesting.com
+2. Note the 9 product names on page 1
+3. Click page 2 in the pagination","1. Page 2 shows at most 9 products
+2. None of them repeats a product from page 1
+3. Each has a name and a $0.00-format price",,,Basis: US-TS-1 AC-1.1 / Technique: BVA
+4,Home,Search,Keyword that matches products,,"1. Open https://practicesoftwaretesting.com
+2. Enter Hammer in the search field
+3. Click the [Search] button","1. ""Searched for: Hammer"" is shown
+2. At least 1 product is listed
+3. Every listed product name contains Hammer",,,Basis: US-TS-2 AC-2.1 / Technique: EP
+5,Home,Search,Keyword that matches no product,,"1. Open https://practicesoftwaretesting.com
+2. Enter zzqxv in the search field
+3. Click the [Search] button","1. ""Searched for: zzqxv"" is shown
+2. No product is listed",,,Basis: US-TS-2 AC-2.1 / Technique: EP
+6,Home,Search,Lower-case keyword,,"1. Open https://practicesoftwaretesting.com
+2. Enter hammer in the search field
+3. Click the [Search] button","1. ""Searched for: hammer"" is shown
+2. The same products as the search for Hammer are listed",,,Basis: US-TS-2 AC-2.1 (beyond AC: case handling of keyword is not defined; assumes case-insensitive) / Technique: EG
+7,Home,Search,Script tag in keyword is shown as text,,"1. Open https://practicesoftwaretesting.com
+2. Enter <script>alert(1)</script> in the search field
+3. Click the [Search] button","1. No alert dialog opens
+2. The keyword is shown as plain text after ""Searched for:""
+3. No product is listed",,,"Basis: US-TS-2 (beyond AC: keyword is echoed on screen, so injection risk) / Technique: EG"
+8,Home,Sort,Price (Low - High),,"1. Open https://practicesoftwaretesting.com
+2. Select ""Price (Low - High)"" in the sort dropdown
+3. Read the prices from first to last",Every price is less than or equal to the next one (ascending order),,,Basis: US-TS-2 AC-2.2 / Technique: EP
+9,Home,Sort,Name (A - Z),,"1. Open https://practicesoftwaretesting.com
+2. Select ""Name (A - Z)"" in the sort dropdown
+3. Read the names from first to last",Product names are in ascending alphabetical order (A to Z),,,Basis: US-TS-2 AC-2.3 / Technique: EP
+10,Home,Sort,Sort after search keeps the search result,,"1. Open https://practicesoftwaretesting.com
+2. Search for Hammer
+3. Select ""Price (Low - High)"" in the sort dropdown","1. Only products whose name contains Hammer are listed
+2. Their prices are in ascending order",,,"Basis: US-TS-2 AC-2.1, US-TS-2 AC-2.2 / Technique: DT"
+11,Home,Sort,Price order continues on page 2,,"1. Open https://practicesoftwaretesting.com
+2. Select ""Price (Low - High)""
+3. Note the last price on page 1
+4. Click page 2","1. The first price on page 2 is greater than or equal to the last price on page 1
+2. Prices on page 2 are in ascending order",,,"Basis: US-TS-1 AC-1.1, US-TS-2 AC-2.2 / Technique: BVA"
+12,Product detail,Detail view,Detail matches the picked product,,"1. Open https://practicesoftwaretesting.com
+2. Note the name and price of the first product
+3. Click that product","1. The detail page shows the same product name
+2. The unit price equals the price shown in the list
+3. A description is shown",,,Basis: US-TS-3 AC-3.1 / Technique: UC
+13,Product detail,Quantity,+ increases quantity by 1,,"1. Open https://practicesoftwaretesting.com and click any product
+2. Check the quantity value
+3. Click the [+] button once",The quantity changes from 1 to 2,,,Basis: US-TS-3 AC-3.2 / Technique: UC
+14,Product detail,Quantity,+ clicked three times,,"1. Open https://practicesoftwaretesting.com and click any product
+2. Click the [+] button 3 times",The quantity changes 1 -> 2 -> 3 -> 4 (one step per click),,,Basis: US-TS-3 AC-3.2 / Technique: BVA
+15,Product detail,Quantity,Quantity cannot go below 1,,"1. Open https://practicesoftwaretesting.com and click any product
+2. With quantity 1, try to lower it (click [-] if present, or type 0 in the quantity field)
+3. Click [Add to cart]","The quantity does not go below 1, or 0 is rejected and nothing is added to the cart",,,Basis: US-TS-3 (beyond AC: minimum quantity is not specified) / Technique: BVA
+16,Cart,Add to cart,Add with quantity 1,Cart is empty,"1. Open https://practicesoftwaretesting.com and click any product
+2. Click the [Add to cart] button","1. ""Product added to shopping cart."" is shown
+2. The cart badge shows 1",,,Basis: US-TS-4 AC-4.1 / Technique: UC
+17,Cart,Add to cart,Add with quantity 3,Cart is empty,"1. Open https://practicesoftwaretesting.com and click any product
+2. Click [+] twice so the quantity is 3
+3. Click the [Add to cart] button","1. ""Product added to shopping cart."" is shown
+2. The cart badge shows 3",,,Basis: US-TS-4 AC-4.1 / Technique: EP
+18,Cart,Cart content,Name and quantity as added,Product A added with quantity 2,1. Click the cart icon,"1. The cart shows product A's name
+2. The quantity is 2",,,Basis: US-TS-4 AC-4.2 / Technique: UC
+19,Cart,Cart content,Line price and total for two products,Product A added with quantity 2 and product B with quantity 1,"1. Click the cart icon
+2. Read each line's unit price, quantity and line price, and the total","1. Line price of A = unit price of A x 2
+2. Line price of B = unit price of B x 1
+3. Total = line price of A + line price of B",,,Basis: US-TS-4 AC-4.3 / Technique: UC
+20,Cart,Add to cart,Second product added to non-empty cart,Product A added with quantity 1,"1. Open https://practicesoftwaretesting.com and click product B
+2. Click [+] once so the quantity is 2
+3. Click [Add to cart]","1. ""Product added to shopping cart."" is shown
+2. The cart badge increases from 1 to 3",,,Basis: US-TS-4 AC-4.1 / Technique: ST
+21,Cart,Add to cart,Same product added twice,Cart is empty,"1. Open https://practicesoftwaretesting.com and click product A
+2. Click [Add to cart] (quantity 1)
+3. Click [+] once so the quantity is 2, then click [Add to cart] again
+4. Click the cart icon","1. The cart badge shows 3
+2. The cart shows product A with a total quantity of 3
+3. Line price total for A = unit price x 3",,,"Basis: US-TS-4 AC-4.1, US-TS-4 AC-4.3 (beyond AC: merge rule for repeated adds is not defined) / Technique: EG"
+22,Login,Login success,Correct account moves to My account,Logged out. The correct email and password of the public demo customer account are at hand (do not type any guessed password: the shared account locks after repeated failures),"1. Open https://practicesoftwaretesting.com and click Sign in
+2. Enter the public demo customer email and its correct password
+3. Click the [Login] button","1. The page moves to /account
+2. The title ""My account"" is shown",,,Basis: US-TS-5 AC-5.3 / Technique: UC
+23,Login,Required fields,Email and password both empty,,"1. Open https://practicesoftwaretesting.com and click Sign in
+2. Leave Email and Password empty
+3. Click the [Login] button","1. ""Email is required"" is shown for Email
+2. ""Password is required"" is shown for Password
+3. The page stays on the login page",,,Basis: US-TS-5 AC-5.1 / Technique: DT
+24,Login,Required fields,Only email empty,,"1. Open https://practicesoftwaretesting.com and click Sign in
+2. Leave Email empty and enter Test1234! in Password
+3. Click the [Login] button","1. ""Email is required"" is shown
+2. ""Password is required"" is not shown
+3. The page stays on the login page",,,Basis: US-TS-5 AC-5.1 / Technique: DT
+25,Login,Required fields,Only password empty,,"1. Open https://practicesoftwaretesting.com and click Sign in
+2. Enter nobody-qa-0001@example.com in Email and leave Password empty
+3. Click the [Login] button","1. ""Password is required"" is shown
+2. ""Email is required"" is not shown
+3. The page stays on the login page",,,Basis: US-TS-5 AC-5.1 / Technique: DT
+26,Login,Login failure,Unregistered account,,"1. Open https://practicesoftwaretesting.com and click Sign in
+2. Enter nobody-qa-0001@example.com in Email and Test1234! in Password
+3. Click the [Login] button","1. ""Invalid email or password"" is shown
+2. The page stays on the login page (does not move to /account)",,,Basis: US-TS-5 AC-5.2 / Technique: EP
+27,Login,Login failure,Email without domain,,"1. Open https://practicesoftwaretesting.com and click Sign in
+2. Enter nobody-qa@ in Email and Test1234! in Password
+3. Click the [Login] button","1. The user is not logged in and stays on the login page
+2. An error message about the email is shown",,,Basis: US-TS-5 (beyond AC: email format rule not specified; wording unknown) / Technique: EP
+28,Contact,Required fields,All fields empty,,"1. Open https://practicesoftwaretesting.com and click Contact
+2. Leave all fields empty
+3. Click the [Send] button","1. ""First name is required"" is shown
+2. ""Last name is required"" is shown
+3. ""Email is required"" is shown
+4. ""Subject is required"" is shown
+5. ""Message is required"" is shown
+6. The form is not sent",,,Basis: US-TS-6 AC-6.1 / Technique: DT
+29,Contact,Required fields,Only First name empty,,"1. Open https://practicesoftwaretesting.com and click Contact
+2. Leave First name empty; enter Doe, qa@example.com, pick any Subject, enter Test message
+3. Click the [Send] button","1. Only ""First name is required"" is shown
+2. The form is not sent",,,Basis: US-TS-6 AC-6.1 / Technique: DT
+30,Contact,Required fields,Only Last name empty,,"1. Open https://practicesoftwaretesting.com and click Contact
+2. Leave Last name empty; enter John, qa@example.com, pick any Subject, enter Test message
+3. Click the [Send] button","1. Only ""Last name is required"" is shown
+2. The form is not sent",,,Basis: US-TS-6 AC-6.1 / Technique: DT
+31,Contact,Required fields,Only Email empty,,"1. Open https://practicesoftwaretesting.com and click Contact
+2. Leave Email empty; enter John, Doe, pick any Subject, enter Test message
+3. Click the [Send] button","1. Only ""Email is required"" is shown
+2. The form is not sent",,,Basis: US-TS-6 AC-6.1 / Technique: DT
+32,Contact,Required fields,Only Subject not selected,,"1. Open https://practicesoftwaretesting.com and click Contact
+2. Leave Subject unselected; enter John, Doe, qa@example.com, Test message
+3. Click the [Send] button","1. Only ""Subject is required"" is shown
+2. The form is not sent",,,Basis: US-TS-6 AC-6.1 / Technique: DT
+33,Contact,Required fields,Only Message empty,,"1. Open https://practicesoftwaretesting.com and click Contact
+2. Leave Message empty; enter John, Doe, qa@example.com, pick any Subject
+3. Click the [Send] button","1. Only ""Message is required"" is shown
+2. The form is not sent",,,Basis: US-TS-6 AC-6.1 / Technique: DT
+34,Contact,Required fields,Error clears after filling the field,,"1. Open https://practicesoftwaretesting.com and click Contact
+2. Click [Send] with all fields empty
+3. Enter John in First name (leave the other fields empty; do not complete the form)
+4. Click [Send] again","1. ""First name is required"" is no longer shown
+2. The other 4 required messages are still shown
+3. The form is not sent",,,Basis: US-TS-6 AC-6.1 (beyond AC: error-message clearing is not specified) / Technique: ST

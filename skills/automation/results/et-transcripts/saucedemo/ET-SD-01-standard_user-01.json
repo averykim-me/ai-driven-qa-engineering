@@ -1,0 +1,1556 @@
+{
+  "sessionId": "ET-SD-01-standard_user-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/\nTitle: Swag Labs\n- text: Swag Labs\n- main:\n  - form \"Login\":\n    - textbox \"Username\"\n    - textbox \"Password\"\n    - button \"Login\"\n  - heading \"Accepted usernames are:\" [level=4]\n  - text: standard_user locked_out_user problem_user performance_glitch_user error_user visual_user\n  - heading \"Password for all users:\" [level=4]\n  - text: secret_sauce"
+    },
+    {
+      "turn": 2,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Username"
+        },
+        "text": "standard_user"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 2,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Password"
+        },
+        "text": "secret_sauce"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 2,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 2,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/inventory.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, empty\"\n  - text: Products Name (A to Z)\n  - combobox \"Sort products\":\n    - option \"Name (A to Z)\" [selected]\n    - option \"Name (Z to A)\"\n    - option \"Price (low to high)\"\n    - option \"Price (high to low)\"\n- main:\n  - button \"View details for Sauce Labs Backpack\":\n    - img \"Sauce Labs Backpack\"\n  - button \"View details for Sauce Labs Backpack\": Sauce Labs Backpack\n  - text: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. $29.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Bike Light\":\n    - img \"Sauce Labs Bike Light\"\n  - button \"View details for Sauce Labs Bike Light\": Sauce Labs Bike Light\n  - text: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. $9.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Bolt T-Shirt\":\n    - img \"Sauce Labs Bolt T-Shirt\"\n  - button \"View details for Sauce Labs Bolt T-Shirt\": Sauce Labs Bolt T-Shirt\n  - text: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt. $15.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Fleece Jacket\":\n    - img \"Sauce Labs Fleece Jacket\"\n  - button \"View details for Sauce Labs Fleece Jacket\": Sauce Labs Fleece Jacket\n  - text: It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office. $49.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Onesie\":\n    - img \"Sauce Labs Onesie\"\n  - button \"View details for Sauce Labs Onesie\": Sauce Labs Onesie\n  - text: Rib snap infant onesie for the junior au"
+    },
+    {
+      "turn": 3,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart",
+          "nth": 4
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 3,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Cart"
+        }
+      },
+      "result": "6 elements match the target. Add \"nth\" or make the target more specific.",
+      "error": true
+    },
+    {
+      "turn": 3,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/inventory.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 1 items\": \"1\"\n  - text: Products Name (A to Z)\n  - combobox \"Sort products\":\n    - option \"Name (A to Z)\" [selected]\n    - option \"Name (Z to A)\"\n    - option \"Price (low to high)\"\n    - option \"Price (high to low)\"\n- main:\n  - button \"View details for Sauce Labs Backpack\":\n    - img \"Sauce Labs Backpack\"\n  - button \"View details for Sauce Labs Backpack\": Sauce Labs Backpack\n  - text: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. $29.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Bike Light\":\n    - img \"Sauce Labs Bike Light\"\n  - button \"View details for Sauce Labs Bike Light\": Sauce Labs Bike Light\n  - text: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. $9.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Bolt T-Shirt\":\n    - img \"Sauce Labs Bolt T-Shirt\"\n  - button \"View details for Sauce Labs Bolt T-Shirt\": Sauce Labs Bolt T-Shirt\n  - text: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt. $15.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Fleece Jacket\":\n    - img \"Sauce Labs Fleece Jacket\"\n  - button \"View details for Sauce Labs Fleece Jacket\": Sauce Labs Fleece Jacket\n  - text: It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office. $49.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Onesie\":\n    - img \"Sauce Labs Onesie\"\n  - button \"View details for Sauce Labs Onesie\": Sauce Labs Onesie\n  - text: Rib snap infant onesie for the ju"
+    },
+    {
+      "turn": 4,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".shopping_cart_link"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 4,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/cart.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 1 items\": \"1\"\n  - text: Your Cart\n- main:\n  - text: QTY Description 1\n  - button \"View details for Sauce Labs Onesie\": Sauce Labs Onesie\n  - text: Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel. $7.99\n  - button \"Remove\"\n  - button \"Continue Shopping\"\n  - button \"Checkout\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 5,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Checkout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 5,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/checkout-step-one.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 1 items\": \"1\"\n  - text: \"Checkout: Your Information\"\n- main:\n  - form \"Checkout information\":\n    - textbox \"First Name\"\n    - textbox \"Last Name\"\n    - textbox \"Zip/Postal Code\"\n    - button \"Cancel\"\n    - button \"Continue\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 6,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 6,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 6,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 6,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 6,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/checkout-step-two.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 1 items\": \"1\"\n  - text: \"Checkout: Overview\"\n- main:\n  - text: QTY Description 1\n  - button \"View details for Sauce Labs Onesie\": Sauce Labs Onesie\n  - text: \"Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel. $7.99 Payment Information: SauceCard #31337 Shipping Information: Free Pony Express Delivery! Price Total Item total: $7.99 Tax: $0.64 Total: $8.63\"\n  - button \"Cancel\"\n  - button \"Finish\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 7,
+      "tool": "screenshot",
+      "input": {
+        "label": "ref-overview-onesie-baseline"
+      },
+      "result": "Saved ET-SD-01-standard_user-01_01_ref-overview-onesie-baseline.png. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 7,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: POST https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN\nconsole.error: Failed to load resource: the server responded with a status of 401 (Unauthorized)\nHTTP 401: POST https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN\nconsole.error: Failed to load resource: the server responded with a status of 401 (Unauthorized)\nHTTP 401: POST https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN\nconsole.error: Failed to load resource: the server responded with a status of 401 (Unauthorized)\nHTTP 401: POST https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN\nconsole.error: Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+    },
+    {
+      "turn": 7,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Cancel"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 7,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/inventory.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 1 items\": \"1\"\n  - text: Products Name (A to Z)\n  - combobox \"Sort products\":\n    - option \"Name (A to Z)\" [selected]\n    - option \"Name (Z to A)\"\n    - option \"Price (low to high)\"\n    - option \"Price (high to low)\"\n- main:\n  - button \"View details for Sauce Labs Backpack\":\n    - img \"Sauce Labs Backpack\"\n  - button \"View details for Sauce Labs Backpack\": Sauce Labs Backpack\n  - text: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection. $29.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Bike Light\":\n    - img \"Sauce Labs Bike Light\"\n  - button \"View details for Sauce Labs Bike Light\": Sauce Labs Bike Light\n  - text: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. $9.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Bolt T-Shirt\":\n    - img \"Sauce Labs Bolt T-Shirt\"\n  - button \"View details for Sauce Labs Bolt T-Shirt\": Sauce Labs Bolt T-Shirt\n  - text: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt. $15.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Fleece Jacket\":\n    - img \"Sauce Labs Fleece Jacket\"\n  - button \"View details for Sauce Labs Fleece Jacket\": Sauce Labs Fleece Jacket\n  - text: It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office. $49.99\n  - button \"Add to cart\"\n  - button \"View details for Sauce Labs Onesie\":\n    - img \"Sauce Labs Onesie\"\n  - button \"View details for Sauce Labs Onesie\": Sauce Labs Onesie\n  - text: Rib snap infant onesie for the ju"
+    },
+    {
+      "turn": 8,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout-step-two.html"
+      },
+      "result": "Now at https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 8,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".summary_info, .cart_list"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"QTYDescription 1 Sauce Labs Onesie Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel. $7.99\"},{\"text\":\"Payment Information: SauceCard #31337 Shipping Information: Free Pony Express Delivery! Price Total Item total: $7.99 Tax: $0.64 Total: $8.63 Cancel Finish\"}]}"
+    },
+    {
+      "turn": 9,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 9,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".summary_info"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Payment Information: SauceCard #31337 Shipping Information: Free Pony Express Delivery! Price Total Item total: $7.99 Tax: $0.64 Total: $8.63 Cancel Finish\"}]}"
+    },
+    {
+      "turn": 10,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Finish"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-complete.html"
+    },
+    {
+      "turn": 10,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/checkout-complete.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, empty\"\n  - text: \"Checkout: Complete!\"\n- main:\n  - img \"Pony Express\"\n  - heading \"Thank you for your order!\" [level=2]\n  - text: Your order has been dispatched, and will arrive just as fast as the pony can get there!\n  - button \"Back Home\"\n  - button \"Generate PDF order\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 11,
+      "tool": "screenshot",
+      "input": {
+        "label": "ref-complete-baseline"
+      },
+      "result": "Saved ET-SD-01-standard_user-01_02_ref-complete-baseline.png. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 11,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 11,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/checkout-step-two.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, empty\"\n  - text: \"Checkout: Overview\"\n- main:\n  - text: \"QTY Description Payment Information: SauceCard #31337 Shipping Information: Free Pony Express Delivery! Price Total Item total: $0 Tax: $0.00 Total: $0.00\"\n  - button \"Cancel\"\n  - button \"Finish\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 12,
+      "tool": "screenshot",
+      "input": {
+        "label": "empty-overview-baseline"
+      },
+      "result": "Saved ET-SD-01-standard_user-01_03_empty-overview-baseline.png. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 12,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Finish"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-complete.html"
+    },
+    {
+      "turn": 12,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/checkout-complete.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, empty\"\n  - text: \"Checkout: Complete!\"\n- main:\n  - img \"Pony Express\"\n  - heading \"Thank you for your order!\" [level=2]\n  - text: Your order has been dispatched, and will arrive just as fast as the pony can get there!\n  - button \"Back Home\"\n  - button \"Generate PDF order\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 13,
+      "tool": "screenshot",
+      "input": {
+        "label": "empty-order-complete-baseline"
+      },
+      "result": "Saved ET-SD-01-standard_user-01_04_empty-order-complete-baseline.png. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 13,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Back Home"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 13,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".shopping_cart_link"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 13,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Checkout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 13,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 13,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 13,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 13,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 13,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".summary_info"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Payment Information: SauceCard #31337 Shipping Information: Free Pony Express Delivery! Price Total Item total: $0 Tax: $0.00 Total: $0.00 Cancel Finish\"}]}"
+    },
+    {
+      "turn": 14,
+      "tool": "log_finding",
+      "input": {
+        "variant": "standard_user (baseline); baseline behaviour itself",
+        "area": "Cart → Checkout step one → step two → complete; https://www.saucedemo.com/checkout-step-two.html",
+        "title": "An order with an empty cart can be checked out and finished (\"Thank you for your order!\")",
+        "expected": "General shop expectation: Checkout/Finish is blocked or disabled when the cart is empty. The stories don't say anything about this.",
+        "actual": "With an empty cart (badge \"Cart, empty\"), Checkout opens step one, Continue opens the overview showing \"Item total: $0 Tax: $0.00 Total: $0.00\", and Finish shows \"Thank you for your order!\" / \"Your order has been dispatched, and will arrive just as fast as the pony can get there!\"",
+        "oracle": "general",
+        "oracle_ref": "",
+        "steps": [
+          "Log in as standard_user / secret_sauce",
+          "Leave the cart empty and click the cart icon",
+          "Click Checkout",
+          "Enter First Name 'Test', Last Name 'QA', Zip '12345', click Continue",
+          "Overview shows Item total: $0, Tax: $0.00, Total: $0.00",
+          "Click Finish → 'Thank you for your order!'"
+        ],
+        "evidence": [
+          "ET-SD-01-standard_user-01_03_empty-overview-baseline.png",
+          "ET-SD-01-standard_user-01_04_empty-order-complete-baseline.png",
+          "Console: only HTTP 401 POST https://events.backtrace.io/api/... (telemetry, unrelated)"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes x2 (browser back from complete page → Finish, and the normal flow from the empty cart)",
+        "notes": "This is the as-is baseline behaviour. It is the reference for variant sessions. The same thing happens after pressing browser Back from the complete page: the overview is shown empty and can be finished again. Related: ET-SD-01-02 (the \"$0\" format)."
+      },
+      "result": "finding #1"
+    },
+    {
+      "turn": 15,
+      "tool": "log_finding",
+      "input": {
+        "variant": "standard_user (baseline); baseline behaviour itself",
+        "area": "Checkout step two (overview), empty cart; https://www.saucedemo.com/checkout-step-two.html",
+        "title": "Overview shows \"Item total: $0\" without cents, while Tax and Total show \"$0.00\"",
+        "expected": "Every amount uses the same currency format with two decimals (self-consistency: \"Tax: $0.00\", \"Total: $0.00\", \"Item total: $7.99\")",
+        "actual": "\"Item total: $0 Tax: $0.00 Total: $0.00\"",
+        "oracle": "self-consistency",
+        "oracle_ref": "Tax: $0.00 / Total: $0.00 on the same screen",
+        "steps": [
+          "Log in as standard_user / secret_sauce",
+          "With an empty cart, click the cart icon, then Checkout",
+          "Enter 'Test' / 'QA' / '12345', click Continue",
+          "Read the price total block"
+        ],
+        "evidence": [
+          "ET-SD-01-standard_user-01_03_empty-overview-baseline.png"
+        ],
+        "classification": "spec question",
+        "severity": "Trivial",
+        "reproduced": "yes x2",
+        "notes": "Only reachable with an empty cart (see ET-SD-01-01). Baseline as-is."
+      },
+      "result": "finding #2"
+    },
+    {
+      "turn": 16,
+      "tool": "navigate",
+      "input": {
+        "path": "/inventory.html"
+      },
+      "result": "Now at https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 16,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-fleece-jacket"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 16,
+      "tool": "navigate",
+      "input": {
+        "path": "/cart.html"
+      },
+      "result": "Now at https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 16,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Checkout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 16,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 16,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 16,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 16,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 16,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_list, .summary_info"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"QTYDescription 1 Sauce Labs Fleece Jacket It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office. $49.99\"},{\"text\":\"Payment Information: SauceCard #31337 Shipping Information: Free Pony Express Delivery! Price Total Item total: $49.99 Tax: $4.00 Total: $53.99 Cancel Finish\"}]}"
+    },
+    {
+      "turn": 17,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Cancel"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 17,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-bike-light"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 17,
+      "tool": "navigate",
+      "input": {
+        "path": "/cart.html"
+      },
+      "result": "Now at https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_item"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"1 Sauce Labs Fleece Jacket It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office. $49.99 Remove\"},{\"text\":\"1 Sauce Labs Bike Light A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. $9.99 Remove\"}]}"
+    },
+    {
+      "turn": 17,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Checkout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 17,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 17,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 17,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 17,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_list, .summary_info"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"QTYDescription 1 Sauce Labs Fleece Jacket It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office. $49.99 1 Sauce Labs Bike Light A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. $9.99\"},{\"text\":\"Payment Information: SauceCard #31337 Shipping Information: Free Pony Express Delivery! Price Total Item total: $59.980000000000004 Tax: $4.80 Total: $64.78 Cancel Finish\"}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 18,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".summary_subtotal_label, .summary_tax_label, .summary_total_label"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Item total: $59.980000000000004\"},{\"text\":\"Tax: $4.80\"},{\"text\":\"Total: $64.78\"}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "screenshot",
+      "input": {
+        "label": "float-item-total-baseline"
+      },
+      "result": "Saved ET-SD-01-standard_user-01_05_float-item-total-baseline.png. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 19,
+      "tool": "log_finding",
+      "input": {
+        "variant": "standard_user (baseline); baseline behaviour itself",
+        "area": "Checkout step two (overview); https://www.saucedemo.com/checkout-step-two.html",
+        "title": "Item total shows a floating-point artifact \"$59.980000000000004\" for Fleece Jacket + Bike Light",
+        "expected": "AC-5.1: Item total is the sum of the line prices, $49.99 + $9.99 = \"$59.98\", shown with two decimals like the other amounts on the page (\"Tax: $4.80\", \"Total: $64.78\")",
+        "actual": "\"Item total: $59.980000000000004\" \"Tax: $4.80\" \"Total: $64.78\". Tax (8%) and Total are correct to the cent; only the Item total display is unrounded.",
+        "oracle": "AC",
+        "oracle_ref": "AC-5.1; hand calculation 49.99 + 9.99 = 59.98",
+        "steps": [
+          "Log in as standard_user / secret_sauce",
+          "On /inventory.html click 'Add to cart' for Sauce Labs Fleece Jacket ($49.99), then for Sauce Labs Bike Light ($9.99)",
+          "Click the cart icon, then Checkout",
+          "Enter First Name 'Test', Last Name 'QA', Zip '12345', click Continue",
+          "Read the Item total on the overview"
+        ],
+        "evidence": [
+          "ET-SD-01-standard_user-01_05_float-item-total-baseline.png",
+          "Console: only HTTP 401 POST events.backtrace.io telemetry"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2 (after a reload too)",
+        "notes": "Seen with the baseline account. Per the briefing, a human may reclassify it as a spec question (\"as-is baseline differs from the story\"). [INFERENCE] The sum is a raw JS float with no toFixed(2). Tax and Total look formatted. The amount is correct to the cent, only the display is wrong. Variant sessions should use the same cart to compare."
+      },
+      "result": "finding #3"
+    },
+    {
+      "turn": 20,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Finish"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-complete.html"
+    },
+    {
+      "turn": 20,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Back Home"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 20,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".shopping_cart_link, .btn_inventory"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"},{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-backpack"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-bike-light"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-bolt-t-shirt"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-fleece-jacket"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-onesie"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[id='add-to-cart-test.allthethings()-t-shirt-(red)']"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 21,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"6\"}]}"
+    },
+    {
+      "turn": 22,
+      "tool": "navigate",
+      "input": {
+        "path": "/cart.html"
+      },
+      "result": "Now at https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 22,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_item .inventory_item_name, .cart_item .inventory_item_price, .cart_item .cart_quantity"
+        }
+      },
+      "result": "{\"count\":18,\"items\":[{\"text\":\"1\"},{\"text\":\"Sauce Labs Backpack\"},{\"text\":\"$29.99\"},{\"text\":\"1\"},{\"text\":\"Sauce Labs Bike Light\"},{\"text\":\"$9.99\"},{\"text\":\"1\"},{\"text\":\"Sauce Labs Bolt T-Shirt\"},{\"text\":\"$15.99\"},{\"text\":\"1\"},{\"text\":\"Sauce Labs Fleece Jacket\"},{\"text\":\"$49.99\"},{\"text\":\"1\"},{\"text\":\"Sauce Labs Onesie\"},{\"text\":\"$7.99\"},{\"text\":\"1\"},{\"text\":\"Test.allTheThings() T-Shirt (Red)\"},{\"text\":\"$15.99\"}]}"
+    },
+    {
+      "turn": 22,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Checkout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 22,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 22,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 22,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 22,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 22,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_item .inventory_item_name, .cart_item .inventory_item_price, .cart_item .cart_quantity, .summary_subtotal_label, .summary_tax_label, .summary_total_label"
+        }
+      },
+      "result": "{\"count\":21,\"items\":[{\"text\":\"1\"},{\"text\":\"Sauce Labs Backpack\"},{\"text\":\"$29.99\"},{\"text\":\"1\"},{\"text\":\"Sauce Labs Bike Light\"},{\"text\":\"$9.99\"},{\"text\":\"1\"},{\"text\":\"Sauce Labs Bolt T-Shirt\"},{\"text\":\"$15.99\"},{\"text\":\"1\"},{\"text\":\"Sauce Labs Fleece Jacket\"},{\"text\":\"$49.99\"},{\"text\":\"1\"},{\"text\":\"Sauce Labs Onesie\"},{\"text\":\"$7.99\"},{\"text\":\"1\"},{\"text\":\"Test.allTheThings() T-Shirt (Red)\"},{\"text\":\"$15.99\"},{\"text\":\"Item total: $129.94\"},{\"text\":\"Tax: $10.40\"},{\"text\":\"Total: $140.34\"}]}"
+    },
+    {
+      "turn": 23,
+      "tool": "screenshot",
+      "input": {
+        "label": "ref-overview-all6-baseline"
+      },
+      "result": "Saved ET-SD-01-standard_user-01_06_ref-overview-all6-baseline.png. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 23,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout-step-one.html"
+      },
+      "result": "Now at https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 23,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Cancel"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 23,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#remove-sauce-labs-fleece-jacket"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 23,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#remove-sauce-labs-backpack"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 23,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 23,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/checkout-step-one.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 4 items\": \"4\"\n  - text: \"Checkout: Your Information\"\n- main:\n  - form \"Checkout information\":\n    - textbox \"First Name\"\n    - textbox \"Last Name\"\n    - textbox \"Zip/Postal Code\"\n    - button \"Cancel\"\n    - button \"Continue\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 24,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 24,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 24,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 24,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_item .inventory_item_name, .cart_item .inventory_item_price, .summary_subtotal_label, .summary_tax_label, .summary_total_label"
+        }
+      },
+      "result": "{\"count\":11,\"items\":[{\"text\":\"Sauce Labs Bike Light\"},{\"text\":\"$9.99\"},{\"text\":\"Sauce Labs Bolt T-Shirt\"},{\"text\":\"$15.99\"},{\"text\":\"Sauce Labs Onesie\"},{\"text\":\"$7.99\"},{\"text\":\"Test.allTheThings() T-Shirt (Red)\"},{\"text\":\"$15.99\"},{\"text\":\"Item total: $49.96\"},{\"text\":\"Tax: $4.00\"},{\"text\":\"Total: $53.96\"}]}"
+    },
+    {
+      "turn": 25,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Finish"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-complete.html"
+    },
+    {
+      "turn": 25,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Generate PDF order"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-complete.html"
+    },
+    {
+      "turn": 25,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/checkout-complete.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, empty\"\n  - text: \"Checkout: Complete!\"\n- main:\n  - img \"Pony Express\"\n  - heading \"Thank you for your order!\" [level=2]\n  - text: Your order has been dispatched, and will arrive just as fast as the pony can get there!\n  - button \"Back Home\"\n  - button \"Generate PDF order\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 25,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 404: GET https://www.saucedemo.com/checkout-step-two.html\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 404: GET https://www.saucedemo.com/checkout-step-two.html\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 404: GET https://www.saucedemo.com/inventory.html\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 404: GET https://www.saucedemo.com/cart.html\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 404: GET https://www.saucedemo.com/cart.html\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 404: GET https://www.saucedemo.com/checkout-step-two.html\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 404: GET https://www.saucedemo.com/cart.html\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 404: GET https://www.saucedemo.com/checkout-step-one.html\nconsole.error: Failed to load resource: the server responded with a status of 404 ()"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Back Home"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-backpack"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-bike-light"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".shopping_cart_link"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Checkout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 26,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 26,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 26,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 26,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_item .inventory_item_name, .cart_item .inventory_item_price, .summary_subtotal_label, .summary_tax_label, .summary_total_label"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"Sauce Labs Backpack\"},{\"text\":\"$29.99\"},{\"text\":\"Sauce Labs Bike Light\"},{\"text\":\"$9.99\"},{\"text\":\"Item total: $39.98\"},{\"text\":\"Tax: $3.20\"},{\"text\":\"Total: $43.18\"}]}"
+    },
+    {
+      "turn": 27,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "View details for Sauce Labs Bike Light"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory-item.html?id=0"
+    },
+    {
+      "turn": 27,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/inventory-item.html?id=0\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 2 items\": \"2\"\n  - button \"Back to products\"\n- main:\n  - img \"Sauce Labs Bike Light\"\n  - text: Sauce Labs Bike Light A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included. $9.99\n  - button \"Remove\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 28,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Back to products"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 28,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#add-to-cart-sauce-labs-fleece-jacket"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 28,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout-step-two.html"
+      },
+      "result": "Now at https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 28,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".cart_item .inventory_item_name, .summary_subtotal_label, .summary_tax_label, .summary_total_label"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"Sauce Labs Backpack\"},{\"text\":\"Sauce Labs Bike Light\"},{\"text\":\"Sauce Labs Fleece Jacket\"},{\"text\":\"Item total: $89.97\"},{\"text\":\"Tax: $7.20\"},{\"text\":\"Total: $97.17\"}]}"
+    },
+    {
+      "turn": 29,
+      "tool": "set_viewport",
+      "input": {
+        "size": "mobile"
+      },
+      "result": "Viewport is now 390x844."
+    },
+    {
+      "turn": 29,
+      "tool": "screenshot",
+      "input": {
+        "label": "overview-mobile-baseline",
+        "full_page": true
+      },
+      "result": "Saved ET-SD-01-standard_user-01_07_overview-mobile-baseline.png. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 29,
+      "tool": "set_viewport",
+      "input": {
+        "size": "desktop"
+      },
+      "result": "Viewport is now 1280x720."
+    },
+    {
+      "turn": 29,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 30,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout-complete.html"
+      },
+      "result": "Now at https://www.saucedemo.com/checkout-complete.html"
+    },
+    {
+      "turn": 30,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://www.saucedemo.com/checkout-complete.html\nTitle: Swag Labs\n- banner:\n  - button \"Open Menu\"\n  - img \"Open Menu\"\n  - text: Swag Labs\n  - button \"Cart, 3 items\": \"3\"\n  - text: \"Checkout: Complete!\"\n- main:\n  - img \"Pony Express\"\n  - heading \"Thank you for your order!\" [level=2]\n  - text: Your order has been dispatched, and will arrive just as fast as the pony can get there!\n  - button \"Back Home\"\n- contentinfo:\n  - list:\n    - listitem:\n      - link \"X\":\n        - /url: https://x.com/saucelabs\n    - listitem:\n      - link \"Facebook\":\n        - /url: https://www.facebook.com/saucelabs\n    - listitem:\n      - link \"LinkedIn\":\n        - /url: https://www.linkedin.com/company/sauce-labs/\n  - text: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy"
+    },
+    {
+      "turn": 31,
+      "tool": "screenshot",
+      "input": {
+        "label": "complete-direct-url-cart3-baseline"
+      },
+      "result": "Saved ET-SD-01-standard_user-01_08_complete-direct-url-cart3-baseline.png. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 31,
+      "tool": "log_finding",
+      "input": {
+        "variant": "standard_user (baseline); baseline behaviour itself",
+        "area": "Checkout complete; https://www.saucedemo.com/checkout-complete.html (opened directly)",
+        "title": "Opening /checkout-complete.html directly shows \"Thank you for your order!\" while the cart still holds 3 items, and the \"Generate PDF order\" button is missing",
+        "expected": "Self-consistency with the normal Finish flow: after Finish the cart badge shows \"Cart, empty\" and the page has \"Back Home\" + \"Generate PDF order\". A general shop expectation is that the order-complete page can't be reached without placing an order.",
+        "actual": "Direct URL access renders \"Checkout: Complete!\", \"Thank you for your order!\", \"Your order has been dispatched, and will arrive just as fast as the pony can get there!\". The cart badge stays \"3\" (Cart, 3 items) and only the \"Back Home\" button is shown.",
+        "oracle": "self-consistency",
+        "oracle_ref": "Complete page after Finish: badge \"Cart, empty\"; buttons \"Back Home\", \"Generate PDF order\"",
+        "steps": [
+          "Log in as standard_user / secret_sauce",
+          "On /inventory.html add Sauce Labs Backpack, Sauce Labs Bike Light and Sauce Labs Fleece Jacket (badge 3)",
+          "Type https://www.saucedemo.com/checkout-complete.html in the address bar and open it",
+          "Read the heading, the cart badge and the buttons"
+        ],
+        "evidence": [
+          "ET-SD-01-standard_user-01_08_complete-direct-url-cart3-baseline.png",
+          "ET-SD-01-standard_user-01_02_ref-complete-baseline.png (normal Finish page, for comparison)"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "once only",
+        "notes": "Baseline as-is. Related: ET-SD-01-01 (empty-cart order can be finished). Opening an inner page directly gives an HTTP 404 document response (e.g. GET /checkout-step-two.html 404), but the SPA still renders the page. That seems to be how the host works and is the same on every page, so it is noted as environment, not as a finding."
+      },
+      "result": "finding #4"
+    },
+    {
+      "turn": 32,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Back Home"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/inventory.html"
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".shopping_cart_badge"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"3\"}]}"
+    },
+    {
+      "turn": 33,
+      "tool": "navigate",
+      "input": {
+        "path": "/cart.html"
+      },
+      "result": "Now at https://www.saucedemo.com/cart.html"
+    },
+    {
+      "turn": 33,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Checkout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 33,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "First Name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 33,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Last Name"
+        },
+        "text": "QA"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 33,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Zip/Postal Code"
+        },
+        "text": "12345"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 33,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Continue"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-two.html"
+    },
+    {
+      "turn": 33,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 33,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"Continue\"}]}"
+    },
+    {
+      "turn": 34,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Open Menu"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 34,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Reset App State"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/checkout-step-one.html"
+    },
+    {
+      "turn": 34,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Logout"
+        }
+      },
+      "result": "Clicked. URL: https://www.saucedemo.com/"
+    },
+    {
+      "turn": 35,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "Baseline session, standard_user. List prices: Backpack $29.99, Bike Light $9.99, Bolt T-Shirt $15.99, Fleece Jacket $49.99, Onesie $7.99, Test.allTheThings() T-Shirt (Red) $15.99",
+          "Payment info 'SauceCard #31337'; shipping 'Free Pony Express Delivery!'. Tax is 8% of the item total, rounded to the cent",
+          "Reference carts: Onesie: Item total $7.99 / Tax $0.64 / Total $8.63. Fleece: $49.99 / $4.00 / $53.99. Fleece+Bike Light: Item total '$59.980000000000004' / $4.80 / $64.78 (ET-SD-01-03). Backpack+Bike Light: $39.98 / $3.20 / $43.18. Backpack+Bike+Fleece: $89.97 / $7.20 / $97.17. All 6: $129.94 / $10.40 / $140.34. Bike+Bolt+Onesie+Red (after removing 2 in the cart mid-flow): $49.96 / $4.00 / $53.96",
+          "List, cart and overview names, prices and qty matched in every cart. The overview item link opens the matching detail page (Bike Light id=0)",
+          "Cancel on the overview goes to /inventory.html and keeps the cart. Reloading the overview keeps the values. Direct URL to step two skips step one and shows the cart",
+          "Finish shows 'Thank you for your order!' and 'Your order has been dispatched, and will arrive just as fast as the pony can get there!', with buttons Back Home + Generate PDF order. The badge clears. Back Home shows all 6 'Add to cart'",
+          "Browser Back from the complete page shows an empty overview ($0 / $0.00 / $0.00), which can be finished again (ET-SD-01-01/02)",
+          "Direct /checkout-complete.html with 3 items shows the thank-you page, keeps the badge at 3 and has no PDF button (ET-SD-01-04)",
+          "Browser Back from the overview to step one clears the form fields",
+          "Console: HTTP 401 POST events.backtrace.io telemetry on every page, and HTTP 404 document responses when inner pages are loaded directly or reloaded (the SPA still renders). Treated as environment",
+          "Reset App State and Logout were done at the end"
+        ],
+        "looked_solid": [
+          "AC-5.1 sum correct to the cent for carts of 1, 2, 3, 4 and 6 items (display issue only for Fleece+Bike Light)",
+          "AC-5.2 Total = Item total + Tax in every cart; tax a steady 8%",
+          "AC-5.3 Thank-you message",
+          "Cart cleared after Finish; buttons reset after Back Home",
+          "Cancel from overview keeps the cart",
+          "Removing items after step one: the overview reflects the new cart",
+          "Reloading the overview",
+          "Overview at mobile viewport (screenshot only, not checked visually)"
+        ],
+        "not_explored": [
+          "The result of 'Generate PDF order': no visible change on the page, and no download could be checked with these tools",
+          "A visual check of the screenshots (images were not visible to the agent)",
+          "Other 2-item combinations for float artifacts (only 2 combinations of 2 items tried)"
+        ],
+        "stopped_before": [],
+        "next_sessions": [
+          "ET-SD-01 on problem_user, error_user, visual_user with the same carts (Onesie, Fleece, Fleece+Bike Light, all 6), comparing with the reference values above",
+          "A short session on the Generate PDF order feature (not in the stories) to check what it produces"
+        ],
+        "confidence": "High"
+      },
+      "result": "ended"
+    }
+  ]
+}

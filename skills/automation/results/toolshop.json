@@ -1,0 +1,184 @@
+{
+  "suite": "toolshop",
+  "generatedAt": "2026-12-09T07:40:20.287Z",
+  "projects": [
+    "normal",
+    "with-bugs"
+  ],
+  "results": [
+    {
+      "id": "TS-1",
+      "title": "Home lists 9 products, each with a name and a price",
+      "normal": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 3203
+      },
+      "with-bugs": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 2625
+      }
+    },
+    {
+      "id": "TS-2",
+      "title": "The top menu reads Home · Categories · Contact · Sign in",
+      "normal": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 3119
+      },
+      "with-bugs": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 22905,
+        "error": "Error: expect(locator).toHaveText(expected) failed / Locator:  getByTestId('nav-contact') / Expected: \"Contact\" / Received: \"Contakt\""
+      }
+    },
+    {
+      "id": "TS-3",
+      "title": "Searching for Hammer lists only products with Hammer in the name",
+      "normal": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 4605
+      },
+      "with-bugs": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 4037
+      }
+    },
+    {
+      "id": "TS-4",
+      "title": "Sorting by price low to high lists prices in ascending order",
+      "normal": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 13754
+      },
+      "with-bugs": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 4370,
+        "error": "Error: expect(received).toEqual(expected) // deep equality / + Received  + 8 / Array [ / 125.23,"
+      }
+    },
+    {
+      "id": "TS-5",
+      "title": "Sorting by name A - Z lists product names in ascending order",
+      "normal": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 13664
+      },
+      "with-bugs": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 4373,
+        "error": "Error: expect(received).toEqual(expected) // deep equality / + Received  + 8 / Array [ / \"Wood Saw\","
+      }
+    },
+    {
+      "id": "TS-6",
+      "title": "The product detail shows the name, price and description of the product picked from the list",
+      "normal": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 4172
+      },
+      "with-bugs": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 3420
+      }
+    },
+    {
+      "id": "TS-7",
+      "title": "Adding with quantity 2 shows the added message and sets the cart badge to 2",
+      "normal": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 4989
+      },
+      "with-bugs": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 13956,
+        "error": "Error: expect(locator).toHaveValue(expected) failed / Locator:  getByTestId('quantity') / Expected: \"2\" / Received: \"1\""
+      }
+    },
+    {
+      "id": "TS-8",
+      "title": "The cart line price is unit price × quantity and matches the total",
+      "normal": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 9732
+      },
+      "with-bugs": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 4054,
+        "error": "Error: Quantity in cart / expect(received).toBe(expected) // Object.is equality / Expected: 2 / Received: 1"
+      }
+    },
+    {
+      "id": "TS-9",
+      "title": "Logging in with empty email and password shows a required-field message for each",
+      "normal": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 2643
+      },
+      "with-bugs": {
+        "status": "FAIL",
+        "attempts": 2,
+        "durationMs": 21844,
+        "error": "Error: expect(locator).toHaveText(expected) failed / Locator: getByTestId('email-error') / Expected: \"Email is required\" / Error: element(s) not found"
+      }
+    },
+    {
+      "id": "TS-10",
+      "title": "Logging in with an unregistered account shows the failure message and does not log in",
+      "normal": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 3280
+      },
+      "with-bugs": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 2818
+      }
+    },
+    {
+      "id": "TS-11",
+      "title": "Sending an empty contact form shows all 5 required-field messages",
+      "normal": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 3234
+      },
+      "with-bugs": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 2901
+      }
+    },
+    {
+      "id": "TS-12",
+      "title": "Logging in with the public customer account opens My account",
+      "normal": {
+        "status": "N/T",
+        "attempts": 1,
+        "durationMs": 2333
+      },
+      "with-bugs": {
+        "status": "N/T",
+        "attempts": 1,
+        "durationMs": 1551
+      }
+    }
+  ]
+}

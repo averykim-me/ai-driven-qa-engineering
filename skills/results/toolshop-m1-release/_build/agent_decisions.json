@@ -1,0 +1,45 @@
+{
+ "_note": "QA owner's classification of agent-vs-Playwright mismatches. Keys: <env>:<TC>. Classes: bug (script missed) / not a bug / improvement / agent error / interpretation.",
+ "rc:33": {
+  "class": "bug — script missed",
+  "by": "QA owner",
+  "date": "2026-12-12",
+  "note": "CLS 0.94 on Home; the Playwright check passed. TSBUG-10 reclassified to Risk — record only (2026-12-12)."
+ },
+ "rc:36": {
+  "class": "bug — script missed",
+  "by": "QA owner",
+  "date": "2026-12-12",
+  "note": "Sort result reversed (TSBUG-07); the script checked only the response time."
+ },
+ "rc:42": {
+  "class": "bug — agent missed",
+  "by": "QA owner",
+  "date": "2026-12-12",
+  "note": "The agent saw 9 unrelated products but judged PASS because no error was shown. TSBUG-06 stays Risk — record only."
+ },
+ "rc:45": {
+  "class": "improvement",
+  "by": "QA owner",
+  "date": "2026-12-12",
+  "note": "Unknown product id shows no not-found message (empty related-products block); nothing sensitive exposed."
+ },
+ "live:33": {
+  "class": "bug — script missed",
+  "by": "QA owner",
+  "date": "2026-12-12",
+  "note": "Home CLS 0.26 on LIVE (limit 0.1); Playwright passed. Existing on LIVE: noted on TSBUG-15."
+ },
+ "live:39": {
+  "class": "agent error",
+  "by": "QA owner",
+  "date": "2026-12-12",
+  "note": "The agent read Chrome's \"307 Internal Redirect\" (HSTS, browser-side) as a server redirect. The server itself does not redirect http (OBS-01)."
+ },
+ "live:45": {
+  "class": "bug — script missed",
+  "by": "QA owner",
+  "date": "2026-12-12",
+  "note": "LIVE footer shows \"v2.5 | Built 2026-11-26 | Angular 20.0.5\" → TSBUG-35 (LIVE only)."
+ }
+}

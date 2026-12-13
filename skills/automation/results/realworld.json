@@ -1,0 +1,108 @@
+{
+  "suite": "realworld",
+  "generatedAt": "2026-12-09T08:02:14.063Z",
+  "projects": [
+    "angular-demo",
+    "bondar-academy"
+  ],
+  "results": [
+    {
+      "id": "RW-1",
+      "title": "Home shows the Home · Sign in · Sign up menu and the Global Feed article list",
+      "bondar-academy": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1457
+      },
+      "angular-demo": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 3165
+      }
+    },
+    {
+      "id": "RW-2",
+      "title": "Clicking a popular tag selects the tab for that tag and lists only articles with the tag",
+      "bondar-academy": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 2375
+      },
+      "angular-demo": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 4168
+      }
+    },
+    {
+      "id": "RW-3",
+      "title": "Clicking an article preview opens the article with the same title",
+      "bondar-academy": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 3487
+      },
+      "angular-demo": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 4430
+      }
+    },
+    {
+      "id": "RW-4",
+      "title": "A logged-out article page shows a sign-in hint instead of the comment box",
+      "bondar-academy": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 2712
+      },
+      "angular-demo": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 4502
+      }
+    },
+    {
+      "id": "RW-5",
+      "title": "The Sign in button is disabled while the login form is empty",
+      "bondar-academy": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 1195
+      },
+      "angular-demo": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 2799
+      }
+    },
+    {
+      "id": "RW-6",
+      "title": "Logging in with an unregistered account shows an error and stays on the login page",
+      "bondar-academy": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 2072
+      },
+      "angular-demo": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 4057
+      }
+    },
+    {
+      "id": "RW-7",
+      "title": "Opening the editor (/editor) directly while logged out does not show the editor",
+      "bondar-academy": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 925
+      },
+      "angular-demo": {
+        "status": "PASS",
+        "attempts": 1,
+        "durationMs": 2612
+      }
+    }
+  ]
+}

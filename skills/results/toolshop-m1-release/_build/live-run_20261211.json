@@ -1,0 +1,2220 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "<repo>\\skills\\automation\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config=playwright.config.toolshop-m1.ts",
+      "--project=live-chrome"
+    ],
+    "configFile": "<repo>\\skills\\automation\\playwright.config.toolshop-m1.ts",
+    "rootDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "rc-chrome",
+        "name": "rc-chrome",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "rc-safari",
+        "name": "rc-safari",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "rc-android",
+        "name": "rc-android",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "rc-ios",
+        "name": "rc-ios",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "live-chrome",
+        "name": "live-chrome",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report-toolshop-m1"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../results/toolshop-m1-release/_build/last-run.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "01-functional.spec.ts",
+      "file": "01-functional.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Product list",
+          "file": "01-functional.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-1: Home lists 9 products, each with a name and a price",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4141,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:50:21.968Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-f55f2fc6d87cdf4958b3",
+              "file": "01-functional.spec.ts",
+              "line": 11,
+              "column": 7
+            },
+            {
+              "title": "TC-2: Page 2 shows the next products without repeating page 1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6129,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:50:26.430Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-196c6e607566faf658e8",
+              "file": "01-functional.spec.ts",
+              "line": 17,
+              "column": 7
+            },
+            {
+              "title": "TC-3: The menu reads Home · Categories · Contact · Sign in and the search button reads Search",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3534,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:50:32.575Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-f8813fc40a49955c1d3b",
+              "file": "01-functional.spec.ts",
+              "line": 28,
+              "column": 7
+            },
+            {
+              "title": "TC-4: Searching for Hammer lists only products with Hammer in the name",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5259,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:50:36.123Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-d6dbcc99ed9808bccc66",
+              "file": "01-functional.spec.ts",
+              "line": 37,
+              "column": 7
+            },
+            {
+              "title": "TC-5: A keyword that matches no product lists no product",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5009,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:50:41.402Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-2f0af88523085dde273f",
+              "file": "01-functional.spec.ts",
+              "line": 44,
+              "column": 7
+            },
+            {
+              "title": "TC-6: A lower-case keyword lists the same products as the capitalised one",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5603,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:50:46.436Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-bcd898a964e60c8df007",
+              "file": "01-functional.spec.ts",
+              "line": 50,
+              "column": 7
+            },
+            {
+              "title": "TC-7: Sorting by price low to high lists prices in ascending order",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14189,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:50:52.059Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-c14f21ea67edcea07fe4",
+              "file": "01-functional.spec.ts",
+              "line": 58,
+              "column": 7
+            },
+            {
+              "title": "TC-8: Sorting by name A - Z lists names in ascending order",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14541,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:51:06.263Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-5c9018d324d2b710189c",
+              "file": "01-functional.spec.ts",
+              "line": 64,
+              "column": 7
+            },
+            {
+              "title": "TC-9: Sorting after a search keeps the search result",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16248,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:51:20.818Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-5ea984dd649cb0f081d9",
+              "file": "01-functional.spec.ts",
+              "line": 70,
+              "column": 7
+            },
+            {
+              "title": "TC-10: Price order continues from page 1 to page 2",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17465,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:51:37.088Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-1b79d25d3d5aaa16f49e",
+              "file": "01-functional.spec.ts",
+              "line": 80,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Product detail",
+          "file": "01-functional.spec.ts",
+          "line": 91,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-11: The detail shows name, unit price and description of the picked product",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4970,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:51:54.574Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-daca07733a7115dfff94",
+              "file": "01-functional.spec.ts",
+              "line": 94,
+              "column": 7
+            },
+            {
+              "title": "TC-12: The detail matches the product picked from the list",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4635,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:51:59.571Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-a39106ce4b8d8559945f",
+              "file": "01-functional.spec.ts",
+              "line": 101,
+              "column": 7
+            },
+            {
+              "title": "TC-13: Each click on + increases the quantity by 1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5142,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:04.225Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-f536737437a360b01d05",
+              "file": "01-functional.spec.ts",
+              "line": 108,
+              "column": 7
+            },
+            {
+              "title": "TC-14: The quantity cannot go below 1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6493,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:09.383Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-cf36c04b86f0ed276624",
+              "file": "01-functional.spec.ts",
+              "line": 117,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Cart",
+          "file": "01-functional.spec.ts",
+          "line": 131,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-15: Adding with quantity 2 shows the message and sets the badge to 2",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6440,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:15.888Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-8db5bfc6d0c4c0f9de39",
+              "file": "01-functional.spec.ts",
+              "line": 134,
+              "column": 7
+            },
+            {
+              "title": "TC-16: Adding a second product to a non-empty cart increases the badge by its quantity",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10066,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:22.343Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-0d3f6a8ddbe0f91caeb2",
+              "file": "01-functional.spec.ts",
+              "line": 143,
+              "column": 7
+            },
+            {
+              "title": "TC-17: Adding the same product twice merges into one line",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13200,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:32.424Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-a916352f4563c007a3a2",
+              "file": "01-functional.spec.ts",
+              "line": 155,
+              "column": 7
+            },
+            {
+              "title": "TC-18: Line price is unit price × quantity and equals the total",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7930,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:45.639Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-8574cabab914d5f7239a",
+              "file": "01-functional.spec.ts",
+              "line": 170,
+              "column": 7
+            },
+            {
+              "title": "TC-19: With two products the total is the sum of the line prices",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11808,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:53.583Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-377b7c804c8b2bc028c3",
+              "file": "01-functional.spec.ts",
+              "line": 184,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Login",
+          "file": "01-functional.spec.ts",
+          "line": 206,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-20: Empty email and password each show a required message",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3356,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:53:05.409Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-c0c533a1d7e630498308",
+              "file": "01-functional.spec.ts",
+              "line": 212,
+              "column": 7
+            },
+            {
+              "title": "TC-21: Only email empty shows only the email message",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3365,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:53:08.781Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-b7ea97169232b383f1d1",
+              "file": "01-functional.spec.ts",
+              "line": 218,
+              "column": 7
+            },
+            {
+              "title": "TC-22: Only password empty shows only the password message",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3323,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:53:12.158Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-37da6520fbadaef1d01b",
+              "file": "01-functional.spec.ts",
+              "line": 226,
+              "column": 7
+            },
+            {
+              "title": "TC-23: An unregistered account shows the failure message and stays on login",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3792,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:53:15.504Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-896b04326917789e2d49",
+              "file": "01-functional.spec.ts",
+              "line": 234,
+              "column": 7
+            },
+            {
+              "title": "TC-24: The public customer account opens My account",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4456,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:53:19.312Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-721938afc67de0bfbf24",
+              "file": "01-functional.spec.ts",
+              "line": 242,
+              "column": 7
+            },
+            {
+              "title": "TC-25: An email without a domain shows the format message and does not log in",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3264,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:53:23.781Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-581c42191543ee0c7241",
+              "file": "01-functional.spec.ts",
+              "line": 256,
+              "column": 7
+            }
+          ]
+        },
+        {
+          "title": "Contact",
+          "file": "01-functional.spec.ts",
+          "line": 275,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-26: Sending an empty form shows all 5 required messages",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3770,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:53:27.057Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-56434f5356ebfc2d274a",
+              "file": "01-functional.spec.ts",
+              "line": 281,
+              "column": 7
+            },
+            {
+              "title": "TC-27: Only first-name empty shows only its required message and is not sent",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4637,
+                      "error": {
+                        "message": "Error: Send guard: the form tried to send\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"POST https://api.practicesoftwaretesting.com/messages\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: Send guard: the form tried to send\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"POST https://api.practicesoftwaretesting.com/messages\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts:297:72",
+                        "location": {
+                          "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts",
+                          "column": 72,
+                          "line": 297
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 295 |\u001b[39m       \u001b[36mawait\u001b[39m ts\u001b[33m.\u001b[39mt(\u001b[32m'contact-submit'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 296 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m1500\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 297 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(blockedWrites\u001b[33m,\u001b[39m \u001b[32m'Send guard: the form tried to send'\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 298 |\u001b[39m       \u001b[36mawait\u001b[39m expect(ts\u001b[33m.\u001b[39merrors())\u001b[33m.\u001b[39mtoHaveText([\u001b[33mREQUIRED\u001b[39m[empty]])\u001b[33m;\u001b[39m\n \u001b[90m 299 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 300 |\u001b[39m   }\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts",
+                            "column": 72,
+                            "line": 297
+                          },
+                          "message": "Error: Send guard: the form tried to send\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"POST https://api.practicesoftwaretesting.com/messages\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  295 |       await ts.t('contact-submit').click();\n  296 |       await page.waitForTimeout(1500);\n> 297 |       expect.soft(blockedWrites, 'Send guard: the form tried to send').toEqual([]);\n      |                                                                        ^\n  298 |       await expect(ts.errors()).toHaveText([REQUIRED[empty]]);\n  299 |     });\n  300 |   }\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts:297:72"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:53:30.841Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Contact-TC-2-3a299-red-message-and-is-not-sent-live-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Contact-TC-2-3a299-red-message-and-is-not-sent-live-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Contact-TC-2-3a299-red-message-and-is-not-sent-live-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts",
+                        "column": 72,
+                        "line": 297
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-bcf1eb13a9028fd1089e",
+              "file": "01-functional.spec.ts",
+              "line": 289,
+              "column": 9
+            },
+            {
+              "title": "TC-28: Only last-name empty shows only its required message and is not sent",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5418,
+                      "error": {
+                        "message": "Error: Send guard: the form tried to send\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"POST https://api.practicesoftwaretesting.com/messages\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: Send guard: the form tried to send\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"POST https://api.practicesoftwaretesting.com/messages\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts:297:72",
+                        "location": {
+                          "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts",
+                          "column": 72,
+                          "line": 297
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 295 |\u001b[39m       \u001b[36mawait\u001b[39m ts\u001b[33m.\u001b[39mt(\u001b[32m'contact-submit'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 296 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m1500\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 297 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(blockedWrites\u001b[33m,\u001b[39m \u001b[32m'Send guard: the form tried to send'\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 298 |\u001b[39m       \u001b[36mawait\u001b[39m expect(ts\u001b[33m.\u001b[39merrors())\u001b[33m.\u001b[39mtoHaveText([\u001b[33mREQUIRED\u001b[39m[empty]])\u001b[33m;\u001b[39m\n \u001b[90m 299 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 300 |\u001b[39m   }\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts",
+                            "column": 72,
+                            "line": 297
+                          },
+                          "message": "Error: Send guard: the form tried to send\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"POST https://api.practicesoftwaretesting.com/messages\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  295 |       await ts.t('contact-submit').click();\n  296 |       await page.waitForTimeout(1500);\n> 297 |       expect.soft(blockedWrites, 'Send guard: the form tried to send').toEqual([]);\n      |                                                                        ^\n  298 |       await expect(ts.errors()).toHaveText([REQUIRED[empty]]);\n  299 |     });\n  300 |   }\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts:297:72"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:53:36.865Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Contact-TC-2-635c8-red-message-and-is-not-sent-live-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Contact-TC-2-635c8-red-message-and-is-not-sent-live-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Contact-TC-2-635c8-red-message-and-is-not-sent-live-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts",
+                        "column": 72,
+                        "line": 297
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-735d13df2ba6ea050fae",
+              "file": "01-functional.spec.ts",
+              "line": 289,
+              "column": 9
+            },
+            {
+              "title": "TC-29: Only email empty shows only its required message and is not sent",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 5757,
+                      "error": {
+                        "message": "Error: Send guard: the form tried to send\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"POST https://api.practicesoftwaretesting.com/messages\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: Send guard: the form tried to send\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"POST https://api.practicesoftwaretesting.com/messages\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts:297:72",
+                        "location": {
+                          "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts",
+                          "column": 72,
+                          "line": 297
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 295 |\u001b[39m       \u001b[36mawait\u001b[39m ts\u001b[33m.\u001b[39mt(\u001b[32m'contact-submit'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 296 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m1500\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 297 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(blockedWrites\u001b[33m,\u001b[39m \u001b[32m'Send guard: the form tried to send'\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 298 |\u001b[39m       \u001b[36mawait\u001b[39m expect(ts\u001b[33m.\u001b[39merrors())\u001b[33m.\u001b[39mtoHaveText([\u001b[33mREQUIRED\u001b[39m[empty]])\u001b[33m;\u001b[39m\n \u001b[90m 299 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 300 |\u001b[39m   }\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts",
+                            "column": 72,
+                            "line": 297
+                          },
+                          "message": "Error: Send guard: the form tried to send\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"POST https://api.practicesoftwaretesting.com/messages\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  295 |       await ts.t('contact-submit').click();\n  296 |       await page.waitForTimeout(1500);\n> 297 |       expect.soft(blockedWrites, 'Send guard: the form tried to send').toEqual([]);\n      |                                                                        ^\n  298 |       await expect(ts.errors()).toHaveText([REQUIRED[empty]]);\n  299 |     });\n  300 |   }\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts:297:72"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:53:43.734Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Contact-TC-2-25396-red-message-and-is-not-sent-live-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Contact-TC-2-25396-red-message-and-is-not-sent-live-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Contact-TC-2-25396-red-message-and-is-not-sent-live-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts",
+                        "column": 72,
+                        "line": 297
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-91ab69d35a95a21acfbf",
+              "file": "01-functional.spec.ts",
+              "line": 289,
+              "column": 9
+            },
+            {
+              "title": "TC-30: Only subject empty shows only its required message and is not sent",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5268,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:53:50.949Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-a833bb6ba557cb08ce0a",
+              "file": "01-functional.spec.ts",
+              "line": 289,
+              "column": 9
+            },
+            {
+              "title": "TC-31: Only message empty shows only its required message and is not sent",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5161,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:53:56.545Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-1e8fa3e53229dde67cdf",
+              "file": "01-functional.spec.ts",
+              "line": 289,
+              "column": 9
+            },
+            {
+              "title": "TC-32: A filled field clears its error; the others stay",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5821,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:54:01.721Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-4dfd49c7184f08b54401",
+              "file": "01-functional.spec.ts",
+              "line": 302,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02-performance.spec.ts",
+      "file": "02-performance.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Performance",
+          "file": "02-performance.spec.ts",
+          "line": 92,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-33: Home loads with LCP ≤ 2.5 s and CLS ≤ 0.1",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "measurement",
+                      "description": "home: {\"lcp\":2480,\"cls\":0.25833333333333336,\"runs\":[{\"lcp\":2736,\"cls\":0.25833333333333336},{\"lcp\":2480,\"cls\":0.25833333333333336},{\"lcp\":2036,\"cls\":0.047507670720418296}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 17237,
+                      "error": {
+                        "message": "Error: CLS (median of 3)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0.1\u001b[39m\nReceived:    \u001b[31m0.25833333333333336\u001b[39m",
+                        "stack": "Error: CLS (median of 3)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0.1\u001b[39m\nReceived:    \u001b[31m0.25833333333333336\u001b[39m\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts:100:65",
+                        "location": {
+                          "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts",
+                          "column": 65,
+                          "line": 100
+                        },
+                        "snippet": "\u001b[0m \u001b[90m  98 |\u001b[39m     test\u001b[33m.\u001b[39mskip(r\u001b[33m.\u001b[39mlcp \u001b[33m===\u001b[39m \u001b[36mnull\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'N/A: this browser engine does not expose LCP'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m  99 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mlcp\u001b[33m!\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'LCP (ms, median of 3)'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m2500\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 100 |\u001b[39m     \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mcls \u001b[33m!==\u001b[39m \u001b[36mnull\u001b[39m) expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mcls\u001b[33m,\u001b[39m \u001b[32m'CLS (median of 3)'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m0.1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 101 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 102 |\u001b[39m\n \u001b[90m 103 |\u001b[39m   test(\u001b[32m'TC-34: Product detail loads with LCP ≤ 2.5 s and CLS ≤ 0.1'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ browser\u001b[33m,\u001b[39m build\u001b[33m,\u001b[39m ts }) \u001b[33m=>\u001b[39m {\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts",
+                            "column": 65,
+                            "line": 100
+                          },
+                          "message": "Error: CLS (median of 3)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0.1\u001b[39m\nReceived:    \u001b[31m0.25833333333333336\u001b[39m\n\n   98 |     test.skip(r.lcp === null, 'N/A: this browser engine does not expose LCP');\n   99 |     expect.soft(r.lcp!, 'LCP (ms, median of 3)').toBeLessThanOrEqual(2500);\n> 100 |     if (r.cls !== null) expect.soft(r.cls, 'CLS (median of 3)').toBeLessThanOrEqual(0.1);\n      |                                                                 ^\n  101 |   });\n  102 |\n  103 |   test('TC-34: Product detail loads with LCP ≤ 2.5 s and CLS ≤ 0.1', async ({ browser, build, ts }) => {\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts:100:65"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:50:21.968Z",
+                      "annotations": [
+                        {
+                          "type": "measurement",
+                          "description": "home: {\"lcp\":2480,\"cls\":0.25833333333333336,\"runs\":[{\"lcp\":2736,\"cls\":0.25833333333333336},{\"lcp\":2480,\"cls\":0.25833333333333336},{\"lcp\":2036,\"cls\":0.047507670720418296}]}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\02-performance-Performance-fead5-h-LCP-≤-2-5-s-and-CLS-≤-0-1-live-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\02-performance-Performance-fead5-h-LCP-≤-2-5-s-and-CLS-≤-0-1-live-chrome\\test-failed-2.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\02-performance-Performance-fead5-h-LCP-≤-2-5-s-and-CLS-≤-0-1-live-chrome\\test-failed-3.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "<repo>\\skills\\automation\\test-results\\02-performance-Performance-fead5-h-LCP-≤-2-5-s-and-CLS-≤-0-1-live-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "<repo>\\skills\\automation\\test-results\\02-performance-Performance-fead5-h-LCP-≤-2-5-s-and-CLS-≤-0-1-live-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts",
+                        "column": 65,
+                        "line": 100
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "7773b707b8490ea607da-129223d1de396f49fd78",
+              "file": "02-performance.spec.ts",
+              "line": 95,
+              "column": 7
+            },
+            {
+              "title": "TC-34: Product detail loads with LCP ≤ 2.5 s and CLS ≤ 0.1",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "measurement",
+                      "description": "detail: {\"path\":\"/product/01M9JPF5YD8FTA45VKZVNR7AKQ\",\"lcp\":3380,\"cls\":0.6514627731641134,\"runs\":[{\"lcp\":2792,\"cls\":0.32261772044499715},{\"lcp\":3424,\"cls\":0.669257098250919},{\"lcp\":3380,\"cls\":0.6514627731641134}]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 22225,
+                      "error": {
+                        "message": "Error: LCP (ms, median of 3)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m2500\u001b[39m\nReceived:    \u001b[31m3380\u001b[39m",
+                        "stack": "Error: LCP (ms, median of 3)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m2500\u001b[39m\nReceived:    \u001b[31m3380\u001b[39m\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts:111:50",
+                        "location": {
+                          "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts",
+                          "column": 50,
+                          "line": 111
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 109 |\u001b[39m     note(\u001b[32m'detail'\u001b[39m\u001b[33m,\u001b[39m { path\u001b[33m,\u001b[39m \u001b[33m...\u001b[39mr })\u001b[33m;\u001b[39m\n \u001b[90m 110 |\u001b[39m     test\u001b[33m.\u001b[39mskip(r\u001b[33m.\u001b[39mlcp \u001b[33m===\u001b[39m \u001b[36mnull\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'N/A: this browser engine does not expose LCP'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 111 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mlcp\u001b[33m!\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'LCP (ms, median of 3)'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m2500\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 112 |\u001b[39m     \u001b[36mif\u001b[39m (r\u001b[33m.\u001b[39mcls \u001b[33m!==\u001b[39m \u001b[36mnull\u001b[39m) expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mcls\u001b[33m,\u001b[39m \u001b[32m'CLS (median of 3)'\u001b[39m)\u001b[33m.\u001b[39mtoBeLessThanOrEqual(\u001b[35m0.1\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 113 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 114 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts",
+                            "column": 50,
+                            "line": 111
+                          },
+                          "message": "Error: LCP (ms, median of 3)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m2500\u001b[39m\nReceived:    \u001b[31m3380\u001b[39m\n\n  109 |     note('detail', { path, ...r });\n  110 |     test.skip(r.lcp === null, 'N/A: this browser engine does not expose LCP');\n> 111 |     expect.soft(r.lcp!, 'LCP (ms, median of 3)').toBeLessThanOrEqual(2500);\n      |                                                  ^\n  112 |     if (r.cls !== null) expect.soft(r.cls, 'CLS (median of 3)').toBeLessThanOrEqual(0.1);\n  113 |   });\n  114 |\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts:111:50"
+                        },
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts",
+                            "column": 65,
+                            "line": 112
+                          },
+                          "message": "Error: CLS (median of 3)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeLessThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: <= \u001b[32m0.1\u001b[39m\nReceived:    \u001b[31m0.6514627731641134\u001b[39m\n\n  110 |     test.skip(r.lcp === null, 'N/A: this browser engine does not expose LCP');\n  111 |     expect.soft(r.lcp!, 'LCP (ms, median of 3)').toBeLessThanOrEqual(2500);\n> 112 |     if (r.cls !== null) expect.soft(r.cls, 'CLS (median of 3)').toBeLessThanOrEqual(0.1);\n      |                                                                 ^\n  113 |   });\n  114 |\n  115 |   test('TC-35: Search results are shown within 2 s', async ({ browser, build }) => {\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts:112:65"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:50:41.222Z",
+                      "annotations": [
+                        {
+                          "type": "measurement",
+                          "description": "detail: {\"path\":\"/product/01M9JPF5YD8FTA45VKZVNR7AKQ\",\"lcp\":3380,\"cls\":0.6514627731641134,\"runs\":[{\"lcp\":2792,\"cls\":0.32261772044499715},{\"lcp\":3424,\"cls\":0.669257098250919},{\"lcp\":3380,\"cls\":0.6514627731641134}]}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\02-performance-Performance-e5e9a-h-LCP-≤-2-5-s-and-CLS-≤-0-1-live-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\02-performance-Performance-e5e9a-h-LCP-≤-2-5-s-and-CLS-≤-0-1-live-chrome\\test-failed-2.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\02-performance-Performance-e5e9a-h-LCP-≤-2-5-s-and-CLS-≤-0-1-live-chrome\\test-failed-3.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\02-performance-Performance-e5e9a-h-LCP-≤-2-5-s-and-CLS-≤-0-1-live-chrome\\test-failed-4.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "<repo>\\skills\\automation\\test-results\\02-performance-Performance-e5e9a-h-LCP-≤-2-5-s-and-CLS-≤-0-1-live-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "<repo>\\skills\\automation\\test-results\\02-performance-Performance-e5e9a-h-LCP-≤-2-5-s-and-CLS-≤-0-1-live-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts",
+                        "column": 50,
+                        "line": 111
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "7773b707b8490ea607da-c18a5c0037efe27a8ae2",
+              "file": "02-performance.spec.ts",
+              "line": 103,
+              "column": 7
+            },
+            {
+              "title": "TC-35: Search results are shown within 2 s",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "measurement",
+                      "description": "search: {\"median\":874,\"runs\":[880,871,874]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 17267,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:51:06.144Z",
+                      "annotations": [
+                        {
+                          "type": "measurement",
+                          "description": "search: {\"median\":874,\"runs\":[880,871,874]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "7773b707b8490ea607da-fc9dbc898a75966a2344",
+              "file": "02-performance.spec.ts",
+              "line": 115,
+              "column": 7
+            },
+            {
+              "title": "TC-36: The sorted list is shown within 2 s",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "measurement",
+                      "description": "sort: {\"median\":708,\"runs\":[728,618,708]}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 14832,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:51:23.744Z",
+                      "annotations": [
+                        {
+                          "type": "measurement",
+                          "description": "sort: {\"median\":708,\"runs\":[728,618,708]}"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "7773b707b8490ea607da-9d96bbf2577a81e44e8d",
+              "file": "02-performance.spec.ts",
+              "line": 121,
+              "column": 7
+            },
+            {
+              "title": "TC-37: Add to cart and opening the cart each respond within 2 s",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "measurement",
+                      "description": "add-to-cart: [1448,1429,1402]"
+                    },
+                    {
+                      "type": "measurement",
+                      "description": "open-cart: [2423,1422,1419]"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 25603,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:51:38.590Z",
+                      "annotations": [
+                        {
+                          "type": "measurement",
+                          "description": "add-to-cart: [1448,1429,1402]"
+                        },
+                        {
+                          "type": "measurement",
+                          "description": "open-cart: [2423,1422,1419]"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "7773b707b8490ea607da-a13059dc8aa2ec2c00e3",
+              "file": "02-performance.spec.ts",
+              "line": 127,
+              "column": 7
+            },
+            {
+              "title": "TC-38: No RC measurement is more than 20% worse than LIVE",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 180000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "N/A: comparison runs on the RC projects only",
+                      "location": {
+                        "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts",
+                        "line": 153,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 1,
+                      "status": "skipped",
+                      "duration": 1,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:04.208Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "description": "N/A: comparison runs on the RC projects only",
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\02-performance.spec.ts",
+                            "line": 153,
+                            "column": 10
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "7773b707b8490ea607da-17522eb54beb84f81d16",
+              "file": "02-performance.spec.ts",
+              "line": 152,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03-security.spec.ts",
+      "file": "03-security.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Security",
+          "file": "03-security.spec.ts",
+          "line": 13,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-39: http redirects to https and there is no mixed content",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 3863,
+                      "error": {
+                        "message": "Error: Final URL is https\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/^https:\\/\\//\u001b[39m\nReceived string:  \u001b[31m\"http://practicesoftwaretesting.com/\"\u001b[39m",
+                        "stack": "Error: Final URL is https\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/^https:\\/\\//\u001b[39m\nReceived string:  \u001b[31m\"http://practicesoftwaretesting.com/\"\u001b[39m\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts:21:51",
+                        "location": {
+                          "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                          "column": 51,
+                          "line": 21
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 19 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m`http://${host}/`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByTestId(\u001b[32m'product-name'\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mwaitFor()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(page\u001b[33m.\u001b[39murl()\u001b[33m,\u001b[39m \u001b[32m'Final URL is https'\u001b[39m)\u001b[33m.\u001b[39mtoMatch(\u001b[35m/^https:\\/\\//\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m     expect(mixed\u001b[33m,\u001b[39m \u001b[32m'Mixed-content warnings'\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                            "column": 51,
+                            "line": 21
+                          },
+                          "message": "Error: Final URL is https\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/^https:\\/\\//\u001b[39m\nReceived string:  \u001b[31m\"http://practicesoftwaretesting.com/\"\u001b[39m\n\n  19 |     await page.goto(`http://${host}/`);\n  20 |     await page.getByTestId('product-name').first().waitFor();\n> 21 |     expect.soft(page.url(), 'Final URL is https').toMatch(/^https:\\/\\//);\n     |                                                   ^\n  22 |     expect(mixed, 'Mixed-content warnings').toEqual([]);\n  23 |   });\n  24 |\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts:21:51"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:04.236Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\03-security-Security-TC-39-df5aa-d-there-is-no-mixed-content-live-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "<repo>\\skills\\automation\\test-results\\03-security-Security-TC-39-df5aa-d-there-is-no-mixed-content-live-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "<repo>\\skills\\automation\\test-results\\03-security-Security-TC-39-df5aa-d-there-is-no-mixed-content-live-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                        "column": 51,
+                        "line": 21
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0a5b88fbdfc8f25b13c7-f7744a24030234b13f7f",
+              "file": "03-security.spec.ts",
+              "line": 14,
+              "column": 7
+            },
+            {
+              "title": "TC-40: Security response headers are present",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "measurement",
+                      "description": "{\"page\":{\"hsts\":false,\"csp\":false,\"nosniff\":false,\"frame\":false,\"name\":\"page\"},\"api\":{\"hsts\":false,\"csp\":false,\"nosniff\":false,\"frame\":false,\"name\":\"api\"}}"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 3842,
+                      "error": {
+                        "message": "Error: page: Strict-Transport-Security\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: page: Strict-Transport-Security\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts:43:67",
+                        "location": {
+                          "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                          "column": 67,
+                          "line": 43
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 41 |\u001b[39m     test\u001b[33m.\u001b[39minfo()\u001b[33m.\u001b[39mannotations\u001b[33m.\u001b[39mpush({ type\u001b[33m:\u001b[39m \u001b[32m'measurement'\u001b[39m\u001b[33m,\u001b[39m description\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({ page\u001b[33m:\u001b[39m page_\u001b[33m,\u001b[39m api\u001b[33m:\u001b[39m api_ }) })\u001b[33m;\u001b[39m\n \u001b[90m 42 |\u001b[39m     \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m r \u001b[36mof\u001b[39m [page_\u001b[33m,\u001b[39m api_]\u001b[33m.\u001b[39mfilter(\u001b[33mBoolean\u001b[39m) \u001b[36mas\u001b[39m \u001b[33mReturnType\u001b[39m\u001b[33m<\u001b[39m\u001b[36mtypeof\u001b[39m report\u001b[33m>\u001b[39m[]) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 43 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mhsts\u001b[33m,\u001b[39m \u001b[32m`${r.name}: Strict-Transport-Security`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 44 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mcsp\u001b[33m,\u001b[39m \u001b[32m`${r.name}: Content-Security-Policy`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 45 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mnosniff\u001b[33m,\u001b[39m \u001b[32m`${r.name}: X-Content-Type-Options: nosniff`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 46 |\u001b[39m       expect\u001b[33m.\u001b[39msoft(r\u001b[33m.\u001b[39mframe\u001b[33m,\u001b[39m \u001b[32m`${r.name}: X-Frame-Options or CSP frame-ancestors`\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                            "column": 67,
+                            "line": 43
+                          },
+                          "message": "Error: page: Strict-Transport-Security\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  41 |     test.info().annotations.push({ type: 'measurement', description: JSON.stringify({ page: page_, api: api_ }) });\n  42 |     for (const r of [page_, api_].filter(Boolean) as ReturnType<typeof report>[]) {\n> 43 |       expect.soft(r.hsts, `${r.name}: Strict-Transport-Security`).toBe(true);\n     |                                                                   ^\n  44 |       expect.soft(r.csp, `${r.name}: Content-Security-Policy`).toBe(true);\n  45 |       expect.soft(r.nosniff, `${r.name}: X-Content-Type-Options: nosniff`).toBe(true);\n  46 |       expect.soft(r.frame, `${r.name}: X-Frame-Options or CSP frame-ancestors`).toBe(true);\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts:43:67"
+                        },
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                            "column": 64,
+                            "line": 44
+                          },
+                          "message": "Error: page: Content-Security-Policy\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  42 |     for (const r of [page_, api_].filter(Boolean) as ReturnType<typeof report>[]) {\n  43 |       expect.soft(r.hsts, `${r.name}: Strict-Transport-Security`).toBe(true);\n> 44 |       expect.soft(r.csp, `${r.name}: Content-Security-Policy`).toBe(true);\n     |                                                                ^\n  45 |       expect.soft(r.nosniff, `${r.name}: X-Content-Type-Options: nosniff`).toBe(true);\n  46 |       expect.soft(r.frame, `${r.name}: X-Frame-Options or CSP frame-ancestors`).toBe(true);\n  47 |     }\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts:44:64"
+                        },
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                            "column": 76,
+                            "line": 45
+                          },
+                          "message": "Error: page: X-Content-Type-Options: nosniff\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  43 |       expect.soft(r.hsts, `${r.name}: Strict-Transport-Security`).toBe(true);\n  44 |       expect.soft(r.csp, `${r.name}: Content-Security-Policy`).toBe(true);\n> 45 |       expect.soft(r.nosniff, `${r.name}: X-Content-Type-Options: nosniff`).toBe(true);\n     |                                                                            ^\n  46 |       expect.soft(r.frame, `${r.name}: X-Frame-Options or CSP frame-ancestors`).toBe(true);\n  47 |     }\n  48 |   });\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts:45:76"
+                        },
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                            "column": 81,
+                            "line": 46
+                          },
+                          "message": "Error: page: X-Frame-Options or CSP frame-ancestors\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  44 |       expect.soft(r.csp, `${r.name}: Content-Security-Policy`).toBe(true);\n  45 |       expect.soft(r.nosniff, `${r.name}: X-Content-Type-Options: nosniff`).toBe(true);\n> 46 |       expect.soft(r.frame, `${r.name}: X-Frame-Options or CSP frame-ancestors`).toBe(true);\n     |                                                                                 ^\n  47 |     }\n  48 |   });\n  49 |\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts:46:81"
+                        },
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                            "column": 67,
+                            "line": 43
+                          },
+                          "message": "Error: api: Strict-Transport-Security\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  41 |     test.info().annotations.push({ type: 'measurement', description: JSON.stringify({ page: page_, api: api_ }) });\n  42 |     for (const r of [page_, api_].filter(Boolean) as ReturnType<typeof report>[]) {\n> 43 |       expect.soft(r.hsts, `${r.name}: Strict-Transport-Security`).toBe(true);\n     |                                                                   ^\n  44 |       expect.soft(r.csp, `${r.name}: Content-Security-Policy`).toBe(true);\n  45 |       expect.soft(r.nosniff, `${r.name}: X-Content-Type-Options: nosniff`).toBe(true);\n  46 |       expect.soft(r.frame, `${r.name}: X-Frame-Options or CSP frame-ancestors`).toBe(true);\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts:43:67"
+                        },
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                            "column": 64,
+                            "line": 44
+                          },
+                          "message": "Error: api: Content-Security-Policy\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  42 |     for (const r of [page_, api_].filter(Boolean) as ReturnType<typeof report>[]) {\n  43 |       expect.soft(r.hsts, `${r.name}: Strict-Transport-Security`).toBe(true);\n> 44 |       expect.soft(r.csp, `${r.name}: Content-Security-Policy`).toBe(true);\n     |                                                                ^\n  45 |       expect.soft(r.nosniff, `${r.name}: X-Content-Type-Options: nosniff`).toBe(true);\n  46 |       expect.soft(r.frame, `${r.name}: X-Frame-Options or CSP frame-ancestors`).toBe(true);\n  47 |     }\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts:44:64"
+                        },
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                            "column": 76,
+                            "line": 45
+                          },
+                          "message": "Error: api: X-Content-Type-Options: nosniff\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  43 |       expect.soft(r.hsts, `${r.name}: Strict-Transport-Security`).toBe(true);\n  44 |       expect.soft(r.csp, `${r.name}: Content-Security-Policy`).toBe(true);\n> 45 |       expect.soft(r.nosniff, `${r.name}: X-Content-Type-Options: nosniff`).toBe(true);\n     |                                                                            ^\n  46 |       expect.soft(r.frame, `${r.name}: X-Frame-Options or CSP frame-ancestors`).toBe(true);\n  47 |     }\n  48 |   });\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts:45:76"
+                        },
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                            "column": 81,
+                            "line": 46
+                          },
+                          "message": "Error: api: X-Frame-Options or CSP frame-ancestors\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\n  44 |       expect.soft(r.csp, `${r.name}: Content-Security-Policy`).toBe(true);\n  45 |       expect.soft(r.nosniff, `${r.name}: X-Content-Type-Options: nosniff`).toBe(true);\n> 46 |       expect.soft(r.frame, `${r.name}: X-Frame-Options or CSP frame-ancestors`).toBe(true);\n     |                                                                                 ^\n  47 |     }\n  48 |   });\n  49 |\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts:46:81"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:09.283Z",
+                      "annotations": [
+                        {
+                          "type": "measurement",
+                          "description": "{\"page\":{\"hsts\":false,\"csp\":false,\"nosniff\":false,\"frame\":false,\"name\":\"page\"},\"api\":{\"hsts\":false,\"csp\":false,\"nosniff\":false,\"frame\":false,\"name\":\"api\"}}"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\03-security-Security-TC-40-317ef-esponse-headers-are-present-live-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "<repo>\\skills\\automation\\test-results\\03-security-Security-TC-40-317ef-esponse-headers-are-present-live-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "<repo>\\skills\\automation\\test-results\\03-security-Security-TC-40-317ef-esponse-headers-are-present-live-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "<repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\03-security.spec.ts",
+                        "column": 67,
+                        "line": 43
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "0a5b88fbdfc8f25b13c7-76fc3dce4bb41162c147",
+              "file": "03-security.spec.ts",
+              "line": 25,
+              "column": 7
+            },
+            {
+              "title": "TC-41: A script tag in the search keyword is shown as text",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 5687,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:14.610Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0a5b88fbdfc8f25b13c7-9d04d852ebb6d423ee29",
+              "file": "03-security.spec.ts",
+              "line": 50,
+              "column": 7
+            },
+            {
+              "title": "TC-42: SQL meta characters in the search keyword are handled as text",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 6033,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:20.656Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0a5b88fbdfc8f25b13c7-7ff7811659d7b5199520",
+              "file": "03-security.spec.ts",
+              "line": 60,
+              "column": 7
+            },
+            {
+              "title": "TC-43: The login page handles the password safely",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4154,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:26.706Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0a5b88fbdfc8f25b13c7-24e3e9188828ef86e015",
+              "file": "03-security.spec.ts",
+              "line": 75,
+              "column": 7
+            },
+            {
+              "title": "TC-44: The account page is not shown without login",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4185,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:30.873Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0a5b88fbdfc8f25b13c7-ec4509081e48ec06a965",
+              "file": "03-security.spec.ts",
+              "line": 90,
+              "column": 7
+            },
+            {
+              "title": "TC-45: Unknown pages and products do not expose internal details",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-chrome",
+                  "projectName": "live-chrome",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7846,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T14:52:35.071Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "0a5b88fbdfc8f25b13c7-3f61c33b81ec7e466c8c",
+              "file": "03-security.spec.ts",
+              "line": 97,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-11T14:50:15.409Z",
+    "duration": 232360.85199999998,
+    "expected": 37,
+    "skipped": 1,
+    "unexpected": 7,
+    "flaky": 0
+  }
+}

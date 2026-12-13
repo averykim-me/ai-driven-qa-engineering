@@ -1,0 +1,36 @@
+{
+  "target": "Sauce Demo",
+  "baseline": "standard_user",
+  "method": "tools/explore.mjs drove every account through the same actions (2026-12-09, Chromium 1280x720); each difference from standard_user was then judged by hand. 'tcs' lists the TCs whose acceptance criterion covers the defect (empty = no TC covers it).",
+  "limits": "One exploration pass. Not exhaustive: no keyboard/accessibility, no other viewports or browsers, no performance_glitch_user. Layout defects are taken from element positions and CSS classes, not from screenshots.",
+  "variants": {
+    "problem_user": [
+      { "id": "P-01", "area": "Product list", "title": "All 6 products show the same wrong image", "expected": "Each product shows its own image", "actual": "Every card shows the 404 placeholder image (sl-404)", "tcs": ["SD-9"], "status": "confirmed" },
+      { "id": "P-02", "area": "Product list", "title": "Sorting has no effect", "expected": "Z-A, price low-high and price high-low reorder the list", "actual": "The list stays in A-Z order for every option", "tcs": ["SD-5", "SD-6"], "status": "confirmed" },
+      { "id": "P-03", "area": "Product list", "title": "Add to cart does nothing for 3 products", "expected": "Add to cart adds the product", "actual": "Bolt T-Shirt, Fleece Jacket and Test.allTheThings() T-Shirt are not added", "tcs": [], "status": "confirmed" },
+      { "id": "P-04", "area": "Product list", "title": "Remove does nothing on the list", "expected": "Remove takes the product out of the cart", "actual": "Backpack, Bike Light and Onesie stay in the cart; the badge stays", "tcs": ["SD-8"], "status": "confirmed" },
+      { "id": "P-05", "area": "Product detail", "title": "Product name opens a different product", "expected": "The detail page shows the clicked product", "actual": "Every name opens another item; Fleece Jacket opens 'ITEM NOT FOUND' with price '$√-1'", "tcs": [], "status": "confirmed" },
+      { "id": "P-06", "area": "Product detail", "title": "Add to cart / Remove fail on the detail page", "expected": "Add and Remove work on the detail page", "actual": "Add fails on some items, Remove fails on the others", "tcs": [], "status": "confirmed" },
+      { "id": "P-07", "area": "Checkout", "title": "Last Name cannot be entered", "expected": "Typed values stay in their own field", "actual": "Text typed into Last Name lands in First Name; Last Name stays empty, so checkout cannot continue", "tcs": ["SD-10", "SD-11"], "status": "confirmed" },
+      { "id": "P-08", "area": "Menu", "title": "About link points to a 404 page", "expected": "About opens https://saucelabs.com/", "actual": "The link is https://saucelabs.com/error/404", "tcs": [], "status": "confirmed" }
+    ],
+    "error_user": [
+      { "id": "E-01", "area": "Product list", "title": "Sorting fails with an alert", "expected": "Sort options reorder the list", "actual": "Every option shows 'Sorting is broken! This error has been reported to Backtrace.' and the order does not change", "tcs": ["SD-5", "SD-6"], "status": "confirmed" },
+      { "id": "E-02", "area": "Product list", "title": "Add to cart does nothing for 3 products", "expected": "Add to cart adds the product", "actual": "Bolt T-Shirt, Fleece Jacket and Test.allTheThings() T-Shirt are not added", "tcs": [], "status": "confirmed" },
+      { "id": "E-03", "area": "Product list", "title": "Remove does nothing on the list", "expected": "Remove takes the product out of the cart", "actual": "Backpack, Bike Light and Onesie stay in the cart", "tcs": ["SD-8"], "status": "confirmed" },
+      { "id": "E-04", "area": "Product detail", "title": "Add to cart / Remove fail on the detail page", "expected": "Add and Remove work on the detail page", "actual": "Add fails on 3 items, Remove fails on the other 3", "tcs": [], "status": "confirmed" },
+      { "id": "E-05", "area": "Checkout", "title": "Last Name cannot be entered", "expected": "Typed value stays in Last Name", "actual": "Last Name stays empty after typing", "tcs": ["SD-11"], "status": "confirmed" },
+      { "id": "E-06", "area": "Checkout", "title": "Last Name required check is missing", "expected": "'Error: Last Name is required' and the flow stays on step one", "actual": "Continue moves to the overview with an empty Last Name", "tcs": [], "status": "confirmed" },
+      { "id": "E-07", "area": "Checkout", "title": "Finish does nothing", "expected": "Finish completes the order ('Thank you for your order!')", "actual": "The page stays on the overview", "tcs": ["SD-11"], "status": "confirmed" },
+      { "id": "E-08", "area": "General", "title": "Uncaught JavaScript errors", "expected": "No uncaught errors while using the shop", "actual": "Errors such as 'Failed to add item to the cart.' and 'This component failed to render!' are thrown", "tcs": [], "status": "confirmed" }
+    ],
+    "visual_user": [
+      { "id": "V-01", "area": "Product list", "title": "Wrong prices on the list", "expected": "List prices match the catalog ($29.99, $9.99, ...)", "actual": "Different prices are shown (e.g. Backpack $59.06); the cart still shows $29.99", "tcs": ["SD-5"], "status": "confirmed" },
+      { "id": "V-02", "area": "Product list", "title": "First product shows the wrong image", "expected": "Backpack shows the backpack image", "actual": "Backpack shows the 404 placeholder image", "tcs": ["SD-9"], "status": "confirmed" },
+      { "id": "V-03", "area": "Layout", "title": "Cart icon is out of place in the header", "expected": "Cart icon sits at the top-right corner", "actual": "It is shifted left and down (x 1034, y 39 instead of x 1220, y 10)", "tcs": [], "status": "confirmed" },
+      { "id": "V-04", "area": "Layout", "title": "Two product names are right-aligned", "expected": "All product names are left-aligned", "actual": "Bolt T-Shirt and Fleece Jacket carry the class align_right", "tcs": [], "status": "confirmed" },
+      { "id": "V-05", "area": "Layout", "title": "Add to cart button misaligned on the last product", "expected": "All Add to cart buttons are aligned", "actual": "The last card's button carries the class btn_inventory_misaligned", "tcs": [], "status": "confirmed" },
+      { "id": "V-06", "area": "Layout", "title": "Checkout button is out of place on the cart page", "expected": "Checkout sits at the bottom right of the cart", "actual": "It is rendered at the very top right (y 0)", "tcs": [], "status": "confirmed" }
+    ]
+  }
+}

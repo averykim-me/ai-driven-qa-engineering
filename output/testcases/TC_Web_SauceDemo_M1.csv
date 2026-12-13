@@ -1,0 +1,34 @@
+﻿,,,,,,,,,
+,,,,,,,,,
+,,,,,,,Milestone,M1,
+,,,,,,,Total T.C,12,
+,,,,,,,PASS,0,
+,,,,,,,FAIL,0,
+,,,,,,,N/A,0,
+,,,,,,,N/T,0,
+,,,,,,,Remaining TC,12,
+TC-No,1 Depth,2 Depth,3 Depth,Pre-condition,Test Step,Expect result,Test Result,Jira Link,QA comment
+1,Login,Login,Valid account,,"1. Enter standard_user / secret_sauce
+2. Click Login",Moves to the product list (/inventory.html) and 6 products are shown,,,Basis: US-SD-1 AC-1.1 / Automation: SD-1
+2,Login,Login,Locked-out account,,"1. Enter locked_out_user / secret_sauce
+2. Click Login","""Sorry, this user has been locked out."" is shown and the user is not logged in",,,Basis: US-SD-1 AC-1.2 / Automation: SD-2
+3,Login,Input validation,Empty username,,1. Click Login without entering anything,"""Username is required"" is shown",,,Basis: US-SD-1 AC-1.3 / Automation: SD-3
+4,Login,Input validation,Password mismatch,,"1. Enter standard_user / wrong_password
+2. Click Login","""Username and password do not match any user in this service"" is shown",,,Basis: US-SD-1 AC-1.4 / Automation: SD-4
+5,Product list,Sorting,Price low to high,Logged in as standard_user,1. Select Price (low to high) in the sort menu,Product prices are listed in ascending order,,,Basis: US-SD-2 AC-2.1 / Automation: SD-5
+6,Product list,Sorting,Name Z to A,Logged in as standard_user,1. Select Name (Z to A) in the sort menu,Product names are listed in descending order,,,Basis: US-SD-2 AC-2.2 / Automation: SD-6
+7,Product list,Add to cart,Add a product,Logged in as standard_user,1. Click Add to cart on Sauce Labs Backpack,The cart badge shows 1 and the button changes to Remove,,,Basis: US-SD-3 AC-3.1 / Automation: SD-7
+8,Product list,Add to cart,Remove an added product,Logged in as standard_user,"1. Click Add to cart on Sauce Labs Backpack
+2. Click Remove",The cart badge disappears and the button returns to Add to cart,,,Basis: US-SD-3 AC-3.2 / Automation: SD-8
+9,Product list,Product images,Image per product,Logged in as standard_user,1. Check the images of the 6 products,The 6 products have 6 different images,,,Basis: US-SD-2 AC-2.3 / Automation: SD-9
+10,Checkout,Customer info,Empty First Name,2 products added and Checkout clicked,"1. Enter Last Name and Zip only
+2. Click Continue","""First Name is required"" is shown and the flow does not move to the next step",,,Basis: US-SD-4 AC-4.1 / Automation: SD-10
+11,Checkout,Overview · complete,Check amounts and finish,2 products added and Checkout clicked,"1. Enter First Name, Last Name and Zip, then check the entered values
+2. Click Continue
+3. Check Item total, Tax and Total
+4. Click Finish","1. Each field keeps the value that was entered
+3. Item total = sum of item prices, Total = Item total + Tax
+4. ""Thank you for your order!"" is shown",,,"Basis: US-SD-4 AC-4.2, US-SD-5 AC-5.1~5.3 / Automation: SD-11"
+12,Logout,Logout,Direct access after logout,Logged in as standard_user,"1. Click Menu > Logout
+2. Go directly to /inventory.html","1. Returns to the login page
+2. ""You can only access '/inventory.html' when you are logged in."" is shown",,,Basis: US-SD-6 AC-6.1~6.2 / Automation: SD-12

@@ -1,0 +1,163 @@
+﻿,,,,,,,,,
+,,,,,,,,,
+,,,,,,,Milestone,M1,
+,,,,,,,Total T.C,39,
+,,,,,,,PASS,0,
+,,,,,,,FAIL,0,
+,,,,,,,N/A,0,
+,,,,,,,N/T,0,
+,,,,,,,Remaining TC,39,
+TC-No,1 Depth,2 Depth,3 Depth,Pre-condition,Test Step,Expect result,Test Result,Jira Link,QA comment
+1,Login,Valid login,Valid username and password moves to product list,Account under test: any account other than locked_out_user (password secret_sauce),"1. Open https://www.saucedemo.com
+2. Enter the username of the account under test (e.g. standard_user) in Username
+3. Enter secret_sauce in Password
+4. Click the [Login] button","1. The page moves to /inventory.html
+2. 6 products are shown in the product list",,,Basis: US-SD-1 AC-1.1 / Technique: UC
+2,Login,Valid login,Login by pressing Enter in Password field,Account under test: any account other than locked_out_user (password secret_sauce),"1. Open https://www.saucedemo.com
+2. Enter the username of the account under test in Username
+3. Enter secret_sauce in Password
+4. Press the Enter key while the Password field has focus","1. The page moves to /inventory.html
+2. 6 products are shown in the product list",,,Basis: US-SD-1 (beyond AC: alternative submit path via keyboard) / Technique: EG
+3,Login,Login error,Locked account cannot log in,,"1. Open https://www.saucedemo.com
+2. Enter locked_out_user in Username
+3. Enter secret_sauce in Password
+4. Click the [Login] button","1. The page stays on the login page (does not move to /inventory.html)
+2. ""Sorry, this user has been locked out."" is shown",,,Basis: US-SD-1 AC-1.2 / Technique: EP
+4,Login,Login error,Empty username,,"1. Open https://www.saucedemo.com
+2. Leave Username empty
+3. Enter secret_sauce in Password
+4. Click the [Login] button","1. The page stays on the login page
+2. ""Username is required"" is shown",,,Basis: US-SD-1 AC-1.3 / Technique: EP
+5,Login,Login error,Empty username and empty password,,"1. Open https://www.saucedemo.com
+2. Leave Username and Password empty
+3. Click the [Login] button","1. The page stays on the login page
+2. ""Username is required"" is shown",,,Basis: US-SD-1 AC-1.3 / Technique: DT
+6,Login,Login error,Valid username with wrong password,,"1. Open https://www.saucedemo.com
+2. Enter standard_user in Username
+3. Enter wrong_sauce in Password
+4. Click the [Login] button","1. The page stays on the login page
+2. ""Username and password do not match any user in this service"" is shown",,,Basis: US-SD-1 AC-1.4 / Technique: EP
+7,Login,Login error,Unregistered username,,"1. Open https://www.saucedemo.com
+2. Enter unknown_user in Username
+3. Enter secret_sauce in Password
+4. Click the [Login] button","1. The page stays on the login page
+2. ""Username and password do not match any user in this service"" is shown",,,Basis: US-SD-1 AC-1.4 / Technique: EP
+8,Login,Login error,Valid username with empty password,,"1. Open https://www.saucedemo.com
+2. Enter standard_user in Username
+3. Leave Password empty
+4. Click the [Login] button","1. The page stays on the login page (does not move to /inventory.html)
+2. An error message about the missing password is shown",,,Basis: US-SD-1 (beyond AC: password-empty branch has no AC; exact wording not specified) / Technique: DT
+9,Login,Login error,Username in different letter case,,"1. Open https://www.saucedemo.com
+2. Enter Standard_User in Username
+3. Enter secret_sauce in Password
+4. Click the [Login] button","1. The page stays on the login page
+2. ""Username and password do not match any user in this service"" is shown",,,Basis: US-SD-1 AC-1.4 (beyond AC: assumes usernames are case-sensitive) / Technique: EG
+10,Product list,Sorting,Price (low to high),Logged in with the account under test (any account other than locked_out_user; password secret_sauce),"1. Open /inventory.html
+2. Select ""Price (low to high)"" in the sort dropdown
+3. Read the prices of all 6 products from top to bottom","1. Every price is less than or equal to the price below it (ascending order)
+2. All 6 products are still shown",,,Basis: US-SD-2 AC-2.1 / Technique: EP
+11,Product list,Sorting,Name (Z to A),Logged in with the account under test (any account other than locked_out_user; password secret_sauce),"1. Open /inventory.html
+2. Select ""Name (Z to A)"" in the sort dropdown
+3. Read the names of all 6 products from top to bottom","1. Product names are in descending alphabetical order (Z to A)
+2. All 6 products are still shown",,,Basis: US-SD-2 AC-2.2 / Technique: EP
+12,Product list,Product images,Each product has its own image,Logged in with the account under test (any account other than locked_out_user; password secret_sauce),"1. Open /inventory.html
+2. Check the image shown for each of the 6 products","1. Every product shows an image (no broken image)
+2. The 6 images are all different from each other
+3. Each image matches its product name",,,Basis: US-SD-2 AC-2.3 / Technique: EG
+13,Product list,Sorting,Sorting keeps the cart state of each product,Logged in with the account under test (any account other than locked_out_user; password secret_sauce),"1. Open /inventory.html
+2. Click [Add to cart] on the product shown first
+3. Select ""Price (low to high)"" in the sort dropdown
+4. Find the product added in step 2","1. The added product still shows the [Remove] button at its new position
+2. The other products still show [Add to cart]
+3. The cart badge still shows 1",,,"Basis: US-SD-2 AC-2.1, US-SD-3 AC-3.1 (beyond AC: cart state must survive re-sorting) / Technique: EG"
+14,Product list,Add to cart,Add one product,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); cart is empty,"1. Open /inventory.html
+2. Click [Add to cart] on any one product","1. The cart badge appears and shows 1
+2. The clicked button changes to [Remove]",,,Basis: US-SD-3 AC-3.1 / Technique: UC
+15,Product list,Add to cart,Added product is listed in the cart,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); cart is empty,"1. Open /inventory.html
+2. Click [Add to cart] on 2 different products
+3. Click the cart icon",The cart page lists exactly the 2 added products with the same names and prices as on the product list,,,Basis: US-SD-3 (beyond AC: cart page content is not in an AC but is needed to order several products) / Technique: UC
+16,Product list,Remove from list,Remove one of two products,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); 2 products are in the cart,"1. Open /inventory.html
+2. Click [Remove] on one of the 2 added products","1. The cart badge decreases from 2 to 1
+2. The clicked button returns to [Add to cart]
+3. The other product still shows [Remove]",,,Basis: US-SD-3 AC-3.2 / Technique: EP
+17,Product list,Remove from list,Badge disappears at 0,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); 1 product is in the cart,"1. Open /inventory.html
+2. Click [Remove] on the added product","1. The cart badge disappears (no ""0"" badge is shown)
+2. The button returns to [Add to cart]",,,Basis: US-SD-3 AC-3.2 / Technique: BVA
+18,Product list,Add to cart,Add all 6 products,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); cart is empty,"1. Open /inventory.html
+2. Click [Add to cart] on all 6 products one by one","1. The cart badge increases by 1 on each click and ends at 6
+2. All 6 buttons show [Remove]",,,Basis: US-SD-3 AC-3.1 / Technique: BVA
+19,Product list,Add to cart,"Add, remove and add the same product again",Logged in with the account under test (any account other than locked_out_user; password secret_sauce); cart is empty,"1. Open /inventory.html
+2. Click [Add to cart] on one product
+3. Click [Remove] on the same product
+4. Click [Add to cart] on the same product again","1. After step 2 the badge shows 1 and the button is [Remove]
+2. After step 3 the badge disappears and the button is [Add to cart]
+3. After step 4 the badge shows 1 and the button is [Remove]",,,"Basis: US-SD-3 AC-3.1, US-SD-3 AC-3.2 / Technique: ST"
+20,Product list,Add to cart,Cart state kept after page reload,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); cart is empty,"1. Open /inventory.html
+2. Click [Add to cart] on 2 products
+3. Reload the page (F5)","1. The cart badge still shows 2
+2. The 2 products still show [Remove]",,,Basis: US-SD-3 (beyond AC: cart must not be lost on reload) / Technique: EG
+21,Checkout,Customer information,All fields entered moves to overview,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); 1 product is in the cart,"1. Click the cart icon
+2. Click the [Checkout] button
+3. Enter John in First Name, Doe in Last Name, 12345 in Zip/Postal Code
+4. Click the [Continue] button",The order overview page is shown with the product in the cart,,,Basis: US-SD-4 AC-4.1 / Technique: UC
+22,Checkout,Customer information,Entered values stay in their own fields,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); 1 product is in the cart,"1. Click the cart icon, then the [Checkout] button
+2. Enter John in First Name
+3. Enter Doe in Last Name
+4. Enter 12345 in Zip/Postal Code
+5. Check the value of each field","1. First Name shows John
+2. Last Name shows Doe
+3. Zip/Postal Code shows 12345
+4. No value moved to or overwrote another field",,,Basis: US-SD-4 AC-4.2 / Technique: EP
+23,Checkout,Customer information,Empty First Name,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); 1 product is in the cart,"1. Click the cart icon, then the [Checkout] button
+2. Leave First Name empty, enter Doe in Last Name and 12345 in Zip/Postal Code
+3. Click the [Continue] button","1. ""First Name is required"" is shown
+2. The page stays on the customer information step",,,Basis: US-SD-4 AC-4.1 / Technique: DT
+24,Checkout,Customer information,Empty Last Name,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); 1 product is in the cart,"1. Click the cart icon, then the [Checkout] button
+2. Enter John in First Name, leave Last Name empty, enter 12345 in Zip/Postal Code
+3. Click the [Continue] button","1. An error saying Last Name is required is shown
+2. The page stays on the customer information step",,,Basis: US-SD-4 AC-4.1 / Technique: DT
+25,Checkout,Customer information,Empty Zip/Postal Code,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); 1 product is in the cart,"1. Click the cart icon, then the [Checkout] button
+2. Enter John in First Name and Doe in Last Name, leave Zip/Postal Code empty
+3. Click the [Continue] button","1. An error saying Postal Code is required is shown
+2. The page stays on the customer information step",,,Basis: US-SD-4 AC-4.1 / Technique: DT
+26,Checkout,Customer information,All fields empty,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); 1 product is in the cart,"1. Click the cart icon, then the [Checkout] button
+2. Leave all three fields empty
+3. Click the [Continue] button","1. ""First Name is required"" is shown
+2. The page stays on the customer information step",,,Basis: US-SD-4 AC-4.1 / Technique: DT
+27,Checkout,Customer information,One character in each field is accepted,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); 1 product is in the cart,"1. Click the cart icon, then the [Checkout] button
+2. Enter J in First Name, D in Last Name, 1 in Zip/Postal Code
+3. Click the [Continue] button",The order overview page is shown (no required-field error),,,Basis: US-SD-4 AC-4.1 / Technique: BVA
+28,Checkout,Order overview,Item total of two products,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); 2 products are in the cart; customer information entered,"1. Note the prices of the 2 products on the product list
+2. Proceed to the order overview page
+3. Check the product list and Item total","1. The overview lists the same 2 products as the cart
+2. Item total equals the sum of the 2 product prices",,,Basis: US-SD-5 AC-5.1 / Technique: UC
+29,Checkout,Order overview,Total equals Item total plus Tax,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); 2 products are in the cart; customer information entered,"1. Proceed to the order overview page
+2. Read Item total, Tax and Total",Total equals Item total + Tax (to the cent),,,Basis: US-SD-5 AC-5.2 / Technique: UC
+30,Checkout,Order complete,Finish shows thank-you message,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); products are in the cart; order overview page is shown,1. Click the [Finish] button,"""Thank you for your order!"" is shown",,,Basis: US-SD-5 AC-5.3 / Technique: UC
+31,Checkout,Order overview,Item total with one product,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); exactly 1 product is in the cart; customer information entered,"1. Proceed to the order overview page
+2. Read Item total, Tax and Total","1. Item total equals the price of that one product
+2. Total equals Item total + Tax",,,"Basis: US-SD-5 AC-5.1, US-SD-5 AC-5.2 / Technique: BVA"
+32,Checkout,Order overview,Item total with all 6 products,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); all 6 products are in the cart; customer information entered,"1. Note the prices of all 6 products on the product list
+2. Proceed to the order overview page
+3. Read Item total, Tax and Total","1. Item total equals the sum of all 6 prices
+2. Total equals Item total + Tax",,,"Basis: US-SD-5 AC-5.1, US-SD-5 AC-5.2 / Technique: BVA"
+33,Checkout,Order overview,Removed product is not counted,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); 3 products are in the cart,"1. On /inventory.html click [Remove] on one of the 3 products
+2. Go to the cart, click [Checkout], enter John / Doe / 12345 and click [Continue]
+3. Check the product list and Item total","1. Only the 2 remaining products are listed
+2. Item total equals the sum of the 2 remaining prices",,,"Basis: US-SD-3 AC-3.2, US-SD-5 AC-5.1 / Technique: EG"
+34,Checkout,Order complete,Cart is emptied after the order,Logged in with the account under test (any account other than locked_out_user; password secret_sauce); products are in the cart; order overview page is shown,"1. Click the [Finish] button
+2. Check the cart badge
+3. Open /inventory.html","1. The cart badge is not shown
+2. All products show [Add to cart]",,,Basis: US-SD-5 (beyond AC: completed order should not leave items in the cart) / Technique: EG
+35,Logout,Menu logout,Logout returns to login page,Logged in with the account under test (any account other than locked_out_user; password secret_sauce),"1. Open /inventory.html
+2. Open the menu (top-left menu button)
+3. Click Logout",The login page is shown with empty Username and Password fields,,,Basis: US-SD-6 AC-6.1 / Technique: UC
+36,Logout,Access restriction,Direct access to product list while logged out,Not logged in (new browser session),1. Enter https://www.saucedemo.com/inventory.html in the address bar,"1. The product list is not shown; the login page is shown
+2. ""You can only access '/inventory.html' when you are logged in."" is shown",,,Basis: US-SD-6 AC-6.2 / Technique: EP
+37,Logout,Access restriction,Direct access to product list after logout,Logged in with the account under test (any account other than locked_out_user; password secret_sauce),"1. Open the menu and click Logout
+2. Enter https://www.saucedemo.com/inventory.html in the address bar","1. The product list is not shown
+2. ""You can only access '/inventory.html' when you are logged in."" is shown",,,"Basis: US-SD-6 AC-6.1, US-SD-6 AC-6.2 / Technique: ST"
+38,Logout,Access restriction,Browser Back after logout,Logged in with the account under test (any account other than locked_out_user; password secret_sauce),"1. Open /inventory.html
+2. Open the menu and click Logout
+3. Click the browser Back button",The product list is not usable again without logging in (the login page or the logged-out message is shown),,,Basis: US-SD-6 AC-6.2 (beyond AC: Back navigation must not restore the logged-in page) / Technique: EG
+39,Logout,Access restriction,Direct access to cart page while logged out,Not logged in (new browser session),1. Enter https://www.saucedemo.com/cart.html in the address bar,The cart page is not shown; the login page is shown with a message that the page is only accessible when logged in,,,Basis: US-SD-6 (beyond AC: other protected pages should be restricted like /inventory.html) / Technique: EG

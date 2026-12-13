@@ -1,0 +1,592 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "<repo>\\skills\\automation\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config=playwright.config.toolshop-m1.ts",
+      "-g",
+      "TC-(2|10):",
+      "--project=rc-android",
+      "--project=rc-ios",
+      "--project=live-android",
+      "--project=live-ios"
+    ],
+    "configFile": "<repo>\\skills\\automation\\playwright.config.toolshop-m1.ts",
+    "rootDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "rc-chrome",
+        "name": "rc-chrome",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "rc-safari",
+        "name": "rc-safari",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "rc-android",
+        "name": "rc-android",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "rc-ios",
+        "name": "rc-ios",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "live-chrome",
+        "name": "live-chrome",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "live-safari",
+        "name": "live-safari",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "live-android",
+        "name": "live-android",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "<repo>/skills/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "live-ios",
+        "name": "live-ios",
+        "testDir": "<repo>/skills/automation/tests/specs/toolshop-m1",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "open": "never",
+          "outputFolder": "playwright-report-toolshop-m1"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../results/toolshop-m1-release/_build/last-run.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.61.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "01-functional.spec.ts",
+      "file": "01-functional.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Product list",
+          "file": "01-functional.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-2: Page 2 shows the next products without repeating page 1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "observation",
+                      "description": "Page number 2 not visible; used Next"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "rc-android",
+                  "projectName": "rc-android",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6208,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T15:49:39.812Z",
+                      "annotations": [
+                        {
+                          "type": "observation",
+                          "description": "Page number 2 not visible; used Next"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-ce1f2888290621994573",
+              "file": "01-functional.spec.ts",
+              "line": 17,
+              "column": 7
+            },
+            {
+              "title": "TC-10: Price order continues from page 1 to page 2",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rc-android",
+                  "projectName": "rc-android",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 15312,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('search-query')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('search-query')\u001b[22m\n\u001b[2m    23 × locator resolved to <input type=\"text\" formcontrolname=\"query\" data-test=\"search-query\" _ngcontent-ng-c3849666243=\"\" class=\"form-control ng-untouched ng-pristine ng-invalid\"/>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('search-query')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('search-query')\u001b[22m\n\u001b[2m    23 × locator resolved to <input type=\"text\" formcontrolname=\"query\" data-test=\"search-query\" _ngcontent-ng-c3849666243=\"\" class=\"form-control ng-untouched ng-pristine ng-invalid\"/>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at Toolshop.openFilters (<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts:78:44)\n    at Toolshop.sortBy (<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts:112:5)\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts:81:5",
+                        "location": {
+                          "file": "<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts",
+                          "column": 44,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\..\\fixtures\\toolshop-m1.fixture.ts:78\n\n\u001b[0m \u001b[90m 76 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m btn\u001b[33m.\u001b[39mcount()) {\n \u001b[90m 77 |\u001b[39m       \u001b[36mawait\u001b[39m btn\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mt(\u001b[32m'search-query'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m     }\n \u001b[90m 80 |\u001b[39m   }\n \u001b[90m 81 |\u001b[39m   \u001b[90m/** On narrow (mobile) layouts the menu is collapsed behind the toggle button. */\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts",
+                            "column": 44,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('search-query')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('search-query')\u001b[22m\n\u001b[2m    23 × locator resolved to <input type=\"text\" formcontrolname=\"query\" data-test=\"search-query\" _ngcontent-ng-c3849666243=\"\" class=\"form-control ng-untouched ng-pristine ng-invalid\"/>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n   at ..\\..\\fixtures\\toolshop-m1.fixture.ts:78\n\n  76 |     if (await btn.count()) {\n  77 |       await btn.first().click();\n> 78 |       await expect(this.t('search-query')).toBeVisible();\n     |                                            ^\n  79 |     }\n  80 |   }\n  81 |   /** On narrow (mobile) layouts the menu is collapsed behind the toggle button. */\n    at Toolshop.openFilters (<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts:78:44)\n    at Toolshop.sortBy (<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts:112:5)\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts:81:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T15:49:46.341Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Product-list-06197-inues-from-page-1-to-page-2-rc-android\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Product-list-06197-inues-from-page-1-to-page-2-rc-android\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Product-list-06197-inues-from-page-1-to-page-2-rc-android\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts",
+                        "column": 44,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-08b0d02f1a9363962541",
+              "file": "01-functional.spec.ts",
+              "line": 80,
+              "column": 7
+            },
+            {
+              "title": "TC-2: Page 2 shows the next products without repeating page 1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "observation",
+                      "description": "Page number 2 not visible; used Next"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "rc-ios",
+                  "projectName": "rc-ios",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 8388,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T15:49:39.789Z",
+                      "annotations": [
+                        {
+                          "type": "observation",
+                          "description": "Page number 2 not visible; used Next"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-7818a34a4abc38e1d4f3",
+              "file": "01-functional.spec.ts",
+              "line": 17,
+              "column": 7
+            },
+            {
+              "title": "TC-10: Price order continues from page 1 to page 2",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "rc-ios",
+                  "projectName": "rc-ios",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 15800,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('search-query')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('search-query')\u001b[22m\n\u001b[2m    21 × locator resolved to <input type=\"text\" formcontrolname=\"query\" data-test=\"search-query\" _ngcontent-ng-c3849666243=\"\" class=\"form-control ng-untouched ng-pristine ng-invalid\"/>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('search-query')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('search-query')\u001b[22m\n\u001b[2m    21 × locator resolved to <input type=\"text\" formcontrolname=\"query\" data-test=\"search-query\" _ngcontent-ng-c3849666243=\"\" class=\"form-control ng-untouched ng-pristine ng-invalid\"/>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at Toolshop.openFilters (<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts:78:44)\n    at Toolshop.sortBy (<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts:112:5)\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts:81:5",
+                        "location": {
+                          "file": "<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts",
+                          "column": 44,
+                          "line": 78
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\..\\fixtures\\toolshop-m1.fixture.ts:78\n\n\u001b[0m \u001b[90m 76 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[36mawait\u001b[39m btn\u001b[33m.\u001b[39mcount()) {\n \u001b[90m 77 |\u001b[39m       \u001b[36mawait\u001b[39m btn\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m       \u001b[36mawait\u001b[39m expect(\u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mt(\u001b[32m'search-query'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m     }\n \u001b[90m 80 |\u001b[39m   }\n \u001b[90m 81 |\u001b[39m   \u001b[90m/** On narrow (mobile) layouts the menu is collapsed behind the toggle button. */\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts",
+                            "column": 44,
+                            "line": 78
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByTestId('search-query')\nExpected: visible\nReceived: hidden\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('search-query')\u001b[22m\n\u001b[2m    21 × locator resolved to <input type=\"text\" formcontrolname=\"query\" data-test=\"search-query\" _ngcontent-ng-c3849666243=\"\" class=\"form-control ng-untouched ng-pristine ng-invalid\"/>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n   at ..\\..\\fixtures\\toolshop-m1.fixture.ts:78\n\n  76 |     if (await btn.count()) {\n  77 |       await btn.first().click();\n> 78 |       await expect(this.t('search-query')).toBeVisible();\n     |                                            ^\n  79 |     }\n  80 |   }\n  81 |   /** On narrow (mobile) layouts the menu is collapsed behind the toggle button. */\n    at Toolshop.openFilters (<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts:78:44)\n    at Toolshop.sortBy (<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts:112:5)\n    at <repo>\\skills\\automation\\tests\\specs\\toolshop-m1\\01-functional.spec.ts:81:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T15:49:48.362Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Product-list-06197-inues-from-page-1-to-page-2-rc-ios\\test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Product-list-06197-inues-from-page-1-to-page-2-rc-ios\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "<repo>\\skills\\automation\\test-results\\01-functional-Product-list-06197-inues-from-page-1-to-page-2-rc-ios\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "<repo>\\skills\\automation\\tests\\fixtures\\toolshop-m1.fixture.ts",
+                        "column": 44,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-9c0367228897a847a502",
+              "file": "01-functional.spec.ts",
+              "line": 80,
+              "column": 7
+            },
+            {
+              "title": "TC-2: Page 2 shows the next products without repeating page 1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-android",
+                  "projectName": "live-android",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6788,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T15:50:03.236Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-22eacce18a8a5c0f6485",
+              "file": "01-functional.spec.ts",
+              "line": 17,
+              "column": 7
+            },
+            {
+              "title": "TC-10: Price order continues from page 1 to page 2",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-android",
+                  "projectName": "live-android",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 18622,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T15:50:10.389Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-edf6e4cf10ae7493a799",
+              "file": "01-functional.spec.ts",
+              "line": 80,
+              "column": 7
+            },
+            {
+              "title": "TC-2: Page 2 shows the next products without repeating page 1",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-ios",
+                  "projectName": "live-ios",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 9737,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T15:50:05.680Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-a5382015691d30efc3db",
+              "file": "01-functional.spec.ts",
+              "line": 17,
+              "column": 7
+            },
+            {
+              "title": "TC-10: Price order continues from page 1 to page 2",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "live-ios",
+                  "projectName": "live-ios",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 21484,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T15:50:15.624Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fc2ed922e24fb73c6fdf-7e19be524c577c4eee3f",
+              "file": "01-functional.spec.ts",
+              "line": 80,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-11T15:49:38.884Z",
+    "duration": 58462.933,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

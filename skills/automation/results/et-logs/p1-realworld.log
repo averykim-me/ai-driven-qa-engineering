@@ -1,0 +1,26 @@
+
+> public-sample-web-automation@1.0.0 et:realworld
+> cross-env AGENT_SUITE=realworld playwright test --config=playwright.config.et.ts --project=angular-demo -g \[P1\]
+
+
+Running 2 tests using 1 worker
+
+  ✓  1 [angular-demo] › tests\agent\et.spec.ts:173:9 › ET-RW-01 [P1]: Explore the home feed, tag filter and pagination with several tags and pages to discover wrong filtering, wrong tabs and inconsistent previews (3.5m)
+  ✓  2 [angular-demo] › tests\agent\et.spec.ts:173:9 › ET-RW-03 [P1]: Explore sign-in, sign-up forms and access restriction without creating data to discover validation gaps and protected pages reachable while logged out (3.6m)
+
+  Slow test file: [angular-demo] › tests\agent\et.spec.ts (7.1m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  2 passed (7.1m)
+
+> public-sample-web-automation@1.0.0 et:realworld
+> cross-env AGENT_SUITE=realworld playwright test --config=playwright.config.et.ts --project=bondar-academy -g \[P1\]
+
+
+Running 2 tests using 1 worker
+
+  ✓  1 [bondar-academy] › tests\agent\et.spec.ts:173:9 › ET-RW-01 [P1]: Explore the home feed, tag filter and pagination with several tags and pages to discover wrong filtering, wrong tabs and inconsistent previews (4.0m)
+  ✓  2 [bondar-academy] › tests\agent\et.spec.ts:173:9 › ET-RW-03 [P1]: Explore sign-in, sign-up forms and access restriction without creating data to discover validation gaps and protected pages reachable while logged out (3.9m)
+
+  Slow test file: [bondar-academy] › tests\agent\et.spec.ts (7.9m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  2 passed (7.9m)

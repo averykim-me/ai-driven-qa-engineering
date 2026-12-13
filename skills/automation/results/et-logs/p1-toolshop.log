@@ -1,0 +1,26 @@
+
+> public-sample-web-automation@1.0.0 et:toolshop
+> cross-env AGENT_SUITE=toolshop playwright test --config=playwright.config.et.ts --project=normal -g \[P1\]
+
+
+Running 2 tests using 1 worker
+
+  ✓  1 [normal] › tests\agent\et.spec.ts:173:9 › ET-TS-01 [P1]: Explore the cart and its amounts with several products and quantities to discover wrong line prices, totals, quantities or badge counts (5.0m)
+  ✓  2 [normal] › tests\agent\et.spec.ts:173:9 › ET-TS-02 [P1]: Explore the checkout steps up to the final confirm with the cart from ET-TS-01 to discover lost items, changed amounts and broken step validation (7.2m)
+
+  Slow test file: [normal] › tests\agent\et.spec.ts (12.3m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  2 passed (12.3m)
+
+> public-sample-web-automation@1.0.0 et:toolshop
+> cross-env AGENT_SUITE=toolshop playwright test --config=playwright.config.et.ts --project=with-bugs -g \[P1\]
+
+
+Running 2 tests using 1 worker
+
+  ✓  1 [with-bugs] › tests\agent\et.spec.ts:173:9 › ET-TS-01 [P1]: Explore the cart and its amounts with several products and quantities to discover wrong line prices, totals, quantities or badge counts (7.3m)
+  ✓  2 [with-bugs] › tests\agent\et.spec.ts:173:9 › ET-TS-02 [P1]: Explore the checkout steps up to the final confirm with the cart from ET-TS-01 to discover lost items, changed amounts and broken step validation (8.6m)
+
+  Slow test file: [with-bugs] › tests\agent\et.spec.ts (15.9m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  2 passed (15.9m)
