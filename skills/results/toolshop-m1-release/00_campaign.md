@@ -37,15 +37,15 @@
 | 8 | Exploratory testing — results | `skills/results/et-toolshop_result.md`, evidence `skills/exploratory-testing/results/evidence_toolshop_20261209/` | P1 charters ET-TS-01 · 02, 4 sessions (agent). 32 findings: normal 9 (defect candidate 3 · spec question 6), with-bugs 23 (defect candidate 21 · spec question 2). **QA decision empty** | 4–5 |
 | 9 | Defect reports (Jira substitute) | `defects/TSBUG-01–34.md`, index `04_defects.md` | done 2026-12-12, with screenshots | 3 |
 
-Not used for this case (research layer only): `input/answer-keys/`, `*_detection.md`, `et-toolshop_matches.csv`, `COMPARISON_LLM_vs_Human.md`. A real release QA has no answer key, so the report is built only from what QA observed.
+Not used for this case (research layer only): `input/answer-keys/`, `*_detection.md`, `et-toolshop_matches.csv`, `COMPARISON_LLM_vs_Core.md`. A real release QA has no answer key, so the report is built only from what QA observed.
 
 ## 4. Decisions
 
 1. **Environments — decided 2026-12-11.** PC Chrome and Mac Safari are automated (Playwright Chromium / WebKit). Android and iOS are checked by mobile emulation or manually, and the QA comment says which. See the legend in `TC_Web_Toolshop_M1.xlsx`.
-2. **LLM TCs merged — 2026-12-11.** 20 of 34 merged into `TC_Web_Toolshop_M1.xlsx` (now 32 TCs, sorted by feature, renumbered; QA comment keeps the source TC number). Decisions in `02_llm-tc-triage.csv` (`decision` column; beyond-AC expected results checked on LIVE first). The `suggestion` column is a pre-screen on design grounds only (duplicate · new partition · beyond AC · data risk). No answer key was used.
+2. **LLM TCs merged — 2026-12-11.** 20 of 34 merged into `TC_Web_Toolshop_M1.xlsx` (now 32 TCs, sorted by feature, renumbered; QA comment keeps the source TC number). The triage in `02_llm-tc-triage.csv` is an AI proposal (`decision` column; beyond-AC expected results checked on LIVE first). The `suggestion` column is a pre-screen on design grounds only (duplicate · new partition · beyond AC · data risk). No answer key was used.
 3. **Defect numbering — decided 2026-12-11.** Our own ticket IDs (`TSBUG-01` …) created from observed FAILs and ET findings, as a real QA would. Answer-key IDs are mapped only later in the research layer.
 4. **Sign-off criteria — decided 2026-12-11.** Green / Amber / Red, in `01_signoff-criteria.md`.
-5. **Risk classification — decided 2026-12-12** by the QA owner in `06_risk-classification.xlsx` (deciders: PM, Dev lead).
+5. **Risk classification — decided 2026-12-12** by the QA owner (avery), from AI proposals, in `06_risk-classification.xlsx` (deciders: PM, Dev lead).
 6. **Status wording — decided 2026-12-12.** The report shows the status (Red) and the sign-off separately: sign-off is pending until PM and Dev lead agree the known issues; not agreed → No-Go.
 
 ## 5. Deliverables (this folder)

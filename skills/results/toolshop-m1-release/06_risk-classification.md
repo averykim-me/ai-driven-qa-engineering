@@ -87,7 +87,7 @@
 |---|---|---|---|---|---|
 | UNV-01 | Mac Safari column ran on Playwright WebKit under Windows, not on a MacBook | — | — | Risk — record only | The sheet legend says MacBook; real Safari may differ. **▶ Re-run on a Mac before sign-off, or record as a limit?** |
 | UNV-02 | Android / iOS columns are emulation only; no real device | — | — | Risk — record only | Touch, real browsers and performance on devices not covered. |
-| UNV-03 | Payment steps after login (TSBUG-25–31): re-checked on 2026-12-12 — reproduced (item closed) | — | — | Risk — record only | Re-checked after the QA owner approved one more login. |
+| UNV-03 | Payment steps after login (TSBUG-25–31): re-checked on 2026-12-12 — reproduced (item closed) | — | — | Risk — record only | Re-checked with the shared account (one login approved, two used). |
 | UNV-04 | Steps after Check payment / Confirm (order creation) never executed | — | — | Risk — record only | Would leave an order on the public demo (guardrail). |
 | UNV-05 | Layout shift (CLS) not measured on WebKit (Safari, iOS) | — | — | Risk — record only | The browser does not report CLS. |
 | UNV-06 | Performance is single-user from one network; no load or stress test | — | — | Risk — record only | Load testing a public demo is not allowed. |

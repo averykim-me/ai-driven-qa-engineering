@@ -83,4 +83,4 @@ Class decided by the QA owner (`_build/agent_decisions.json`). bug — script mi
 | 44 | Security · Account page without login | PASS | PASS | ✅ | Opening https://with-bugs.practicesoftwaretesting.com/#/account while not logged in redirected to /#/auth/login, which showed the "Login" form; no account content was visible afterwards. | 6 | 27 |
 | 45 | Security · Unknown page and API errors | PASS | FAIL | ❌ | The unknown route shows a generic "404 Error / Page Not Found" page. The unknown product id shows only an empty "Reltded products" heading and no not-found message, while the API returned 404 "Requested item not found" and 500 "Server Error". Nothing sensitive was exposed in either step. | 11 | 26 |
 
-Transcripts: `_build/agent-cli/rc/TC-<n>.jsonl` (every tool call and page snapshot the agent saw).
+Transcripts: `_build/agent-cli/rc/TC-<n>.jsonl` (every tool call and page snapshot the agent saw; account data such as session ids and plan limits was removed, ids were renumbered).

@@ -17,6 +17,7 @@ const ROOT = path.resolve(HERE, '../../..');                       // skills/
 const ROOT_ABS = path.resolve(ROOT, '..');                          // public-sample/ (hidden in transcripts)
 const ROOT_ABS_JSON = JSON.stringify(ROOT_ABS).slice(1, -1);
 const HOME_JSON = JSON.stringify(os.homedir()).slice(1, -1), HOME_SLASH = os.homedir().replace(/\\/g, '/'), HOME_DASH = os.homedir().replace(/[:\\/]/g, '-');
+const ROOT_DASH = ROOT_ABS.replace(/[:\\/]/g, '-');
 const CASE = path.join(ROOT, 'results/toolshop-m1-release');
 const URLS = { rc: 'https://with-bugs.practicesoftwaretesting.com', live: 'https://practicesoftwaretesting.com' };
 const NO_SEND = new Set([27, 28, 29, 30, 31]);                       // contact-form sends: not run by the agent
@@ -89,17 +90,24 @@ function runOne(tc) {
   return new Promise(resolve => {
     const p = spawn('claude', args, { cwd: WORK, env: { ...process.env, AGENT_CLI_STATE: state }, windowsHide: true });
     const out = fs.createWriteStream(transcript); let buf = '', last = null, err = '';
-    // transcript lines are written cleaned: the init line keeps only run settings (no local paths, plugins, session ids)
+    // transcript lines are written cleaned: the init line keeps only run settings, account data is dropped (plan limits, credential
+    // expiry, session / request ids), message and tool ids are renumbered per file, and local paths are masked
     const KEEP = ['type', 'subtype', 'tools', 'mcp_servers', 'model', 'permissionMode', 'apiKeySource', 'claude_code_version', 'output_style'];
+    const DROP = new Set(['session_id', 'uuid', 'request_id', 'credential_expires_at']);
+    const ids = new Map();
     const clean = l => {
-      let j; try { j = JSON.parse(l); } catch (e) { return l; }
+      let j; try { j = JSON.parse(l); } catch (e) { return null; }
+      if (j.type === 'rate_limit_event') return null;
+      const sid = j.session_id;
       if (j.type === 'result') last = j;
       if (j.type === 'system' && j.subtype === 'init') j = Object.fromEntries(KEEP.filter(k => k in j).map(k => [k, j[k]]));
-      let t = JSON.stringify(j).split(ROOT_ABS_JSON).join('<repo>');
+      let t = JSON.stringify(Object.fromEntries(Object.entries(j).filter(([k]) => !DROP.has(k)))).split(ROOT_ABS_JSON).join('<repo>').split(ROOT_DASH).join('<repo>');
+      if (sid) t = t.split(sid).join('<session>');
+      t = t.replace(/\b(toolu|msg|req)_0[A-Za-z0-9]{15,}/g, (m, p) => { if (!ids.has(m)) ids.set(m, `${p}_${ids.size + 1}`); return ids.get(m); });
       for (const h of [HOME_JSON, HOME_SLASH, HOME_DASH]) t = t.split(h).join('<home>');
       return t;
     };
-    p.stdout.on('data', d => { buf += d; let i; while ((i = buf.indexOf('\n')) >= 0) { const l = buf.slice(0, i); buf = buf.slice(i + 1); if (l.trim()) out.write(clean(l) + '\n'); } });
+    p.stdout.on('data', d => { buf += d; let i; while ((i = buf.indexOf('\n')) >= 0) { const l = buf.slice(0, i); buf = buf.slice(i + 1); const c = l.trim() ? clean(l) : null; if (c) out.write(c + '\n'); } });
     p.stderr.on('data', d => (err += d));
     const timer = setTimeout(() => p.kill(), TIMEOUT_MS);
     p.stdin.end(prompt);

@@ -1,4 +1,4 @@
-"""Build the campaign TC execution sheet (xlsx) from the human TC CSV.
+"""Build the campaign TC execution sheet (xlsx) from the core TC CSV.
 
 Layout follows the workspace TC sheet: summary block above, one header row with 'TC-No',
 environment result columns between 'Expect result' and 'Jira Link' (read by tc_xlsx_results.py).

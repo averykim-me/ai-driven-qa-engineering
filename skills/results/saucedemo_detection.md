@@ -53,5 +53,5 @@
 
 - "Detected" means a TC that covers the defect ended FAIL. It does not check that the FAIL reason names that defect; read the FAIL details in the result matrix for that.
 - "no TC" defects are a gap in the test cases, not in the executor. The agent may still have reported some of them under "Other observations" in its result matrix; those are not scored.
-- Method: tools/explore.mjs drove every account through the same actions (2026-12-09, Chromium 1280x720); each difference from standard_user was then judged by hand. 'tcs' lists the TCs whose acceptance criterion covers the defect (empty = no TC covers it).
+- Method: tools/explore.mjs drove every account through the same actions (2026-12-09, Chromium 1280x720); each difference from standard_user was then judged by AI (Claude Code); an item-by-item human review is still open. 'tcs' lists the TCs whose acceptance criterion covers the defect (empty = no TC covers it).
 - Limits: One exploration pass. Not exhaustive: no keyboard/accessibility, no other viewports or browsers, no performance_glitch_user. Layout defects are taken from element positions and CSS classes, not from screenshots.

@@ -78,7 +78,7 @@ Rows = Playwright (sheet, column PC Chrome), columns = agent:
 |---|---|---|---|:-:|---|---:|---:|
 """ + "\n".join(rows) + """
 
-Transcripts: `_build/agent-cli/""" + ENV + """/TC-<n>.jsonl` (every tool call and page snapshot the agent saw).
+Transcripts: `_build/agent-cli/""" + ENV + """/TC-<n>.jsonl` (every tool call and page snapshot the agent saw; account data such as session ids and plan limits was removed, ids were renumbered).
 """
 # mismatch analysis
 mrows = []

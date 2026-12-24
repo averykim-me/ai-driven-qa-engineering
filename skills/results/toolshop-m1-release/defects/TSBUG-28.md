@@ -12,7 +12,7 @@
 | Build | RC: with-bugs build — https://with-bugs.practicesoftwaretesting.com |
 | Environments | PC Chrome 1280 px |
 | Found | Exploratory session 2026-12-09 (ET-TS-02-10) |
-| Re-check | Re-checked 2026-12-12 (KST) on PC Chrome after one login with the published shared account (the QA owner approved the extra login; order requests were blocked and Confirm was never clicked): reproduced. |
+| Re-check | Re-checked 2026-12-12 (KST) on PC Chrome after login with the published shared account (one login approved, two used; order requests were blocked and Confirm was never clicked): reproduced. |
 | TCs | — (no TC covers it) |
 
 ## Steps to reproduce

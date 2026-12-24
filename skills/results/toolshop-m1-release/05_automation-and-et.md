@@ -69,13 +69,13 @@ ET covers what the TCs do not: cart editing (quantity, delete, totals) and the c
 | ET-TS-01-13 | RC | defect, Minor | TSBUG-22 (Trivial) | reproduced |
 | ET-TS-01-14, ET-TS-02-17 | RC | defect, Major | TSBUG-21 | reproduced |
 | ET-TS-02-09 | RC | spec question, Major | TSBUG-24 | reproduced; LIVE offers guest checkout the same day |
-| ET-TS-02-10 | RC | defect, Minor | TSBUG-28 | reproduced (after one login) |
-| ET-TS-02-11 | RC | defect, Minor | TSBUG-29 | reproduced (after one login) |
-| ET-TS-02-12 | RC | defect, Major | TSBUG-25 | reproduced (after one login) |
-| ET-TS-02-13 | RC | defect, Major | TSBUG-26 | reproduced (after one login) |
-| ET-TS-02-14 | RC | defect, Major | TSBUG-27 | reproduced (after one login) |
-| ET-TS-02-15 | RC | defect, Minor | TSBUG-30 | reproduced (after one login) |
-| ET-TS-02-16 | RC | spec question, Minor | TSBUG-31 | reproduced (after one login) |
+| ET-TS-02-10 | RC | defect, Minor | TSBUG-28 | reproduced (after login) |
+| ET-TS-02-11 | RC | defect, Minor | TSBUG-29 | reproduced (after login) |
+| ET-TS-02-12 | RC | defect, Major | TSBUG-25 | reproduced (after login) |
+| ET-TS-02-13 | RC | defect, Major | TSBUG-26 | reproduced (after login) |
+| ET-TS-02-14 | RC | defect, Major | TSBUG-27 | reproduced (after login) |
+| ET-TS-02-15 | RC | defect, Minor | TSBUG-30 | reproduced (after login) |
+| ET-TS-02-16 | RC | spec question, Minor | TSBUG-31 | reproduced (after login) |
 | ET-TS-01-01, ET-TS-02-04 | LIVE | defect / spec question, Minor | TSBUG-32 (existing) | LIVE still keeps 2.5 after the message |
 | ET-TS-01-04 | LIVE | defect, Trivial | TSBUG-33 (existing) | not re-checked |
 | ET-TS-02-02 | LIVE | defect, Minor | TSBUG-34 (existing) | not re-checked |

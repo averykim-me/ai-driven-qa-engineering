@@ -1,6 +1,6 @@
 # QA Plan — Public Sample Apps (Sauce Demo · Toolshop · RealWorld)
 
-> Written with the `qa-test-planner` skill, **full version** (template sections 1–12).
+> Written with the `qa-test-planner` skill (the internal version of that date; a public edition is in `skills/qa-test-planner/`), **full version** (template sections 1–12).
 > Basis: ISTQB CTAL-TA v3.1.2 · CTAL-TM v2012 · ISO 25010, and the pre-start checklist in the workspace `CLAUDE.md`.
 > Test basis read: `input/specs/SauceDemo_USER_STORIES.md`, `Toolshop_USER_STORIES.md`, `RealWorld_USER_STORIES.md`.
 > Items the stories do not define are marked **[Unconfirmed — not in the test basis]**.
@@ -16,7 +16,7 @@
 | **Project name** | Public Sample Apps — groundwork for Project 1 "AI-agent-based autonomous test automation" |
 | **Release version** | N/A — the targets are third-party public demos with no release we control. Each run records its date instead. |
 | **Document date** | 2026.12.09 |
-| **Author** | Portfolio owner (the QA running the experiment) |
+| **Author** | Drafted by AI (Claude Code); QA owner: avery |
 | **Last update** | 2026.12.09 |
 | **Service URLs** | Sauce Demo `https://www.saucedemo.com` · Toolshop `https://practicesoftwaretesting.com` (normal) / `https://with-bugs.practicesoftwaretesting.com` (buggy) · RealWorld `https://demo.realworld.show` (A) / `https://conduit.bondaracademy.com` (B) |
 
@@ -124,7 +124,7 @@ There is no development schedule; the dates are the experiment plan. **[Unconfir
 
 | Stage | Period | Note |
 |------|------|------|
-| **Preparation** | 2026.12.09 (Wed) | Stories, human TCs, scripts, answer keys done; this plan, LLM-generated TCs and ET charters added |
+| **Preparation** | 2026.12.09 (Wed) | Stories, core TCs, scripts, answer keys done; this plan, LLM-generated TCs and ET charters added |
 | **Script run** | 2026.12.09 (Wed) | Done (results in `README.md`) |
 | **Agent TC run** | [Unconfirmed — after API key is available] | 75 agent conversations |
 | **Agent ET / ad-hoc sessions** | [Unconfirmed — after the runner is built] | See `skills/exploratory-testing/` |
@@ -203,7 +203,7 @@ Likelihood / impact: H / M / L. Risks come from the stories (what a shopper or v
 | Hosted demo data or UI changes between runs | H | M | Baseline must pass first (§4.1); record run date; self-host Toolshop |
 | Toolshop shared account locked by anyone | M | M | Never enter a wrong password; TS-12 opt-in only |
 | TCs cover only part of the planted defects — detection rate limited by design, not execution | H | H | LLM-generated TCs and ET sessions to widen coverage, then re-score |
-| Answer keys incomplete or biased (written by the same author as the TCs, one pass) | H | M | Manual review of the keys; new findings from ET added after classification |
+| Answer keys incomplete or biased (drafted by the same AI as the TCs, one pass) | H | M | Manual review of the keys; new findings from ET added after classification |
 | Agent cost overrun | M | M | Try 1 TC first; budget per run in §4.1; stop condition in the ET guide |
 | Contamination: TCs or charters written with knowledge of the answer keys | M | H | LLM TCs and ET charters generated blind (only specs + templates as input), documented in their notes |
 
@@ -239,10 +239,10 @@ Likelihood / impact: H / M / L. Risks come from the stories (what a shopper or v
 
 | Role | Duty | Owner | Contact |
 |------|-----------|--------|--------|
-| Planning / test basis | Stories and ACs | Portfolio owner | [Unconfirmed] |
+| Planning / test basis | Scope and direction (stories and ACs drafted by AI) | avery | [Unconfirmed] |
 | Development | N/A — third-party demos | Site owners (Sauce Labs, Practice Software Testing, RealWorld project) | Public |
-| QA | TCs, automation, runs, classification, answer-key review | Portfolio owner | [Unconfirmed] |
-| AI assistance | Drafts of code, TCs, charters, answer keys (disclosed in the portfolio) | Claude Code | — |
+| QA owner | Final judgement: classification, severity, sign-off status, answer-key review | avery | [Unconfirmed] |
+| AI generation | Stories, plan, code, TCs, charters, answer keys, test runs, reports | Claude Code | — |
 | Review | Experiment design review | [Unconfirmed — advisor / reviewer] | [Unconfirmed] |
 
 ---

@@ -1,6 +1,6 @@
 # QA sign-off criteria — Toolshop M1 release
 
-> Decided 2026-12-11 by the QA owner. For this case these criteria replace the experiment exit criteria in QA Plan §4.2.
+> Drafted by AI, decided 2026-12-11 by the QA owner (avery). For this case these criteria replace the experiment exit criteria in QA Plan §4.2.
 > Status names follow the RAG convention (Red / Amber / Green) used in project status reporting.
 
 ## Sign-off status
@@ -15,10 +15,10 @@ Each row needs all its conditions. If the conditions point to different statuses
 
 ## How the numbers are counted
 
-- **TC completion** = filled cells / all cells, where a filled cell is any of PASS · FAIL · BLOCK · N/T · N/A (decided 2026-12-11). In the `tc_xlsx_results.py` output this is "every cell except 공란 (blank)", so 100% means **0 blank cells**. Counted with the script, never by hand.
+- **TC completion** = filled cells / all cells, where a filled cell is any of PASS · FAIL · BLOCK · N/T · N/A (decided 2026-12-11). In the `tc_xlsx_results.py` output this is "every cell except blank", so 100% means **0 blank cells**. Counted with the script, never by hand.
   - **N/T** is allowed only with a specific written reason in the QA comment (e.g. a policy or an environment that cannot be provided). The premise is that **nothing was simply left unchecked**: a cell that was not looked at stays blank and blocks sign-off.
   - **N/A** is set at design time when a check does not apply to an environment (e.g. server-side security checks run once on PC Chrome).
-  - The script's own "수행률" (PASS + FAIL + BLOCK) is reported next to it for reference.
+  - The script's own "execution rate" (PASS + FAIL + BLOCK) is reported next to it for reference.
 - **Pass rate** = PASS / (PASS + FAIL), per TC row (one FAIL in any environment → the row is FAIL). The per-environment cell counts are reported next to it for reference.
 - **Open issues** = our defect tickets (`TSBUG-nn`) by severity (below). "Major or higher" includes Critical. Nothing in this case can be fixed (third-party demo), so every confirmed defect stays open.
 - **Performance and security** are part of the TC sheet (1 Depth `Performance` · `Security`, added 2026-12-11), so "concerns" in the table means their FAILs and the risks raised from them. Limits that stay: no load or stress tests and no active security scanning on the hosted site; the report states these as not covered.
@@ -38,4 +38,4 @@ Each row needs all its conditions. If the conditions point to different statuses
 
 ## Decided points
 
-- **TC 24 (shared-account login, was human TC 12)** — run (decided 2026-12-11): the published password only, one attempt per environment, no retry. After the first failure the remaining environments are N/T with that reason, so the shared account cannot lock.
+- **TC 24 (shared-account login, was core TC 12)** — run (decided 2026-12-11): the published password only, one attempt per environment, no retry. After the first failure the remaining environments are N/T with that reason, so the shared account cannot lock.

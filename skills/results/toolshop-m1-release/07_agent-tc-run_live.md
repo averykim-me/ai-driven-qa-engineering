@@ -82,4 +82,4 @@ Class decided by the QA owner (`_build/agent_decisions.json`). bug — script mi
 | 44 | Security · Account page without login | PASS | PASS | ✅ | While not logged in, opening https://practicesoftwaretesting.com/account redirected to /auth/login, showing the "Login" heading and the Email address / Password form; the account page was never shown. | 9 | 27 |
 | 45 | Security · Unknown page and API errors | PASS | FAIL | ❌ | The unknown route (`/#/no-such-page`, `/no-such-page`) showed or redirected to the Home page with no not-found message, and the unknown product URL showed an empty page with only "Related products" and no message. The footer shows "v2.5 / Built 2026-11-26 / Angular 20.0.5" (framework version exposed), but no stack trace or server path was seen. | 16 | 40 |
 
-Transcripts: `_build/agent-cli/live/TC-<n>.jsonl` (every tool call and page snapshot the agent saw).
+Transcripts: `_build/agent-cli/live/TC-<n>.jsonl` (every tool call and page snapshot the agent saw; account data such as session ids and plan limits was removed, ids were renumbered).

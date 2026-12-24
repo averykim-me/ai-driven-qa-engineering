@@ -1,7 +1,7 @@
 {
   "target": "Sauce Demo",
   "baseline": "standard_user",
-  "method": "tools/explore.mjs drove every account through the same actions (2026-12-09, Chromium 1280x720); each difference from standard_user was then judged by hand. 'tcs' lists the TCs whose acceptance criterion covers the defect (empty = no TC covers it).",
+  "method": "tools/explore.mjs drove every account through the same actions (2026-12-09, Chromium 1280x720); each difference from standard_user was then judged by AI (Claude Code); an item-by-item human review is still open. 'tcs' lists the TCs whose acceptance criterion covers the defect (empty = no TC covers it).",
   "limits": "One exploration pass. Not exhaustive: no keyboard/accessibility, no other viewports or browsers, no performance_glitch_user. Layout defects are taken from element positions and CSS classes, not from screenshots.",
   "variants": {
     "problem_user": [

@@ -8,8 +8,8 @@ RC = "with-bugs build — https://with-bugs.practicesoftwaretesting.com"
 LIVE = "normal build — https://practicesoftwaretesting.com"
 ENV_PC = "PC Chrome 1280 px"
 RECHECK = "Re-checked 2026-12-12 (KST) on PC Chrome: reproduced."
-RECHECK_LOGIN = ("Re-checked 2026-12-12 (KST) on PC Chrome after one login with the published shared account "
-                 "(the QA owner approved the extra login; order requests were blocked and Confirm was never clicked): reproduced.")
+RECHECK_LOGIN = ("Re-checked 2026-12-12 (KST) on PC Chrome after login with the published shared account "
+                 "(one login approved, two used; order requests were blocked and Confirm was never clicked): reproduced.")
 NOT_RECHECKED = ("Not re-checked on 2026-12-12: this step needs a login with the shared account, "
                  "which is kept to one attempt per environment (TC 24). Evidence is from the exploratory session of 2026-12-09.")
 

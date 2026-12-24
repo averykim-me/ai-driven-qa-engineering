@@ -1,7 +1,7 @@
 /**
  * Exploration probe used to build the defect answer keys (input/answer-keys).
  * Drives the baseline and the defect variant through the same actions, records what is observed,
- * and prints every observation that differs from the baseline. A human then judges each difference.
+ * and prints every observation that differs from the baseline. Each difference was then judged by AI (Claude Code); a human review is still open.
  *
  * Usage: node tools/explore.mjs saucedemo|toolshop [outDir]
  * Read-only: no sign-up, no order on Toolshop, no message sent, no wrong password on the shared account.

@@ -83,7 +83,7 @@ OTHER = [
   "The sheet legend says MacBook; real Safari may differ.", "Re-run on a Mac before sign-off, or record as a limit?", "TC run"),
  ("UNV-02", "Not verified", "Android / iOS columns are emulation only; no real device", "—", "—", R, "Touch, real browsers and performance on devices not covered.", "", "TC run"),
  ("UNV-03", "Not verified", "Payment steps after login (TSBUG-25–31): re-checked on 2026-12-12 — reproduced (item closed)", "—", "—", R,
-  "Re-checked after the QA owner approved one more login.", "", "ET 2026-12-09"),
+  "Re-checked with the shared account (one login approved, two used).", "", "ET 2026-12-09"),
  ("UNV-04", "Not verified", "Steps after Check payment / Confirm (order creation) never executed", "—", "—", R,
   "Would leave an order on the public demo (guardrail).", "", "ET 2026-12-09"),
  ("UNV-05", "Not verified", "Layout shift (CLS) not measured on WebKit (Safari, iOS)", "—", "—", R, "The browser does not report CLS.", "", "TC run"),

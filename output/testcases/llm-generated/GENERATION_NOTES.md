@@ -7,14 +7,14 @@
 
 ## Inputs read (and nothing else)
 
-- the `testcase-generator` skill of the QA workspace (not included)
+- the `testcase-generator` skill of the QA workspace (the internal version of that date; a later public edition is in `skills/testcase-generator/`)
 - its web TC template
 - its TC writing guideline
-- `share/public-sample/input/specs/SauceDemo_USER_STORIES.md`
-- `share/public-sample/input/specs/Toolshop_USER_STORIES.md`
-- `share/public-sample/input/specs/RealWorld_USER_STORIES.md`
+- `input/specs/SauceDemo_USER_STORIES.md`
+- `input/specs/Toolshop_USER_STORIES.md`
+- `input/specs/RealWorld_USER_STORIES.md`
 
-The answer keys (`input/answer-keys`), the human-written TCs (`output/testcases`), `skills/results`, `skills/automation`, README / working notes, the live websites and the web were **not** consulted.
+The answer keys (`input/answer-keys`), the core TCs (`output/testcases`), `skills/results`, `skills/automation`, README / working notes, the live websites and the web were **not** consulted.
 
 ## Format choices
 
