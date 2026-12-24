@@ -25,6 +25,8 @@ README "Next steps" #4: feed the stories to an LLM, generate TCs, and compare th
 
 ## 2. Answer-key coverage (confirmed defects only)
 
+> Counted on the key of 2026-12-09. On 2026-12-24 one Toolshop defect was added (T-26, broken logo; no TC covers it), so the totals are now 20 and 42.
+
 | Variant | Defects | Covered by core TCs | Covered by LLM TCs | Covered by either |
 |---|---:|---:|---:|---:|
 | Sauce Demo `problem_user` | 8 | 4 | 5 | 5 |

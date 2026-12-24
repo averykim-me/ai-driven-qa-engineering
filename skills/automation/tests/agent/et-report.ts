@@ -106,7 +106,7 @@ export function writeReport(store: EtStore) {
     `- **App / variants**: ${info.name} — baseline: ${first?.baseline ?? '-'} · variants: ${variants.join(', ')}`,
     `- **Test basis**: \`input/specs/${info.file}_USER_STORIES.md\``,
     `- **Charters**: \`skills/exploratory-testing/charters/ET-CHARTERS_${info.file}.md\``,
-    `- **Executed by**: agent — ${[...new Set(sessions.map(s => `${s.model} (effort ${s.effort})`))].join(', ')} · Playwright browser tools (tests/agent/et-tools.ts)`,
+    `- **Executed by**: agent — ${[...new Set(sessions.map(s => `${s.model} (effort ${s.effort}${s.driver ? `, ${s.driver}` : ''})`))].join(', ')} · Playwright browser tools (tests/agent/et-tools.ts)`,
     `- **Environment**: ${[...new Set(sessions.map(s => s.environment))].join(' / ')}`,
     '- **Rules kept**: guide §4 guardrails (also enforced in code), §7 stop conditions',
     `- **Total**: ${sessions.length} sessions · ${totals.turns} turns · ${totals.min.toFixed(0)} min · estimated ${money(totals.usd)}`,

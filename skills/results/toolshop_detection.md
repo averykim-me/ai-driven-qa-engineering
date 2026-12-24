@@ -8,7 +8,7 @@
 
 | Run | Variant | Defects | Covered by a TC | Detected | Detected / covered | Detected / all | Missed (covered) | False alarms | Baseline FAIL | BLOCKED |
 |---|---|---:|---:|---:|---:|---:|---|---|---:|---:|
-| Script | with-bugs | 19 | 8 | 8 | 100% | 42% | - | - | 0 | 0 |
+| Script | with-bugs | 20 | 8 | 8 | 100% | 40% | - | - | 0 | 0 |
 
 ## with-bugs
 
@@ -20,7 +20,7 @@
 | T-04 | Product list | Name sorting is reversed | confirmed | TS-5 | detected |
 | T-05 | Product list | Price sorting is reversed | confirmed | TS-4 | detected |
 | T-06 | Header | Categories menu shows 'UNDEFINED' | confirmed | - | no TC |
-| T-07 | Product list | Broken product image on Home | confirmed | - | no TC |
+| T-07 | Product list | Product image missing on Home | confirmed | - | no TC |
 | T-08 | Product detail | Quantity + / - buttons do nothing | confirmed | TS-7, TS-8 | detected |
 | T-09 | Product detail | Error toast when adding to cart | confirmed | TS-7 | detected |
 | T-10 | Cart | Line total shows $00.00 | confirmed | TS-8 | detected |
@@ -35,14 +35,15 @@
 | T-19 | Forgot password | Empty submit reports success | confirmed | - | no TC |
 | T-20 | Product list | No message when a search finds nothing | candidate | - | no TC |
 | T-21 | Product detail | Thor Hammer one-per-cart rule not enforced | candidate | - | no TC |
-| T-22 | Product detail | Every product shows brand 'Brand name 1' | candidate | - | no TC |
+| T-22 | Product detail | Placeholder brand names | candidate | - | no TC |
 | T-23 | Cart | No confirmation after changing the quantity | candidate | - | no TC |
 | T-24 | Product list | Search field has no placeholder | candidate | - | no TC |
 | T-25 | General | HTTP 500 from /users/refresh | candidate | - | no TC |
+| T-26 | Header | Broken logo image | confirmed | - | no TC |
 
 ## How to read this
 
 - "Detected" means a TC that covers the defect ended FAIL. It does not check that the FAIL reason names that defect; read the FAIL details in the result matrix for that.
 - "no TC" defects are a gap in the test cases, not in the executor. The agent may still have reported some of them under "Other observations" in its result matrix; those are not scored.
-- Method: tools/explore.mjs drove the normal and the with-bugs build through the same actions (2026-12-09, Chromium 1280x900), followed by a second probe of the ambiguous differences; each difference was then judged by AI (Claude Code); an item-by-item human review is still open. 'tcs' lists the TCs whose acceptance criterion covers the defect (empty = no TC covers it).
+- Method: tools/explore.mjs drove the normal and the with-bugs build through the same actions (2026-12-09, Chromium 1280x900), followed by a second probe of the ambiguous differences; each difference was then judged by AI (Claude Code); an item-by-item human review is still open. Corrected on 2026-12-24 after a DOM check of the live page: T-07 had mixed up two defects (hidden product image, broken logo), so the logo is now T-26. 'tcs' lists the TCs whose acceptance criterion covers the defect (empty = no TC covers it).
 - Limits: One exploration pass as a logged-out visitor. Not covered: logged-in pages, checkout beyond the sign-in step, admin, rentals detail, other languages, other viewports. The two builds are different releases with different seed data, so differences that may be release or data differences rather than planted bugs are marked 'candidate' and are left out of the detection rates.

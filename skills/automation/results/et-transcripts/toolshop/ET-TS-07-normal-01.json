@@ -1,0 +1,1469 @@
+{
+  "sessionId": "ET-TS-07-normal-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/\nTitle: Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Practice Software Testing - Toolshop\" [level=1]\n- paragraph:\n  - img \"Banner\"\n- separator\n- text: Enjoyed testing this app? Level up with hands-on software testing courses.\n- link \"Explore courses\":\n  - /url: https://onlinecourses.testsmith.io/?utm_source=pst&utm_medium=homepage&utm_campaign=app_promo\n- heading \"Sort\" [level=4]\n- separator\n- combobox \"sort\":\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (A - E)\"\n  - option \"CO₂ Rating (E - A)\"\n- heading \"Price Range\" [level=4]\n- separator\n- slider \"ngx-slider\"\n- slider \"ngx-slider-max\"\n- text: 0 200 1 100\n- heading \"Search\" [level=4]\n- separator\n- text: Search\n- textbox \"Search\"\n- button \"X\"\n- button \"Search\"\n- heading \"Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- group \"Categories\":\n  - text: Categories\n  - checkbox \"Hand Tools\"\n  - text: Hand Tools\n  - list:\n    - group \"Categories\":\n      - text: Categories\n      - checkbox \"Hammer\"\n      - text: Hammer\n      - checkbox \"Hand Saw\"\n      - text: Hand Saw\n      - checkbox \"Wrench\"\n      - text: Wrench\n      - checkbox \"Screwdriver\"\n      - text: Screwdriver\n      - checkbox \"Pliers\"\n      -"
+    },
+    {
+      "turn": 2,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Categories"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 2,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "turn": 3,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "ul.dropdown-menu a, [aria-label='Categories'] + ul a, .dropdown-menu a"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":12,\"items\":[{\"text\":\"Hand Tools\",\"href\":\"/category/hand-tools\"},{\"text\":\"Power Tools\",\"href\":\"/category/power-tools\"},{\"text\":\"Other\",\"href\":\"/category/other\"},{\"text\":\"Special Tools\",\"href\":\"/category/special-tools\"},{\"text\":\"Rentals\",\"href\":\"/rentals\"},{\"text\":\"DE\",\"href\":null},{\"text\":\"EL\",\"href\":null},{\"text\":\"EN\",\"href\":null},{\"text\":\"ES\",\"href\":null},{\"text\":\"FR\",\"href\":null},{\"text\":\"NL\",\"href\":null},{\"text\":\"TR\",\"href\":null}]}"
+    },
+    {
+      "turn": 4,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Hand Tools"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/category/hand-tools"
+    },
+    {
+      "turn": 4,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 4,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h2, [data-test='page-title'], h5.card-title"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"Category: Hand Tools\"},{\"text\":\"Combination Pliers\"},{\"text\":\"Pliers\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Long Nose Pliers\"},{\"text\":\"Slip Joint Pliers\"},{\"text\":\"Claw Hammer with Shock Reduction Grip\"},{\"text\":\"Hammer\"},{\"text\":\"Claw Hammer\"},{\"text\":\"Thor Hammer\"}]}"
+    },
+    {
+      "turn": 5,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Categories"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/category/hand-tools"
+    },
+    {
+      "turn": 5,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Power Tools"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/category/power-tools"
+    },
+    {
+      "turn": 5,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 5,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h2, h5.card-title"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Category: Power Tools\"},{\"text\":\"Sheet Sander\"},{\"text\":\"Belt Sander\"},{\"text\":\"Random Orbit Sander\"},{\"text\":\"Circular Saw\"},{\"text\":\"Cordless Drill 20V\"},{\"text\":\"Cordless Drill 24V\"},{\"text\":\"Cordless Drill 18V\"},{\"text\":\"Cordless Drill 12V\"}]}"
+    },
+    {
+      "turn": 6,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Categories"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/category/power-tools"
+    },
+    {
+      "turn": 6,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Other",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/category/other"
+    },
+    {
+      "turn": 6,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 6,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h2, h5.card-title"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"Category: Other\"},{\"text\":\"Safety Goggles\"},{\"text\":\"Safety Helmet Face Shield\"},{\"text\":\"Protective Gloves\"},{\"text\":\"Super-thin Protection Gloves\"},{\"text\":\"Construction Helmet\"},{\"text\":\"Ear Protection\"},{\"text\":\"Screws\"},{\"text\":\"Nuts and bolts\"},{\"text\":\"Cross-head screws\"}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Categories"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/category/other"
+    },
+    {
+      "turn": 7,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Special Tools"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/category/special-tools"
+    },
+    {
+      "turn": 7,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 7,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h2, h5.card-title, [data-test='no-results']"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Category: Special Tools\"}]}"
+    },
+    {
+      "turn": 8,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/category/special-tools\nTitle: Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- 'heading \"Category: Special Tools\" [level=2]'\n- heading \"Sort\" [level=4]\n- separator\n- combobox \"Sort products\":\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (A - E)\"\n  - option \"CO₂ Rating (E - A)\"\n- heading \"Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- heading \"By brand:\" [level=4]\n- checkbox \"ForgeFlex Tools\"\n- text: ForgeFlex Tools\n- checkbox \"MightyCraft Hardware\"\n- text: MightyCraft Hardware\n- checkbox \"TestPilot probe\"\n- text: TestPilot probe\n- checkbox \"qa-rmy18nc5e qamsilqjgzmf Beier Inc\"\n- text: qa-rmy18nc5e qamsilqjgzmf Beier Inc\n- checkbox \"qa-rmy18nc5e qaezjaducjpo Hodkiewicz - Mante\"\n- text: qa-rmy18nc5e qaezjaducjpo Hodkiewicz - Mante\n- checkbox \"qa-rmy18nc5e qayafaffeuiw Daniel, Hahn and Daugherty\"\n- text: qa-rmy18nc5e qayafaffeuiw Daniel, Hahn and Daugherty\n- checkbox \"qa-rmy18nc5e qaweqlhvtygz Kunze, Schumm and Schulist\"\n- text: qa-rmy18nc5e qaweqlhvtygz Kunze, Schumm and Schulist\n- checkbox \"qa-rmy18nc5e qaajijiktkkl Marks - Sauer\"\n- text: qa-rmy18nc5e qaajijiktkkl Marks - Sauer\n- checkbox \"qa-rmy18nc5e qaefihbgqgxh Ruecker - Bernhard\"\n- text: qa-rmy18nc5e qa"
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Categories"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/category/special-tools"
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Rentals"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/rentals"
+    },
+    {
+      "turn": 9,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 9,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/rentals\nTitle: Rentals Overview - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Rentals\" [level=1]\n- img \"Excavator\"\n- heading \"Excavator\" [level=5]\n- paragraph: Heavy-duty tracked excavator available for hourly rental, designed for professional foundation digging, trenching, utility installation, and general earthmoving operations on residential and commercial construction sites. The powerful hydraulic system delivers smooth, responsive boom, arm, and bucket controls for precise positioning and efficient material handling in both tight urban spaces and open excavation sites. An enclosed climate-controlled cab provides operator comfort during long shifts, with excellent forward, side, and rear visibility through large laminated safety-glass windows and an integrated rearview camera system. The rubber-tracked undercarriage minimizes ground disturbance on finished surfaces while providing stable, sure-footed mobility on slopes, soft ground, and uneven terrain. Quick-coupling hydraulic connections allow rapid attachment changes between digging buckets, grading blades, and hydraulic breakers without leaving the cab. Suitable for projects ranging from swimming pool excavation and basement digging to municipal utility trenching and site grading operations.\n- img \"Bulldozer\"\n- heading \""
+    },
+    {
+      "turn": 10,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card, .card a, a[href*='rental']"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Rentals\",\"href\":\"/rentals\"}]}"
+    },
+    {
+      "turn": 11,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Contact"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 11,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 11,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2, h3, label"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"Contact\"},{\"text\":\"First name\"},{\"text\":\"Last name\"},{\"text\":\"Email address\"},{\"text\":\"Subject\"},{\"text\":\"Message *\"},{\"text\":\"Attachment\"}]}"
+    },
+    {
+      "turn": 11,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/contact\nTitle: Contact Us - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Contact\" [level=3]\n- text: First name\n- textbox \"First name\":\n  - /placeholder: Your first name *\n- text: Last name\n- textbox \"Last name\":\n  - /placeholder: Your last name *\n- text: Email address\n- textbox \"Email address\":\n  - /placeholder: Your email *\n- text: Subject\n- combobox \"Subject\":\n  - option \"Customer service\"\n  - option \"Webmaster\"\n  - option \"Return\"\n  - option \"Payments\"\n  - option \"Warranty\"\n  - option \"Status of my order\"\n- text: Message *\n- textbox \"Message *\"\n- text: Attachment\n- button \"Attachment\"\n- text: Only files with the\n- strong: txt\n- text: extension are allowed, and files must be 0kb.\n- button \"Send\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  -"
+    },
+    {
+      "turn": 12,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Sign in"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/login"
+    },
+    {
+      "turn": 12,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 12,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/auth/login\nTitle: Login - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Login\" [level=3]\n- button \"Sign in with Google\"\n- text: or use Email address *\n- textbox \"Email address *\":\n  - /placeholder: Your email\n- text: Password *\n- textbox \"Password *\":\n  - /placeholder: Your password\n- button\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: /auth/register\n  - link \"Forgot your Password?\":\n    - /url: /auth/forgot-password\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat"
+    },
+    {
+      "turn": 13,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Register your account"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/register"
+    },
+    {
+      "turn": 13,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 13,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2, h3"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Customer registration\"}]}"
+    },
+    {
+      "turn": 14,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://practicesoftwaretesting.com/auth/login"
+    },
+    {
+      "turn": 14,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 14,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Forgot your Password?"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/forgot-password"
+    },
+    {
+      "turn": 14,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 14,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2, h3"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Forgot Password\"}]}"
+    },
+    {
+      "turn": 15,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Privacy Policy"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/privacy"
+    },
+    {
+      "turn": 15,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 15,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Privacy Policy for Toolshop\"}]}"
+    },
+    {
+      "turn": 15,
+      "tool": "navigate",
+      "input": {
+        "path": "/this-page-does-not-exist"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/this-page-does-not-exist"
+    },
+    {
+      "turn": 16,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 16,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/\nTitle: Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\""
+    },
+    {
+      "turn": 17,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h5.card-title, h1, h2"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 17,
+      "tool": "console_errors",
+      "input": {},
+      "result": "console.error: ERROR TypeError: Cannot read properties of undefined (reading 'name')\n    at Object.next (https://practicesoftwaretesting.com/chunk-4KKFYHTH.js:15:53344)\n    at mu.next (https://practicesoftwaretesting.com/chunk-XPTZBBTO.js:3:3101)\n    at Tt._next (https://practicesoftwaretesting.com/chunk-XPTZBBTO.\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nconsole.error: ERROR v: NG04002: 'this-page-does-not-exist'\n    at Dh.noMatchError (https://practicesoftwaretesting.com/chunk-XPTZBBTO.js:8:59420)\n    at https://practicesoftwaretesting.com/chunk-XPTZBBTO.js:8:60159\n    at https://practicesoftwaretesting.com/chunk-XPTZBBTO.js:3:20058\n    at Eu._error (https://prac\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "turn": 18,
+      "tool": "screenshot",
+      "input": {
+        "label": "unknown-route-blank",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-07-normal-01_01_unknown-route-blank.png. The next finding you log will be ET-TS-07-01. URL: https://practicesoftwaretesting.com/ [image]"
+    },
+    {
+      "turn": 19,
+      "tool": "navigate",
+      "input": {
+        "path": "/abc123"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/abc123"
+    },
+    {
+      "turn": 19,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 19,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h5.card-title, h1, h2, h3"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 19,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/\nTitle: Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\""
+    },
+    {
+      "turn": 20,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline itself); with-bugs not checked yet",
+        "area": "Unknown route, e.g. https://practicesoftwaretesting.com/this-page-does-not-exist → address bar shows https://practicesoftwaretesting.com/",
+        "title": "Unknown URL changes address to \"/\" but shows a blank page: no product list and no \"not found\" message",
+        "expected": "General expectation: an unknown route shows a \"page not found\" message, or redirects to Home and shows Home in full (product list with 9 products, AC-1.1).",
+        "actual": "The address bar changes to \"https://practicesoftwaretesting.com/\" and the title is \"Practice Software Testing - Toolshop - v5.0\", but the content area between the header and the footer is empty. There is no banner, no filters, no products and no message. Console: \"ERROR v: NG04002: 'this-page-does-not-exist'\" and \"ERROR TypeError: Cannot read properties of undefined (reading 'name')\". The user sees Home highlighted in the menu with an empty page.",
+        "oracle": "general",
+        "oracle_ref": "General routing expectation (§8 Navigation and routing); AC-1.1 for what Home should show",
+        "steps": [
+          "Open a fresh browser, not logged in, on the normal build.",
+          "Type https://practicesoftwaretesting.com/this-page-does-not-exist in the address bar and press Enter.",
+          "Wait 3 seconds.",
+          "Observe: the URL is now https://practicesoftwaretesting.com/, and only the header and footer are shown, with no products and no message."
+        ],
+        "evidence": [
+          "ET-TS-07-normal-01_01_unknown-route-blank.png",
+          "console: ERROR v: NG04002: 'this-page-does-not-exist' (Dh.noMatchError)",
+          "console: ERROR TypeError: Cannot read properties of undefined (reading 'name')",
+          "HTTP 401 GET https://api.practicesoftwaretesting.com/users/me (normal when logged out, seen on every page)"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes x2 (/this-page-does-not-exist and /abc123)",
+        "notes": "This is the baseline behavior, so it is filed as a spec question. Use it as the reference for the with-bugs session: the same blank result there is not a variant defect. Clicking Home or reloading probably restores the list [INFERENCE, not checked yet]."
+      },
+      "result": "ET-TS-07-01"
+    },
+    {
+      "turn": 21,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 21,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 21,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h5.card-title"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Combination Pliers\"},{\"text\":\"Pliers\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Long Nose Pliers\"},{\"text\":\"Slip Joint Pliers\"},{\"text\":\"Claw Hammer with Shock Reduction Grip\"},{\"text\":\"Hammer\"},{\"text\":\"Claw Hammer\"},{\"text\":\"Thor Hammer\"}]}"
+    },
+    {
+      "turn": 22,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Select language"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 22,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='lang-de']"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 23,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 23,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[role='menubar'] a, [role='menubar'] button, h4, button[data-test='search-submit'], #language"
+        }
+      },
+      "result": "{\"count\":18,\"items\":[{\"text\":\"Start\"},{\"text\":\"Kategorien\"},{\"text\":\"Hand Werkzeuge\"},{\"text\":\"Elektrische Werkzeuge\"},{\"text\":\"Andere\"},{\"text\":\"Spezial Werkzeuge\"},{\"text\":\"Mietgeräte\"},{\"text\":\"Kontakt\"},{\"text\":\"Einloggen\"},{\"text\":\"DE\"},{\"text\":\"Sortieren\"},{\"text\":\"Preisspanne\"},{\"text\":\"Suche\"},{\"text\":\"Suche\"},{\"text\":\"Filter\"},{\"text\":\"Nach Kategorie:\"},{\"text\":\"Nach Marken:\"},{\"text\":\"Nachhaltigkeit:\"}]}"
+    },
+    {
+      "turn": 24,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Kontakt"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 24,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h3, label, button, option"
+        }
+      },
+      "result": "{\"count\":21,\"items\":[{\"text\":\"Testing Guide\"},{\"text\":\"🐛 Bug Hunting\"},{\"text\":\"\"},{\"text\":\"Kategorien\"},{\"text\":\"DE\"},{\"text\":\"Kontakt\"},{\"text\":\"Vorname\"},{\"text\":\"Nachname\"},{\"text\":\"Email Adresse\"},{\"text\":\"Betreff\"},{\"text\":\"Betreff auswählen *\",\"disabled\":true},{\"text\":\"Kundenservice\"},{\"text\":\"Webmaster\"},{\"text\":\"Zurück\"},{\"text\":\"Zahlungen\"},{\"text\":\"Garantie\"},{\"text\":\"Status meiner Bestellung\"},{\"text\":\"Nachricht *\"},{\"text\":\"Anhang\"},{\"text\":\"\"},{\"text\":\"\"}]}"
+    },
+    {
+      "turn": 25,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='contact-submit'], input[type='submit']"
+        },
+        "attribute": "value"
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"Senden\"}]}"
+    },
+    {
+      "turn": 25,
+      "tool": "screenshot",
+      "input": {
+        "label": "contact-de",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-07-normal-01_02_contact-de.png. The next finding you log will be ET-TS-07-02. URL: https://practicesoftwaretesting.com/contact [image]"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Select language"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='lang-en']"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 26,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 26,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h3, label, option, .form-text, small, input[type='submit']"
+        },
+        "attribute": "value"
+      },
+      "result": "{\"count\":16,\"items\":[{\"text\":\"Contact\",\"value\":null},{\"text\":\"First name\",\"value\":null},{\"text\":\"Last name\",\"value\":null},{\"text\":\"Email address\",\"value\":null},{\"text\":\"Subject\",\"value\":null},{\"text\":\"Select a subject *\",\"disabled\":true,\"value\":\"\"},{\"text\":\"Customer service\",\"value\":\"customer-service\"},{\"text\":\"Webmaster\",\"value\":\"webmaster\"},{\"text\":\"Return\",\"value\":\"return\"},{\"text\":\"Payments\",\"value\":\"payments\"},{\"text\":\"Warranty\",\"value\":\"warranty\"},{\"text\":\"Status of my order\",\"value\":\"status-of-order\"},{\"text\":\"Message *\",\"value\":null},{\"text\":\"Attachment\",\"value\":null},{\"text\":\"Only files with the txt extension are allowed, and files must be 0kb.\",\"value\":null},{\"value\":\"Send\"}]}"
+    },
+    {
+      "turn": 27,
+      "tool": "screenshot",
+      "input": {
+        "label": "contact-en",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-07-normal-01_03_contact-en.png. The next finding you log will be ET-TS-07-02. URL: https://practicesoftwaretesting.com/contact [image]"
+    },
+    {
+      "turn": 28,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline itself), language DE; with-bugs not checked yet",
+        "area": "Contact page, https://practicesoftwaretesting.com/contact, language switch set to DE",
+        "title": "German Contact page: attachment hint leaves out the \"files must be 0kb\" rule, and Subject \"Return\" is translated as \"Zurück\" (back)",
+        "expected": "The translated page carries the same information as EN. EN hint: \"Only files with the txt extension are allowed, and files must be 0kb.\" EN Subject option: \"Return\" (a product return).",
+        "actual": "DE hint: \"Nur Dateien mit der Endung txt sind erlaubt.\" The 0kb size rule is missing. DE Subject option for value \"return\": \"Zurück\", which means \"back\" (navigation), not a product return (e.g. \"Rückgabe\"). The footer stays partly English in DE: \"Privacy Policy | Banner photo by … on Unsplash\".",
+        "oracle": "self-consistency",
+        "oracle_ref": "EN text of the same page on the same build",
+        "steps": [
+          "Open a fresh browser on https://practicesoftwaretesting.com/ (normal build, not logged in).",
+          "Click the language button \"EN\" in the top menu and pick \"DE\".",
+          "Click \"Kontakt\".",
+          "Read the hint under \"Anhang\" and open the \"Betreff\" dropdown.",
+          "Switch the language back to EN and compare with the hint under \"Attachment\" and the Subject options."
+        ],
+        "evidence": [
+          "ET-TS-07-normal-01_02_contact-de.png",
+          "ET-TS-07-normal-01_03_contact-en.png"
+        ],
+        "classification": "spec question",
+        "severity": "Trivial",
+        "reproduced": "once (text read directly from the DOM)",
+        "notes": "Baseline reference for the with-bugs session. Other DE labels checked on Home and Contact were translated: Start, Kategorien (Hand Werkzeuge, Elektrische Werkzeuge, Andere, Spezial Werkzeuge, Mietgeräte), Kontakt, Einloggen, Sortieren, Preisspanne, Suche, Filter, Senden. Switching DE→EN restored all text."
+      },
+      "result": "ET-TS-07-02"
+    },
+    {
+      "turn": 29,
+      "tool": "set_viewport",
+      "input": {
+        "size": "mobile"
+      },
+      "result": "Viewport is now 390x844."
+    },
+    {
+      "turn": 29,
+      "tool": "navigate",
+      "input": {
+        "path": "/"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 29,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 29,
+      "tool": "screenshot",
+      "input": {
+        "label": "home-mobile"
+      },
+      "result": "Saved ET-TS-07-normal-01_04_home-mobile.png. The next finding you log will be ET-TS-07-03. URL: https://practicesoftwaretesting.com/ [image]"
+    },
+    {
+      "turn": 30,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "button.navbar-toggler"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 30,
+      "tool": "wait",
+      "input": {
+        "ms": 700
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 30,
+      "tool": "screenshot",
+      "input": {
+        "label": "home-mobile-menu-open"
+      },
+      "result": "Saved ET-TS-07-normal-01_05_home-mobile-menu-open.png. The next finding you log will be ET-TS-07-03. URL: https://practicesoftwaretesting.com/ [image]"
+    },
+    {
+      "turn": 31,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Categories"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 31,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Power Tools"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/category/power-tools"
+    },
+    {
+      "turn": 31,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 31,
+      "tool": "screenshot",
+      "input": {
+        "label": "power-tools-mobile"
+      },
+      "result": "Saved ET-TS-07-normal-01_06_power-tools-mobile.png. The next finding you log will be ET-TS-07-03. URL: https://practicesoftwaretesting.com/category/power-tools [image]"
+    },
+    {
+      "turn": 32,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h5.card-title"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Combination Pliers\"},{\"text\":\"Pliers\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Long Nose Pliers\"},{\"text\":\"Slip Joint Pliers\"},{\"text\":\"Claw Hammer with Shock Reduction Grip\"},{\"text\":\"Hammer\"},{\"text\":\"Claw Hammer\"},{\"text\":\"Thor Hammer\"}]}"
+    },
+    {
+      "turn": 33,
+      "tool": "set_viewport",
+      "input": {
+        "size": "desktop"
+      },
+      "result": "Viewport is now 1280x720."
+    },
+    {
+      "turn": 33,
+      "tool": "navigate",
+      "input": {
+        "path": "/product/01MAKDKMD1KMVJRSKH5HRZDE87"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01MAKDKMD1KMVJRSKH5HRZDE87"
+    },
+    {
+      "turn": 33,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 33,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/product/01MAKDKMD1KMVJRSKH5HRZDE87\nTitle: Hammer - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- figure \"Photo by Jozsef Hocza on Unsplash.\":\n  - img \"Hammer\"\n  - text: Photo by\n  - link \"Jozsef Hocza\":\n    - /url: https://unsplash.com/@hocza\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/D3nouOYbALc\n  - text: .\n- heading \"Hammer\" [level=1]\n- paragraph: Hammer ForgeFlex Tools\n- text: \"$12.58 CO₂: A B C D E\"\n- paragraph: A dependable standard claw hammer suitable for driving and removing nails in everyday construction, carpentry, and home improvement projects. The 350g carbon steel head is drop-forged and heat-treated for maximum hardness, then fitted to a traditional wooden handle that provides natural shock absorption with each strike. Well-balanced weight distribution between the head and handle ensures accurate strikes with minimal wrist effort, reducing fatigue during repetitive nailing tasks. The polished face resists rust and provides a smooth surface that drives nails cleanly without leaving marks on finish materials. A gently curved claw provides reliable nail extraction leverage without excessive force. This versatile hammer belongs in every toolbox, from professional carpentry workshops to home garages and apartment maintenance kits.\n- button \"Decrea"
+    },
+    {
+      "turn": 34,
+      "tool": "navigate",
+      "input": {
+        "path": "/product/INVALID123"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/INVALID123"
+    },
+    {
+      "turn": 34,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 34,
+      "tool": "screenshot",
+      "input": {
+        "label": "invalid-product-id"
+      },
+      "result": "Saved ET-TS-07-normal-01_07_invalid-product-id.png. The next finding you log will be ET-TS-07-03. URL: https://practicesoftwaretesting.com/product/INVALID123 [image]"
+    },
+    {
+      "turn": 34,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nconsole.error: ERROR v: NG04002: 'abc123'\n    at Dh.noMatchError (https://practicesoftwaretesting.com/chunk-XPTZBBTO.js:8:59420)\n    at https://practicesoftwaretesting.com/chunk-XPTZBBTO.js:8:60159\n    at https://practicesoftwaretesting.com/chunk-XPTZBBTO.js:3:20058\n    at Eu._error (https://practicesoftwaretestin\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6cg1v9184871799za208zd9184871799xf1&_p=1798098336777&gcd=13l3l3l"
+    },
+    {
+      "turn": 35,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline itself); with-bugs not checked yet",
+        "area": "Product detail with a non-existent ID, https://practicesoftwaretesting.com/product/INVALID123",
+        "title": "Product detail with an unknown product ID shows only an empty \"Related products\" heading and no \"not found\" message; the related-products request returns HTTP 500",
+        "expected": "General expectation: a product URL that does not exist shows a clear \"product not found\" message, or sends the user to a not-found page or to Home.",
+        "actual": "The page shows only a separator and the heading \"Related products\" with nothing under it. There is no name, no price and no message. The title is the generic \"Practice Software Testing - Toolshop - v5.0\". Network: \"GET https://api.practicesoftwaretesting.com/products/INVALID123\" → 404 and \"GET https://api.practicesoftwaretesting.com/products/INVALID123/related\" → 500. Console: \"ERROR yi\" (x2).",
+        "oracle": "general",
+        "oracle_ref": "General routing and error handling (§8 Navigation and routing, Messages)",
+        "steps": [
+          "Open a fresh browser, not logged in, on the normal build.",
+          "Type https://practicesoftwaretesting.com/product/INVALID123 in the address bar and press Enter.",
+          "Wait 3 seconds.",
+          "Observe: only the \"Related products\" heading is shown, and the console shows a 404 and a 500 for the API calls."
+        ],
+        "evidence": [
+          "ET-TS-07-normal-01_07_invalid-product-id.png",
+          "HTTP 404: GET https://api.practicesoftwaretesting.com/products/INVALID123",
+          "HTTP 500: GET https://api.practicesoftwaretesting.com/products/INVALID123/related",
+          "console.error: ERROR yi"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "once",
+        "notes": "Baseline reference. A valid deep link (/product/01MAKDKMD1KMVJRSKH5HRZDE87, Hammer, $12.58, brand ForgeFlex Tools) loads correctly with the title \"Hammer - Practice Software Testing - Toolshop - v5.0\". The 500 for an unknown ID is a server-side error code where a 404 would be expected. Related to ET-TS-07-01 (no not-found handling)."
+      },
+      "result": "ET-TS-07-03"
+    },
+    {
+      "turn": 36,
+      "tool": "navigate",
+      "input": {
+        "path": "/"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 36,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 36,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Search"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 36,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Search"
+        },
+        "text": "hammer"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 36,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter"
+      },
+      "result": "Pressed Enter. Focus: input#search-query \"Search\". URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 36,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 36,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='search-caption'], h5.card-title"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"Searched for: hammer\"},{\"text\":\"Claw Hammer with Shock Reduction Grip\"},{\"text\":\"Hammer\"},{\"text\":\"Claw Hammer\"},{\"text\":\"Thor Hammer\"},{\"text\":\"Claw Hammer with Fiberglass Handle\"},{\"text\":\"Court Hammer\"}]}"
+    },
+    {
+      "turn": 37,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"X\". URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 37,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Search\". URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 37,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input \"category-01MAKDKMAZMJAXSYG97MT61Q0B\". URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 38,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Thor Hammer"
+        }
+      },
+      "result": "Pressed Enter. Focus: nothing (body). URL: https://practicesoftwaretesting.com/product/01MAKDKMD53G2GAHBS96ZB5W1T"
+    },
+    {
+      "turn": 38,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 38,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Increase quantity"
+        }
+      },
+      "result": "Pressed Enter. Focus: button#btn-increase-quantity \"Increase quantity\". URL: https://practicesoftwaretesting.com/product/01MAKDKMD53G2GAHBS96ZB5W1T"
+    },
+    {
+      "turn": 38,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test='unit-price'], #quantity-input"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Thor Hammer\"},{\"text\":\"11.14\"},{\"value\":\"2\"}]}"
+    },
+    {
+      "turn": 39,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-add-to-cart \"Add to cart\". URL: https://practicesoftwaretesting.com/product/01MAKDKMD53G2GAHBS96ZB5W1T"
+    },
+    {
+      "turn": 40,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter"
+      },
+      "result": "Pressed Enter. Focus: button#btn-add-to-cart \"Add to cart\". URL: https://practicesoftwaretesting.com/product/01MAKDKMD53G2GAHBS96ZB5W1T"
+    },
+    {
+      "turn": 40,
+      "tool": "wait",
+      "input": {
+        "ms": 800
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 40,
+      "tool": "screenshot",
+      "input": {
+        "label": "keyboard-add-to-cart"
+      },
+      "result": "Saved ET-TS-07-normal-01_08_keyboard-add-to-cart.png. The next finding you log will be ET-TS-07-04. URL: https://practicesoftwaretesting.com/product/01MAKDKMD53G2GAHBS96ZB5W1T [image]"
+    },
+    {
+      "turn": 40,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='cart-quantity'], [role='alert'], .toast-message"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"You can only have one Thor Hammer in the cart.\"}]}"
+    },
+    {
+      "turn": 41,
+      "tool": "navigate",
+      "input": {
+        "path": "/product/01MAKDKMD1KMVJRSKH5HRZDE87"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01MAKDKMD1KMVJRSKH5HRZDE87"
+    },
+    {
+      "turn": 41,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 41,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Pressed Enter. Focus: button#btn-add-to-cart \"Add to cart\". URL: https://practicesoftwaretesting.com/product/01MAKDKMD1KMVJRSKH5HRZDE87"
+    },
+    {
+      "turn": 41,
+      "tool": "wait",
+      "input": {
+        "ms": 800
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 41,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='cart-quantity'], [role='alert'], .toast-message"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 42,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/product/01MAKDKMD1KMVJRSKH5HRZDE87\nTitle: Hammer - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"1\"\n  - button \"Select language\": EN\n- figure \"Photo by Jozsef Hocza on Unsplash.\":\n  - img \"Hammer\"\n  - text: Photo by\n  - link \"Jozsef Hocza\":\n    - /url: https://unsplash.com/@hocza\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/D3nouOYbALc\n  - text: .\n- heading \"Hammer\" [level=1]\n- paragraph: Hammer ForgeFlex Tools\n- text: \"$12.58 CO₂: A B C D E\"\n- paragraph: A dependable standard claw hammer suitable for driving and removing nails in everyday construction, carpentry, and home improvement projects. The 350g carbon steel head is drop-forged and heat-treated for maximum hardness, then fitted to a traditional wooden handle that provides natural shock absorption with each strike. Well-balanced weight distribution between the head and handle ensures accurate strikes with minimal wrist effort, reducing fatigue during repetitive nailing tasks. The polished face resists rust and provides a smooth surface that drives nails cleanly without leaving marks on finish materials. A gently curved claw provides reliable nail extraction leverage without excessive force. This versatile hammer belongs in every toolbox, from profess"
+    },
+    {
+      "turn": 43,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 43,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 43,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='product-title'], [data-test='product-quantity'], [data-test='line-price'], [data-test='cart-total'], a.btn-danger, .btn-danger"
+        }
+      },
+      "result": "{\"count\":5,\"items\":[{\"text\":\"Hammer\"},{\"value\":\"1\"},{\"text\":\"$12.58\"},{\"text\":\"\"},{\"text\":\"$12.58\"}]}"
+    },
+    {
+      "turn": 44,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".btn-danger"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 44,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 44,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='product-title'], [data-test='cart-quantity'], p"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"The cart is empty. Nothing to display.\"},{\"text\":\"Not yet an account? Register your accountForgot your Password?\"},{\"text\":\"Checkout without creating an account\"}]}"
+    },
+    {
+      "turn": 45,
+      "tool": "navigate",
+      "input": {
+        "path": "/account"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/account"
+    },
+    {
+      "turn": 45,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 45,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2, h3"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Login\"}]}"
+    },
+    {
+      "turn": 45,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/auth/login\nTitle: Login - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Login\" [level=3]\n- button \"Sign in with Google\"\n- text: or use Email address *\n- textbox \"Email address *\":\n  - /placeholder: Your email\n- text: Password *\n- textbox \"Password *\":\n  - /placeholder: Your password\n- button\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: /auth/register\n  - link \"Forgot your Password?\":\n    - /url: /auth/forgot-password\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat"
+    },
+    {
+      "turn": 46,
+      "tool": "navigate",
+      "input": {
+        "path": "/"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 46,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 46,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Page-2"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 46,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 46,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h5.card-title"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Sledgehammer\"},{\"text\":\"Claw Hammer with Fiberglass Handle\"},{\"text\":\"Court Hammer\"},{\"text\":\"Wood Saw\"},{\"text\":\"Adjustable Wrench\"},{\"text\":\"Angled Spanner\"},{\"text\":\"Open-end Spanners (Set)\"},{\"text\":\"Phillips Screwdriver\"},{\"text\":\"Mini Screwdriver\"}]}"
+    },
+    {
+      "turn": 47,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Wood Saw"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMDMT0MPHXTBC9FZR8X5"
+    },
+    {
+      "turn": 47,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 47,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 47,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 47,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h5.card-title, li.page-item.active"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"Combination Pliers\"},{\"text\":\"Pliers\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Long Nose Pliers\"},{\"text\":\"Slip Joint Pliers\"},{\"text\":\"Claw Hammer with Shock Reduction Grip\"},{\"text\":\"Hammer\"},{\"text\":\"Claw Hammer\"},{\"text\":\"Thor Hammer\"},{\"text\":\"1\"}]}"
+    },
+    {
+      "turn": 48,
+      "tool": "screenshot",
+      "input": {
+        "label": "back-from-detail-page1"
+      },
+      "result": "Saved ET-TS-07-normal-01_09_back-from-detail-page1.png. The next finding you log will be ET-TS-07-04. URL: https://practicesoftwaretesting.com/ [image]"
+    },
+    {
+      "turn": 49,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline itself); with-bugs not checked yet",
+        "area": "Home product list pagination, https://practicesoftwaretesting.com/ → product detail → browser Back",
+        "title": "Browser Back from a product opened on list page 2 returns to page 1; the page number is not kept in the URL",
+        "expected": "General expectation: Back returns the user to the list page they came from (page 2, starting with \"Sledgehammer\").",
+        "actual": "The URL stays \"https://practicesoftwaretesting.com/\" on page 2. After Back, page 1 is shown (active page \"1\"; first products \"Combination Pliers\", \"Pliers\", \"Bolt Cutters\"). The user has to page forward again.",
+        "oracle": "general",
+        "oracle_ref": "General navigation expectation (§8 Order and timing / back button)",
+        "steps": [
+          "Open a fresh browser on https://practicesoftwaretesting.com/ (normal build, not logged in) and wait for the list.",
+          "Click pagination button \"2\" and check the list starts with \"Sledgehammer\".",
+          "Click the product \"Wood Saw\".",
+          "Click the browser Back button.",
+          "Observe: the list shows page 1 (\"Combination Pliers\" first) and the active page is \"1\"."
+        ],
+        "evidence": [
+          "ET-TS-07-normal-01_09_back-from-detail-page1.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "once",
+        "notes": "Baseline reference only. No AC covers pagination state."
+      },
+      "result": "ET-TS-07-04"
+    },
+    {
+      "turn": 50,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "Normal build = baseline. Home: title \"Practice Software Testing - Toolshop - v5.0\"; menu reads Home · Categories · Contact · Sign in, plus a language button \"EN\"; the search button reads \"Search\" (AC-1.2 met). Footer shows \"v2.5 | Built 2026-12-22 | Angular 20.0.5\" (version differs from the title's v5.0; noted only).",
+          "Categories dropdown: Hand Tools (/category/hand-tools), Power Tools (/category/power-tools), Other (/category/other), Special Tools (/category/special-tools), Rentals (/rentals). Language options: DE, EL, EN, ES, FR, NL, TR.",
+          "Hand Tools heading \"Category: Hand Tools\" with 9 products (Combination Pliers…Thor Hammer). Power Tools: 8 products (Sheet Sander, Belt Sander, Random Orbit Sander, Circular Saw, Cordless Drill 20V/24V/18V/12V). Other: 9 (Safety Goggles…Cross-head screws). Special Tools: \"There are no products found.\" and an empty By-category filter.",
+          "Rentals: title \"Rentals Overview - …\", H1 \"Rentals\", 3 cards (Excavator, Bulldozer, Crane) with text only; the cards are not links (no detail page reachable).",
+          "Contact: title \"Contact Us - …\", H3 \"Contact\", labels First name / Last name / Email address / Subject (placeholder \"Select a subject *\"; options Customer service, Webmaster, Return, Payments, Warranty, Status of my order) / Message * / Attachment; hint \"Only files with the txt extension are allowed, and files must be 0kb.\"; button \"Send\". The form was not submitted.",
+          "Sign in: /auth/login, title \"Login - …\", H3 \"Login\"; links Register (/auth/register, H3 \"Customer registration\") and Forgot (/auth/forgot-password, H3 \"Forgot Password\"). The password show/hide button has no accessible name (a11y observation). Privacy Policy footer link → /privacy, H1 \"Privacy Policy for Toolshop\".",
+          "Unknown routes /this-page-does-not-exist and /abc123 → URL becomes /, blank content, console NG04002 (ET-TS-07-01). Reloading restores Home.",
+          "DE language: menu Start/Kategorien/Kontakt/Einloggen, filters translated; Contact hint misses the 0kb rule and 'Return' becomes 'Zurück' (ET-TS-07-02). EN restored correctly.",
+          "Mobile 390x844: hamburger menu works and lists Home, Categories, Contact, Sign in, EN. After choosing Categories > Power Tools, the menu stays expanded on the new page (observation). The floating live-activity button covers the start of the first product name, e.g. 'Combination Pliers' (fixed FAB overlap, observation). 'Categories' sits slightly indented compared with the other items.",
+          "Deep link /product/01MAKDKMD1KMVJRSKH5HRZDE87 → Hammer $12.58 ForgeFlex Tools, title 'Hammer - …'. /product/INVALID123 → only 'Related products' heading; API 404 + related 500 (ET-TS-07-03).",
+          "Related-products cards have a nested 'More information' link with href '#' inside the card link (a11y/markup observation).",
+          "Keyboard: Enter in the search box submits ('Searched for: hammer', 6 results). Enter on + raised the quantity to 2; Tab moved to Add to cart and the focus ring was visible. Thor Hammer qty 2 → 'You can only have one Thor Hammer in the cart.' (business rule). Hammer qty 1 via Enter → alert 'Product added to shopping cart.', cart badge 1; cart showed Hammer, 1, $12.58, total $12.58; the line was removed and the cart now reads 'The cart is empty. Nothing to display.'",
+          "/account while logged out → redirected to /auth/login. Back from product → Home works, but the page number is lost (ET-TS-07-04). Pagination does not change the URL.",
+          "Console on every page: HTTP 401 GET https://api.practicesoftwaretesting.com/users/me (expected when logged out). Analytics/cdn-cgi aborted requests (environment noise)."
+        ],
+        "looked_solid": [
+          "Top menu text and Search button text (AC-1.2)",
+          "All five Categories dropdown entries go to the matching page and heading",
+          "Contact, Sign in, Register, Forgot password and Privacy links go to the correct pages",
+          "Language switch EN→DE→EN changes menu and filter text and switches back",
+          "Mobile hamburger menu opens and its links work",
+          "Deep link to a valid product and reload; browser Back from category to Home",
+          "Protected route /account redirects to login when logged out",
+          "Keyboard-only search (Enter), quantity +, Add to cart, visible focus ring"
+        ],
+        "not_explored": [
+          "Languages other than DE (EL, ES, FR, NL, TR): time used on other ideas",
+          "Mobile layout of Contact, Login, Product detail and Cart pages",
+          "Full keyboard Tab order through the ~45 filter checkboxes (tab count only spot-checked)",
+          "Image alt text audit on all list pages (spot-checked: product images have alt text equal to the name)",
+          "Footer external links (out of scope: only the hrefs were recorded)",
+          "Browser Forward button",
+          "With-bugs build: this was the baseline session only"
+        ],
+        "stopped_before": [
+          "Submitting the Contact form with valid data (guardrail: it sends a message)",
+          "Following external footer links (onlinecourses.testsmith.io, api-spector.dev, github, unsplash): out of scope"
+        ],
+        "next_sessions": [
+          "ET-TS-07 on the with-bugs build: compare the menu/categories/rentals/contact/login headings and DE text with the reference values in these notes",
+          "Short i18n session: check all 7 languages on Home/Contact/Login for missing or wrong translations",
+          "Mobile layout session: Contact, Login, Product detail and Cart at 390px, including FAB overlap and the menu staying open after navigation"
+        ],
+        "confidence": "High"
+      },
+      "result": "ended"
+    }
+  ]
+}

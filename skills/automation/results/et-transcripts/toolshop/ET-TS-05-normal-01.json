@@ -1,0 +1,1377 @@
+{
+  "sessionId": "ET-TS-05-normal-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/\nTitle: Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Practice Software Testing - Toolshop\" [level=1]\n- paragraph:\n  - img \"Banner\"\n- separator\n- text: Enjoyed testing this app? Level up with hands-on software testing courses.\n- link \"Explore courses\":\n  - /url: https://onlinecourses.testsmith.io/?utm_source=pst&utm_medium=homepage&utm_campaign=app_promo\n- heading \"Sort\" [level=4]\n- separator\n- combobox \"sort\":\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (A - E)\"\n  - option \"CO₂ Rating (E - A)\"\n- heading \"Price Range\" [level=4]\n- separator\n- slider \"ngx-slider\"\n- slider \"ngx-slider-max\"\n- text: 0 200 1 100\n- heading \"Search\" [level=4]\n- separator\n- text: Search\n- textbox \"Search\"\n- button \"X\"\n- button \"Search\"\n- heading \"Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- group \"Categories\":\n  - text: Categories\n  - checkbox \"Hand Tools\"\n  - text: Hand Tools\n  - list:\n    - group \"Categories\":\n      - text: Categories\n      - checkbox \"Hammer\"\n      - text: Hammer\n      - checkbox \"Hand Saw\"\n      - text: Hand Saw\n      - checkbox \"Wrench\"\n      - text: Wrench\n      - checkbox \"Screwdriver\"\n      - text: Screwdriver\n      - checkbox \"Pliers\"\n      -"
+    },
+    {
+      "turn": 2,
+      "tool": "navigate",
+      "input": {
+        "path": "/account"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/account"
+    },
+    {
+      "turn": 2,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 2,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/account\nTitle: Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\""
+    },
+    {
+      "turn": 3,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 3,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/auth/login\nTitle: Login - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Login\" [level=3]\n- button \"Sign in with Google\"\n- text: or use Email address *\n- textbox \"Email address *\":\n  - /placeholder: Your email\n- text: Password *\n- textbox \"Password *\":\n  - /placeholder: Your password\n- button\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: /auth/register\n  - link \"Forgot your Password?\":\n    - /url: /auth/forgot-password\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat"
+    },
+    {
+      "turn": 3,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 500: GET https://api.practicesoftwaretesting.com/users/refresh\nconsole.error: Failed to load resource: the server responded with a status of 500 ()"
+    },
+    {
+      "turn": 4,
+      "tool": "navigate",
+      "input": {
+        "path": "/account/profile"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/account/profile"
+    },
+    {
+      "turn": 4,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 4,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2, h3"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Login\"}]}"
+    },
+    {
+      "turn": 5,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/auth/login\nTitle: Login - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Login\" [level=3]\n- button \"Sign in with Google\"\n- text: or use Email address *\n- textbox \"Email address *\":\n  - /placeholder: Your email\n- text: Password *\n- textbox \"Password *\":\n  - /placeholder: Your password\n- button\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: /auth/register\n  - link \"Forgot your Password?\":\n    - /url: /auth/forgot-password\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat"
+    },
+    {
+      "turn": 6,
+      "tool": "navigate",
+      "input": {
+        "path": "/account/favorites"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/account/favorites"
+    },
+    {
+      "turn": 6,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 6,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2, h3, table"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Login\"}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "navigate",
+      "input": {
+        "path": "/account/invoices"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/account/invoices"
+    },
+    {
+      "turn": 7,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 7,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2, h3, table"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Login\"}]}"
+    },
+    {
+      "turn": 8,
+      "tool": "navigate",
+      "input": {
+        "path": "/account/messages"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/account/messages"
+    },
+    {
+      "turn": 8,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 8,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/auth/login\nTitle: Login - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Login\" [level=3]\n- button \"Sign in with Google\"\n- text: or use Email address *\n- textbox \"Email address *\":\n  - /placeholder: Your email\n- text: Password *\n- textbox \"Password *\":\n  - /placeholder: Your password\n- button\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: /auth/register\n  - link \"Forgot your Password?\":\n    - /url: /auth/forgot-password\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat"
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/login"
+    },
+    {
+      "turn": 9,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 9,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Email is required\"},{\"text\":\"Password is required\"}]}"
+    },
+    {
+      "turn": 10,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Email is required\",\"data-test\":\"email-error\"},{\"text\":\"Password is required\",\"data-test\":\"password-error\"}]}"
+    },
+    {
+      "turn": 10,
+      "tool": "screenshot",
+      "input": {
+        "label": "login-empty-validation"
+      },
+      "result": "Saved ET-TS-05-normal-01_01_login-empty-validation.png. The next finding you log will be ET-TS-05-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 11,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Email address *"
+        },
+        "text": "qa"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 11,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/login"
+    },
+    {
+      "turn": 11,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Email format is invalid\",\"data-test\":\"email-error\"},{\"text\":\"Password is required\",\"data-test\":\"password-error\"}]}"
+    },
+    {
+      "turn": 12,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Email address *"
+        },
+        "text": ""
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 12,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Password *"
+        },
+        "text": "Test12345"
+      },
+      "result": "Blocked by guardrail: a password other than the published one on Toolshop (the shared account locks). Record it as \"stopped before\" and move on.",
+      "error": true
+    },
+    {
+      "turn": 12,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/login"
+    },
+    {
+      "turn": 12,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Email is required\",\"data-test\":\"email-error\"},{\"text\":\"Password is required\",\"data-test\":\"password-error\"}]}"
+    },
+    {
+      "turn": 13,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Email address *"
+        },
+        "text": "qa-unregistered-20261224@example.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 13,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Password *"
+        },
+        "text": "welcome01"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 13,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/login"
+    },
+    {
+      "turn": 13,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 13,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Invalid email or password\",\"data-test\":\"login-error\"}]}"
+    },
+    {
+      "turn": 14,
+      "tool": "screenshot",
+      "input": {
+        "label": "login-unregistered"
+      },
+      "result": "Saved ET-TS-05-normal-01_02_login-unregistered.png. The next finding you log will be ET-TS-05-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 14,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 500: GET https://api.practicesoftwaretesting.com/users/refresh\nconsole.error: Failed to load resource: the server responded with a status of 500 ()\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 500: GET https://api.practicesoftwaretesting.com/users/refresh\nconsole.error: Failed to load resource: the server responded with a status of 500 ()\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 500: GET https://api.practicesoftwaretesting.com/users/refresh\nconsole.error: Failed to load resource: the server responded with a status of 500 ()\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 500: GET https://api.practicesoftwaretesting.com/users/refresh\nconsole.error: Failed to load resource: the server responded with a status of 500 ()\nHTTP 401:"
+    },
+    {
+      "turn": 15,
+      "tool": "navigate",
+      "input": {
+        "path": "/auth/register"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/auth/register"
+    },
+    {
+      "turn": 15,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 15,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/auth/register\nTitle: Register - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Customer registration\" [level=3]\n- text: First name\n- textbox \"First name\":\n  - /placeholder: First name *\n- text: Last name\n- textbox \"Last name\":\n  - /placeholder: Your last name *\n- text: Date of Birth *\n- textbox \"Date of Birth *\":\n  - /placeholder: YYYY-MM-DD\n- text: Country\n- combobox \"Country\":\n  - option \"Albania\"\n  - option \"Åland Islands\"\n  - option \"Algeria\"\n  - option \"American Samoa\"\n  - option \"Andorra\"\n  - option \"Angola\"\n  - option \"Anguilla\"\n  - option \"Antarctica\"\n  - option \"Antigua and Barbuda\"\n  - option \"Argentina\"\n  - option \"Armenia\"\n  - option \"Aruba\"\n  - option \"Australia\"\n  - option \"Austria\"\n  - option \"Azerbaijan\"\n  - option \"Bahamas (the)\"\n  - option \"Bahrain\"\n  - option \"Bangladesh\"\n  - option \"Barbados\"\n  - option \"Belarus\"\n  - option \"Belgium\"\n  - option \"Belize\"\n  - option \"Benin\"\n  - option \"Bermuda\"\n  - option \"Bhutan\"\n  - option \"Bolivia (Plurinational State of)\"\n  - option \"Bonaire, Sint Eustatius and Saba\"\n  - option \"Bosnia and Herzegovina\"\n  - option \"Botswana\"\n  - option \"Bouvet Island\"\n  - option \"Brazil\"\n  - option \"British Indian Ocean Territory (the)\"\n  - option \"Brunei Darussalam\"\n  - option \"Bulgaria\"\n  - option \"Burkina Faso\"\n  - option \"Burundi\"\n  - opti"
+    },
+    {
+      "turn": 16,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Register",
+          "exact": true
+        }
+      },
+      "result": "Blocked by guardrail: registration submit. Record it as \"stopped before\" and move on.",
+      "error": true
+    },
+    {
+      "turn": 16,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 16,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 17,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "First name"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/register"
+    },
+    {
+      "turn": 17,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#last_name \"Your last name *\". URL: https://practicesoftwaretesting.com/auth/register"
+    },
+    {
+      "turn": 17,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Email address"
+        },
+        "text": "not-an-email"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 17,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: input#password \"Your password\". URL: https://practicesoftwaretesting.com/auth/register"
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 18,
+      "tool": "navigate",
+      "input": {
+        "path": "/auth/forgot-password"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/auth/forgot-password"
+    },
+    {
+      "turn": 18,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 18,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "form, h3"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Email address *\"}]}"
+    },
+    {
+      "turn": 19,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/auth/forgot-password\nTitle: Forgot Password - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Forgot Password\" [level=1]\n- text: Email address *\n- textbox \"Email address *\":\n  - /placeholder: Your email\n- button \"Set New Password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\""
+    },
+    {
+      "turn": 20,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Set New Password"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/forgot-password"
+    },
+    {
+      "turn": 20,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 20,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Email is required\",\"data-test\":\"email-error\"}]}"
+    },
+    {
+      "turn": 21,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Email address *"
+        },
+        "text": "qa@"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Set New Password"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/forgot-password"
+    },
+    {
+      "turn": 21,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 21,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"data-test\":\"email-error\"}]}"
+    },
+    {
+      "turn": 22,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/auth/forgot-password\nTitle: Forgot Password - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Forgot Password\" [level=1]\n- text: Email address *\n- textbox \"Email address *\" [invalid]:\n  - /placeholder: Your email\n  - text: qa@\n- button \"Set New Password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\""
+    },
+    {
+      "turn": 22,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "turn": 23,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Email address *"
+        },
+        "text": "qa"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 23,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Set New Password"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/forgot-password"
+    },
+    {
+      "turn": 23,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 23,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test='email-error'], [data-test='email-error'] *"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"class\":\"alert alert-danger\"}]}"
+    },
+    {
+      "turn": 24,
+      "tool": "screenshot",
+      "input": {
+        "label": "forgot-password-invalid-email-empty-alert"
+      },
+      "result": "Saved ET-TS-05-normal-01_03_forgot-password-invalid-email-empty-aler.png. The next finding you log will be ET-TS-05-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 25,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked in this session",
+        "area": "Forgot Password · https://practicesoftwaretesting.com/auth/forgot-password",
+        "title": "Forgot Password: invalid email format shows an empty red error box with no message text",
+        "expected": "Same as the login form, which for an invalid email shows \"Email format is invalid\" under the field (data-test=\"email-error\"). The empty-field case on this form does show \"Email is required\".",
+        "actual": "For \"qa@\" and \"qa\", the field is marked [invalid] and an element data-test=\"email-error\" class \"alert alert-danger\" appears, but its text is \"\" (empty). The user sees a red box with no explanation. No API request was made.",
+        "oracle": "self-consistency",
+        "oracle_ref": "Login form message for the same input: \"Email format is invalid\"",
+        "steps": [
+          "Open https://practicesoftwaretesting.com/auth/forgot-password (logged out)",
+          "Type \"qa@\" in Email address *",
+          "Click \"Set New Password\"",
+          "Look at the area under the email field"
+        ],
+        "evidence": [
+          "ET-TS-05-normal-01_03_forgot-password-invalid-email-empty-aler.png",
+          "No console errors tied to this step (only the usual 401 GET /users/me when logged out)"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes x2 (\"qa@\" and \"qa\")",
+        "notes": "Found on the baseline (normal) build. No AC covers forgot password, so a human may reclassify as spec question. Treat as a known baseline behaviour when comparing with-bugs. [INFERENCE] a missing translation/message for the email-format validator on this form."
+      },
+      "result": "ET-TS-05-01"
+    },
+    {
+      "turn": 26,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked",
+        "area": "Any page while logged out, e.g. https://practicesoftwaretesting.com/account → /auth/login",
+        "title": "Logged out: GET /users/refresh returns HTTP 500 (server error) instead of an auth error",
+        "expected": "An unauthenticated token refresh should fail with an auth status (401) and not a server error (general expectation).",
+        "actual": "Console shows \"HTTP 500: GET https://api.practicesoftwaretesting.com/users/refresh\" (several times), next to the expected \"HTTP 401: GET https://api.practicesoftwaretesting.com/users/me\". The UI is not affected: protected routes still redirect to /auth/login.",
+        "oracle": "general",
+        "oracle_ref": "",
+        "steps": [
+          "Fresh browser, logged out",
+          "Open https://practicesoftwaretesting.com/account",
+          "Wait about 3 s (redirects to /auth/login)",
+          "Check the console/network: GET /users/refresh returns 500"
+        ],
+        "evidence": [
+          "console: HTTP 500: GET https://api.practicesoftwaretesting.com/users/refresh",
+          "console: HTTP 401: GET https://api.practicesoftwaretesting.com/users/me; console.error: ERROR {message: Unauthorized}"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes, seen on several page loads",
+        "notes": "Baseline behaviour; useful as a reference so the same console noise on with-bugs is not reported as a variant defect. No screenshot (nothing visible on screen)."
+      },
+      "result": "ET-TS-05-02"
+    },
+    {
+      "turn": 27,
+      "tool": "navigate",
+      "input": {
+        "path": "/auth/login"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/auth/login"
+    },
+    {
+      "turn": 27,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 27,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Email address *"
+        },
+        "text": "customer@practicesoftwaretesting.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 27,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Password *"
+        },
+        "text": "welcome01"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 27,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#email, #password"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"customer@practicesoftwaretesting.com\"},{\"value\":\"welcome01\"}]}"
+    },
+    {
+      "turn": 28,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/account"
+    },
+    {
+      "turn": 28,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 28,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/account\nTitle: Overview - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Jane Doe\":\n      - button \"Jane Doe\"\n  - button \"Select language\": EN\n- heading \"My account\" [level=1]\n- paragraph: Here you can manage your profile, favorites and orders.\n- link \"Favorites\":\n  - /url: /account/favorites\n- link \"Profile\":\n  - /url: /account/profile\n- link \"Invoices\":\n  - /url: /account/invoices\n- link \"Messages\":\n  - /url: /account/messages\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\""
+    },
+    {
+      "turn": 29,
+      "tool": "screenshot",
+      "input": {
+        "label": "account-overview-after-login"
+      },
+      "result": "Saved ET-TS-05-normal-01_04_account-overview-after-login.png. The next finding you log will be ET-TS-05-03. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 30,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked",
+        "area": "My account · https://practicesoftwaretesting.com/account",
+        "title": "AC-5.3 \"title My account\": page heading says \"My account\" but the document title is \"Overview - …\"",
+        "expected": "AC-5.3: \"Logging in with a correct account moves to My account (`/account`, title \"My account\").\"",
+        "actual": "URL is https://practicesoftwaretesting.com/account and the H1 heading is \"My account\", but the browser/document title is \"Overview - Practice Software Testing - Toolshop - v5.0\".",
+        "oracle": "AC",
+        "oracle_ref": "AC-5.3",
+        "steps": [
+          "Fresh browser, open https://practicesoftwaretesting.com/auth/login",
+          "Paste Email address \"customer@practicesoftwaretesting.com\" and Password \"welcome01\" (published demo account)",
+          "Click Login",
+          "Read the H1 heading and the browser tab title"
+        ],
+        "evidence": [
+          "ET-TS-05-normal-01_04_account-overview-after-login.png"
+        ],
+        "classification": "spec question",
+        "severity": "Trivial",
+        "reproduced": "once only (single permitted login)",
+        "notes": "Baseline. The AC probably means the visible heading, which matches. Please make the AC wording clear (heading vs document title) so later with-bugs checks use the same oracle. Reference values: heading \"My account\", tab title \"Overview - Practice Software Testing - Toolshop - v5.0\", user menu \"Jane Doe\", links Favorites/Profile/Invoices/Messages."
+      },
+      "result": "ET-TS-05-03"
+    },
+    {
+      "turn": 31,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Profile"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/account/profile"
+    },
+    {
+      "turn": 31,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 31,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2, h3, input, select"
+        },
+        "attribute": "id"
+      },
+      "result": "{\"count\":15,\"items\":[{\"text\":\"Profile\",\"id\":null},{\"value\":\"Jane\",\"id\":\"first_name\"},{\"value\":\"Doe\",\"id\":\"last_name\"},{\"value\":\"customer@practicesoftwaretesting.com\",\"id\":\"email\"},{\"value\":\"\",\"id\":\"phone\"},{\"value\":\"Test street 98\",\"id\":\"street\"},{\"value\":\"\",\"id\":\"postal_code\"},{\"value\":\"Vienna\",\"id\":\"city\"},{\"value\":\"\",\"id\":\"state\"},{\"value\":\"Austria\",\"id\":\"country\"},{\"text\":\"Password\",\"id\":null},{\"value\":\"\",\"id\":\"current-password\"},{\"value\":\"\",\"id\":\"new-password\"},{\"value\":\"\",\"id\":\"new-password-confirm\"},{\"text\":\"Set up Two-Factor Authentication\",\"id\":null}]}"
+    },
+    {
+      "turn": 32,
+      "tool": "navigate",
+      "input": {
+        "path": "/account/invoices"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/account/invoices"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/account/invoices\nTitle: Invoices - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Jane Doe\":\n      - button \"Jane Doe\"\n  - button \"Select language\": EN\n- heading \"Invoices\" [level=1]\n- table:\n  - rowgroup:\n    - row \"Invoice Number Billing Address Invoice Date Total\":\n      - columnheader \"Invoice Number\"\n      - columnheader \"Billing Address\"\n      - columnheader \"Invoice Date\"\n      - columnheader \"Total\"\n      - columnheader\n  - rowgroup:\n    - row \"INV-2026000057 Marvin-Krenn-Gasse 2026-12-24 07:40:09 $14.15 Details\":\n      - cell \"INV-2026000057\"\n      - cell \"Marvin-Krenn-Gasse\"\n      - cell \"2026-12-24 07:40:09\"\n      - cell \"$14.15\"\n      - cell \"Details\":\n        - link \"Details\":\n          - /url: /account/invoices/01makfwff2cmbm0bn4s84s00b5\n    - row \"INV-2026000056 Marvin-Krenn-Gasse 2026-12-24 07:38:55 $14.15 Details\":\n      - cell \"INV-2026000056\"\n      - cell \"Marvin-Krenn-Gasse\"\n      - cell \"2026-12-24 07:38:55\"\n      - cell \"$14.15\"\n      - cell \"Details\":\n        - link \"Details\":\n          - /url: /account/invoices/01makft7f7zndbwcqbbpxg2f0f\n    - row \"INV-2026000055 Marvin-Krenn-Gasse 2026-12-24 07:37:53 $14.15 Details\":\n      - cell \"INV-2026000055\"\n      - cell \"Marvin-Krenn-Gasse\"\n      - cell \"2026-12-24 07:37:53\"\n      - cell \"$14.15\"\n      - cell \"Details\":\n        - link \"Details\":\n          - /url: /account/invoices/01makfra4fdgvpz0a0nrf1732h\n    - row \"IN"
+    },
+    {
+      "turn": 33,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Details",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/account/invoices/01makfwff2cmbm0bn4s84s00b5"
+    },
+    {
+      "turn": 33,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 33,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/account/invoices/01makfwff2cmbm0bn4s84s00b5\nTitle: Invoice: INV-2026000057 - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Jane Doe\":\n      - button \"Jane Doe\"\n  - button \"Select language\": EN\n- button \"Download PDF\" [disabled]\n- heading \"General Information\" [level=3]\n- text: Invoice Number\n- textbox \"Invoice Number\": INV-2026000057\n- text: Invoice Date\n- textbox \"Invoice Date\": 2026-12-24 07:40:09\n- text: Total\n- textbox \"Total\": $ 14.15\n- heading \"Billing Address\" [level=3]\n- text: Street\n- textbox \"Street\": Marvin-Krenn-Gasse\n- text: Postal code\n- textbox \"Postal code\": \"1010\"\n- text: City\n- textbox \"City\": Mittersill\n- text: State\n- textbox \"State\": Vorarlberg\n- text: Country\n- textbox \"Country\": AT\n- heading \"Payment Information\" [level=3]\n- text: Payment Method\n- textbox \"Payment Method\": Cash on Delivery\n- heading \"Products\" [level=3]\n- table:\n  - rowgroup:\n    - row \"Quantity Product Price Total\":\n      - columnheader \"Quantity\"\n      - columnheader \"Product\"\n      - columnheader \"Price\"\n      - columnheader \"Total\"\n  - rowgroup:\n    - row \"1 Combination Pliers $14.15 $14.15\":\n      - cell \"1\"\n      - cell \"Combination Pliers\"\n      - cell \"$14.15\"\n      - cell \"$14.15\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector "
+    },
+    {
+      "turn": 34,
+      "tool": "navigate",
+      "input": {
+        "path": "/account/favorites"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/account/favorites"
+    },
+    {
+      "turn": 34,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 34,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, .card, [data-test^='favorite'], p"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"Favorites\"},{\"text\":\"Combination Pliers Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. T...\"},{\"text\":\"Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. T...\"},{\"text\":\"Slip Joint Pliers Adjustable slip joint pliers that feature a two-position pivot mechanism for switching between regular and wide jaw openings to accommodate different fastener sizes. The PVC-coated handles offer a comfortable, non-slip grip while the precisely machin...\"},{\"text\":\"Adjustable slip joint pliers that feature a two-position pivot mechanism for switching between regular and wide jaw openings to accommodate different fastener sizes. The PVC-coated handles offer a comfortable, non-slip grip while the precisely machin...\"},{\"text\":\"Belt Sander Powerful 800W belt sander engineered for aggressive material removal on large flat surfaces including tabletops, doors, hardwood flooring, and timber decking. The 76x533mm sanding belt travels at an impressive 380 meters per minute, enabling rapid st...\"},{\"text\":\"Powerful 800W belt sander engineered for aggressive material removal on large flat surfaces including tabletops, doors, hardwood flooring, and timber decking. The 76x533mm sanding belt travels at an impressive 380 meters per minute, enabling rapid st...\"}]}"
+    },
+    {
+      "turn": 35,
+      "tool": "navigate",
+      "input": {
+        "path": "/account/messages"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/account/messages"
+    },
+    {
+      "turn": 35,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 35,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, table tr, p"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Messages\"}]}"
+    },
+    {
+      "turn": 36,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/account/messages\nTitle: Messages - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Jane Doe\":\n      - button \"Jane Doe\"\n  - button \"Select language\": EN\n- heading \"Messages\" [level=1]\n- text: There are no messages yet. Navigate to the contact form and fill out the form.\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\""
+    },
+    {
+      "turn": 37,
+      "tool": "navigate",
+      "input": {
+        "path": "/auth/login"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/auth/login"
+    },
+    {
+      "turn": 37,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 37,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h3"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Login\"}]}"
+    },
+    {
+      "turn": 38,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#menu, [data-test='nav-menu'], [data-test='nav-sign-in']"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Jane Doe\"}]}"
+    },
+    {
+      "turn": 39,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Jane Doe"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/login"
+    },
+    {
+      "turn": 39,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".dropdown-menu a, .dropdown-menu button"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":18,\"items\":[{\"text\":\"Hand Tools\",\"href\":\"/category/hand-tools\"},{\"text\":\"Power Tools\",\"href\":\"/category/power-tools\"},{\"text\":\"Other\",\"href\":\"/category/other\"},{\"text\":\"Special Tools\",\"href\":\"/category/special-tools\"},{\"text\":\"Rentals\",\"href\":\"/rentals\"},{\"text\":\"My account\",\"href\":\"/account\"},{\"text\":\"My favorites\",\"href\":\"/account/favorites\"},{\"text\":\"My profile\",\"href\":\"/account/profile\"},{\"text\":\"My invoices\",\"href\":\"/account/invoices\"},{\"text\":\"My messages\",\"href\":\"/account/messages\"},{\"text\":\"Sign out\",\"href\":null},{\"text\":\"DE\",\"href\":null},{\"text\":\"EL\",\"href\":null},{\"text\":\"EN\",\"href\":null},{\"text\":\"ES\",\"href\":null},{\"text\":\"FR\",\"href\":null},{\"text\":\"NL\",\"href\":null},{\"text\":\"TR\",\"href\":null}]}"
+    },
+    {
+      "turn": 40,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "My invoices",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/account/invoices"
+    },
+    {
+      "turn": 40,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 40,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Jane Doe"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/account/invoices"
+    },
+    {
+      "turn": 40,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Sign out",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/login"
+    },
+    {
+      "turn": 40,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 40,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/auth/login\nTitle: Login - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Login\" [level=3]\n- button \"Sign in with Google\"\n- text: or use Email address *\n- textbox \"Email address *\":\n  - /placeholder: Your email\n- text: Password *\n- textbox \"Password *\":\n  - /placeholder: Your password\n- button\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: /auth/register\n  - link \"Forgot your Password?\":\n    - /url: /auth/forgot-password\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat"
+    },
+    {
+      "turn": 41,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://practicesoftwaretesting.com/account/invoices"
+    },
+    {
+      "turn": 41,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/account/invoices\nTitle: Login - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Login\" [level=3]\n- button \"Sign in with Google\"\n- text: or use Email address *\n- textbox \"Email address *\":\n  - /placeholder: Your email\n- text: Password *\n- textbox \"Password *\":\n  - /placeholder: Your password\n- button\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: /auth/register\n  - link \"Forgot your Password?\":\n    - /url: /auth/forgot-password\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Ope"
+    },
+    {
+      "turn": 42,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 42,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h3, table"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Login\"}]}"
+    },
+    {
+      "turn": 43,
+      "tool": "navigate",
+      "input": {
+        "path": "/account/invoices/01makfwff2cmbm0bn4s84s00b5"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/account/invoices/01makfwff2cmbm0bn4s84s00b5"
+    },
+    {
+      "turn": 43,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 43,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/auth/login\nTitle: Login - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Login\" [level=3]\n- button \"Sign in with Google\"\n- text: or use Email address *\n- textbox \"Email address *\":\n  - /placeholder: Your email\n- text: Password *\n- textbox \"Password *\":\n  - /placeholder: Your password\n- button\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: /auth/register\n  - link \"Forgot your Password?\":\n    - /url: /auth/forgot-password\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat"
+    },
+    {
+      "turn": 44,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Password *"
+        },
+        "text": "welcome01"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 44,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#password"
+        },
+        "attribute": "type"
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"welcome01\",\"type\":\"password\"}]}"
+    },
+    {
+      "turn": 44,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#password ~ button, button.btn-outline-secondary"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/auth/login"
+    },
+    {
+      "turn": 44,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#password"
+        },
+        "attribute": "type"
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"welcome01\",\"type\":\"text\"}]}"
+    },
+    {
+      "turn": 45,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#password ~ button, button.btn-outline-secondary"
+        },
+        "attribute": "aria-label"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"aria-label\":null}]}"
+    },
+    {
+      "turn": 45,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#password ~ button, button.btn-outline-secondary"
+        },
+        "attribute": "title"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"title\":null}]}"
+    },
+    {
+      "turn": 46,
+      "tool": "screenshot",
+      "input": {
+        "label": "login-password-toggle-unnamed"
+      },
+      "result": "Saved ET-TS-05-normal-01_05_login-password-toggle-unnamed.png. The next finding you log will be ET-TS-05-04. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 46,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Password *"
+        },
+        "text": ""
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 47,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); the register form has the same unnamed button next to Password (seen in snapshot); with-bugs not checked",
+        "area": "Login · https://practicesoftwaretesting.com/auth/login (also /auth/register)",
+        "title": "Show/hide password button has no accessible name",
+        "expected": "Buttons have an accessible name (general accessibility expectation, guide §8 \"buttons with names\"), e.g. \"Show password\".",
+        "actual": "The button next to \"Password *\" shows in the accessibility tree as an unnamed \"button\": no text, aria-label null, title null. It works: clicking it changes the password input type from \"password\" to \"text\".",
+        "oracle": "general",
+        "oracle_ref": "Guide §8 Accessibility basics",
+        "steps": [
+          "Open https://practicesoftwaretesting.com/auth/login (logged out)",
+          "Look at the accessibility tree / screen reader output for the eye button to the right of the Password field",
+          "Click it: the password becomes visible, but the button has no name"
+        ],
+        "evidence": [
+          "ET-TS-05-normal-01_05_login-password-toggle-unnamed.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes (login; the register snapshot shows the same unnamed button)",
+        "notes": "Baseline behaviour, so not a variant defect. Logged as a reference."
+      },
+      "result": "ET-TS-05-04"
+    },
+    {
+      "turn": 48,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked",
+        "area": "Invoice detail · https://practicesoftwaretesting.com/account/invoices/01makfwff2cmbm0bn4s84s00b5",
+        "title": "Invoice detail Total is formatted \"$ 14.15\" (with a space), but the invoice list and product lines show \"$14.15\"",
+        "expected": "The same amount uses the same format everywhere: \"$14.15\" ($0.00 format used across the shop, AC-1.1 style).",
+        "actual": "Invoices list row INV-2026000057 Total \"$14.15\"; the detail page \"Total\" field shows \"$ 14.15\"; on the same detail page the product line shows Price \"$14.15\" and Total \"$14.15\". The value itself matches (1 × Combination Pliers $14.15).",
+        "oracle": "self-consistency",
+        "oracle_ref": "Invoice list \"$14.15\" vs detail \"$ 14.15\"",
+        "steps": [
+          "Log in once with the published demo account customer@practicesoftwaretesting.com / welcome01",
+          "Open the user menu > My invoices (/account/invoices)",
+          "Read the Total of the first row",
+          "Click Details on that row",
+          "Read the General Information > Total field"
+        ],
+        "evidence": [
+          "Text read from the page snapshot: textbox \"Total\": \"$ 14.15\"; row \"1 Combination Pliers $14.15 $14.15\"",
+          "No screenshot: seen during the single permitted login, after which I logged out"
+        ],
+        "classification": "spec question",
+        "severity": "Trivial",
+        "reproduced": "once only (single permitted login)",
+        "notes": "Baseline reference. Invoices are shared demo data (other testers' orders). The invoice billing address (Marvin-Krenn-Gasse, Mittersill) differs from the profile address (Test street 98, Vienna); this is expected because the billing address is entered at checkout, so it is data, not a finding."
+      },
+      "result": "ET-TS-05-05"
+    },
+    {
+      "turn": 48,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Email address *"
+        },
+        "text": "  QA@EXAMPLE.COM  "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 48,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "label",
+          "value": "Email address *"
+        }
+      },
+      "result": "Pressed Enter. Focus: input#email \"Your email\". URL: https://practicesoftwaretesting.com/auth/login"
+    },
+    {
+      "turn": 48,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 48,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error']"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Password is required\",\"data-test\":\"password-error\"}]}"
+    },
+    {
+      "turn": 49,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "Baseline session on the normal build https://practicesoftwaretesting.com, charter ET-TS-05. Only 4 of the 35 minutes used; the charter ideas that the guardrails allowed were all covered.",
+          "Logged out, direct URLs /account, /account/profile, /account/favorites, /account/invoices, /account/messages and /account/invoices/01makfwff2cmbm0bn4s84s00b5: each shows an empty content area for about 1-2 s, then redirects to /auth/login (title \"Login - Practice Software Testing - Toolshop - v5.0\"). Console: 401 GET /users/me (expected) and 500 GET /users/refresh (ET-TS-05-02).",
+          "Login with both fields empty: \"Email is required\" (data-test email-error) and \"Password is required\" (data-test password-error), each under its field. Matches AC-5.1.",
+          "Email \"qa\" with empty password: \"Email format is invalid\" + \"Password is required\".",
+          "Unregistered email qa-unregistered-20261224@example.com + published password: \"Invalid email or password\" (data-test login-error), stays on /auth/login, POST /users/login 401. Matches AC-5.2.",
+          "Register form (/auth/register, heading \"Customer registration\"): no validation on blur. The submit was blocked by the harness. Password rules text: at least 8 chars, upper and lower case, a number, a special symbol; strength meter Weak..Excellent.",
+          "Forgot password (/auth/forgot-password, H1 \"Forgot Password\", button \"Set New Password\"): empty gives \"Email is required\"; \"qa@\" and \"qa\" give an empty red alert-danger box (ET-TS-05-01).",
+          "One login with customer@practicesoftwaretesting.com / welcome01 (values checked before clicking): went to /account, H1 \"My account\", document title \"Overview - Practice Software Testing - Toolshop - v5.0\" (ET-TS-05-03), menu \"Jane Doe\", links Favorites/Profile/Invoices/Messages.",
+          "Profile (read-only): Jane / Doe / customer@practicesoftwaretesting.com / phone empty / Test street 98 / postal empty / Vienna / state empty / Austria; there is a Password-change section and \"Set up Two-Factor Authentication\" (not touched).",
+          "Invoices: 13 pages; newest INV-2026000057 2026-12-24 07:40:09 $14.15 (shared data). Detail: 1 × Combination Pliers $14.15, Cash on Delivery, billing Marvin-Krenn-Gasse 1010 Mittersill Vorarlberg AT; Total shown \"$ 14.15\" (ET-TS-05-05); \"Download PDF\" disabled.",
+          "Favorites: Combination Pliers, Slip Joint Pliers, Belt Sander (shared data). Messages: \"There are no messages yet. Navigate to the contact form and fill out the form.\"",
+          "User menu: My account, My favorites, My profile, My invoices, My messages, Sign out.",
+          "While logged in, /auth/login still shows the login form (no redirect to /account) and the menu shows Jane Doe. Noted only, as a general-expectation reference.",
+          "Sign out from /account/invoices goes to /auth/login with menu \"Sign in\". Back button: the URL becomes /account/invoices but the login page is shown and no invoice data. Direct invoice-detail URL also redirects to login.",
+          "Show-password toggle works (type password -> text) but the button has no accessible name (ET-TS-05-04). Enter in the email field submits the form. \"  QA@EXAMPLE.COM  \" is accepted as a valid email format.",
+          "Nothing was added to the cart, so there was nothing to empty."
+        ],
+        "looked_solid": [
+          "AC-5.1 empty-field messages, exact wording and placement",
+          "AC-5.2 unregistered email: message, stays on the login page",
+          "AC-5.3 redirect to /account with H1 \"My account\"",
+          "Logged-out access control on all 5 account routes and on an invoice detail URL",
+          "Logout: menu reverts, back button shows no account data",
+          "Invoice list vs detail amount consistency (value)",
+          "Login email-format validation",
+          "Forgot-password empty validation"
+        ],
+        "not_explored": [
+          "Register form submit validation messages (empty or invalid): blocked by the harness guardrail",
+          "Login with email only and a non-published password: blocked by the harness (any password other than the published one)",
+          "Mobile viewport layout of the auth pages: not reached, outside the main charter risk",
+          "Invoice pagination and other invoices: kept read-only and short on shared data"
+        ],
+        "stopped_before": [
+          "stopped before: typing a non-published password (\"Test12345\") into the login form (harness guardrail, shared account lock risk)",
+          "stopped before: clicking Register on /auth/register with empty fields (harness guardrail: registration submit)",
+          "stopped before: any Profile edit, password change or 2FA setup (out of scope)"
+        ],
+        "next_sessions": [
+          "ET-TS-05 on the with-bugs build (https://with-bugs.practicesoftwaretesting.com/#/auth/login etc.) using the reference values above; treat ET-TS-05-01..05 as baseline behaviour",
+          "Short ad-hoc session to clarify the AC-5.3 'title' wording (heading vs document title) before the with-bugs comparison",
+          "Accessibility pass (keyboard-only login, form labels) on both builds"
+        ],
+        "confidence": "High"
+      },
+      "result": "ended"
+    }
+  ]
+}

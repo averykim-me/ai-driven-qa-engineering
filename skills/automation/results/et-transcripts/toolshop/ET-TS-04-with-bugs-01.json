@@ -1,0 +1,1695 @@
+{
+  "sessionId": "ET-TS-04-with-bugs-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- paragraph:\n  - img\n- separator\n- heading \" Sorth\" [level=4]\n- separator\n- combobox:\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (Best First)\"\n  - option \"CO₂ Rating (Worst First)\"\n- heading \" Price Range\" [level=4]\n- separator\n- slider \"ngx-slider\"\n- slider \"ngx-slider-max\"\n- text: 0 200 1 100\n- heading \"Search\" [level=4]:\n  - img\n  - text: Search\n- separator\n- textbox\n- button \"X\"\n- button \"Serch\"\n- heading \" Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- text: Hand Tools\n- list:\n  - checkbox \"Hammer\"\n  - text: Hammer\n  - checkbox \"Hand Saw\"\n  - text: Hand Saw\n  - checkbox \"Wrench\"\n  - text: Wrench\n  - checkbox \"Screwdriver\"\n  - text: Screwdriver\n  - checkbox \"Pliers\"\n  - text: Pliers\n- text: Power Tools\n- list:\n  - checkbox \"Grinder\"\n  - text: Grinder\n  - checkbox \"Sander\"\n  - text: Sander\n  - checkbox \"Saw\"\n  - text: Saw\n  - checkbox \"Drill\"\n  - text: Drill\n- checkbox \"Other\"\n- text: Other\n- heading \"By brand:\" [level=4]\n- checkbox \"Brand name 1\"\n- text: Brand name 1\n- checkbox \"Brand name 2\"\n- text: Brand name 2\n- checkbox \"Brand name 3\"\n- text: Brand name 3\n- checkbox \"Brand name 4\"\n- text: Brand name 4\n- ch"
+    },
+    {
+      "turn": 2,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Combination Pliers"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/1"
+    },
+    {
+      "turn": 2,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 2,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/product/1\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- figure \"Photo by Helinton Fantin on Unsplash.\":\n  - img \"A generic square placeholder image with rounded corners in a figure.\"\n  - text: ECO Photo by\n  - link \"Helinton Fantin\":\n    - /url: https://unsplash.com/@fantin\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/W8BNwvOvW4M\n  - text: .\n- heading \"Combination Pliers\" [level=1]\n- paragraph: \"Pliers Brand name 1 CO₂: A B C D E\"\n- text: $14.15\n- paragraph: Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. The precision-machined jaws combine flat gripping surfaces with a pipe-grip section and integrated wire cutter for true multi-purpose functionality. Ergonomic bi-component handles reduce hand fatigue during extended use and provide a secure hold even with oily or gloved hands. The joint is precisely fitted to eliminate play and ensure smooth operation over thousands of cycles. Ideal for electricians, mechanics, and DIY enthusiasts tackling everyday projects around the workshop or job site.\n- button \"\"\n- spinbutton: \"1\"\n- button \"+\"\n- button \" Add to cart\"\n- button \""
+    },
+    {
+      "turn": 3,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "+",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/1"
+    },
+    {
+      "turn": 3,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 4,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 4,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 5,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "+",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/1"
+    },
+    {
+      "turn": 5,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 5,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}"
+    },
+    {
+      "turn": 6,
+      "tool": "screenshot",
+      "input": {
+        "label": "plus-no-effect-product1"
+      },
+      "result": "Saved ET-TS-04-with-bugs-01_01_plus-no-effect-product1.png. The next finding you log will be ET-TS-04-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 6,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/product/7"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/product/7"
+    },
+    {
+      "turn": 6,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 6,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "+",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/7"
+    },
+    {
+      "turn": 6,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/7"
+    },
+    {
+      "turn": 7,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 7,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/product/7\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  1\n- figure \"Photo by Jozsef Hocza on Unsplash.\":\n  - img \"A generic square placeholder image with rounded corners in a figure.\"\n  - text: ECO Photo by\n  - link \"Jozsef Hocza\":\n    - /url: https://unsplash.com/@hocza\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/D3nouOYbALc\n  - text: .\n- heading \"Hammer\" [level=1]\n- paragraph: \"Hammer Brand name 1 CO₂: A B C D E\"\n- text: $12.58\n- paragraph: A dependable standard claw hammer suitable for driving and removing nails in everyday construction, carpentry, and home improvement projects. The 350g carbon steel head is drop-forged and heat-treated for maximum hardness, then fitted to a traditional wooden handle that provides natural shock absorption with each strike. Well-balanced weight distribution between the head and handle ensures accurate strikes with minimal wrist effort, reducing fatigue during repetitive nailing tasks. The polished face resists rust and provides a smooth surface that drives nails cleanly without leaving marks on finish materials. A gently curved claw provides reliable nail extraction leverage without excessive force. This versatile hammer belongs in every toolb"
+    },
+    {
+      "turn": 8,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 8,
+      "tool": "screenshot",
+      "input": {
+        "label": "add-to-cart-oeps-product7"
+      },
+      "result": "Saved ET-TS-04-with-bugs-01_02_add-to-cart-oeps-product7.png. The next finding you log will be ET-TS-04-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 9,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline (reference session on normal build: + goes 1 → 2 → 3)",
+        "area": "Product detail, https://with-bugs.practicesoftwaretesting.com/#/product/1 (also /#/product/7)",
+        "title": "Quantity \"+\" button on product detail does not increase the quantity",
+        "expected": "AC-3.2 \"Clicking the `+` button increases the quantity by 1.\" Baseline: 1 → 2 → 3.",
+        "actual": "After clicking \"+\" twice on Combination Pliers ($14.15), the Quantity field still shows \"1\" (read after 1 s wait). Same on Hammer (/#/product/7): after \"+\" the field shows \"1\"; Add to cart then puts 1 in the cart (badge \"1\").",
+        "oracle": "AC",
+        "oracle_ref": "AC-3.2",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out, desktop)",
+          "Click product card \"Combination Pliers\" (/#/product/1)",
+          "Click the \"+\" button next to Quantity",
+          "Read the Quantity field: \"1\"",
+          "Click \"+\" again: still \"1\""
+        ],
+        "evidence": [
+          "ET-TS-04-with-bugs-01_01_plus-no-effect-product1.png",
+          "Console: only HTTP 401 GET https://api-with-bugs.practicesoftwaretesting.com/users/me (logged out, expected)"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2 (two products)",
+        "notes": "The \"−\" button has no accessible name (button \"\") on detail — separate minor a11y item, check baseline."
+      },
+      "result": "ET-TS-04-05"
+    },
+    {
+      "turn": 10,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/checkout"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 10,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 10,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/checkout\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  1\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Address 3\n  - listitem: Payment 4\n- table:\n  - rowgroup:\n    - row \"Item Quantity Price Total Total\":\n      - columnheader \"Item\"\n      - columnheader\n      - columnheader \"Quantity\"\n      - columnheader \"Price\"\n      - columnheader \"Total\"\n      - columnheader \"Total\"\n  - rowgroup:\n    - row \"Hammer $12.58 $00.00 \":\n      - cell \"Hammer\"\n      - cell\n      - cell:\n        - spinbutton: \"1\"\n      - cell \"$12.58\"\n      - cell \"$00.00\"\n      - cell \"\"\n  - rowgroup:\n    - row \"Total $12.58\":\n      - cell\n      - cell\n      - cell\n      - cell \"Total\":\n        - strong: Total\n      - cell \"$12.58\"\n      - cell\n- button \"Proceed to checkout\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This"
+    },
+    {
+      "turn": 11,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-line-total-0000"
+      },
+      "result": "Saved ET-TS-04-with-bugs-01_03_cart-line-total-0000.png. The next finding you log will be ET-TS-04-06. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 11,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; baseline not re-checked this session (reference: toast \"Product added to shopping cart.\")",
+        "area": "Product detail, https://with-bugs.practicesoftwaretesting.com/#/product/7",
+        "title": "Add to cart shows error alert \"Oeps, something went wrong.\" although the item is added",
+        "expected": "AC-4.1 \"Clicking \"Add to cart\" shows \"Product added to shopping cart.\" and the cart badge increases by the added quantity.\"",
+        "actual": "After clicking \"Add to cart\" on Hammer ($12.58), an alert reads \"Oeps, something went wrong.\" No \"Product added to shopping cart.\" text was found in the snapshot. Cart badge appears with \"1\" and the cart contains Hammer qty 1.",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.1",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 (Hammer), logged out, empty cart",
+          "Click \"Add to cart\"",
+          "Wait 1.5 s and look at the toast/alert"
+        ],
+        "evidence": [
+          "ET-TS-04-with-bugs-01_02_add-to-cart-oeps-product7.png",
+          "No console errors or failed requests at this step"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "once so far",
+        "notes": "The success toast may have been shown and gone before the 1.5 s snapshot [INFERENCE]; the error alert is still wrong because the add succeeded."
+      },
+      "result": "ET-TS-04-06"
+    },
+    {
+      "turn": 12,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline (reference cart: line total = price × qty, e.g. $14.15 × 3 = $42.45)",
+        "area": "Cart, https://with-bugs.practicesoftwaretesting.com/#/checkout",
+        "title": "Cart line total shows \"$00.00\" for Hammer qty 1 at $12.58",
+        "expected": "AC-4.3 \"The line price is unit price × quantity\" → $12.58 × 1 = $12.58, format $0.00.",
+        "actual": "Cart row: \"Hammer\", Quantity \"1\", Price \"$12.58\", Total \"$00.00\". Cart Total row shows \"$12.58\". Table also has two column headers \"Total\".",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.3",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 (Hammer), logged out, empty cart",
+          "Click \"Add to cart\"",
+          "Open the cart (/#/checkout)",
+          "Read the Hammer row"
+        ],
+        "evidence": [
+          "ET-TS-04-with-bugs-01_03_cart-line-total-0000.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Critical",
+        "reproduced": "once (seen while checking what detail page added; cart is outside this charter's main scope)",
+        "notes": "Found incidentally; recommend the cart charter verify with several quantities."
+      },
+      "result": "ET-TS-04-07"
+    },
+    {
+      "turn": 13,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/product/2"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/product/2"
+    },
+    {
+      "turn": 13,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 13,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test=unit-price], [data-test=product-description], .card-title"
+        }
+      },
+      "result": "{\"count\":8,\"items\":[{\"text\":\"Pliers\"},{\"text\":\"12.01\"},{\"text\":\"Reliable general-purpose pliers crafted from drop-forged carbon steel for long-lasting durability in demanding working conditions. The serrated jaws provide a firm grip on a variety of materials including wire, nails, small fasteners, and irregularly shaped objects. Comfortable rubber-coated handles absorb vibration and reduce hand fatigue during extended use, while the non-slip surface ensures confident handling. The precision pivot joint maintains alignment under load, delivering smooth, controlled jaw action with every squeeze. Heat-treated steel construction resists wear and deformation even under heavy use. A must-have foundational tool for any workshop, equally suited for professional tradespeople and home repair projects.\"},{\"text\":\"Reltded products\"},{\"text\":\"Combination Pliers\"},{\"text\":\"Long Nose Pliers\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Slip Joint Pliers\"}]}"
+    },
+    {
+      "turn": 14,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        },
+        "text": "0"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 14,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-increase-quantity \"increase-quantity\". URL: https://with-bugs.practicesoftwaretesting.com/#/product/2"
+    },
+    {
+      "turn": 14,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        },
+        "attribute": "min"
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\",\"min\":\"1\"}]}"
+    },
+    {
+      "turn": 15,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        },
+        "text": "5"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 15,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-increase-quantity \"increase-quantity\". URL: https://with-bugs.practicesoftwaretesting.com/#/product/2"
+    },
+    {
+      "turn": 15,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-increase-quantity"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/2"
+    },
+    {
+      "turn": 15,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"5\"}]}"
+    },
+    {
+      "turn": 16,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-decrease-quantity"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/2"
+    },
+    {
+      "turn": 16,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"5\"}]}"
+    },
+    {
+      "turn": 17,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        },
+        "text": "99999"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 17,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-increase-quantity \"increase-quantity\". URL: https://with-bugs.practicesoftwaretesting.com/#/product/2"
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        },
+        "attribute": "max"
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"99\",\"max\":\"99\"}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        },
+        "text": "-5"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 18,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-increase-quantity \"increase-quantity\". URL: https://with-bugs.practicesoftwaretesting.com/#/product/2"
+    },
+    {
+      "turn": 18,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 19,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        },
+        "text": "2.5"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 19,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-increase-quantity \"increase-quantity\". URL: https://with-bugs.practicesoftwaretesting.com/#/product/2"
+    },
+    {
+      "turn": 19,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"2\"}]}"
+    },
+    {
+      "turn": 20,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        },
+        "text": "3"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 20,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/2"
+    },
+    {
+      "turn": 20,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/product/2\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  4\n- figure \"Photo by Everyday basics on Unsplash.\":\n  - img \"A generic square placeholder image with rounded corners in a figure.\"\n  - text: ECO Photo by\n  - link \"Everyday basics\":\n    - /url: https://unsplash.com/@zanardi\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/I8eTuMmxIfo\n  - text: .\n- heading \"Pliers\" [level=1]\n- paragraph: \"Pliers Brand name 1 CO₂: A B C D E\"\n- text: $12.01\n- paragraph: Reliable general-purpose pliers crafted from drop-forged carbon steel for long-lasting durability in demanding working conditions. The serrated jaws provide a firm grip on a variety of materials including wire, nails, small fasteners, and irregularly shaped objects. Comfortable rubber-coated handles absorb vibration and reduce hand fatigue during extended use, while the non-slip surface ensures confident handling. The precision pivot joint maintains alignment under load, delivering smooth, controlled jaw action with every squeeze. Heat-treated steel construction resists wear and deformation even under heavy use. A must-have foundational tool for any workshop, equally suited for professional tradespeople and home repair projects.\n- b"
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Bolt Cutters More information"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/3"
+    },
+    {
+      "turn": 21,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 21,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test=unit-price], [data-test=product-name], [data-test=category], [data-test=brand], input#quantity-input, .figure img"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"\",\"src\":\"assets/img/products/pliers03.jpeg\"},{\"text\":\"Bolt Cutters\",\"src\":null},{\"text\":\"48.41\",\"src\":null},{\"text\":\"Reltded products\",\"src\":null}]}"
+    },
+    {
+      "turn": 22,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"3\"}]}"
+    },
+    {
+      "turn": 22,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/"
+    },
+    {
+      "turn": 22,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 22,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card img, a.card .card-img-top"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"\",\"src\":\"assets/img/products/pliers01.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/pliers02.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/pliers03.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/pliers04.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/pliers05.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/hammer01.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/hammer02.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/hammer03.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/hammer04.jpeg\"}]}"
+    },
+    {
+      "turn": 23,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox"
+        },
+        "label": "Price (High - Low)"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 23,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 23,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Phillips Screwdriver A B C D E $4.92\",\"href\":\"#/product/17\"},{\"text\":\"ECO Slip Joint Pliers A B C D E $9.17\",\"href\":\"#/product/5\"},{\"text\":\"ECO Thor Hammer A B C D E $11.14\",\"href\":\"#/product/9\"},{\"text\":\"ECO Claw Hammer A B C D E $11.48\",\"href\":\"#/product/8\"},{\"text\":\"ECO Pliers A B C D E $12.01\",\"href\":\"#/product/2\"},{\"text\":\"Wood Saw A B C D E $12.18\",\"href\":\"#/product/13\"},{\"text\":\"ECO Hammer A B C D E $12.58\",\"href\":\"#/product/7\"},{\"text\":\"ECO Claw Hammer with Shock Reduction Grip A B C D E $13.41\",\"href\":\"#/product/6\"},{\"text\":\"Mini Screwdriver A B C D E $13.96\",\"href\":\"#/product/18\"}]}"
+    },
+    {
+      "turn": 24,
+      "tool": "screenshot",
+      "input": {
+        "label": "sort-high-low-ascending"
+      },
+      "result": "Saved ET-TS-04-with-bugs-01_04_sort-high-low-ascending.png. The next finding you log will be ET-TS-04-08. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 24,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox"
+        },
+        "label": "Price (Low - High)"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 24,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Cordless Drill 20V A B C D E $125.23\",\"href\":\"#/product/23\"},{\"text\":\"Cordless Drill 18V A B C D E $119.24\",\"href\":\"#/product/25\"},{\"text\":\"ECO Random Orbit Sander A B C D E $100.79\",\"href\":\"#/product/22\"},{\"text\":\"ECO Circular Saw A B C D E $80.19\",\"href\":\"#/product/21\"},{\"text\":\"ECO Belt Sander A B C D E $73.59\",\"href\":\"#/product/20\"},{\"text\":\"Cordless Drill 24V A B C D E $66.54\",\"href\":\"#/product/24\"},{\"text\":\"ECO Sheet Sander A B C D E $58.48\",\"href\":\"#/product/19\"},{\"text\":\"ECO Bolt Cutters A B C D E $48.41\",\"href\":\"#/product/3\"},{\"text\":\"Cordless Drill 12V A B C D E $46.50\",\"href\":\"#/product/26\"}]}"
+    },
+    {
+      "turn": 25,
+      "tool": "screenshot",
+      "input": {
+        "label": "sort-low-high-descending"
+      },
+      "result": "Saved ET-TS-04-with-bugs-01_05_sort-low-high-descending.png. The next finding you log will be ET-TS-04-08. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 25,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline (reference: High-Low page 1 starts ECO Drawer Tool Cabinet $89.55, descending)",
+        "area": "Home product list, https://with-bugs.practicesoftwaretesting.com/#/",
+        "title": "Price sort options are reversed: \"Low - High\" sorts descending, \"High - Low\" sorts ascending",
+        "expected": "AC-2.2 \"Sorting by \"Price (Low - High)\" lists prices in ascending order.\" High - Low descending, as on the baseline.",
+        "actual": "\"Price (High - Low)\" page 1: $4.92 Phillips Screwdriver, $9.17, $11.14, $11.48, $12.01, $12.18, $12.58, $13.41, $13.96 (ascending). \"Price (Low - High)\" page 1: $125.23 Cordless Drill 20V, $119.24, $100.79, $80.19, $73.59, $66.54, $58.48, $48.41, $46.50 (descending).",
+        "oracle": "AC",
+        "oracle_ref": "AC-2.2",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out)",
+          "In the sort dropdown choose \"Price (High - Low)\"; wait 2 s; read the prices",
+          "Choose \"Price (Low - High)\"; wait 2 s; read the prices"
+        ],
+        "evidence": [
+          "ET-TS-04-with-bugs-01_04_sort-high-low-ascending.png",
+          "ET-TS-04-with-bugs-01_05_sort-low-high-descending.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "once each option",
+        "notes": "Incidental to ET-TS-04 (seen while preparing sort-order detail checks). Also: items priced over $100 ($125.23, $119.24, $100.79) are listed while the price slider shows 1–100; on the baseline page 1 of High-Low starts at $89.55. Worth checking in the search/filter charter."
+      },
+      "result": "ET-TS-04-08"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card[href='#/product/26']"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/26"
+    },
+    {
+      "turn": 26,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 26,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/product/26\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  4\n- figure \"Photo by Manik Roy on Unsplash.\":\n  - img \"A generic square placeholder image with rounded corners in a figure.\"\n  - text: Photo by\n  - link \"Manik Roy\":\n    - /url: https://unsplash.com/@pixnum\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/_UGTrlvki_A\n  - text: .\n- heading \"Cordless Drill 12V\" [level=1]\n- paragraph: \"Drill Brand name 1 CO₂: A B C D E\"\n- text: $46.50\n- paragraph: Lightweight 12V cordless drill perfect for light-duty drilling, screw driving, and assembly tasks in wood, drywall, plastic, and thin sheet metal. The ultra-compact design weighs just 1.2kg with the 2.0Ah battery installed, making it exceptionally easy to maneuver and control in tight spaces like inside cabinets, closets, junction boxes, and overhead ceiling cavities where heavier drills cause premature fatigue. The tool delivers up to 30Nm of torque through a 10mm keyless chuck, providing adequate power for the vast majority of household and light commercial fastening applications. Fifteen-plus-one clutch torque positions give you precise control over fastening depth and prevent over-tightening in delicate materials like softwood trim a"
+    },
+    {
+      "turn": 27,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://with-bugs.practicesoftwaretesting.com/#/"
+    },
+    {
+      "turn": 27,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 27,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card h5, select"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"value\":\"\"},{\"text\":\"Combination Pliers\"},{\"text\":\"Pliers\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Long Nose Pliers\"},{\"text\":\"Slip Joint Pliers\"},{\"text\":\"Claw Hammer with Shock Reduction Grip\"},{\"text\":\"Hammer\"},{\"text\":\"Claw Hammer\"},{\"text\":\"Thor Hammer\"}]}"
+    },
+    {
+      "turn": 28,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "2",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/"
+    },
+    {
+      "turn": 28,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 28,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"ECO Sledgehammer A B C D E $17.75\",\"href\":\"#/product/10\"},{\"text\":\"ECO Claw Hammer with Fiberglass Handle A B C D E $20.14\",\"href\":\"#/product/11\"},{\"text\":\"ECO Court Hammer A B C D E $18.63\",\"href\":\"#/product/12\"},{\"text\":\"Wood Saw A B C D E $12.18\",\"href\":\"#/product/13\"},{\"text\":\"ECO Adjustable Wrench A B C D E $20.33\",\"href\":\"#/product/14\"},{\"text\":\"ECO Angled Spanner A B C D E $14.14\",\"href\":\"#/product/15\"},{\"text\":\"ECO Open-end Spanners (Set) A B C D E $38.51\",\"href\":\"#/product/16\"},{\"text\":\"Phillips Screwdriver A B C D E $4.92\",\"href\":\"#/product/17\"},{\"text\":\"Mini Screwdriver A B C D E $13.96\",\"href\":\"#/product/18\"}]}"
+    },
+    {
+      "turn": 29,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card[href='#/product/16']"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/16"
+    },
+    {
+      "turn": 29,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 29,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test=unit-price], [data-test=product-description], figure img, a.card h5"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"\",\"src\":\"assets/img/products/wrench03.jpeg\"},{\"text\":\"Open-end Spanners (Set)\",\"src\":null},{\"text\":\"38.51\",\"src\":null},{\"text\":\"Complete professional set of 12 open-end spanners covering metric sizes from 6mm to 32mm, crafted from chrome vanadium steel for lasting strength and resistance to flexing under heavy torque. Each spanner features a slim-profile head design angled at 15 degrees for access in tight spaces, and the open-end configuration allows quick lateral placement on fasteners without the need to thread them through from the end. A mirror-polished chrome finish resists corrosion, repels grease and oil, and looks sharp in any professional tool collection. Size markings are deeply laser-etched on both sides of each spanner for instant identification even in low light conditions. The set is supplied in a durable roll-up canvas pouch with individual pockets for organized storage and easy transport to any job site. An essential investment for automotive workshops, industrial maintenance departments, and serious home mechanics.\",\"src\":null},{\"text\":\"Reltded products\",\"src\":null},{\"text\":\"Adjustable Wrench\",\"src\":null},{\"text\":\"Angled Spanner\",\"src\":null}]}"
+    },
+    {
+      "turn": 30,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/"
+    },
+    {
+      "turn": 30,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 30,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "3",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/"
+    },
+    {
+      "turn": 30,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 30,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":8,\"items\":[{\"text\":\"ECO Sheet Sander A B C D E $58.48\",\"href\":\"#/product/19\"},{\"text\":\"ECO Belt Sander A B C D E $73.59\",\"href\":\"#/product/20\"},{\"text\":\"ECO Circular Saw A B C D E $80.19\",\"href\":\"#/product/21\"},{\"text\":\"ECO Random Orbit Sander A B C D E $100.79\",\"href\":\"#/product/22\"},{\"text\":\"Cordless Drill 20V A B C D E $125.23\",\"href\":\"#/product/23\"},{\"text\":\"Cordless Drill 24V A B C D E $66.54\",\"href\":\"#/product/24\"},{\"text\":\"Cordless Drill 18V A B C D E $119.24\",\"href\":\"#/product/25\"},{\"text\":\"Cordless Drill 12V A B C D E $46.50\",\"href\":\"#/product/26\"}]}"
+    },
+    {
+      "turn": 31,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card[href='#/product/22']"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/22"
+    },
+    {
+      "turn": 31,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 31,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test=unit-price], [data-test=category], [data-test=brand], figure img, a.card h5"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"\",\"src\":\"assets/img/products/sander03.jpeg\"},{\"text\":\"Random Orbit Sander\",\"src\":null},{\"text\":\"100.79\",\"src\":null},{\"text\":\"Reltded products\",\"src\":null},{\"text\":\"Sheet Sander\",\"src\":null},{\"text\":\"Belt Sander\",\"src\":null}]}"
+    },
+    {
+      "turn": 32,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/product/4"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/product/4"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test=unit-price], [data-test=out-of-stock], #btn-decrease-quantity, #btn-increase-quantity, #quantity-input, #btn-add-to-cart, p.text-danger, .badge"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"4\"},{\"text\":\"Long Nose Pliers\"},{\"text\":\"Pliers\"},{\"text\":\"Brand name 1\"},{\"text\":\"14.24\"},{\"text\":\"\",\"disabled\":true},{\"text\":\"\",\"disabled\":true},{\"text\":\"Out of stock\"},{\"text\":\"Add to cart\",\"disabled\":true},{\"text\":\"Reltded products\"}]}"
+    },
+    {
+      "turn": 33,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 33,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 33,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV\nTitle: Combination Pliers - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- figure \"Photo by Helinton Fantin on Unsplash.\":\n  - img \"Combination Pliers\"\n  - text: Photo by\n  - link \"Helinton Fantin\":\n    - /url: https://unsplash.com/@fantin\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/W8BNwvOvW4M\n  - text: .\n- heading \"Combination Pliers\" [level=1]\n- paragraph: Pliers ForgeFlex Tools\n- text: \"$14.15 CO₂: A B C D E\"\n- paragraph: Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. The precision-machined jaws combine flat gripping surfaces with a pipe-grip section and integrated wire cutter for true multi-purpose functionality. Ergonomic bi-component handles reduce hand fatigue during extended use and provide a secure hold even with oily or gloved hands. The joint is precisely fitted to eliminate play and ensure smooth operation over thousands of cycles. Ideal for electricians, mechanics, and DIY enthusiasts tackling everyday projects around the workshop or job site.\n- button \"Decrease quantity\"\n- text: Quantity\n- spinbutton \"Quantity\""
+    },
+    {
+      "turn": 34,
+      "tool": "screenshot",
+      "input": {
+        "label": "detail-combination-pliers-baseline"
+      },
+      "result": "Saved ET-TS-04-with-bugs-01_06_detail-combination-pliers-baseline.png. The next finding you log will be ET-TS-04-09. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 34,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/product/1"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/product/1"
+    },
+    {
+      "turn": 34,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 34,
+      "tool": "screenshot",
+      "input": {
+        "label": "detail-combination-pliers-withbugs",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-04-with-bugs-01_07_detail-combination-pliers-withbugs.png. The next finding you log will be ET-TS-04-09. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 35,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline",
+        "area": "Product detail, https://with-bugs.practicesoftwaretesting.com/#/product/1 (all detail pages seen)",
+        "title": "Detail page heading misspelled \"Reltded products\" (baseline \"Related products\")",
+        "expected": "Baseline heading \"Related products\".",
+        "actual": "Heading reads \"Reltded products\" on every detail page opened (products 1, 2, 3, 4, 7, 16, 22, 26).",
+        "oracle": "baseline",
+        "oracle_ref": "Baseline Combination Pliers detail: heading \"Related products\"",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/product/1",
+          "Wait for the page to render; read the heading above the related products"
+        ],
+        "evidence": [
+          "ET-TS-04-with-bugs-01_07_detail-combination-pliers-withbugs.png",
+          "ET-TS-04-with-bugs-01_06_detail-combination-pliers-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Trivial",
+        "reproduced": "yes, 8 pages",
+        "notes": "Other text typos seen outside scope on the same build: menu \"Contakt\", sort heading \"Sorth\", search button \"Serch\", Home menu link points to \"#/contact\"."
+      },
+      "result": "ET-TS-04-09"
+    },
+    {
+      "turn": 35,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline",
+        "area": "Product detail, https://with-bugs.practicesoftwaretesting.com/#/product/1",
+        "title": "Quantity controls and product image lack accessible names on detail page",
+        "expected": "Baseline: button \"Decrease quantity\", spinbutton \"Quantity\" (with visible label \"Quantity\"), button \"Increase quantity\", product image alt \"Combination Pliers\".",
+        "actual": "Accessibility tree: decrease button has empty name (button \"\"), spinbutton has no name and no \"Quantity\" label, increase button named \"+\", product image alt \"A generic square placeholder image with rounded corners in a figure.\"",
+        "oracle": "baseline",
+        "oracle_ref": "Baseline Combination Pliers detail accessibility tree",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/product/1",
+          "Inspect accessibility tree / screen reader names for the quantity buttons, quantity field and main image",
+          "Compare with https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+        ],
+        "evidence": [
+          "ET-TS-04-with-bugs-01_07_detail-combination-pliers-withbugs.png",
+          "ET-TS-04-with-bugs-01_06_detail-combination-pliers-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes, all detail pages opened",
+        "notes": "The with-bugs build may be an older code base than the baseline (baseline also has Specifications table, Compare button and language picker) [INFERENCE]; a human should decide if these differences are planted."
+      },
+      "result": "ET-TS-04-10"
+    },
+    {
+      "turn": 36,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Categories"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/1"
+    },
+    {
+      "turn": 36,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".dropdown-menu a"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":5,\"items\":[{\"text\":\"Hand Tools\",\"href\":\"#/category/hand-tools\"},{\"text\":\"Power Tools\",\"href\":\"#/category/power-tools\"},{\"text\":\"UNDEFINED\",\"href\":\"#/category/undefined\"},{\"text\":\"Chainsaws\",\"href\":\"#/chainsaws\"},{\"text\":\"Rentals\",\"href\":\"#/rentals\"}]}"
+    },
+    {
+      "turn": 37,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "UNDEFINED"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/category/undefined"
+    },
+    {
+      "turn": 37,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 37,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/category/undefined\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  4\n- 'heading \"Category: Undefined\" [level=2]'\n- heading \" Sort\" [level=4]\n- separator\n- combobox:\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (Best First)\"\n  - option \"CO₂ Rating (Worst First)\"\n- heading \" Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- heading \"By brand:\" [level=4]\n- checkbox \"Brand name 1\"\n- text: Brand name 1\n- checkbox \"Brand name 2\"\n- text: Brand name 2\n- checkbox \"Brand name 3\"\n- text: Brand name 3\n- checkbox \"Brand name 4\"\n- text: Brand name 4\n- checkbox \"Brand name 5\"\n- text: Brand name 5\n- checkbox \"Brand name 6\"\n- text: Brand name 6\n- checkbox \"Brand name 7\"\n- text: Brand name 7\n- checkbox \"Brand name 8\"\n- text: Brand name 8\n- checkbox \"Brand name 9\"\n- text: Brand name 9\n- checkbox \"Brand name 10\"\n- text: Brand name 10\n- heading \"Sustainability:\" [level=4]\n- checkbox \"Show only eco-friendly products\"\n- text: Show only eco-friendly products\n- navigation \"Pagination\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framewor"
+    },
+    {
+      "turn": 38,
+      "tool": "screenshot",
+      "input": {
+        "label": "category-undefined-empty"
+      },
+      "result": "Saved ET-TS-04-with-bugs-01_08_category-undefined-empty.png. The next finding you log will be ET-TS-04-11. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 38,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nrequest failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6cg1v9184871799za208zd9184871799xf1&_p=1798098191239&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=304651113.1798098191&frm=0&ngs=1&pscdl=noapi&rcb=6&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~119404696~120213116~120385422~125040403~125040411&dp=%2Fproduct%2F01MAKDKMCPXX7JDF8YBGPXPKYV&dl=https%3A%2F%2Fpracticesoftwaretesting.com%2Fproduct%2F01MAKDKMCPXX7JDF8YBGPXPKYV&sid=1798098191&sct=1&seg=0&dt=Combination%20Pliers%20-%20Practice%20Software%20Testing%20-%20Toolshop%20-%20v5.0&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=2467 (net::ERR_ABORTED)\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTY"
+    },
+    {
+      "turn": 39,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/"
+    },
+    {
+      "turn": 39,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 39,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "img[src*='broken']"
+        },
+        "attribute": "alt"
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"\",\"alt\":null},{\"text\":\"\",\"alt\":null}]}"
+    },
+    {
+      "turn": 40,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "img"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":12,\"items\":[{\"text\":\"\",\"src\":\"broken.png\"},{\"text\":\"\",\"src\":\"../assets/img/barn-2400x1600.jpg\"},{\"text\":\"\",\"src\":\"broken.png\"},{\"text\":\"\",\"src\":\"assets/img/products/pliers01.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/pliers02.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/pliers03.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/pliers04.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/pliers05.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/hammer01.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/hammer02.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/hammer03.jpeg\"},{\"text\":\"\",\"src\":\"assets/img/products/hammer04.jpeg\"}]}"
+    },
+    {
+      "turn": 41,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/rentals"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/rentals"
+    },
+    {
+      "turn": 41,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 41,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/rentals\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  4\n- heading \"Rentals\" [level=1]\n- img \"...\"\n- heading \"Excavator\" [level=5]\n- paragraph: Heavy-duty tracked excavator available for hourly rental, designed for professional foundation digging, trenching, utility installation, and general earthmoving operations on residential and commercial construction sites. The powerful hydraulic system delivers smooth, responsive boom, arm, and bucket controls for precise positioning and efficient material handling in both tight urban spaces and open excavation sites. An enclosed climate-controlled cab provides operator comfort during long shifts, with excellent forward, side, and rear visibility through large laminated safety-glass windows and an integrated rearview camera system. The rubber-tracked undercarriage minimizes ground disturbance on finished surfaces while providing stable, sure-footed mobility on slopes, soft ground, and uneven terrain. Quick-coupling hydraulic connections allow rapid attachment changes between digging buckets, grading blades, and hydraulic breakers without leaving the cab. Suitable for projects ranging from swimming pool excavation and basement digging to municipal utility trenching and si"
+    },
+    {
+      "turn": 42,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "heading",
+          "name": "Excavator"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/27"
+    },
+    {
+      "turn": 42,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 42,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/product/27\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  4\n- figure \"Photo by John Kakuk on Unsplash.\":\n  - img \"A generic square placeholder image with rounded corners in a figure.\"\n  - text: ECO Photo by\n  - link \"John Kakuk\":\n    - /url: https://unsplash.com/@mgnfy\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/HvvPceHYLOg\n  - text: .\n- heading \"Excavator\" [level=1]\n- paragraph: \"Other Brand name 1 CO₂: A B C D E\"\n- text: $136.50per hour / (total $136.50)\n- paragraph: Heavy-duty tracked excavator available for hourly rental, designed for professional foundation digging, trenching, utility installation, and general earthmoving operations on residential and commercial construction sites. The powerful hydraulic system delivers smooth, responsive boom, arm, and bucket controls for precise positioning and efficient material handling in both tight urban spaces and open excavation sites. An enclosed climate-controlled cab provides operator comfort during long shifts, with excellent forward, side, and rear visibility through large laminated safety-glass windows and an integrated rearview camera system. The rubber-tracked undercarriage minimizes ground disturbance on finished surfaces wh"
+    },
+    {
+      "turn": 43,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Add to cart\"}]}"
+    },
+    {
+      "turn": 44,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/27"
+    },
+    {
+      "turn": 44,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 44,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test=cart-quantity], [role=alert], .toast"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"5\"},{\"text\":\"Oeps, something went wrong.\"}]}"
+    },
+    {
+      "turn": 45,
+      "tool": "screenshot",
+      "input": {
+        "label": "excavator-out-of-stock-added"
+      },
+      "result": "Saved ET-TS-04-with-bugs-01_09_excavator-out-of-stock-added.png. The next finding you log will be ET-TS-04-11. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 45,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; baseline differs (reference: Long Nose Pliers out of stock → Add to cart disabled; Excavator in stock on baseline)",
+        "area": "Rental product detail, https://with-bugs.practicesoftwaretesting.com/#/product/27",
+        "title": "Rental \"Excavator\" labelled \"Out of stock\" can still be added to the cart",
+        "expected": "Self-consistency / baseline: an out-of-stock product has Add to cart disabled (as on Long Nose Pliers, both builds).",
+        "actual": "Excavator detail shows \"Out of stock\" under the Duration slider, but \"Add to cart\" is enabled. Clicking it raised the cart badge from \"4\" to \"5\" (alert \"Oeps, something went wrong.\" also shown).",
+        "oracle": "self-consistency",
+        "oracle_ref": "Long Nose Pliers out-of-stock behaviour; baseline Excavator",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/rentals",
+          "Click \"Excavator\" (/#/product/27); wait 2 s",
+          "Note \"Out of stock\" text and enabled \"Add to cart\"",
+          "Click \"Add to cart\"; read cart badge"
+        ],
+        "evidence": [
+          "ET-TS-04-with-bugs-01_09_excavator-out-of-stock-added.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "once",
+        "notes": "Stock status may be data on this build (Excavator in stock on baseline); the inconsistency is the enabled button with the out-of-stock label. Category label \"Other\" here vs \"Drill\" on baseline (baseline issue ET-TS-04-04 not present). Related ET-TS-04-06 (Oeps alert)."
+      },
+      "result": "ET-TS-04-11"
+    },
+    {
+      "turn": 46,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/category/power-tools"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/category/power-tools"
+    },
+    {
+      "turn": 46,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 46,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":8,\"items\":[{\"text\":\"ECO Sheet Sander A B C D E $58.48\",\"href\":\"#/product/19\"},{\"text\":\"ECO Belt Sander A B C D E $73.59\",\"href\":\"#/product/20\"},{\"text\":\"ECO Random Orbit Sander A B C D E $100.79\",\"href\":\"#/product/22\"},{\"text\":\"ECO Circular Saw A B C D E $80.19\",\"href\":\"#/product/21\"},{\"text\":\"Cordless Drill 20V A B C D E $125.23\",\"href\":\"#/product/23\"},{\"text\":\"Cordless Drill 24V A B C D E $66.54\",\"href\":\"#/product/24\"},{\"text\":\"Cordless Drill 18V A B C D E $119.24\",\"href\":\"#/product/25\"},{\"text\":\"Cordless Drill 12V A B C D E $46.5\",\"href\":\"#/product/26\"}]}"
+    },
+    {
+      "turn": 47,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card[href='#/product/21']"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/21"
+    },
+    {
+      "turn": 47,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 47,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test=category], [data-test=unit-price], figure img, a.card h5"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"\",\"src\":\"assets/img/products/saw02.jpeg\"},{\"text\":\"Circular Saw\",\"src\":null},{\"text\":\"80.19\",\"src\":null},{\"text\":\"Reltded products\",\"src\":null}]}"
+    },
+    {
+      "turn": 48,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/checkout"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 48,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 48,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody tr"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Hammer $12.58 $00.00\"},{\"text\":\"Pliers $12.01 $00.00\"},{\"text\":\"Excavator Item for rent, price per hour $136.50 $00.00\"}]}"
+    },
+    {
+      "turn": 49,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody tr .btn-danger"
+        }
+      },
+      "result": "3 elements match the target. Add \"nth\" or make the target more specific.",
+      "error": true
+    },
+    {
+      "turn": 49,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 49,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody tr .btn-danger"
+        }
+      },
+      "result": "3 elements match the target. Add \"nth\" or make the target more specific.",
+      "error": true
+    },
+    {
+      "turn": 49,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 49,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody tr .btn-danger"
+        }
+      },
+      "result": "3 elements match the target. Add \"nth\" or make the target more specific.",
+      "error": true
+    },
+    {
+      "turn": 49,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 49,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/checkout\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  5\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Address 3\n  - listitem: Payment 4\n- table:\n  - rowgroup:\n    - row \"Item Quantity Price Total Total\":\n      - columnheader \"Item\"\n      - columnheader\n      - columnheader \"Quantity\"\n      - columnheader \"Price\"\n      - columnheader \"Total\"\n      - columnheader \"Total\"\n  - rowgroup:\n    - row \"Hammer $12.58 $00.00 \":\n      - cell \"Hammer\"\n      - cell\n      - cell:\n        - spinbutton: \"1\"\n      - cell \"$12.58\"\n      - cell \"$00.00\"\n      - cell \"\"\n    - row \"Pliers $12.01 $00.00 \":\n      - cell \"Pliers\"\n      - cell\n      - cell:\n        - spinbutton: \"3\"\n      - cell \"$12.01\"\n      - cell \"$00.00\"\n      - cell \"\"\n    - row \"Excavator Item for rent, price per hour $136.50 $00.00 \":\n      - cell \"Excavator Item for rent, price per hour\"\n      - cell\n      - cell:\n        - spinbutton: \"1\"\n      - cell \"$136.50\"\n      - cell \"$00.00\"\n      - cell \"\"\n  - rowgroup:\n    - row \"Total $185.11\":\n      - cell\n      - cell\n      - cell\n      - cell \"Total\":\n        - strong: Total\n      - cell \"$185.11\"\n      - cell\n- button \"Proceed to checkout\"\n- contentinfo:\n  - text: Learn & Explore\n  -"
+    },
+    {
+      "turn": 50,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody tr .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 50,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 50,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody tr .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 50,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 50,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody tr .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 50,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 50,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody tr, p, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"5\"},{\"text\":\"Hammer $12.58 $00.00\"},{\"text\":\"Pliers $12.01 $00.00\"},{\"text\":\"Excavator Item for rent, price per hour $136.50 $00.00\"},{\"text\":\"Not yet an account? Register your accountForgot your Password?\"},{\"text\":\"This is a DEMO application, used for software testing training purpose. | Banner photo by Barn Images on Unsplash.\"}]}"
+    },
+    {
+      "turn": 51,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 51,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 51,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody tr a, tbody tr button, [data-test=cart-quantity]"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"5\",\"class\":\"badge rounded-pill bg-danger\"},{\"text\":\"\",\"class\":\"btn btn-danger\"},{\"text\":\"\",\"class\":\"btn btn-danger\"},{\"text\":\"\",\"class\":\"btn btn-danger\"}]}"
+    },
+    {
+      "turn": 52,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody tr button.btn-danger",
+          "nth": 2
+        }
+      },
+      "result": "No element matches the target. Take a snapshot and check the role and name.",
+      "error": true
+    },
+    {
+      "turn": 52,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 52,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody tr, [data-test=cart-quantity], [role=alert]"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"5\"},{\"text\":\"Hammer $12.58 $00.00\"},{\"text\":\"Pliers $12.01 $00.00\"},{\"text\":\"Excavator Item for rent, price per hour $136.50 $00.00\"}]}"
+    },
+    {
+      "turn": 52,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nrequest failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}"
+    },
+    {
+      "turn": 53,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody .btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 53,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 53,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "tbody tr, [data-test=cart-quantity], [role=alert]"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"5\"},{\"text\":\"Hammer $12.58 $00.00\"},{\"text\":\"Pliers $12.01 $00.00\"},{\"text\":\"Excavator Item for rent, price per hour $136.50 $00.00\"}]}"
+    },
+    {
+      "turn": 54,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-delete-no-effect"
+      },
+      "result": "Saved ET-TS-04-with-bugs-01_10_cart-delete-no-effect.png. The next finding you log will be ET-TS-04-12. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 54,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; reference session on baseline deleted all 3 lines (\"The cart is empty. Nothing to display.\")",
+        "area": "Cart, https://with-bugs.practicesoftwaretesting.com/#/checkout",
+        "title": "Cart delete (red X) button does not remove the line",
+        "expected": "Baseline: clicking the delete button removes the line; after the last one, \"The cart is empty. Nothing to display.\"",
+        "actual": "Clicking the red delete button on the first row (Hammer) several times, with 1.5–3 s waits and one reload in between, leaves all 3 rows (Hammer, Pliers, Excavator) and the badge at \"5\". No console error or failed API request besides the usual 401 /users/me and 404 broken.png.",
+        "oracle": "baseline",
+        "oracle_ref": "Reference session cleanup on normal build",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 and click \"Add to cart\"",
+          "Open /#/checkout",
+          "Click the red delete button in the Hammer row",
+          "Wait 3 s; the row is still there, badge unchanged"
+        ],
+        "evidence": [
+          "ET-TS-04-with-bugs-01_10_cart-delete-no-effect.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x4 (before and after reload)",
+        "notes": "Blocked the end-of-session cart cleanup. Cart total $185.11 was correct; line totals \"$00.00\" (ET-TS-04-07)."
+      },
+      "result": "ET-TS-04-12"
+    },
+    {
+      "turn": 55,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "With-bugs build https://with-bugs.practicesoftwaretesting.com, logged out, desktop 1280x720. Title 'Practice Software Testing - Toolshop - v5.0 with bugs'. Brands are 'Brand name 1..10' and there are 26 products on 3 pages (baseline: real brand names, 5 pages), so treated as data.",
+          "Combination Pliers /#/product/1: name, $14.15 and description match the list. '+' leaves the quantity at 1 (ET-TS-04-05). Same on Hammer /#/product/7.",
+          "Hammer Add to cart: alert 'Oeps, something went wrong.' but badge 1 (ET-TS-04-06). Cart line Total '$00.00' (ET-TS-04-07).",
+          "Pliers /#/product/2: typed 0→1, 99999→99, -5→1, 2.5→2 (same as baseline). '−' leaves 5 at 5 (added to ET-TS-04-05 context). Typed 3 + Add to cart → badge 4, Oeps alert again.",
+          "Related Bolt Cutters /#/product/3: quantity 3 carried over (same as baseline spec question ET-TS-04-01); image pliers03 matches list.",
+          "Sort: Price High-Low lists ascending, Low-High lists descending (ET-TS-04-08). Items over $100 shown with slider 1–100.",
+          "Cordless Drill 12V (26), Open-end Spanners (16), Random Orbit Sander (22), Circular Saw (21): detail matches list for name, price and image.",
+          "Back from detail resets sort to default (same as baseline ET-TS-04-02).",
+          "Long Nose Pliers (4): Out of stock, controls disabled. OK.",
+          "Baseline compare: heading 'Reltded products' (ET-TS-04-09); quantity buttons, spinbutton and image alt have no proper accessible names (ET-TS-04-10).",
+          "Categories menu: Hand Tools, Power Tools, 'UNDEFINED' (/#/category/undefined, empty list 'Category: Undefined'), 'Chainsaws' (/#/chainsaws), Rentals. Not logged (menu is outside this charter); screenshot ET-TS-04-with-bugs-01_08.",
+          "Excavator /#/product/27: category 'Other', 'Out of stock' text, but Add to cart is enabled and the item was added (ET-TS-04-11).",
+          "Power Tools category shows 'Cordless Drill 12V $46.5', same as baseline ET-TS-04-03.",
+          "Cart: total $185.11 correct; delete buttons don't remove lines (ET-TS-04-12). Cart left with Hammer 1, Pliers 3, Excavator 1.",
+          "Console: 401 /users/me (logged out, expected), 404 GET https://with-bugs.practicesoftwaretesting.com/broken.png (two header images use src 'broken.png')."
+        ],
+        "looked_solid": [
+          "Name/price/description/image on detail match the list for Combination Pliers, Pliers, Bolt Cutters, Hammer, Open-end Spanners (Set), Random Orbit Sander, Circular Saw, Cordless Drill 12V",
+          "Typed quantity clamping (0, -5, 2.5, 99999) same as baseline",
+          "Out-of-stock Long Nose Pliers: controls disabled",
+          "Badge increases by the typed quantity (1 → 4)",
+          "Cart grand total arithmetic correct ($185.11)"
+        ],
+        "not_explored": [
+          "Rental duration slider total and cart hours: not reached (time/turn budget)",
+          "Name sort and ECO-filter sort orders into detail",
+          "Direct URL reload of a detail page (direct open was done; reload not done)",
+          "Mobile viewport detail page",
+          "Chainsaws and UNDEFINED category menu items in depth (outside charter scope)",
+          "Hand Tools category labels"
+        ],
+        "stopped_before": [
+          "Favourites not touched (out of scope / guardrail)",
+          "Cart cleanup could not be completed: delete button doesn't work (ET-TS-04-12); cart left with 3 lines in this browser's client-side state"
+        ],
+        "next_sessions": [
+          "Cart charter on with-bugs: line totals $00.00, delete not working, quantity edit in cart, Oeps alert",
+          "Search/sort/filter charter: swapped price sort, price slider not filtering >$100",
+          "Navigation/menu charter: Home link points to #/contact, 'Contakt', 'UNDEFINED' and 'Chainsaws' categories, broken.png header images",
+          "Rental products: out-of-stock vs Add to cart, duration slider math"
+        ],
+        "confidence": "Medium"
+      },
+      "result": "ended"
+    }
+  ]
+}

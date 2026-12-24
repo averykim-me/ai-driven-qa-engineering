@@ -1,0 +1,1590 @@
+{
+  "sessionId": "ET-TS-04-normal-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/\nTitle: Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- heading \"Practice Software Testing - Toolshop\" [level=1]\n- paragraph:\n  - img \"Banner\"\n- separator\n- text: Enjoyed testing this app? Level up with hands-on software testing courses.\n- link \"Explore courses\":\n  - /url: https://onlinecourses.testsmith.io/?utm_source=pst&utm_medium=homepage&utm_campaign=app_promo\n- heading \"Sort\" [level=4]\n- separator\n- combobox \"sort\":\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (A - E)\"\n  - option \"CO₂ Rating (E - A)\"\n- heading \"Price Range\" [level=4]\n- separator\n- slider \"ngx-slider\"\n- slider \"ngx-slider-max\"\n- text: 0 200 1 100\n- heading \"Search\" [level=4]\n- separator\n- text: Search\n- textbox \"Search\"\n- button \"X\"\n- button \"Search\"\n- heading \"Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- group \"Categories\"\n- heading \"By brand:\" [level=4]\n- group \"Brands\"\n- heading \"Sustainability:\" [level=4]\n- group \"Eco-Friendly Products\":\n  - text: Eco-Friendly Products\n  - checkbox \"Show only eco-friendly products\"\n  - text: Show only eco-friendly products\n- heading [level=5]\n- heading [level=5]\n- heading [level=5]\n- heading [level=5]\n- heading [level=5]\n- heading [level=5]\n- he"
+    },
+    {
+      "turn": 2,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 2,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Combination Pliers A B C D E $14.15\",\"href\":\"/product/01MAKDKMCPXX7JDF8YBGPXPKYV\"},{\"text\":\"Pliers A B C D E $12.01\",\"href\":\"/product/01MAKDKMCSMN3WG3HBXFCHW003\"},{\"text\":\"Bolt Cutters A B C D E $48.41\",\"href\":\"/product/01MAKDKMCT3CX2VXDMFNXVHYZV\"},{\"text\":\"Long Nose Pliers A B C D E Out of stock $14.24\",\"href\":\"/product/01MAKDKMCW7QS6CRKYWXG060HT\"},{\"text\":\"Slip Joint Pliers A B C D E $9.17\",\"href\":\"/product/01MAKDKMCYY3Y52QXK9S7AZQJV\"},{\"text\":\"Claw Hammer with Shock Reduction Grip A B C D E $13.41\",\"href\":\"/product/01MAKDKMD0M0BSKCXM2T00GWYK\"},{\"text\":\"Hammer A B C D E $12.58\",\"href\":\"/product/01MAKDKMD1KMVJRSKH5HRZDE87\"},{\"text\":\"Claw Hammer A B C D E $11.48\",\"href\":\"/product/01MAKDKMD3RYKHMGYVB1MXQM0F\"},{\"text\":\"Thor Hammer A B C D E $11.14\",\"href\":\"/product/01MAKDKMD53G2GAHBS96ZB5W1T\"}]}"
+    },
+    {
+      "turn": 3,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Combination Pliers"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 3,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 3,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV\nTitle: Combination Pliers - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- figure \"Photo by Helinton Fantin on Unsplash.\":\n  - img \"Combination Pliers\"\n  - text: Photo by\n  - link \"Helinton Fantin\":\n    - /url: https://unsplash.com/@fantin\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/W8BNwvOvW4M\n  - text: .\n- heading \"Combination Pliers\" [level=1]\n- paragraph: Pliers ForgeFlex Tools\n- text: \"$14.15 CO₂: A B C D E\"\n- paragraph: Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. The precision-machined jaws combine flat gripping surfaces with a pipe-grip section and integrated wire cutter for true multi-purpose functionality. Ergonomic bi-component handles reduce hand fatigue during extended use and provide a secure hold even with oily or gloved hands. The joint is precisely fitted to eliminate play and ensure smooth operation over thousands of cycles. Ideal for electricians, mechanics, and DIY enthusiasts tackling everyday projects around the workshop or job site.\n- button \"Decrease quantity\"\n- text: Quantity\n- spinbutton \"Quantity\""
+    },
+    {
+      "turn": 4,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Increase quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 4,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Increase quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 4,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"3\"}]}"
+    },
+    {
+      "turn": 5,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Decrease quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 5,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Decrease quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 5,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Decrease quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 5,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 6,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        },
+        "text": "0"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 6,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-increase-quantity \"Increase quantity\". URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 6,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        },
+        "text": "-5"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 7,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-increase-quantity \"Increase quantity\". URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 7,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        },
+        "text": "2.5"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 7,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-increase-quantity \"Increase quantity\". URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 7,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"2\"}]}"
+    },
+    {
+      "turn": 8,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        },
+        "text": "99999"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 8,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-increase-quantity \"Increase quantity\". URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 8,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"99\"}]}"
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Increase quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 9,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        },
+        "attribute": "max"
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"99\",\"max\":\"99\"}]}"
+    },
+    {
+      "turn": 9,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        },
+        "text": "abc"
+      },
+      "result": "locator.fill: Error: Cannot type text into input[type=number]",
+      "error": true
+    },
+    {
+      "turn": 10,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton",
+          "name": "Quantity"
+        },
+        "text": "3"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 10,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+    },
+    {
+      "turn": 10,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 10,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV\nTitle: Combination Pliers - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"3\"\n  - button \"Select language\": EN\n- figure \"Photo by Helinton Fantin on Unsplash.\":\n  - img \"Combination Pliers\"\n  - text: Photo by\n  - link \"Helinton Fantin\":\n    - /url: https://unsplash.com/@fantin\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/W8BNwvOvW4M\n  - text: .\n- heading \"Combination Pliers\" [level=1]\n- paragraph: Pliers ForgeFlex Tools\n- text: \"$14.15 CO₂: A B C D E\"\n- paragraph: Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. The precision-machined jaws combine flat gripping surfaces with a pipe-grip section and integrated wire cutter for true multi-purpose functionality. Ergonomic bi-component handles reduce hand fatigue during extended use and provide a secure hold even with oily or gloved hands. The joint is precisely fitted to eliminate play and ensure smooth operation over thousands of cycles. Ideal for electricians, mechanics, and DIY enthusiasts tackling everyday projects around the w"
+    },
+    {
+      "turn": 11,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Long Nose Pliers Long Nose Pliers More information"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMCW7QS6CRKYWXG060HT"
+    },
+    {
+      "turn": 11,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 11,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test=product-name], [data-test=unit-price], [data-test=out-of-stock], #btn-add-to-cart, [aria-label='category'], [aria-label='brand']"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"Long Nose Pliers\"},{\"text\":\"Pliers\"},{\"text\":\"MightyCraft Hardware\"},{\"text\":\"14.24\"},{\"text\":\"Out of stock\"},{\"text\":\"Add to cart\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 12,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#btn-decrease-quantity, #quantity-input, #btn-increase-quantity, [data-test=product-description]"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"Precision long nose pliers with narrow tapered jaws designed for reaching into tight, confined spaces and bending fine wire with accuracy. Made from chrome vanadium steel with induction-hardened cutting edges that cleanly sever copper, brass, and steel wire without crushing or fraying. The slim jaw profile tapers to a fine point, making these pliers indispensable for electrical terminal work, jewelry making, and intricate mechanical repairs. Bi-component comfort grips minimize hand strain during detailed tasks requiring a steady hand and controlled pressure. The leaf-spring joint returns the handles to the open position automatically, speeding up repetitive tasks. A must-have precision tool trusted by electricians, electronics technicians, and hobbyists worldwide.\"},{\"text\":\"\",\"disabled\":true},{\"value\":\"3\",\"disabled\":true},{\"text\":\"\",\"disabled\":true}]}"
+    },
+    {
+      "turn": 13,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Pliers Pliers More information"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMCSMN3WG3HBXFCHW003"
+    },
+    {
+      "turn": 13,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 13,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test=unit-price], #quantity-input"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Pliers\"},{\"text\":\"12.01\"},{\"value\":\"3\"}]}"
+    },
+    {
+      "turn": 14,
+      "tool": "screenshot",
+      "input": {
+        "label": "related-product-qty-carryover"
+      },
+      "result": "Saved ET-TS-04-normal-01_01_related-product-qty-carryover.png. The next finding you log will be ET-TS-04-01. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 14,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6cg1v9184871799za208zd9184871799xf1&_p=1798097634593&gcd=13l3l3l3l1l1&npa=0&dma=0&are=1&cid=1555273677.1798097635&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385422~125040403~125040411&dp=%2Fproduct%2F01MAKDKMCPXX7JDF8YBGPXPKYV&dl=https%3A%2F%2Fpracticesoftwaretesting.com%2Fproduct%2F01MAKDKMCPXX7JDF8YBGPXPKYV&sid=1798097634&sct=1&seg=0&dt=Practice%20Software%20Testing%20-%20Toolshop%20-%20v5.0&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=10231 (net::ERR_ABORTED)\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6cg1v9184871799za200zd9184871799xf1&_p=1798097634593&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&are=1&cid=1555273677.1798097635&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B149.0.7827.55%7CChromium%3B149.0.7827.55%7CNot)A%253BBrand%3B24.0.0.0&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=2&tag_exp=115938465~115938468~120213116~120385422~125040403~125040411&dp=%2Fproduct%2F01MAKDKMCPXX7JDF8YBGPXPKYV&dl=https%3A%2F%2Fpracticesoftwaretesting.com%2Fproduct%2F01MAKDKMCPXX7JDF8YBGPXPKYV&sid=1798097634&sct=1&seg=0&dt=Practice%20Software%20Testing%20-%20Toolshop%20-%20v5.0&en=scroll&epn.percent_scrolled=90&_et=8&tfd=10606 (net::ERR_ABORTED)\nrequest failed: POST https://www.google-analytics.com/g/collect?v=2&tid=G-0BJFXRKTYC&gtm=45je6cg1v9184871799za200zd918"
+    },
+    {
+      "turn": 15,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked yet",
+        "area": "Product detail, related products navigation: https://practicesoftwaretesting.com/product/01MAKDKMCSMN3WG3HBXFCHW003",
+        "title": "Quantity typed on one product detail page carries over to the next product opened via \"Related products\"",
+        "expected": "General shop expectation: a newly opened product detail page starts at quantity 1 (as it does when the page is opened from the list).",
+        "actual": "After setting Quantity \"3\" on Combination Pliers and clicking a related product, the next detail page (Long Nose Pliers, out of stock, controls disabled) shows Quantity \"3\"; clicking related \"Pliers\" ($12.01, in stock) also shows Quantity \"3\". Clicking \"Add to cart\" there would add 3 of a product the user never set a quantity for.",
+        "oracle": "general",
+        "oracle_ref": "§8 general expectation; no AC covers the initial quantity",
+        "steps": [
+          "Fresh browser, open https://practicesoftwaretesting.com/ (logged out)",
+          "Click product \"Combination Pliers\" ($14.15)",
+          "Type 3 in the Quantity field",
+          "Click \"Add to cart\" (toast \"Product added to shopping cart.\", badge 3)",
+          "Under Related products click \"Long Nose Pliers\": Quantity shows \"3\" (disabled, Out of stock)",
+          "Under Related products click \"Pliers\": Quantity shows \"3\""
+        ],
+        "evidence": [
+          "ET-TS-04-normal-01_01_related-product-qty-carryover.png",
+          "Console: only expected HTTP 401 GET https://api.practicesoftwaretesting.com/users/me (logged out) and aborted google-analytics requests"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes x2 (two consecutive related-product clicks)",
+        "notes": "Baseline as-is behaviour, so recorded as spec question for comparison in the with-bugs session. [INFERENCE] Angular reuses the detail component on route param change and does not reset the quantity."
+      },
+      "result": "ET-TS-04-01"
+    },
+    {
+      "turn": 16,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://practicesoftwaretesting.com/product/01MAKDKMCSMN3WG3HBXFCHW003"
+    },
+    {
+      "turn": 16,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 16,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test=unit-price], #quantity-input, [aria-label='category'], [aria-label='brand'], .badge, [data-test=cart-quantity]"
+        }
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"3\"},{\"text\":\"Pliers\"},{\"text\":\"Pliers\"},{\"text\":\"ForgeFlex Tools\"},{\"text\":\"12.01\"},{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 17,
+      "tool": "navigate",
+      "input": {
+        "path": "/"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 17,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 17,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "sort"
+        },
+        "label": "Price (High - Low)"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 17,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"ECO Drawer Tool Cabinet A B C D E $89.55\",\"href\":\"/product/01MAKDKMGW78BBWWM5H26F3RJZ\"},{\"text\":\"ECO Tool Cabinet A B C D E $86.71\",\"href\":\"/product/01MAKDKMGZ1FX9BFYBGR87QWXQ\"},{\"text\":\"Circular Saw A B C D E $80.19\",\"href\":\"/product/01MAKDKMHDX4M1VQKRGCZWNW6Y\"},{\"text\":\"Belt Sander A B C D E $73.59\",\"href\":\"/product/01MAKDKMHCDA228PN2D74RV33E\"},{\"text\":\"Cordless Drill 24V A B C D E $66.54\",\"href\":\"/product/01MAKDKMHMPD92S67ZAQT3NWDK\"},{\"text\":\"ECO Leather toolbelt A B C D E $61.16\",\"href\":\"/product/01MAKDKMH8BD85DYX6W0YC3KZD\"},{\"text\":\"Sheet Sander A B C D E $58.48\",\"href\":\"/product/01MAKDKMHAGQNDEZK15MN9A2ZR\"},{\"text\":\"Bolt Cutters A B C D E $48.41\",\"href\":\"/product/01MAKDKMCT3CX2VXDMFNXVHYZV\"},{\"text\":\"Cordless Drill 12V A B C D E $46.50\",\"href\":\"/product/01MAKDKMHRR9D9EGX0KDF1WX8M\"}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".pagination a, .pagination button"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"«\"},{\"text\":\"1\"},{\"text\":\"2\"},{\"text\":\"3\"},{\"text\":\"4\"},{\"text\":\"5\"},{\"text\":\"»\"}]}"
+    },
+    {
+      "turn": 19,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".pagination a",
+          "nth": 2
+        }
+      },
+      "result": "No element matches the target. Take a snapshot and check the role and name.",
+      "error": true
+    },
+    {
+      "turn": 19,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 19,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"ECO Drawer Tool Cabinet A B C D E $89.55\",\"href\":\"/product/01MAKDKMGW78BBWWM5H26F3RJZ\"},{\"text\":\"ECO Tool Cabinet A B C D E $86.71\",\"href\":\"/product/01MAKDKMGZ1FX9BFYBGR87QWXQ\"},{\"text\":\"Circular Saw A B C D E $80.19\",\"href\":\"/product/01MAKDKMHDX4M1VQKRGCZWNW6Y\"},{\"text\":\"Belt Sander A B C D E $73.59\",\"href\":\"/product/01MAKDKMHCDA228PN2D74RV33E\"},{\"text\":\"Cordless Drill 24V A B C D E $66.54\",\"href\":\"/product/01MAKDKMHMPD92S67ZAQT3NWDK\"},{\"text\":\"ECO Leather toolbelt A B C D E $61.16\",\"href\":\"/product/01MAKDKMH8BD85DYX6W0YC3KZD\"},{\"text\":\"Sheet Sander A B C D E $58.48\",\"href\":\"/product/01MAKDKMHAGQNDEZK15MN9A2ZR\"},{\"text\":\"Bolt Cutters A B C D E $48.41\",\"href\":\"/product/01MAKDKMCT3CX2VXDMFNXVHYZV\"},{\"text\":\"Cordless Drill 12V A B C D E $46.50\",\"href\":\"/product/01MAKDKMHRR9D9EGX0KDF1WX8M\"}]}"
+    },
+    {
+      "turn": 20,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".pagination li:nth-child(3) > *"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 20,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 20,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Wood Carving Chisels A B C D E $45.23\",\"href\":\"/product/01MAKDKMEH7GMZDKM8ADQM8DJ7\"},{\"text\":\"ECO Construction Helmet A B C D E $41.29\",\"href\":\"/product/01MAKDKMG72BNYRBN7Z3805BJN\"},{\"text\":\"Open-end Spanners (Set) A B C D E $38.51\",\"href\":\"/product/01MAKDKMDSCR54T6ZNGAR5HE43\"},{\"text\":\"ECO Super-thin Protection Gloves A B C D E $38.45\",\"href\":\"/product/01MAKDKMG4X6ZFVEF44DSSZDG4\"},{\"text\":\"ECO Safety Helmet Face Shield A B C D E $35.62\",\"href\":\"/product/01MAKDKMFY58S11JTF411GX3RW\"},{\"text\":\"ECO Safety Goggles A B C D E $24.26\",\"href\":\"/product/01MAKDKMFV9CDKPTBM1BJN42VZ\"},{\"text\":\"Swiss Woodcarving Chisels A B C D E $22.96\",\"href\":\"/product/01MAKDKMEMB0NRKWZYZ120QNND\"},{\"text\":\"ECO Protective Gloves A B C D E $21.42\",\"href\":\"/product/01MAKDKMG1YP5A2GTRH1632AG6\"},{\"text\":\"Adjustable Wrench A B C D E $20.33\",\"href\":\"/product/01MAKDKMDPXM7ZHA5WCJKNQ047\"}]}"
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Open-end Spanners (Set)"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMDSCR54T6ZNGAR5HE43"
+    },
+    {
+      "turn": 21,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 21,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [aria-label='category'], [aria-label='brand'], [data-test=unit-price], #quantity-input, [data-test=product-description], .figure img, h5"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"\",\"src\":\"assets/img/products/wrench03.avif\"},{\"text\":\"Open-end Spanners (Set)\",\"src\":null},{\"text\":\"Wrench\",\"src\":null},{\"text\":\"ForgeFlex Tools\",\"src\":null},{\"text\":\"38.51\",\"src\":null},{\"text\":\"Complete professional set of 12 open-end spanners covering metric sizes from 6mm to 32mm, crafted from chrome vanadium steel for lasting strength and resistance to flexing under heavy torque. Each spanner features a slim-profile head design angled at 15 degrees for access in tight spaces, and the open-end configuration allows quick lateral placement on fasteners without the need to thread them through from the end. A mirror-polished chrome finish resists corrosion, repels grease and oil, and looks sharp in any professional tool collection. Size markings are deeply laser-etched on both sides of each spanner for instant identification even in low light conditions. The set is supplied in a durable roll-up canvas pouch with individual pockets for organized storage and easy transport to any job site. An essential investment for automotive workshops, industrial maintenance departments, and serious home mechanics.\",\"src\":null},{\"value\":\"1\",\"src\":null},{\"text\":\"Adjustable Wrench\",\"src\":null},{\"text\":\"Angled Spanner\",\"src\":null}]}"
+    },
+    {
+      "turn": 22,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 22,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 22,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card .card-title, select[data-test=sort], .pagination .active"
+        }
+      },
+      "result": "{\"count\":11,\"items\":[{\"value\":\"\"},{\"text\":\"Combination Pliers\"},{\"text\":\"Pliers\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Long Nose Pliers\"},{\"text\":\"Slip Joint Pliers\"},{\"text\":\"Claw Hammer with Shock Reduction Grip\"},{\"text\":\"Hammer\"},{\"text\":\"Claw Hammer\"},{\"text\":\"Thor Hammer\"},{\"text\":\"1\"}]}"
+    },
+    {
+      "turn": 23,
+      "tool": "screenshot",
+      "input": {
+        "label": "back-to-list-sort-page-lost"
+      },
+      "result": "Saved ET-TS-04-normal-01_02_back-to-list-sort-page-lost.png. The next finding you log will be ET-TS-04-02. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 23,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked yet",
+        "area": "Home product list after browser Back from product detail: https://practicesoftwaretesting.com/",
+        "title": "Browser Back from a product detail page resets the list to page 1 and clears the selected sort",
+        "expected": "General expectation (charter idea \"is page/sort kept?\"): returning with Back shows the list where the user left it (Price (High - Low), page 2).",
+        "actual": "After Back, URL is \"https://practicesoftwaretesting.com/\", sort combobox is empty (default), active page is \"1\", list starts \"Combination Pliers, Pliers, Bolt Cutters…\" (default order) instead of page 2 of High-Low starting \"Wood Carving Chisels $45.23\".",
+        "oracle": "general",
+        "oracle_ref": "§8 Order and timing / navigation; no AC",
+        "steps": [
+          "Fresh browser, open https://practicesoftwaretesting.com/",
+          "Select sort \"Price (High - Low)\"",
+          "Click pagination \"2\" (first item \"Wood Carving Chisels $45.23\")",
+          "Click \"Open-end Spanners (Set)\" ($38.51)",
+          "Press browser Back"
+        ],
+        "evidence": [
+          "ET-TS-04-normal-01_02_back-to-list-sort-page-lost.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "once",
+        "notes": "Baseline as-is behaviour; sort and page are not stored in the URL. Reference for with-bugs comparison."
+      },
+      "result": "ET-TS-04-02"
+    },
+    {
+      "turn": 24,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Categories"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[aria-label='nav-categories'] a, .dropdown-menu a"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":12,\"items\":[{\"text\":\"Hand Tools\",\"href\":\"/category/hand-tools\"},{\"text\":\"Power Tools\",\"href\":\"/category/power-tools\"},{\"text\":\"Other\",\"href\":\"/category/other\"},{\"text\":\"Special Tools\",\"href\":\"/category/special-tools\"},{\"text\":\"Rentals\",\"href\":\"/rentals\"},{\"text\":\"DE\",\"href\":null},{\"text\":\"EL\",\"href\":null},{\"text\":\"EN\",\"href\":null},{\"text\":\"ES\",\"href\":null},{\"text\":\"FR\",\"href\":null},{\"text\":\"NL\",\"href\":null},{\"text\":\"TR\",\"href\":null}]}"
+    },
+    {
+      "turn": 25,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Power Tools"
+        }
+      },
+      "result": "2 elements match the target. Add \"nth\" or make the target more specific.",
+      "error": true
+    },
+    {
+      "turn": 25,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 25,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Combination Pliers A B C D E $14.15\",\"href\":\"/product/01MAKDKMCPXX7JDF8YBGPXPKYV\"},{\"text\":\"Pliers A B C D E $12.01\",\"href\":\"/product/01MAKDKMCSMN3WG3HBXFCHW003\"},{\"text\":\"Bolt Cutters A B C D E $48.41\",\"href\":\"/product/01MAKDKMCT3CX2VXDMFNXVHYZV\"},{\"text\":\"Long Nose Pliers A B C D E Out of stock $14.24\",\"href\":\"/product/01MAKDKMCW7QS6CRKYWXG060HT\"},{\"text\":\"Slip Joint Pliers A B C D E $9.17\",\"href\":\"/product/01MAKDKMCYY3Y52QXK9S7AZQJV\"},{\"text\":\"Claw Hammer with Shock Reduction Grip A B C D E $13.41\",\"href\":\"/product/01MAKDKMD0M0BSKCXM2T00GWYK\"},{\"text\":\"Hammer A B C D E $12.58\",\"href\":\"/product/01MAKDKMD1KMVJRSKH5HRZDE87\"},{\"text\":\"Claw Hammer A B C D E $11.48\",\"href\":\"/product/01MAKDKMD3RYKHMGYVB1MXQM0F\"},{\"text\":\"Thor Hammer A B C D E $11.14\",\"href\":\"/product/01MAKDKMD53G2GAHBS96ZB5W1T\"}]}"
+    },
+    {
+      "turn": 26,
+      "tool": "navigate",
+      "input": {
+        "path": "/category/power-tools"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/category/power-tools"
+    },
+    {
+      "turn": 26,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 26,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h2, a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Category: Power Tools\",\"href\":null},{\"text\":\"Sheet Sander A B C D E $58.48\",\"href\":\"/product/01MAKDKMHAGQNDEZK15MN9A2ZR\"},{\"text\":\"Belt Sander A B C D E $73.59\",\"href\":\"/product/01MAKDKMHCDA228PN2D74RV33E\"},{\"text\":\"Random Orbit Sander A B C D E $100.79\",\"href\":\"/product/01MAKDKMHG2MC0KNH30RKXV1W5\"},{\"text\":\"Circular Saw A B C D E $80.19\",\"href\":\"/product/01MAKDKMHDX4M1VQKRGCZWNW6Y\"},{\"text\":\"Cordless Drill 20V A B C D E $125.23\",\"href\":\"/product/01MAKDKMHKXQYA61FBCNGEB5AW\"},{\"text\":\"Cordless Drill 24V A B C D E $66.54\",\"href\":\"/product/01MAKDKMHMPD92S67ZAQT3NWDK\"},{\"text\":\"Cordless Drill 18V A B C D E $119.24\",\"href\":\"/product/01MAKDKMHPQWKKK9ESQXRM5453\"},{\"text\":\"Cordless Drill 12V A B C D E $46.5\",\"href\":\"/product/01MAKDKMHRR9D9EGX0KDF1WX8M\"}]}"
+    },
+    {
+      "turn": 27,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test=product-price]"
+        }
+      },
+      "result": "{\"count\":8,\"items\":[{\"text\":\"$58.48\"},{\"text\":\"$73.59\"},{\"text\":\"$100.79\"},{\"text\":\"$80.19\"},{\"text\":\"$125.23\"},{\"text\":\"$66.54\"},{\"text\":\"$119.24\"},{\"text\":\"$46.5\"}]}"
+    },
+    {
+      "turn": 28,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Cordless Drill 12V"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMHRR9D9EGX0KDF1WX8M"
+    },
+    {
+      "turn": 28,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 28,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [aria-label='category'], [aria-label='brand'], [data-test=unit-price], h5"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"Cordless Drill 12V\"},{\"text\":\"Drill\"},{\"text\":\"MightyCraft Hardware\"},{\"text\":\"46.50\"},{\"text\":\"Cordless Drill 20V\"},{\"text\":\"Cordless Drill 24V\"},{\"text\":\"Cordless Drill 18V\"},{\"text\":\"Excavator\"},{\"text\":\"Bulldozer\"},{\"text\":\"Crane\"}]}"
+    },
+    {
+      "turn": 29,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://practicesoftwaretesting.com/category/power-tools"
+    },
+    {
+      "turn": 29,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 29,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test=product-price]"
+        }
+      },
+      "result": "{\"count\":8,\"items\":[{\"text\":\"$58.48\"},{\"text\":\"$73.59\"},{\"text\":\"$100.79\"},{\"text\":\"$80.19\"},{\"text\":\"$125.23\"},{\"text\":\"$66.54\"},{\"text\":\"$119.24\"},{\"text\":\"$46.5\"}]}"
+    },
+    {
+      "turn": 30,
+      "tool": "screenshot",
+      "input": {
+        "label": "category-price-format-46-5",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-04-normal-01_03_category-price-format-46-5.png. The next finding you log will be ET-TS-04-03. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 30,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked yet",
+        "area": "Category list Power Tools: https://practicesoftwaretesting.com/category/power-tools",
+        "title": "Category page shows price \"$46.5\" for Cordless Drill 12V instead of \"$46.50\" (Home and detail show two decimals)",
+        "expected": "AC-1.1 price format \"$0.00\" (stated for Home); Home list shows \"$46.50\" and detail shows \"46.50\" for the same product.",
+        "actual": "On \"Category: Power Tools\", the card for \"Cordless Drill 12V\" shows \"$46.5\". Other cards on the page show two decimals (\"$58.48\", \"$125.23\"…).",
+        "oracle": "self-consistency",
+        "oracle_ref": "AC-1.1 \"$0.00\" format; Home \"$46.50\"; detail \"46.50\"",
+        "steps": [
+          "Fresh browser, open https://practicesoftwaretesting.com/category/power-tools (or Categories > Power Tools)",
+          "Wait for list; read price on card \"Cordless Drill 12V\": \"$46.5\"",
+          "Open https://practicesoftwaretesting.com/ , sort \"Price (High - Low)\": same product shows \"$46.50\"",
+          "Click Cordless Drill 12V: detail price \"46.50\""
+        ],
+        "evidence": [
+          "ET-TS-04-normal-01_03_category-price-format-46-5.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes x2 (initial load and after Back)",
+        "notes": "Found on the baseline, so a spec question (as-is baseline differs from the AC format, though AC-1.1 is written for Home). [INFERENCE] category page renders the raw number without currency pipe. Price value itself is correct."
+      },
+      "result": "ET-TS-04-03"
+    },
+    {
+      "turn": 31,
+      "tool": "navigate",
+      "input": {
+        "path": "/rentals"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/rentals"
+    },
+    {
+      "turn": 31,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 31,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 32,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/rentals\nTitle: Rentals Overview - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"3\"\n  - button \"Select language\": EN\n- heading \"Rentals\" [level=1]\n- img \"Excavator\"\n- heading \"Excavator\" [level=5]\n- paragraph: Heavy-duty tracked excavator available for hourly rental, designed for professional foundation digging, trenching, utility installation, and general earthmoving operations on residential and commercial construction sites. The powerful hydraulic system delivers smooth, responsive boom, arm, and bucket controls for precise positioning and efficient material handling in both tight urban spaces and open excavation sites. An enclosed climate-controlled cab provides operator comfort during long shifts, with excellent forward, side, and rear visibility through large laminated safety-glass windows and an integrated rearview camera system. The rubber-tracked undercarriage minimizes ground disturbance on finished surfaces while providing stable, sure-footed mobility on slopes, soft ground, and uneven terrain. Quick-coupling hydraulic connections allow rapid attachment changes between digging buckets, grading blades, and hydraulic breakers without leaving the cab. Suitable for projects ranging from swimming pool excavation and basement digging"
+    },
+    {
+      "turn": 33,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "heading",
+          "name": "Excavator"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMHTTC7HTZ3RWHY793GA"
+    },
+    {
+      "turn": 33,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 33,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/product/01MAKDKMHTTC7HTZ3RWHY793GA\nTitle: Excavator - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: /checkout\n        - text: \"3\"\n  - button \"Select language\": EN\n- figure \"Photo by John Kakuk on Unsplash.\":\n  - img \"Excavator\"\n  - text: Photo by\n  - link \"John Kakuk\":\n    - /url: https://unsplash.com/@mgnfy\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/HvvPceHYLOg\n  - text: .\n- heading \"Excavator\" [level=1]\n- paragraph: Drill ForgeFlex Tools\n- text: \"$136.50per hour / (Total $136.50) CO₂: A B C D E\"\n- paragraph: Heavy-duty tracked excavator available for hourly rental, designed for professional foundation digging, trenching, utility installation, and general earthmoving operations on residential and commercial construction sites. The powerful hydraulic system delivers smooth, responsive boom, arm, and bucket controls for precise positioning and efficient material handling in both tight urban spaces and open excavation sites. An enclosed climate-controlled cab provides operator comfort during long shifts, with excellent forward, side, and rear visibility through large laminated safety-glass windows and an integrated rearview camera system. The rubber-tracked undercarriage minimizes ground disturbance on finished surfaces while providi"
+    },
+    {
+      "turn": 34,
+      "tool": "press_key",
+      "input": {
+        "key": "ArrowRight",
+        "target": {
+          "by": "role",
+          "value": "slider",
+          "name": "ngx-slider"
+        }
+      },
+      "result": "Pressed ArrowRight. Focus: span \"ngx-slider\". URL: https://practicesoftwaretesting.com/product/01MAKDKMHTTC7HTZ3RWHY793GA"
+    },
+    {
+      "turn": 34,
+      "tool": "press_key",
+      "input": {
+        "key": "ArrowRight"
+      },
+      "result": "Pressed ArrowRight. Focus: span \"ngx-slider\". URL: https://practicesoftwaretesting.com/product/01MAKDKMHTTC7HTZ3RWHY793GA"
+    },
+    {
+      "turn": 34,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test=unit-price], [data-test=total-price], h1 ~ *"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"DrillForgeFlex Tools\"},{\"text\":\"$136.50per hour / (Total $409.50)\"},{\"text\":\"136.50\"},{\"text\":\"A B C D E\"},{\"text\":\"Heavy-duty tracked excavator available for hourly rental, designed for professional foundation digging, trenching, utility installation, and general earthmoving operations on residential and commercial construction sites. The powerful hydraulic system delivers smooth, responsive boom, arm, and bucket controls for precise positioning and efficient material handling in both tight urban spaces and open excavation sites. An enclosed climate-controlled cab provides operator comfort during long shifts, with excellent forward, side, and rear visibility through large laminated safety-glass windows and an integrated rearview camera system. The rubber-tracked undercarriage minimizes ground disturbance on finished surfaces while providing stable, sure-footed mobility on slopes, soft ground, and uneven terrain. Quick-coupling hydraulic connections allow rapid attachment changes between digging buckets, grading blades, and hydraulic breakers without leaving the cab. Suitable for projects ranging from swimming pool excavation and basement digging to municipal utility trenching and site grading operations.\"},{\"text\":\"Duration (3 hour(s)) 1 10 3\"},{\"text\":\"Add to cart Add to favourites Compare\"}]}"
+    },
+    {
+      "turn": 35,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMHTTC7HTZ3RWHY793GA"
+    },
+    {
+      "turn": 35,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 35,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test=cart-quantity], [role=alert]"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"6\"},{\"text\":\"Product added to shopping cart.\"}]}"
+    },
+    {
+      "turn": 36,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 36,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 36,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, [data-test=cart-total]"
+        }
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"Item Quantity Price Total\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers $14.15 $42.45\"},{\"text\":\"Excavator Item for rent, price per hour Quantity for Excavator $136.50 $409.50\"},{\"text\":\"Subtotal $451.95\"},{\"text\":\"Discount (15%) - $67.79\"},{\"text\":\"Total $384.16\"},{\"text\":\"$384.16\"}]}"
+    },
+    {
+      "turn": 37,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input[data-test=product-quantity], table input"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"3\"},{\"value\":\"3\"}]}"
+    },
+    {
+      "turn": 38,
+      "tool": "navigate",
+      "input": {
+        "path": "/product/01MAKDKMHTTC7HTZ3RWHY793GA"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/product/01MAKDKMHTTC7HTZ3RWHY793GA"
+    },
+    {
+      "turn": 38,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 38,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [aria-label='category'], [aria-label='brand']"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Excavator\"},{\"text\":\"Drill\"},{\"text\":\"ForgeFlex Tools\"}]}"
+    },
+    {
+      "turn": 38,
+      "tool": "screenshot",
+      "input": {
+        "label": "excavator-category-drill"
+      },
+      "result": "Saved ET-TS-04-normal-01_04_excavator-category-drill.png. The next finding you log will be ET-TS-04-04. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 39,
+      "tool": "log_finding",
+      "input": {
+        "variant": "normal build (baseline); with-bugs not checked yet",
+        "area": "Rental product detail Excavator: https://practicesoftwaretesting.com/product/01MAKDKMHTTC7HTZ3RWHY793GA",
+        "title": "Rental \"Excavator\" (found under Rentals) is labelled category \"Drill\" / brand \"ForgeFlex Tools\", and its related products are cordless drills",
+        "expected": "Self-consistency: category label on the detail matches where the product was found (Categories > Rentals); related products belong with the product.",
+        "actual": "Detail shows category \"Drill\", brand \"ForgeFlex Tools\". Related products: \"Cordless Drill 20V\", \"Cordless Drill 24V\", \"Cordless Drill 18V\", \"Bulldozer\", \"Cordless Drill 12V\", \"Crane\". Conversely Cordless Drill 12V lists \"Excavator\", \"Bulldozer\", \"Crane\" as related.",
+        "oracle": "self-consistency",
+        "oracle_ref": "Found under Categories > Rentals (/rentals)",
+        "steps": [
+          "Fresh browser, open https://practicesoftwaretesting.com/",
+          "Click Categories > Rentals (/rentals)",
+          "Click \"Excavator\"",
+          "Read the labels under the title and the Related products section"
+        ],
+        "evidence": [
+          "ET-TS-04-normal-01_04_excavator-category-drill.png"
+        ],
+        "classification": "data",
+        "severity": "Trivial",
+        "reproduced": "yes x2 (via /rentals click and direct URL)",
+        "notes": "Baseline as-is, likely seed data [INFERENCE]. Recorded as reference so the with-bugs session does not flag it as a variant defect. Rental price/total logic itself is correct (3 h → \"Total $409.50\"; cart line $409.50)."
+      },
+      "result": "ET-TS-04-04"
+    },
+    {
+      "turn": 40,
+      "tool": "navigate",
+      "input": {
+        "path": "/category/other"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/category/other"
+    },
+    {
+      "turn": 40,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 40,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"ECO Safety Goggles A B C D E $24.26\",\"href\":\"/product/01MAKDKMFV9CDKPTBM1BJN42VZ\"},{\"text\":\"ECO Safety Helmet Face Shield A B C D E $35.62\",\"href\":\"/product/01MAKDKMFY58S11JTF411GX3RW\"},{\"text\":\"ECO Protective Gloves A B C D E $21.42\",\"href\":\"/product/01MAKDKMG1YP5A2GTRH1632AG6\"},{\"text\":\"ECO Super-thin Protection Gloves A B C D E $38.45\",\"href\":\"/product/01MAKDKMG4X6ZFVEF44DSSZDG4\"},{\"text\":\"ECO Construction Helmet A B C D E $41.29\",\"href\":\"/product/01MAKDKMG72BNYRBN7Z3805BJN\"},{\"text\":\"ECO Ear Protection A B C D E $18.58\",\"href\":\"/product/01MAKDKMGA0HHQCDDCP31S0VVW\"},{\"text\":\"Screws A B C D E $6.25\",\"href\":\"/product/01MAKDKMGDBTFXCRN8XRHS7W6K\"},{\"text\":\"Nuts and bolts A B C D E $5.55\",\"href\":\"/product/01MAKDKMGGN103YB9GZKNJSY5Z\"},{\"text\":\"Cross-head screws A B C D E $7.99\",\"href\":\"/product/01MAKDKMGJ9YC7RCTBJN17XRR8\"}]}"
+    },
+    {
+      "turn": 41,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "ECO Ear Protection"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMGA0HHQCDDCP31S0VVW"
+    },
+    {
+      "turn": 41,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 41,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [aria-label='category'], [aria-label='brand'], [data-test=unit-price], #quantity-input, .figure img, h5"
+        },
+        "attribute": "alt"
+      },
+      "result": "{\"count\":11,\"items\":[{\"text\":\"\",\"alt\":\"Ear Protection\"},{\"text\":\"Ear Protection ECO\",\"alt\":null},{\"text\":\"Safety Gear\",\"alt\":null},{\"text\":\"ForgeFlex Tools\",\"alt\":null},{\"text\":\"18.58\",\"alt\":null},{\"value\":\"1\",\"alt\":null},{\"text\":\"Safety Goggles\",\"alt\":null},{\"text\":\"Safety Helmet Face Shield\",\"alt\":null},{\"text\":\"Protective Gloves\",\"alt\":null},{\"text\":\"Super-thin Protection Gloves\",\"alt\":null},{\"text\":\"Construction Helmet\",\"alt\":null}]}"
+    },
+    {
+      "turn": 42,
+      "tool": "navigate",
+      "input": {
+        "path": "/"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 42,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 42,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "combobox",
+          "name": "sort"
+        },
+        "label": "Name (Z - A)"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 42,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 42,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.card"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"ECO Wood Saw A B C D E $12.18\",\"href\":\"/product/01MAKDKMDMT0MPHXTBC9FZR8X5\"},{\"text\":\"Wood Carving Chisels A B C D E $45.23\",\"href\":\"/product/01MAKDKMEH7GMZDKM8ADQM8DJ7\"},{\"text\":\"Washers A B C D E $3.55\",\"href\":\"/product/01MAKDKMGT2MHZHXNY0Q3KGC36\"},{\"text\":\"ECO Tool Cabinet A B C D E $86.71\",\"href\":\"/product/01MAKDKMGZ1FX9BFYBGR87QWXQ\"},{\"text\":\"Thor Hammer A B C D E $11.14\",\"href\":\"/product/01MAKDKMD53G2GAHBS96ZB5W1T\"},{\"text\":\"Tape Measure 7.5m A B C D E $7.23\",\"href\":\"/product/01MAKDKMFFJ0VSCR706HMEBG2M\"},{\"text\":\"Tape Measure 5m A B C D E $12.91\",\"href\":\"/product/01MAKDKMFNEJMX9H72DTVMEE9N\"},{\"text\":\"Swiss Woodcarving Chisels A B C D E $22.96\",\"href\":\"/product/01MAKDKMEMB0NRKWZYZ120QNND\"},{\"text\":\"ECO Super-thin Protection Gloves A B C D E $38.45\",\"href\":\"/product/01MAKDKMG4X6ZFVEF44DSSZDG4\"}]}"
+    },
+    {
+      "turn": 43,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Tape Measure 7.5m"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMFFJ0VSCR706HMEBG2M"
+    },
+    {
+      "turn": 43,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 43,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [aria-label='category'], [aria-label='brand'], [data-test=unit-price], #quantity-input, .figure img, [data-test=product-description], h5"
+        },
+        "attribute": "alt"
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"\",\"alt\":\"Tape Measure 7.5m\"},{\"text\":\"Tape Measure 7.5m\",\"alt\":null},{\"text\":\"Measures\",\"alt\":null},{\"text\":\"ForgeFlex Tools\",\"alt\":null},{\"text\":\"7.23\",\"alt\":null},{\"text\":\"Professional-grade 7.5-meter retractable tape measure built for daily use on construction sites, in workshops, and on renovation projects. The 25mm wide nylon-coated steel blade resists bending, kinking, and snapping at full extension, while the coating protects against abrasion and moisture that would corrode an unprotected blade. An impressive standout of over 3 meters allows solo measurements across door openings, window frames, and room widths without the blade folding. The heavy-duty rubber-armored housing absorbs drops from ladder height onto concrete floors, while the integrated belt clip and wrist lanyard keep the tape always within reach. A smooth, controllable retraction mechanism and positive blade lock hold your measurement securely in place. Dual metric and imperial markings printed in high-contrast colors ensure compatibility with any project specification and easy reading in all lighting conditions.\",\"alt\":null},{\"value\":\"1\",\"alt\":null},{\"text\":\"Measuring Tape\",\"alt\":null},{\"text\":\"Tape Measure 5m\",\"alt\":null},{\"text\":\"Square Ruler\",\"alt\":null}]}"
+    },
+    {
+      "turn": 44,
+      "tool": "set_viewport",
+      "input": {
+        "size": "mobile"
+      },
+      "result": "Viewport is now 390x844."
+    },
+    {
+      "turn": 44,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 44,
+      "tool": "screenshot",
+      "input": {
+        "label": "detail-mobile-tape-measure",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-04-normal-01_05_detail-mobile-tape-measure.png. The next finding you log will be ET-TS-04-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 44,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Increase quantity"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMFFJ0VSCR706HMEBG2M"
+    },
+    {
+      "turn": 44,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#quantity-input"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"2\"}]}"
+    },
+    {
+      "turn": 45,
+      "tool": "set_viewport",
+      "input": {
+        "size": "desktop"
+      },
+      "result": "Viewport is now 1280x720."
+    },
+    {
+      "turn": 45,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Home"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/"
+    },
+    {
+      "turn": 45,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 45,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Thor Hammer"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMD53G2GAHBS96ZB5W1T"
+    },
+    {
+      "turn": 45,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 45,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, [data-test=unit-price], #quantity-input"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Thor Hammer\"},{\"text\":\"11.14\"},{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 46,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#quantity-input"
+        },
+        "text": "20"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 46,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMD53G2GAHBS96ZB5W1T"
+    },
+    {
+      "turn": 46,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 46,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test=cart-quantity], [role=alert]"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"6\"},{\"text\":\"You can only have one Thor Hammer in the cart.\"}]}"
+    },
+    {
+      "turn": 47,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#quantity-input"
+        },
+        "text": "1"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 47,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Add to cart"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/product/01MAKDKMD53G2GAHBS96ZB5W1T"
+    },
+    {
+      "turn": 47,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 47,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test=cart-quantity], [role=alert]"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"7\"},{\"text\":\"Product added to shopping cart.\"}]}"
+    },
+    {
+      "turn": 48,
+      "tool": "navigate",
+      "input": {
+        "path": "/checkout"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 48,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 48,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tr, .btn-danger"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"Item Quantity Price Total\"},{\"text\":\"Combination Pliers Quantity for Combination Pliers $14.15 $42.45\"},{\"text\":\"\"},{\"text\":\"Excavator Item for rent, price per hour Quantity for Excavator $136.50 $409.50\"},{\"text\":\"\"},{\"text\":\"Thor Hammer Quantity for Thor Hammer $11.14 $11.14\"},{\"text\":\"\"},{\"text\":\"Subtotal $463.09\"},{\"text\":\"Discount (15%) - $69.46\"},{\"text\":\"Total $393.63\"}]}"
+    },
+    {
+      "turn": 49,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.btn-danger, button.btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 49,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 49,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.btn-danger, button.btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 49,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 49,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "a.btn-danger, button.btn-danger",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/checkout"
+    },
+    {
+      "turn": 49,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 49,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://practicesoftwaretesting.com/checkout\nTitle: Checkout - Practice Software Testing - Toolshop - v5.0\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. Practice Black Box Testing & Bug Hunting\n- button \"Testing Guide\"\n- button \"🐛 Bug Hunting\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: /\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contact\":\n      - link \"Contact\":\n        - /url: /contact\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: /auth/login\n  - button \"Select language\": EN\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Billing Address 3\n  - listitem: Payment 4\n- paragraph: The cart is empty. Nothing to display.\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - text: This is a DEMO application, used for software testing training purpose. |\n  - link \"Privacy Policy\":\n    - /url: /privacy\n  - text: \"| Banner photo by\"\n  - link \"Barn Images\":\n    - /url: https://unsplash.com/@barnimages\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/t5YUoHW6zRo\n  - text: . v2.5 | Built 2026-12-22 | Angular 20.0.5\n- button \"Open chat\":\n  - img\n- button \"Show live shop activity\"\n- alert \"Product deleted.\"\n- alert \"Product deleted.\""
+    },
+    {
+      "turn": 50,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "Baseline session ET-TS-04 on normal build https://practicesoftwaretesting.com, logged out, desktop 1280x720 unless noted. Footer: v2.5 | Built 2026-12-22 | Angular 20.0.5.",
+          "Home page 1 (default sort): Combination Pliers $14.15, Pliers $12.01, Bolt Cutters $48.41, Long Nose Pliers (Out of stock) $14.24, Slip Joint Pliers $9.17, Claw Hammer with Shock Reduction Grip $13.41, Hammer $12.58, Claw Hammer $11.48, Thor Hammer $11.14. Pagination « 1 2 3 4 5 ». Price range slider defaults 1–100.",
+          "Combination Pliers detail /product/01MAKDKMCPXX7JDF8YBGPXPKYV: name, $14.15, category 'Pliers', brand 'ForgeFlex Tools', description match; related: Pliers, Bolt Cutters, Long Nose Pliers, Slip Joint Pliers.",
+          "Quantity reference: + from 1 → 2 → 3; − floors at 1; typed 0 → 1 on blur; typed -5 → 1; typed 2.5 → 2; typed 99999 → 99 (max=99); + at 99 stays 99; letters cannot be typed (input type=number). Qty 3 + Add to cart → toast 'Product added to shopping cart.', badge 3.",
+          "Long Nose Pliers (out of stock): label 'Out of stock', Add to cart, −, +, quantity all disabled; brand 'MightyCraft Hardware', 14.24.",
+          "ET-TS-04-01: quantity carries over to next product when opened from Related products (not when opened from list; reload resets to 1).",
+          "Reload of detail page: qty resets to 1, cart badge kept (3).",
+          "Price (High - Low) page 1: ECO Drawer Tool Cabinet $89.55 … Cordless Drill 12V $46.50; page 2 starts Wood Carving Chisels $45.23. Open-end Spanners (Set) detail: Wrench / ForgeFlex Tools / 38.51 / image wrench03.avif — matches list.",
+          "ET-TS-04-02: browser Back from detail resets list to page 1, default sort.",
+          "Categories menu: Hand Tools, Power Tools, Other, Special Tools, Rentals. Category: Power Tools list includes Random Orbit Sander $100.79, Cordless Drill 20V $125.23, Cordless Drill 18V $119.24 and 'Cordless Drill 12V $46.5' (ET-TS-04-03). Detail of Cordless Drill 12V: Drill / MightyCraft Hardware / 46.50.",
+          "Rentals /rentals: Excavator, Bulldozer, Crane (cards have no link role in the a11y tree but are clickable). Excavator detail: 'Drill' / 'ForgeFlex Tools' (ET-TS-04-04, data), '$136.50per hour / (Total $136.50)', duration slider 1–10; 3 h → Total $409.50; added to cart fine.",
+          "Cart check: Combination Pliers qty 3 $14.15 $42.45; Excavator qty 3 $136.50 $409.50; Subtotal $451.95; 'Discount (15%) - $67.79'; Total $384.16 — all arithmetic correct. After adding Thor Hammer: Subtotal $463.09, Discount -$69.46, Total $393.63.",
+          "Other category: ECO Ear Protection detail: 'Ear Protection' + ECO badge, Safety Gear / ForgeFlex Tools / 18.58 — matches. Name (Z - A) page 1 starts ECO Wood Saw, Wood Carving Chisels, Washers (sort ignores ECO prefix). Tape Measure 7.5m: Measures / ForgeFlex Tools / 7.23 — matches; mobile viewport detail screenshot taken, + works on mobile.",
+          "Thor Hammer qty 20 → 'You can only have one Thor Hammer in the cart.' (badge unchanged); qty 1 → added.",
+          "Console: only HTTP 401 GET api.practicesoftwaretesting.com/users/me (expected when logged out) and aborted google-analytics requests (environment/headless).",
+          "Cleanup: all 3 cart lines deleted; 'The cart is empty. Nothing to display.'"
+        ],
+        "looked_solid": [
+          "Name/price/description/image on detail matched the list for 8 products: Combination Pliers, Long Nose Pliers, Pliers, Open-end Spanners (Set), Cordless Drill 12V, Excavator, ECO Ear Protection, Tape Measure 7.5m, Thor Hammer",
+          "+ adds 1 (AC-3.2); − floors at 1; 0/negative/decimal/large typed values handled (clamped 1–99, decimals truncated)",
+          "Out-of-stock product cannot be added (all controls disabled)",
+          "Add to cart toast + badge increase by quantity (AC-4.1); cart line totals, discount and total correct",
+          "Rental duration slider total updates correctly and cart line follows hours",
+          "Direct URL open and reload of detail page work",
+          "Thor Hammer one-per-cart rule"
+        ],
+        "not_explored": [
+          "Hand Tools and Special Tools categories and brand filter vs detail brand label (time used on other ideas; quick re-check possible)",
+          "Rapid double-click on + / Add to cart",
+          "Compare button (unclear if it leaves data; not in scope)",
+          "Keyboard-only path through detail page beyond the slider"
+        ],
+        "stopped_before": [
+          "Add to favourites (out of scope; needs login and leaves data)"
+        ],
+        "next_sessions": [
+          "ET-TS-04 on with-bugs build: compare quantity clamping (1–99, decimals truncated), out-of-stock disabled controls, Thor Hammer rule, rental total, related-products qty carry-over, and the list values recorded here",
+          "Short session on brand/category filters vs detail labels on both builds",
+          "Price format consistency across category pages (follow-up on ET-TS-04-03)"
+        ],
+        "confidence": "High"
+      },
+      "result": "ended"
+    }
+  ]
+}

@@ -145,7 +145,6 @@ export type ToolOutput = string | Anthropic.Beta.BetaToolResultBlockParam['conte
 export class EtBrowserTools extends BrowserTools {
   private errors: string[] = [];
   private shots = 0;
-  private lastEmail = '';
   readonly blocked: string[] = [];
   readonly screenshots: string[] = [];
   /** Set when a stop condition from guide §7 is hit (e.g. the shared account login failed). */
@@ -167,7 +166,7 @@ export class EtBrowserTools extends BrowserTools {
       this.errors.push(`HTTP ${status}: ${request.method()} ${response.url()}`);
       // Guide §7: the shared Toolshop account must not be retried after a failed login.
       const shared = this.options.sharedAccount;
-      if (shared && /\/users\/login/.test(response.url()) && this.lastEmail.toLowerCase() === shared.email.toLowerCase()) {
+      if (shared && /\/users\/login/.test(response.url()) && (request.postData() ?? '').toLowerCase().includes(shared.email.toLowerCase())) {
         this.abortReason = `Toolshop shared account login failed (HTTP ${status}). Stop all logged-in work, no retries (guide §7).`;
       }
     });
@@ -208,6 +207,8 @@ export class EtBrowserTools extends BrowserTools {
     for (const rule of RULES[this.options.app]) if (rule.test(el, url)) this.block(rule.reason);
     // Toolshop contact form: submitting empty or invalid values is allowed, a valid message is not.
     if (this.options.app === 'toolshop' && isButton(el) && /send/i.test(el.text) && /contact/i.test(url)) return 'contact-send';
+    // Forgot password: a valid address would reset a real account's password (the shared account included).
+    if (this.options.app === 'toolshop' && isButton(el) && /forgot-password/i.test(url)) return 'password-reset';
     return null;
   }
 
@@ -226,7 +227,12 @@ export class EtBrowserTools extends BrowserTools {
   }
 
   private async guardSubmit(el: ElementInfo) {
-    if (this.check(el) === 'contact-send' && (await this.contactFormWouldSend())) this.block('contact form with all fields valid would send a real message');
+    const kind = this.check(el);
+    if (kind === 'password-reset') {
+      const values = await this.page.locator('form input').evaluateAll(els => els.map(input => (input as HTMLInputElement).value.trim()));
+      if (values.some(value => /^[^@\s]+@[^@\s]+$/.test(value))) this.block('password reset with a valid address');
+    }
+    if (kind === 'contact-send' && (await this.contactFormWouldSend())) this.block('contact form with all fields valid would send a real message');
   }
 
   protected async execute(name: string, input: Record<string, unknown>): Promise<string> {
@@ -267,7 +273,6 @@ export class EtBrowserTools extends BrowserTools {
           if (type === 'password' && text !== '' && text !== shared.password) this.block('a password other than the published one on Toolshop (the shared account locks)');
           if (text.toLowerCase() === shared.email.toLowerCase() && !shared.allowed) this.block('the shared Toolshop account in a charter that does not need it');
         }
-        if (text.includes('@')) this.lastEmail = text.trim();
         await locator.fill(text, { timeout: 5_000 });
         return 'Typed.';
       }

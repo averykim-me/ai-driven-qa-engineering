@@ -1,0 +1,1289 @@
+{
+  "sessionId": "ET-TS-06-with-bugs-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/contact"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 2,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/contact\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Contact\" [level=3]\n- text: First name\n- textbox \"First name\":\n  - /placeholder: Your first name *\n- text: Last name\n- textbox \"Last name\":\n  - /placeholder: Your last name *\n- text: Email address\n- textbox \"Email address\":\n  - /placeholder: Your email *\n- text: Subject\n- combobox \"Subject\":\n  - option \"Customer service\"\n  - option \"Webmaster\"\n  - option \"Return\"\n  - 'option \"Error 101: Subject not found\"'\n  - option \"Payments\"\n  - option \"Warranty\"\n  - option \"Status of my order\"\n  - 'option \"Error 202: Translation error\"'\n- text: Message\n- textbox \"Message\":\n  - /placeholder: Massage\n- text: Attachment\n- button \"Attachment\"\n- text: Only files with the\n- strong: txt, pdf or jpg\n- text: extension are allowed, and files must be smaller than 500KB.\n- button \"Send\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, u"
+    },
+    {
+      "turn": 3,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#subject option"
+        },
+        "attribute": "value"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Select a subject\",\"disabled\":true,\"value\":\"\"},{\"text\":\"Customer service\",\"value\":\"customer-service\"},{\"text\":\"Webmaster\",\"value\":\"webmaster\"},{\"text\":\"Return\",\"value\":\"return\"},{\"text\":\"Error 101: Subject not found\",\"value\":\"not-found\"},{\"text\":\"Payments\",\"value\":\"payments\"},{\"text\":\"Warranty\",\"value\":\"warranty\"},{\"text\":\"Status of my order\",\"value\":\"status-of-order\"},{\"text\":\"Error 202: Translation error\",\"value\":\"\"}]}"
+    },
+    {
+      "turn": 3,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "label"
+        },
+        "attribute": "for"
+      },
+      "result": "{\"count\":6,\"items\":[{\"text\":\"First name\",\"for\":\"first_name\"},{\"text\":\"Last name\",\"for\":\"last_name\"},{\"text\":\"Email address\",\"for\":\"email\"},{\"text\":\"Subject\",\"for\":\"subject\"},{\"text\":\"Message\",\"for\":\"message\"},{\"text\":\"Attachment\",\"for\":\"attachment\"}]}"
+    },
+    {
+      "turn": 3,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#attachment"
+        },
+        "attribute": "accept"
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"\",\"accept\":null}]}"
+    },
+    {
+      "turn": 3,
+      "tool": "screenshot",
+      "input": {
+        "label": "contact-initial-withbugs",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-06-with-bugs-01_01_contact-initial-withbugs.png. The next finding you log will be ET-TS-06-02. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 4,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 4,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":5,\"items\":[{\"text\":\"First name is required\",\"data-test\":\"first-name-error\"},{\"text\":\"Last name is required\",\"data-test\":\"last-name-error\"},{\"text\":\"Email is required\",\"data-test\":\"email-error\"},{\"text\":\"Subject is required\",\"data-test\":\"subject-error\"},{\"text\":\"Message is required\",\"data-test\":\"message-error\"}]}"
+    },
+    {
+      "turn": 5,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/contact\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Contact\" [level=3]\n- text: First name\n- textbox \"First name\":\n  - /placeholder: Your first name *\n- alert: First name is required\n- text: Last name\n- textbox \"Last name\":\n  - /placeholder: Your last name *\n- alert: Last name is required\n- text: Email address\n- textbox \"Email address\":\n  - /placeholder: Your email *\n- alert: Email is required\n- text: Subject\n- combobox \"Subject\":\n  - option \"Customer service\"\n  - option \"Webmaster\"\n  - option \"Return\"\n  - 'option \"Error 101: Subject not found\"'\n  - option \"Payments\"\n  - option \"Warranty\"\n  - option \"Status of my order\"\n  - 'option \"Error 202: Translation error\"'\n- alert: Subject is required\n- text: Message\n- textbox \"Message\":\n  - /placeholder: Massage\n- alert: Message is required\n- text: Attachment\n- button \"Attachment\"\n- text: Only files with the\n- strong: txt, pdf or jpg\n- text: extension are allowed, and files must be smaller than 500KB.\n- button \"Send\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issue"
+    },
+    {
+      "turn": 6,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/contact"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 6,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 6,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#message, #attachment, nav a.nav-link, #subject option"
+        },
+        "attribute": "placeholder"
+      },
+      "result": "{\"count\":12,\"items\":[{\"text\":\"Home\",\"placeholder\":null},{\"text\":\"Contact\",\"placeholder\":null},{\"text\":\"Sign in\",\"placeholder\":null},{\"text\":\"Select a subject *\",\"disabled\":true,\"placeholder\":null},{\"text\":\"Customer service\",\"placeholder\":null},{\"text\":\"Webmaster\",\"placeholder\":null},{\"text\":\"Return\",\"placeholder\":null},{\"text\":\"Payments\",\"placeholder\":null},{\"text\":\"Warranty\",\"placeholder\":null},{\"text\":\"Status of my order\",\"placeholder\":null},{\"value\":\"\",\"placeholder\":null},{\"value\":\"\",\"placeholder\":null}]}"
+    },
+    {
+      "turn": 6,
+      "tool": "screenshot",
+      "input": {
+        "label": "contact-initial-baseline",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-06-with-bugs-01_02_contact-initial-baseline.png. The next finding you log will be ET-TS-06-02. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 7,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "nav a.nav-link"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Home\",\"href\":\"/\"},{\"text\":\"Contact\",\"href\":\"/contact\"},{\"text\":\"Sign in\",\"href\":\"/auth/login\"}]}"
+    },
+    {
+      "turn": 7,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "label[for=message], label[for=attachment] ~ *"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Message *\"},{\"text\":\"Only files with the txt extension are allowed, and files must be 0kb.\"}]}"
+    },
+    {
+      "turn": 8,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline",
+        "area": "Contact form, Subject dropdown - https://with-bugs.practicesoftwaretesting.com/#/contact",
+        "title": "Subject dropdown has extra \"Error 101: Subject not found\" and \"Error 202: Translation error\" options",
+        "expected": "Baseline options: \"Select a subject *\" (disabled default), Customer service, Webmaster, Return, Payments, Warranty, Status of my order.",
+        "actual": "The with-bugs options are: \"Select a subject\" (disabled, with no '*'), Customer service, Webmaster, Return, \"Error 101: Subject not found\" (value not-found), Payments, Warranty, Status of my order, \"Error 202: Translation error\" (value \"\").",
+        "oracle": "baseline",
+        "oracle_ref": "Baseline subject list (normal build /contact)",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/contact (logged out)",
+          "Open the Subject dropdown and read the options"
+        ],
+        "evidence": [
+          "ET-TS-06-with-bugs-01_01_contact-initial-withbugs.png",
+          "ET-TS-06-with-bugs-01_02_contact-initial-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes x1 (read DOM option list)",
+        "notes": "Selection behaviour of these options is checked separately."
+      },
+      "result": "ET-TS-06-02"
+    },
+    {
+      "turn": 9,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline",
+        "area": "Contact form, Message and Attachment fields - https://with-bugs.practicesoftwaretesting.com/#/contact",
+        "title": "Contact form text differs from baseline: the Message placeholder reads \"Massage\", the label has no '*', and the attachment help text is different",
+        "expected": "Baseline: label \"Message *\", no placeholder on the message field, help text \"Only files with the txt extension are allowed, and files must be 0kb.\", attachment input accept=\".txt\"",
+        "actual": "With-bugs: label \"Message\" (no '*'), placeholder \"Massage\", help text \"Only files with the txt, pdf or jpg extension are allowed, and files must be smaller than 500KB.\", attachment input has no accept attribute",
+        "oracle": "baseline",
+        "oracle_ref": "Baseline /contact label and help text",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "Read the Message label and placeholder, and the text under Attachment"
+        ],
+        "evidence": [
+          "ET-TS-06-with-bugs-01_01_contact-initial-withbugs.png",
+          "ET-TS-06-with-bugs-01_02_contact-initial-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes x1",
+        "notes": "The attachment rule differs (types and size) and the file picker has no type filter. I did not upload a file because of the guardrail. [INFERENCE] The server may still enforce .txt/0kb."
+      },
+      "result": "ET-TS-06-03"
+    },
+    {
+      "turn": 10,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/contact"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 10,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Home",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 11,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/"
+    },
+    {
+      "turn": 11,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 11,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "nav a.nav-link"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"Home\",\"href\":\"#/contact\"},{\"text\":\"Categories\",\"href\":\"#\"},{\"text\":\"Contakt\",\"href\":\"#/contact\"},{\"text\":\"Sign in\",\"href\":\"#/auth/login\"}]}"
+    },
+    {
+      "turn": 12,
+      "tool": "screenshot",
+      "input": {
+        "label": "menu-home-contakt-withbugs"
+      },
+      "result": "Saved ET-TS-06-with-bugs-01_03_menu-home-contakt-withbugs.png. The next finding you log will be ET-TS-06-04. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 13,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline",
+        "area": "Top menu (every page), e.g. https://with-bugs.practicesoftwaretesting.com/#/ and /#/contact",
+        "title": "Top menu: \"Home\" links to the contact page (#/contact), and the Contact item is misspelled \"Contakt\"",
+        "expected": "AC-1.2: \"The top menu reads Home · Categories · Contact · Sign in\". On the baseline, Home links to \"/\" and Contact to \"/contact\".",
+        "actual": "The menu reads \"Home · Categories · Contakt · Sign in\". The Home link href is \"#/contact\". Clicking Home on /#/contact leaves the user on https://with-bugs.practicesoftwaretesting.com/#/contact.",
+        "oracle": "AC",
+        "oracle_ref": "AC-1.2; baseline nav hrefs",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "Read the top menu labels",
+          "Click \"Home\" and check the URL"
+        ],
+        "evidence": [
+          "ET-TS-06-with-bugs-01_03_menu-home-contakt-withbugs.png",
+          "ET-TS-06-with-bugs-01_01_contact-initial-withbugs.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2 (on the home and contact pages)",
+        "notes": "Outside the contact-form scope (US-TS-1), but seen on the contact page. Logged so it is not lost. The logo link still goes to \"/\"."
+      },
+      "result": "ET-TS-06-04"
+    },
+    {
+      "turn": 14,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/contact"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 14,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 14,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "First name"
+        },
+        "text": "Test"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 14,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Email address"
+        },
+        "text": "qa"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 14,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error']"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"Last name is required\",\"data-test\":\"last-name-error\"},{\"text\":\"Email is required\",\"data-test\":\"email-error\"},{\"text\":\"Subject is required\",\"data-test\":\"subject-error\"},{\"text\":\"Message is required\",\"data-test\":\"message-error\"}]}"
+    },
+    {
+      "turn": 15,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 15,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error']"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Last name is required\",\"data-test\":\"last-name-error\"},{\"text\":\"Subject is required\",\"data-test\":\"subject-error\"},{\"text\":\"Message is required\",\"data-test\":\"message-error\"}]}"
+    },
+    {
+      "turn": 15,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#email"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"qa\",\"class\":\"form-control ng-touched ng-dirty ng-valid\"}]}"
+    },
+    {
+      "turn": 16,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Email address"
+        },
+        "text": "qa @example"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 16,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 16,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#email, [data-test=email-error]"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"qa @example\",\"class\":\"form-control ng-touched ng-dirty ng-valid\"}]}"
+    },
+    {
+      "turn": 16,
+      "tool": "screenshot",
+      "input": {
+        "label": "email-invalid-accepted-withbugs"
+      },
+      "result": "Saved ET-TS-06-with-bugs-01_04_email-invalid-accepted-withbugs.png. The next finding you log will be ET-TS-06-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 17,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/contact"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 17,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Email address"
+        },
+        "text": "qa"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 17,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test=email-error]"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Email format is invalid\"}]}"
+    },
+    {
+      "turn": 17,
+      "tool": "screenshot",
+      "input": {
+        "label": "email-invalid-baseline"
+      },
+      "result": "Saved ET-TS-06-with-bugs-01_05_email-invalid-baseline.png. The next finding you log will be ET-TS-06-05. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 18,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline",
+        "area": "Contact form, Email field - https://with-bugs.practicesoftwaretesting.com/#/contact",
+        "title": "Email format validation is missing: \"qa\" and \"qa @example\" are accepted",
+        "expected": "On the baseline, Email \"qa\" + Send shows \"Email format is invalid\" (the reference also lists \"@example.com\" and \"qa @example.com\" as invalid).",
+        "actual": "With-bugs: Email \"qa\" + Send shows no email error. Then Email \"qa @example\" + Send also shows no error. The #email input has class \"form-control ng-touched ng-dirty ng-valid\". Other field errors stay. Also, after typing \"qa\" and before pressing Send again, the old message \"Email is required\" was still shown.",
+        "oracle": "baseline",
+        "oracle_ref": "Baseline: 'qa' -> \"Email format is invalid\"",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/contact (logged out)",
+          "Click Send with all fields empty",
+          "Type First name \"Test\"",
+          "Type Email address \"qa\"",
+          "Click Send and read the messages under Email",
+          "Replace Email with \"qa @example\", click Send"
+        ],
+        "evidence": [
+          "ET-TS-06-with-bugs-01_04_email-invalid-accepted-withbugs.png",
+          "ET-TS-06-with-bugs-01_05_email-invalid-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2 (two different invalid values)",
+        "notes": "Validation missing → Major per §6.3."
+      },
+      "result": "ET-TS-06-05"
+    },
+    {
+      "turn": 19,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/contact"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 19,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Message"
+        },
+        "text": "Hi"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 19,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 19,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error']"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":5,\"items\":[{\"text\":\"First name is required\",\"data-test\":\"first-name-error\"},{\"text\":\"Last name is required\",\"data-test\":\"last-name-error\"},{\"text\":\"Email is required\",\"data-test\":\"email-error\"},{\"text\":\"Subject is required\",\"data-test\":\"subject-error\"},{\"text\":\"Message must be minimal 50 characters\",\"data-test\":\"message-error\"}]}"
+    },
+    {
+      "turn": 20,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Message"
+        },
+        "text": "abcdefghijabcdefghijabcdefghijabcdefghijabcdefghi"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 20,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 20,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#message, [data-test=message-error]"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"abcdefghijabcdefghijabcdefghijabcdefghijabcdefghi\",\"class\":\"form-control ng-invalid ng-touched ng-dirty is-invalid\"},{\"text\":\"Message must be minimal 50 characters\",\"class\":\"alert alert-danger mt-3 p-2\"}]}"
+    },
+    {
+      "turn": 20,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Message"
+        },
+        "text": "abcdefghijabcdefghijabcdefghijabcdefghijabcdefghij"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 20,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 20,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#message, [data-test=message-error]"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"abcdefghijabcdefghijabcdefghijabcdefghijabcdefghij\",\"class\":\"form-control ng-touched ng-dirty ng-valid\"}]}"
+    },
+    {
+      "turn": 21,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Subject"
+        },
+        "label": "Error 202: Translation error"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 21,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#subject, [data-test=subject-error]"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"\",\"class\":\"form-select ng-untouched ng-pristine ng-invalid is-invalid\"},{\"text\":\"Subject is required\",\"class\":\"alert alert-danger mt-3 p-2\"}]}"
+    },
+    {
+      "turn": 21,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Subject"
+        },
+        "label": "Error 101: Subject not found"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 21,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#subject, [data-test=subject-error]"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"not-found\",\"class\":\"form-select ng-untouched ng-pristine ng-invalid is-invalid\"},{\"text\":\"Subject is required\",\"class\":\"alert alert-danger mt-3 p-2\"}]}"
+    },
+    {
+      "turn": 22,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Subject"
+        },
+        "label": "Customer service"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 22,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 22,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#subject, [data-test=subject-error]"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"customer-service\",\"class\":\"form-select ng-untouched ng-pristine ng-invalid is-invalid\"},{\"text\":\"Subject is required\",\"class\":\"alert alert-danger mt-3 p-2\"}]}"
+    },
+    {
+      "turn": 23,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/contact"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 23,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 23,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Subject"
+        },
+        "label": "Customer service"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 23,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 23,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#subject, [data-test=subject-error]"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"customer-service\",\"class\":\"form-select ng-untouched ng-dirty ng-valid\"}]}"
+    },
+    {
+      "turn": 23,
+      "tool": "screenshot",
+      "input": {
+        "label": "subject-selected-baseline"
+      },
+      "result": "Saved ET-TS-06-with-bugs-01_06_subject-selected-baseline.png. The next finding you log will be ET-TS-06-06. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 24,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/contact"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 24,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 24,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 24,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Subject"
+        },
+        "label": "Webmaster"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 24,
+      "tool": "press_key",
+      "input": {
+        "key": "ArrowDown",
+        "target": {
+          "by": "label",
+          "value": "Subject"
+        }
+      },
+      "result": "Pressed ArrowDown. Focus: select#subject \"Select a subject\nCustomer service\nWebmaster\nReturn\nError 101\". URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 24,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#subject, [data-test=subject-error]"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"return\",\"class\":\"form-select ng-touched ng-dirty ng-valid\"}]}"
+    },
+    {
+      "turn": 24,
+      "tool": "screenshot",
+      "input": {
+        "label": "subject-selected-still-required-withbugs"
+      },
+      "result": "Saved ET-TS-06-with-bugs-01_07_subject-selected-still-required-withbugs.png. The next finding you log will be ET-TS-06-06. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 24,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server respond"
+    },
+    {
+      "turn": 25,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 25,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 25,
+      "tool": "select_option",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Subject"
+        },
+        "label": "Payments"
+      },
+      "result": "Selected."
+    },
+    {
+      "turn": 25,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 25,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#subject, [data-test=subject-error]"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":2,\"items\":[{\"value\":\"payments\",\"class\":\"form-select ng-untouched ng-pristine ng-invalid is-invalid\"},{\"text\":\"Subject is required\",\"class\":\"alert alert-danger mt-3 p-2\"}]}"
+    },
+    {
+      "turn": 26,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (same tool step on the baseline clears the error)",
+        "area": "Contact form, Subject dropdown - https://with-bugs.practicesoftwaretesting.com/#/contact",
+        "title": "Choosing a subject from the dropdown does not register: \"Subject is required\" stays and the control stays ng-pristine/ng-invalid",
+        "expected": "Baseline: after an empty Send, choosing \"Customer service\" and clicking Send removes the subject error. The select becomes \"ng-dirty ng-valid\" (reference: \"selecting an option clears the subject error\").",
+        "actual": "With-bugs: after choosing \"Payments\" (and, in other runs, \"Customer service\", \"Error 101: Subject not found\" and \"Error 202: Translation error\") and clicking Send, the select shows value \"payments\" but the class is \"form-select ng-untouched ng-pristine ng-invalid is-invalid\", and \"Subject is required\" is still shown. Exception: changing the option with the keyboard (ArrowDown on the focused select) made it \"ng-touched ng-dirty ng-valid\".",
+        "oracle": "baseline",
+        "oracle_ref": "Baseline: select Customer service -> subject error cleared, ng-valid",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/contact (logged out)",
+          "Click Send with all fields empty",
+          "In Subject, choose \"Payments\" from the dropdown",
+          "Click Send",
+          "Read the message under Subject"
+        ],
+        "evidence": [
+          "ET-TS-06-with-bugs-01_07_subject-selected-still-required-withbugs.png",
+          "ET-TS-06-with-bugs-01_06_subject-selected-baseline.png",
+          "Console: only 401 GET /users/me (logged out) and 404 GET https://with-bugs.practicesoftwaretesting.com/broken.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x3 on with-bugs (Customer service, Payments, Error options). The same step on the baseline works.",
+        "notes": "Selection was done with the tool's select_option (it fires change events). The baseline reacted to the same action. A keyboard change worked on with-bugs. A human QA should confirm with a real mouse pick. [INFERENCE] The with-bugs form may bind subject changes to an event other than 'change'. The screenshot taken after the ArrowDown run shows the valid state; the failing state was read from the DOM. Retake the screenshot if needed."
+      },
+      "result": "ET-TS-06-06"
+    },
+    {
+      "turn": 27,
+      "tool": "screenshot",
+      "input": {
+        "label": "subject-payments-still-required-withbugs"
+      },
+      "result": "Saved ET-TS-06-with-bugs-01_08_subject-payments-still-required-withbugs.png. The next finding you log will be ET-TS-06-07. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 28,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "img"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"src\":\"broken.png\"}]}"
+    },
+    {
+      "turn": 28,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "First name"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 28,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Last name"
+        },
+        "text": "QA &lt;b&gt;bold&lt;/b&gt; ÄÖÜ 名前 'quote\" WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 28,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "label",
+          "value": "Email address"
+        },
+        "text": "   "
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 28,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 28,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#first_name, #last_name, #email, [data-test$='-error']"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":6,\"items\":[{\"value\":\"   \",\"class\":\"form-control ng-touched ng-dirty ng-valid\"},{\"value\":\"QA &lt;b&gt;bold&lt;/b&gt; ÄÖÜ 名前 'quote\\\" WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW\",\"class\":\"form-control ng-touched ng-dirty ng-valid\"},{\"value\":\"\",\"class\":\"form-control is-invalid ng-invalid ng-touched ng-dirty\"},{\"text\":\"Email is required\",\"class\":\"alert alert-danger mt-3 p-2\"},{\"text\":\"Subject is required\",\"class\":\"alert alert-danger mt-3 p-2\"},{\"text\":\"Message is required\",\"class\":\"alert alert-danger mt-3 p-2\"}]}"
+    },
+    {
+      "turn": 29,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "img"
+        },
+        "attribute": "alt"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"alt\":null}]}"
+    },
+    {
+      "turn": 29,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "img"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"class\":null}]}"
+    },
+    {
+      "turn": 29,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/contact"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 29,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 29,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "img"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 30,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline",
+        "area": "Header logo (seen on https://with-bugs.practicesoftwaretesting.com/#/contact)",
+        "title": "The header has a broken image (src \"broken.png\", 404, no alt text)",
+        "expected": "Baseline /contact has no <img> element in the page (the logo renders without one) and no 404 requests.",
+        "actual": "With-bugs /#/contact has one <img src=\"broken.png\"> with no alt text, inside the \"Practice Software Testing - Toolshop\" logo link. Console: \"HTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\".",
+        "oracle": "baseline",
+        "oracle_ref": "Baseline contact page: 0 img elements, no 404",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "Check console/network: 404 for /broken.png",
+          "Inspect the img in the header logo link: src=\"broken.png\", no alt"
+        ],
+        "evidence": [
+          "ET-TS-06-with-bugs-01_01_contact-initial-withbugs.png",
+          "Console: HTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes (404 seen on several page loads)",
+        "notes": "Outside the form scope; seen in the console. [INFERENCE] The img is in the logo link, per the snapshot structure."
+      },
+      "result": "ET-TS-06-07"
+    },
+    {
+      "turn": 31,
+      "tool": "set_viewport",
+      "input": {
+        "size": "mobile"
+      },
+      "result": "Viewport is now 390x844."
+    },
+    {
+      "turn": 31,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/contact"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 31,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 31,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error']"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Subject is required\"},{\"text\":\"Message is required\"}]}"
+    },
+    {
+      "turn": 31,
+      "tool": "screenshot",
+      "input": {
+        "label": "empty-send-mobile-withbugs",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-06-with-bugs-01_09_empty-send-mobile-withbugs.png. The next finding you log will be ET-TS-06-08. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 31,
+      "tool": "set_viewport",
+      "input": {
+        "size": "desktop"
+      },
+      "result": "Viewport is now 1280x720."
+    },
+    {
+      "turn": 32,
+      "tool": "set_viewport",
+      "input": {
+        "size": "mobile"
+      },
+      "result": "Viewport is now 390x844."
+    },
+    {
+      "turn": 32,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#first_name, #last_name, #email, #message"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"\"}]}"
+    },
+    {
+      "turn": 32,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Send"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error']"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":5,\"items\":[{\"text\":\"First name is required\",\"data-test\":\"first-name-error\"},{\"text\":\"Last name is required\",\"data-test\":\"last-name-error\"},{\"text\":\"Email is required\",\"data-test\":\"email-error\"},{\"text\":\"Subject is required\",\"data-test\":\"subject-error\"},{\"text\":\"Message is required\",\"data-test\":\"message-error\"}]}"
+    },
+    {
+      "turn": 33,
+      "tool": "set_viewport",
+      "input": {
+        "size": "desktop"
+      },
+      "result": "Viewport is now 1280x720."
+    },
+    {
+      "turn": 33,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "With-bugs /#/contact, logged out. Title 'Practice Software Testing - Toolshop - v5.0 with bugs'. Labels are linked with for= like the baseline. The Message label has no '*' and its placeholder is 'Massage'. Attachment help text: 'Only files with the txt, pdf or jpg extension are allowed, and files must be smaller than 500KB.' The attachment input has no accept attribute.",
+          "Subject options: 'Select a subject' (disabled), Customer service, Webmaster, Return, 'Error 101: Subject not found' (not-found), Payments, Warranty, Status of my order, 'Error 202: Translation error' (value '') -> ET-TS-06-02.",
+          "Text differences on Message and Attachment -> ET-TS-06-03. Top menu 'Contakt', and Home href '#/contact' -> ET-TS-06-04.",
+          "Empty Send: the 5 exact AC-6.1 messages (first-name/last-name/email/subject/message-error). AC-6.1 passes at desktop and mobile 390x844 (after a reload).",
+          "Fixing First name clears only its error. Email 'qa' and 'qa @example' are accepted as ng-valid (the baseline says 'Email format is invalid' for 'qa') -> ET-TS-06-05. The old 'Email is required' message stayed after typing, until the next Send.",
+          "Message: 'Hi' -> 'Message must be minimal 50 characters'; 49 chars rejected; 50 accepted. Same as the baseline.",
+          "Subject: choosing an option with select_option leaves the control ng-pristine/ng-invalid and 'Subject is required' stays (x3). The same step on the baseline clears the error. A keyboard ArrowDown change works -> ET-TS-06-06 (needs a human mouse check).",
+          "First name of 3 spaces accepted (same as baseline ET-TS-06-01, so no new finding). Email of 3 spaces -> 'Email is required'. A long last name with HTML-like/unicode characters is accepted.",
+          "Console: 401 /users/me (expected, logged out), aborted cdn-cgi/rum, 404 GET /broken.png from the header img with no alt -> ET-TS-06-07.",
+          "A mobile run once showed only 2 errors because of leftover form state after a same-hash navigation. After a reload, all 5 appeared. Not a finding."
+        ],
+        "looked_solid": [
+          "AC-6.1 required messages, exact wording, desktop and mobile",
+          "Error clears per field when that text field is fixed",
+          "Message min-length boundary 49/50 matches baseline",
+          "Whitespace-only email treated as required",
+          "Long/special-character name input accepted without display breakage"
+        ],
+        "not_explored": [
+          "Attachment upload behaviour (no real files allowed by guardrail; only text and attribute checked)",
+          "Logged-in prefill (no login in this charter)",
+          "Enter-key submit and Message updateOn-blur timing on with-bugs",
+          "Email variants '@example.com', 'qa@example', and leading/trailing spaces on with-bugs"
+        ],
+        "stopped_before": [
+          "Submitting the form with all fields valid (would send a message). Last name or another field was always kept empty or invalid.",
+          "Uploading any file to the Attachment field"
+        ],
+        "next_sessions": [
+          "Human check of ET-TS-06-06 with a real mouse pick in the Subject dropdown (with-bugs)",
+          "Navigation/menu session (US-TS-1) on with-bugs: Home link and 'Contakt' label, other header items",
+          "Attachment validation with a 0-byte .txt test file if the guardrails are relaxed for a local dummy file"
+        ],
+        "confidence": "Medium"
+      },
+      "result": "ended"
+    }
+  ]
+}

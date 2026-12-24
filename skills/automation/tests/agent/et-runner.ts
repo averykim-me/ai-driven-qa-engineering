@@ -17,15 +17,15 @@ import { ET_TOOLS, EtBrowserTools, type EtGuardOptions } from './et-tools';
  *   ET_CLEAR_TOOL_RESULTS=1  server-side context editing: clear old tool results once the context is large.
  *                       Off by default: each clear rewrites the cached prefix, so it can cost more than it saves.
  */
-const EFFORT = (process.env.ET_EFFORT || 'medium') as 'low' | 'medium' | 'high' | 'xhigh' | 'max';
+export const EFFORT = (process.env.ET_EFFORT || 'medium') as 'low' | 'medium' | 'high' | 'xhigh' | 'max';
 export const ET_MAX_USD = Number(process.env.ET_MAX_USD || 3);
-const TURNS_PER_MIN = Number(process.env.ET_TURNS_PER_MIN || 2);
-const TIME_SCALE = Number(process.env.ET_TIME_SCALE || 1);
+export const TURNS_PER_MIN = Number(process.env.ET_TURNS_PER_MIN || 2);
+export const TIME_SCALE = Number(process.env.ET_TIME_SCALE || 1);
 const CLEAR_TOOL_RESULTS = process.env.ET_CLEAR_TOOL_RESULTS === '1';
 /** Share of any limit at which the agent is told to wrap up (guide §3.2: wrap-up is ~20% of the time-box). */
-const WRAP_UP_AT = 0.8;
+export const WRAP_UP_AT = 0.8;
 /** Turns allowed after a hard limit, for logging the last findings and end_session. */
-const GRACE_TURNS = 3;
+export const GRACE_TURNS = 3;
 
 const FALLBACK_MODELS = new Set(['claude-opus-5-5', 'claude-opus-5', 'claude-sonnet-5-5', 'claude-fable-5-2', 'claude-fable-5-1']);
 /** USD per million tokens: [input, output, cache read]. Cache write = input x 1.25. */
@@ -73,6 +73,8 @@ export type SessionResult = {
   blockedActions: string[];
   screenshots: string[];
   model: string;
+  /** 'claude -p' when the session ran through the Claude Code CLI (et-runner-cli.ts); absent for the SDK runner. */
+  driver?: string;
   effort: string;
   limits: { timeboxMin: number; maxTurns: number; maxWallMin: number; maxUsd: number };
   turns: number;
@@ -97,7 +99,7 @@ export type SessionInput = {
   findingIds: { prefix: string; firstNumber: number };
 };
 
-const cost = (tokens: SessionResult['tokens']): number | null => {
+export const estimateCost = (tokens: SessionResult['tokens']): number | null => {
   const price = PRICES[AGENT_MODEL];
   if (!price) return null;
   const { input, output, cacheRead, cacheWrite } = tokens;
@@ -135,7 +137,7 @@ export async function runSession(page: Page, origin: string, session: SessionInp
     result.status = status;
     result.stopReason = reason;
     result.durationMs = Date.now() - started;
-    const usd = cost(result.tokens);
+    const usd = estimateCost(result.tokens);
     result.estimatedCostUsd = usd === null ? null : Number(usd.toFixed(4));
     return result;
   };
@@ -149,7 +151,7 @@ export async function runSession(page: Page, origin: string, session: SessionInp
 
   const usage = () => {
     const minutes = (Date.now() - started) / 60_000;
-    const usd = cost(result.tokens) ?? 0;
+    const usd = estimateCost(result.tokens) ?? 0;
     return { minutes, usd, share: Math.max(result.turns / maxTurns, (Date.now() - started) / maxWallMs, ET_MAX_USD ? usd / ET_MAX_USD : 0) };
   };
   const clock = () => {

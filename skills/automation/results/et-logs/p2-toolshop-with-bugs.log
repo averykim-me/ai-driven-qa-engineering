@@ -1,0 +1,34 @@
+
+Running 1 test using 1 worker
+
+  ✓  1 [with-bugs] › tests\agent\et.spec.ts:176:9 › ET-TS-06 [P3]: Explore the contact form with empty, invalid and unusual inputs to discover missing or wrong validation (2.8m)
+
+  1 passed (2.9m)
+
+Running 1 test using 1 worker
+
+  ✓  1 [with-bugs] › tests\agent\et.spec.ts:176:9 › ET-TS-03 [P2]: Explore search, sorting, filters and pagination with many keywords and all sort options to discover wrong results, wrong order and inconsistent counts (6.7m)
+
+  Slow test file: [with-bugs] › tests\agent\et.spec.ts (6.7m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  1 passed (6.8m)
+
+Running 1 test using 1 worker
+
+  ✓  1 [with-bugs] › tests\agent\et.spec.ts:176:9 › ET-TS-04 [P2]: Explore product detail pages for many products with quantity controls to discover mismatches with the list and quantity bugs (4.9m)
+
+  1 passed (4.9m)
+
+Running 1 test using 1 worker
+
+  ✓  1 [with-bugs] › tests\agent\et.spec.ts:176:9 › ET-TS-05 [P2]: Explore login and account surfaces without risking the shared account to discover wrong validation, wrong messages and access-control gaps (4.8m)
+
+  1 passed (4.9m)
+
+Running 1 test using 1 worker
+
+  ✓  1 [with-bugs] › tests\agent\et.spec.ts:176:9 › ET-TS-07 [P3]: Explore navigation, menus, other pages and layout to discover dead links, wrong destinations, broken layouts and accessibility basics (6.3m)
+
+  Slow test file: [with-bugs] › tests\agent\et.spec.ts (6.3m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  1 passed (6.4m)

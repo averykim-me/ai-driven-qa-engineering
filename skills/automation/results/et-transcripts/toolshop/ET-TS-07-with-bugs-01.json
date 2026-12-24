@@ -1,0 +1,1662 @@
+{
+  "sessionId": "ET-TS-07-with-bugs-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- paragraph:\n  - img\n- separator\n- heading \" Sorth\" [level=4]\n- separator\n- combobox:\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (Best First)\"\n  - option \"CO₂ Rating (Worst First)\"\n- heading \" Price Range\" [level=4]\n- separator\n- slider \"ngx-slider\"\n- slider \"ngx-slider-max\"\n- text: 0 200 1 100\n- heading \"Search\" [level=4]:\n  - img\n  - text: Search\n- separator\n- textbox\n- button \"X\"\n- button \"Serch\"\n- heading \" Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- text: Hand Tools\n- list:\n  - checkbox \"Hammer\"\n  - text: Hammer\n  - checkbox \"Hand Saw\"\n  - text: Hand Saw\n  - checkbox \"Wrench\"\n  - text: Wrench\n  - checkbox \"Screwdriver\"\n  - text: Screwdriver\n  - checkbox \"Pliers\"\n  - text: Pliers\n- text: Power Tools\n- list:\n  - checkbox \"Grinder\"\n  - text: Grinder\n  - checkbox \"Sander\"\n  - text: Sander\n  - checkbox \"Saw\"\n  - text: Saw\n  - checkbox \"Drill\"\n  - text: Drill\n- checkbox \"Other\"\n- text: Other\n- heading \"By brand:\" [level=4]\n- checkbox \"Brand name 1\"\n- text: Brand name 1\n- checkbox \"Brand name 2\"\n- text: Brand name 2\n- checkbox \"Brand name 3\"\n- text: Brand name 3\n- checkbox \"Brand name 4\"\n- text: Brand name 4\n- ch"
+    },
+    {
+      "turn": 2,
+      "tool": "screenshot",
+      "input": {
+        "label": "home-menu-withbugs"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_01_home-menu-withbugs.png. The next finding you log will be ET-TS-07-05. URL: https://with-bugs.practicesoftwaretesting.com/#/ [image]"
+    },
+    {
+      "turn": 2,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Home",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 2,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/contact\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Contact\" [level=3]\n- text: First name\n- textbox \"First name\":\n  - /placeholder: Your first name *\n- text: Last name\n- textbox \"Last name\":\n  - /placeholder: Your last name *\n- text: Email address\n- textbox \"Email address\":\n  - /placeholder: Your email *\n- text: Subject\n- combobox \"Subject\":\n  - option \"Customer service\"\n  - option \"Webmaster\"\n  - option \"Return\"\n  - 'option \"Error 101: Subject not found\"'\n  - option \"Payments\"\n  - option \"Warranty\"\n  - option \"Status of my order\"\n  - 'option \"Error 202: Translation error\"'\n- text: Message\n- textbox \"Message\":\n  - /placeholder: Massage\n- text: Attachment\n- button \"Attachment\"\n- text: Only files with the\n- strong: txt, pdf or jpg\n- text: extension are allowed, and files must be smaller than 500KB.\n- button \"Send\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, u"
+    },
+    {
+      "turn": 3,
+      "tool": "screenshot",
+      "input": {
+        "label": "home-link-goes-to-contact"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_02_home-link-goes-to-contact.png. The next finding you log will be ET-TS-07-05. URL: https://with-bugs.practicesoftwaretesting.com/#/contact [image]"
+    },
+    {
+      "turn": 3,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "turn": 4,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline (reference: Home goes to /)",
+        "area": "Top menu, all pages; https://with-bugs.practicesoftwaretesting.com/#/",
+        "title": "Top menu \"Home\" link opens the Contact page instead of Home",
+        "expected": "Baseline: menu item Home goes to Home (/), the product list. AC-1.2 menu Home · Categories · Contact · Sign in, each to the right page.",
+        "actual": "Clicking \"Home\" navigates to https://with-bugs.practicesoftwaretesting.com/#/contact and shows the \"Contact\" form. The link href is \"#/contact\" (same as the Contakt link). \"Home\" stays highlighted as active.",
+        "oracle": "baseline",
+        "oracle_ref": "AC-1.2; baseline Home → /",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/",
+          "Click the top menu item \"Home\"",
+          "Observe URL and page content"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_01_home-menu-withbugs.png",
+          "ET-TS-07-with-bugs-01_02_home-link-goes-to-contact.png",
+          "Console: only expected HTTP 401 GET https://api-with-bugs.practicesoftwaretesting.com/users/me"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes (href read from DOM on two pages)",
+        "notes": "The logo link (href \"/\") still reaches Home."
+      },
+      "result": "ET-TS-07-05"
+    },
+    {
+      "turn": 4,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline",
+        "area": "Top menu and Home filters; https://with-bugs.practicesoftwaretesting.com/#/",
+        "title": "Typos in menu and Home labels: \"Contakt\", search button \"Serch\", sort heading \"Sorth\"",
+        "expected": "AC-1.2: \"The top menu reads Home · Categories · Contact · Sign in, and the search button reads Search.\" Baseline sort heading \"Sort\".",
+        "actual": "Menu reads \"Home · Categories · Contakt · Sign in\"; search button reads \"Serch\"; sort heading reads \"Sorth\". Language button \"EN\" (present on baseline) is not shown in the menu.",
+        "oracle": "AC",
+        "oracle_ref": "AC-1.2",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/",
+          "Read the top menu, the sort heading and the search button"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_01_home-menu-withbugs.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes x2 (Home and Contact page menu)",
+        "notes": "Missing language switch could be a separate item; verify."
+      },
+      "result": "ET-TS-07-06"
+    },
+    {
+      "turn": 5,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/contact"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/contact"
+    },
+    {
+      "turn": 5,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 5,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "select#subject option, #message, .form-text, nav a, nav button"
+        },
+        "attribute": "placeholder"
+      },
+      "result": "{\"count\":28,\"items\":[{\"text\":\"\",\"placeholder\":null},{\"text\":\"\",\"placeholder\":null},{\"text\":\"Home\",\"placeholder\":null},{\"text\":\"Categories\",\"placeholder\":null},{\"text\":\"Hand Tools\",\"placeholder\":null},{\"text\":\"Power Tools\",\"placeholder\":null},{\"text\":\"Other\",\"placeholder\":null},{\"text\":\"Special Tools\",\"placeholder\":null},{\"text\":\"Rentals\",\"placeholder\":null},{\"text\":\"Contact\",\"placeholder\":null},{\"text\":\"Sign in\",\"placeholder\":null},{\"text\":\"EN\",\"placeholder\":null},{\"text\":\"DE\",\"placeholder\":null},{\"text\":\"EL\",\"placeholder\":null},{\"text\":\"EN\",\"placeholder\":null},{\"text\":\"ES\",\"placeholder\":null},{\"text\":\"FR\",\"placeholder\":null},{\"text\":\"NL\",\"placeholder\":null},{\"text\":\"TR\",\"placeholder\":null},{\"text\":\"Select a subject *\",\"disabled\":true,\"placeholder\":null},{\"text\":\"Customer service\",\"placeholder\":null},{\"text\":\"Webmaster\",\"placeholder\":null},{\"text\":\"Return\",\"placeholder\":null},{\"text\":\"Payments\",\"placeholder\":null},{\"text\":\"Warranty\",\"placeholder\":null},{\"text\":\"Status of my order\",\"placeholder\":null},{\"value\":\"\",\"placeholder\":null},{\"text\":\"Only files with the txt extension are allowed, and files must be 0kb.\",\"placeholder\":null}]}"
+    },
+    {
+      "turn": 6,
+      "tool": "screenshot",
+      "input": {
+        "label": "contact-baseline",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_03_contact-baseline.png. The next finding you log will be ET-TS-07-07. URL: https://practicesoftwaretesting.com/contact [image]"
+    },
+    {
+      "turn": 6,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/contact"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 6,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 6,
+      "tool": "screenshot",
+      "input": {
+        "label": "contact-withbugs",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_04_contact-withbugs.png. The next finding you log will be ET-TS-07-07. URL: https://with-bugs.practicesoftwaretesting.com/#/contact [image]"
+    },
+    {
+      "turn": 7,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline",
+        "area": "Contact; https://with-bugs.practicesoftwaretesting.com/#/contact",
+        "title": "Contact Subject list contains error entries \"Error 101: Subject not found\" and \"Error 202: Translation error\"",
+        "expected": "Baseline Subject options: \"Select a subject *\", Customer service, Webmaster, Return, Payments, Warranty, Status of my order.",
+        "actual": "With-bugs options: Customer service, Webmaster, Return, \"Error 101: Subject not found\", Payments, Warranty, Status of my order, \"Error 202: Translation error\". Placeholder reads \"Select a subject\" (no \"*\").",
+        "oracle": "baseline",
+        "oracle_ref": "baseline Subject options list",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "Open the Subject dropdown and read the options",
+          "Compare with https://practicesoftwaretesting.com/contact"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_04_contact-withbugs.png",
+          "ET-TS-07-with-bugs-01_03_contact-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes (read from DOM)",
+        "notes": "Form not submitted (guardrail)."
+      },
+      "result": "ET-TS-07-07"
+    },
+    {
+      "turn": 7,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline",
+        "area": "Contact; https://with-bugs.practicesoftwaretesting.com/#/contact",
+        "title": "Contact form text and layout differ: placeholder \"Massage\", attachment rule changed, \"Message *\" asterisk missing, Attachment label serif font, narrow Send button",
+        "expected": "Baseline: label \"Message *\", empty message box, hint \"Only files with the txt extension are allowed, and files must be 0kb.\", Attachment label same font as other labels, wide Send button.",
+        "actual": "Message textarea placeholder \"Massage\"; label \"Message\" without *; hint \"Only files with the txt, pdf or jpg extension are allowed, and files must be smaller than 500KB.\"; \"Attachment\" label rendered in a serif font; Send button only as wide as its text.",
+        "oracle": "baseline",
+        "oracle_ref": "baseline Contact page",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "Compare the form with https://practicesoftwaretesting.com/contact at 1280x720"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_04_contact-withbugs.png",
+          "ET-TS-07-with-bugs-01_03_contact-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes x1 (read + screenshot)",
+        "notes": "Attachment rule change may also change validation behaviour [INFERENCE]; not tested (no upload)."
+      },
+      "result": "ET-TS-07-08"
+    },
+    {
+      "turn": 8,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "nav img, footer a, footer p"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":7,\"items\":[{\"text\":\"\",\"src\":\"broken.png\"},{\"text\":\"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\",\"src\":null},{\"text\":\"API Spector Open-source API testing, mocking and contract testing\",\"src\":null},{\"text\":\"GitHub Source code, issues and contributions\",\"src\":null},{\"text\":\"This is a DEMO application, used for software testing training purpose. | Banner photo by Barn Images on Unsplash.\",\"src\":null},{\"text\":\"Barn Images\",\"src\":null},{\"text\":\"Unsplash\",\"src\":null}]}"
+    },
+    {
+      "turn": 9,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline",
+        "area": "Header, all pages; https://with-bugs.practicesoftwaretesting.com/#/",
+        "title": "Header logo image is broken (src \"broken.png\")",
+        "expected": "Baseline shows the \"TOOLSHOP DEMO\" logo in the header.",
+        "actual": "A broken-image icon is shown at the top left; the img src is \"broken.png\".",
+        "oracle": "baseline",
+        "oracle_ref": "baseline header logo",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/",
+          "Look at the header top left"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_01_home-menu-withbugs.png",
+          "ET-TS-07-with-bugs-01_03_contact-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes x2 (Home, Contact)",
+        "notes": ""
+      },
+      "result": "ET-TS-07-09"
+    },
+    {
+      "turn": 9,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline",
+        "area": "Header and footer, all pages; https://with-bugs.practicesoftwaretesting.com/#/",
+        "title": "Language switch (EN) missing from the menu and Privacy Policy link missing from the footer",
+        "expected": "Baseline: menu has language button \"EN\" (DE, EL, EN, ES, FR, NL, TR); footer reads \"This is a DEMO application, used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash.\" plus version line.",
+        "actual": "No language button in the menu. Footer reads \"This is a DEMO application, used for software testing training purpose. | Banner photo by Barn Images on Unsplash.\" with no Privacy Policy link and no version line.",
+        "oracle": "baseline",
+        "oracle_ref": "baseline header/footer",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "Read the top menu and the footer",
+          "Compare with https://practicesoftwaretesting.com/contact"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_04_contact-withbugs.png",
+          "ET-TS-07-with-bugs-01_03_contact-baseline.png"
+        ],
+        "classification": "spec question",
+        "severity": "Minor",
+        "reproduced": "yes x2",
+        "notes": "May be a deliberate feature difference of the older with-bugs build [INFERENCE]; hence spec question. Will check whether /#/privacy route exists."
+      },
+      "result": "ET-TS-07-10"
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Categories"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/contact"
+    },
+    {
+      "turn": 9,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/contact\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories Hand Tools Power Tools UNDEFINED Chainsaws Rentals\":\n      - button \"Categories\" [expanded]\n      - list:\n        - listitem:\n          - link \"Hand Tools\":\n            - /url: \"#/category/hand-tools\"\n        - listitem:\n          - link \"Power Tools\":\n            - /url: \"#/category/power-tools\"\n        - listitem:\n          - link \"UNDEFINED\":\n            - /url: \"#/category/undefined\"\n        - listitem:\n          - link \"Chainsaws\":\n            - /url: \"#/chainsaws\"\n        - listitem:\n          - separator\n        - listitem:\n          - link \"Rentals\":\n            - /url: \"#/rentals\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Contact\" [level=3]\n- text: First name\n- textbox \"First name\":\n  - /placeholder: Your first name *\n- text: Last name\n- textbox \"Last name\":\n  - /placeholder: Your last name *\n- text: Email address\n- textbox \"Email address\":\n  - /placeholder: Your email *\n- text: Subject\n- combobox \"Subject\":\n  - option \"Customer service\"\n  - option \"Webmaster\"\n  - option \"Return\"\n  - 'option \"Error 101: Subject not found\"'\n  - option \"Payments\"\n  - option \"Warranty\"\n  - option \"Status of my order\"\n  - 'option \"Error 202: Translation error\"'\n- text: Message\n- textbox \"Message\":\n  - /placeholder: Massage\n- text: Attachment\n- button \"Attachment\"\n- text: Only files with the\n- strong: txt, pdf or jpg\n-"
+    },
+    {
+      "turn": 10,
+      "tool": "screenshot",
+      "input": {
+        "label": "categories-dropdown-withbugs"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_05_categories-dropdown-withbugs.png. The next finding you log will be ET-TS-07-11. URL: https://with-bugs.practicesoftwaretesting.com/#/contact [image]"
+    },
+    {
+      "turn": 10,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "UNDEFINED"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/category/undefined"
+    },
+    {
+      "turn": 10,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 10,
+      "tool": "screenshot",
+      "input": {
+        "label": "category-undefined"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_06_category-undefined.png. The next finding you log will be ET-TS-07-11. URL: https://with-bugs.practicesoftwaretesting.com/#/category/undefined [image]"
+    },
+    {
+      "turn": 10,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}"
+    },
+    {
+      "turn": 11,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2, h3, h5, .card-title, [data-test='no-results']"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Category: Undefined\"}]}"
+    },
+    {
+      "turn": 12,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Categories"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/category/undefined"
+    },
+    {
+      "turn": 12,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Chainsaws"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/chainsaws"
+    },
+    {
+      "turn": 12,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 12,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/chainsaws\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"404 Error\" [level=1]\n- heading \"Page Not Found\" [level=1]\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 13,
+      "tool": "screenshot",
+      "input": {
+        "label": "chainsaws-404"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_07_chainsaws-404.png. The next finding you log will be ET-TS-07-11. URL: https://with-bugs.practicesoftwaretesting.com/#/chainsaws [image]"
+    },
+    {
+      "turn": 13,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline",
+        "area": "Header Categories dropdown; https://with-bugs.practicesoftwaretesting.com/#/",
+        "title": "Categories dropdown: \"UNDEFINED\" entry opens empty \"Category: Undefined\" page; \"Chainsaws\" entry opens \"404 Error / Page Not Found\"; Other and Special Tools missing",
+        "expected": "Baseline dropdown: Hand Tools, Power Tools, Other, Special Tools, Rentals, each opening the matching category page and heading.",
+        "actual": "With-bugs dropdown: \"Hand Tools\", \"Power Tools\", \"UNDEFINED\" (#/category/undefined), \"Chainsaws\" (#/chainsaws), \"Rentals\". UNDEFINED → heading \"Category: Undefined\", empty \"By category:\" filter, no products and no \"no products\" message. Chainsaws → headings \"404 Error\" \"Page Not Found\". Other and Special Tools are not in the menu.",
+        "oracle": "baseline",
+        "oracle_ref": "baseline Categories dropdown (reference notes)",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "Click Categories; read entries",
+          "Click \"UNDEFINED\" → observe page",
+          "Click Categories > \"Chainsaws\" → observe page"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_05_categories-dropdown-withbugs.png",
+          "ET-TS-07-with-bugs-01_06_category-undefined.png",
+          "ET-TS-07-with-bugs-01_07_chainsaws-404.png",
+          "Console: only 401 users/me and 404 broken.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x1 each",
+        "notes": "Category names may come from the shared API data (other visitors add categories) [INFERENCE]; \"UNDEFINED\" label and dead Chainsaws link look like menu defects. Will check whether #/category/other is reachable directly."
+      },
+      "result": "ET-TS-07-11"
+    },
+    {
+      "turn": 14,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/category/hand-tools"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/category/hand-tools"
+    },
+    {
+      "turn": 14,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 14,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h2, h5, .card-footer, [data-test='product-price']"
+        }
+      },
+      "result": "{\"count\":28,\"items\":[{\"text\":\"Category: Hand Tools\"},{\"text\":\"Claw Hammer with Shock Reduction Grip\"},{\"text\":\"$13.41\"},{\"text\":\"$13.41\"},{\"text\":\"Hammer\"},{\"text\":\"$12.58\"},{\"text\":\"$12.58\"},{\"text\":\"Claw Hammer\"},{\"text\":\"$11.48\"},{\"text\":\"$11.48\"},{\"text\":\"Thor Hammer\"},{\"text\":\"$11.14\"},{\"text\":\"$11.14\"},{\"text\":\"Sledgehammer\"},{\"text\":\"$17.75\"},{\"text\":\"$17.75\"},{\"text\":\"Claw Hammer with Fiberglass Handle\"},{\"text\":\"$20.14\"},{\"text\":\"$20.14\"},{\"text\":\"Court Hammer\"},{\"text\":\"$18.63\"},{\"text\":\"$18.63\"},{\"text\":\"Wood Saw\"},{\"text\":\"$12.18\"},{\"text\":\"$12.18\"},{\"text\":\"Adjustable Wrench\"},{\"text\":\"$20.33\"},{\"text\":\"$20.33\"}]}"
+    },
+    {
+      "turn": 15,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/category/hand-tools"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/category/hand-tools"
+    },
+    {
+      "turn": 15,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 15,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h2, h5.card-title"
+        }
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"Category: Hand Tools\"},{\"text\":\"Combination Pliers\"},{\"text\":\"Pliers\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Long Nose Pliers\"},{\"text\":\"Slip Joint Pliers\"},{\"text\":\"Claw Hammer with Shock Reduction Grip\"},{\"text\":\"Hammer\"},{\"text\":\"Claw Hammer\"},{\"text\":\"Thor Hammer\"}]}"
+    },
+    {
+      "turn": 16,
+      "tool": "screenshot",
+      "input": {
+        "label": "hand-tools-baseline"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_08_hand-tools-baseline.png. The next finding you log will be ET-TS-07-12. URL: https://practicesoftwaretesting.com/category/hand-tools [image]"
+    },
+    {
+      "turn": 16,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/category/hand-tools"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/category/hand-tools"
+    },
+    {
+      "turn": 16,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 16,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/category/hand-tools\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- 'heading \"Category: Hand Tools\" [level=2]'\n- heading \" Sort\" [level=4]\n- separator\n- combobox:\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (Best First)\"\n  - option \"CO₂ Rating (Worst First)\"\n- heading \" Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- text: Hand Tools\n- list:\n  - checkbox \"Hammer\"\n  - text: Hammer\n  - checkbox \"Hand Saw\"\n  - text: Hand Saw\n  - checkbox \"Wrench\"\n  - text: Wrench\n  - checkbox \"Screwdriver\"\n  - text: Screwdriver\n  - checkbox \"Pliers\"\n  - text: Pliers\n- heading \"By brand:\" [level=4]\n- checkbox \"Brand name 1\"\n- text: Brand name 1\n- checkbox \"Brand name 2\"\n- text: Brand name 2\n- checkbox \"Brand name 3\"\n- text: Brand name 3\n- checkbox \"Brand name 4\"\n- text: Brand name 4\n- checkbox \"Brand name 5\"\n- text: Brand name 5\n- checkbox \"Brand name 6\"\n- text: Brand name 6\n- checkbox \"Brand name 7\"\n- text: Brand name 7\n- checkbox \"Brand name 8\"\n- text: Brand name 8\n- checkbox \"Brand name 9\"\n- text: Brand name 9\n- checkbox \"Brand name 10\"\n- text: Brand name 10\n- heading \"Sustainability:\" [level=4]\n- checkbox \"Show only eco-friendly products\"\n- text: Show only eco-friendly products\n-"
+    },
+    {
+      "turn": 17,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "2",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/category/hand-tools"
+    },
+    {
+      "turn": 17,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 17,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h5.card-title"
+        }
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Angled Spanner\"},{\"text\":\"Open-end Spanners (Set)\"},{\"text\":\"Phillips Screwdriver\"},{\"text\":\"Mini Screwdriver\"},{\"text\":\"Combination Pliers\"},{\"text\":\"Pliers\"},{\"text\":\"Long Nose Pliers\"},{\"text\":\"Bolt Cutters\"},{\"text\":\"Slip Joint Pliers\"}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/category/power-tools"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/category/power-tools"
+    },
+    {
+      "turn": 18,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 18,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h2, h5.card-title, .pagination li"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Category: Power Tools\"}]}"
+    },
+    {
+      "turn": 19,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 19,
+      "tool": "screenshot",
+      "input": {
+        "label": "power-tools-withbugs",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_09_power-tools-withbugs.png. The next finding you log will be ET-TS-07-12. URL: https://with-bugs.practicesoftwaretesting.com/#/category/power-tools [image]"
+    },
+    {
+      "turn": 19,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "turn": 20,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/category/hand-tools"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/category/hand-tools"
+    },
+    {
+      "turn": 20,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Categories"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/category/hand-tools"
+    },
+    {
+      "turn": 20,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Power Tools"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/category/power-tools"
+    },
+    {
+      "turn": 20,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 20,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h2, h5.card-title, .pagination li"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Category: Power Tools\"}]}"
+    },
+    {
+      "turn": 21,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline",
+        "area": "Category page; https://with-bugs.practicesoftwaretesting.com/#/category/power-tools",
+        "title": "Power Tools category page lists no products and shows no \"no products\" message",
+        "expected": "Baseline \"Category: Power Tools\" lists 8 products (Sheet Sander, Belt Sander, Random Orbit Sander, Circular Saw, Cordless Drill 20V/24V/18V/12V).",
+        "actual": "Heading \"Category: Power Tools\" and filters (Grinder, Sander, Saw, Drill) are shown, but the product area is empty: no product cards, no pagination, no \"There are no products found.\" message. Same via Categories menu click and via direct URL, after waiting 3–4 s.",
+        "oracle": "baseline",
+        "oracle_ref": "baseline Power Tools: 8 products",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/category/hand-tools",
+          "Click Categories > \"Power Tools\"",
+          "Wait 3 s and look at the product area"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_09_power-tools-withbugs.png",
+          "Console: no error besides 401 users/me and 404 broken.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2 (direct URL, menu click)",
+        "notes": "Could also be data (no power-tool products in with-bugs DB) [INFERENCE]; network response for the product request was not inspected. Home filter shows Power Tools subcategories, so products are expected."
+      },
+      "result": "ET-TS-07-12"
+    },
+    {
+      "turn": 21,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/rentals"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/rentals"
+    },
+    {
+      "turn": 21,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 21,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/rentals\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Rentals\" [level=1]\n- img \"...\"\n- heading \"Excavator\" [level=5]\n- paragraph: Heavy-duty tracked excavator available for hourly rental, designed for professional foundation digging, trenching, utility installation, and general earthmoving operations on residential and commercial construction sites. The powerful hydraulic system delivers smooth, responsive boom, arm, and bucket controls for precise positioning and efficient material handling in both tight urban spaces and open excavation sites. An enclosed climate-controlled cab provides operator comfort during long shifts, with excellent forward, side, and rear visibility through large laminated safety-glass windows and an integrated rearview camera system. The rubber-tracked undercarriage minimizes ground disturbance on finished surfaces while providing stable, sure-footed mobility on slopes, soft ground, and uneven terrain. Quick-coupling hydraulic connections allow rapid attachment changes between digging buckets, grading blades, and hydraulic breakers without leaving the cab. Suitable for projects ranging from swimming pool excavation and basement digging to municipal utility trenching and site grading operations.\n- img \"...\"\n- heading \"Bulldozer\" [level=5]\n- paragraph: Robust tracke"
+    },
+    {
+      "turn": 22,
+      "tool": "screenshot",
+      "input": {
+        "label": "rentals-withbugs"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_10_rentals-withbugs.png. The next finding you log will be ET-TS-07-13. URL: https://with-bugs.practicesoftwaretesting.com/#/rentals [image]"
+    },
+    {
+      "turn": 23,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/rentals"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/rentals"
+    },
+    {
+      "turn": 23,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 23,
+      "tool": "screenshot",
+      "input": {
+        "label": "rentals-baseline"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_11_rentals-baseline.png. The next finding you log will be ET-TS-07-13. URL: https://practicesoftwaretesting.com/rentals [image]"
+    },
+    {
+      "turn": 23,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "img"
+        },
+        "attribute": "alt"
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"\",\"alt\":\"Excavator\"},{\"text\":\"\",\"alt\":\"Bulldozer\"},{\"text\":\"\",\"alt\":\"Crane\"}]}"
+    },
+    {
+      "turn": 23,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "title"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Rentals Overview - Practice Software Testing - Toolshop - v5.0\"}]}"
+    },
+    {
+      "turn": 24,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline",
+        "area": "Rentals; https://with-bugs.practicesoftwaretesting.com/#/rentals",
+        "title": "Rentals images have alt text \"...\" instead of the machine name; page title is generic",
+        "expected": "Baseline: image alt \"Excavator\", \"Bulldozer\", \"Crane\"; title \"Rentals Overview - Practice Software Testing - Toolshop - v5.0\".",
+        "actual": "With-bugs: all three images have alt \"...\"; title \"Practice Software Testing - Toolshop - v5.0 with bugs\" (no page name). Card headings also centred instead of left-aligned as on baseline.",
+        "oracle": "baseline",
+        "oracle_ref": "baseline rentals alt text and title",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/rentals",
+          "Read image alt attributes and the page title",
+          "Compare with https://practicesoftwaretesting.com/rentals"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_10_rentals-withbugs.png",
+          "ET-TS-07-with-bugs-01_11_rentals-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes x1",
+        "notes": "Contact page title on with-bugs also generic (\"Practice Software Testing - Toolshop - v5.0 with bugs\" vs baseline \"Contact Us - …\"); likely a build-wide missing page-title behaviour [INFERENCE]."
+      },
+      "result": "ET-TS-07-13"
+    },
+    {
+      "turn": 24,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+    },
+    {
+      "turn": 24,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 24,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Login\" [level=3]\n- textbox \"Your E-mail *\"\n- textbox \"Your password *\"\n- button \"\"\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: \"#/auth/register\"\n  - link \"Forgot your Password?\":\n    - /url: \"#/auth/forgot-password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 25,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Register your account"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/register"
+    },
+    {
+      "turn": 25,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 25,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2, h3"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Customer registration\"}]}"
+    },
+    {
+      "turn": 26,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Forgot your Password?"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password"
+    },
+    {
+      "turn": 26,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 26,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2, h3"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Forgot Password\"}]}"
+    },
+    {
+      "turn": 27,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/this-page-does-not-exist"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/this-page-does-not-exist"
+    },
+    {
+      "turn": 27,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 27,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h2, h3"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"404 Error\"},{\"text\":\"Page Not Found\"}]}"
+    },
+    {
+      "turn": 27,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/account"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/account"
+    },
+    {
+      "turn": 27,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 27,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Login\" [level=3]\n- textbox \"Your E-mail *\"\n- textbox \"Your password *\"\n- button \"\"\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: \"#/auth/register\"\n  - link \"Forgot your Password?\":\n    - /url: \"#/auth/forgot-password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 28,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/product/INVALID123"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/product/INVALID123"
+    },
+    {
+      "turn": 28,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 28,
+      "tool": "screenshot",
+      "input": {
+        "label": "product-invalid-withbugs"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_12_product-invalid-withbugs.png. The next finding you log will be ET-TS-07-14. URL: https://with-bugs.practicesoftwaretesting.com/#/product/INVALID123 [image]"
+    },
+    {
+      "turn": 28,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 500: GET https://api-with-bugs.practicesoftwaretesting.com/users/refresh\nconsole.error: Failed to load resource: the server responded with a status of 500 ()\nHTTP 404: GET https://api-with-bugs.practicesoftwaretesting.com/products/NaN\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nconsole.error: ERROR Di\nHTTP 500: GET https://api-with-bugs.practicesoftwaretesting.com/products/NaN/related\nconsole.error: Failed to load resource: the server responded with a status of 500 ()\nconsole.error: ERROR Di"
+    },
+    {
+      "turn": 29,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/product/7"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/product/7"
+    },
+    {
+      "turn": 29,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 29,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/product/7\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- figure \"Photo by Jozsef Hocza on Unsplash.\":\n  - img \"A generic square placeholder image with rounded corners in a figure.\"\n  - text: ECO Photo by\n  - link \"Jozsef Hocza\":\n    - /url: https://unsplash.com/@hocza\n  - text: \"on\"\n  - link \"Unsplash\":\n    - /url: https://unsplash.com/photos/D3nouOYbALc\n  - text: .\n- heading \"Hammer\" [level=1]\n- paragraph: \"Hammer Brand name 1 CO₂: A B C D E\"\n- text: $12.58\n- paragraph: A dependable standard claw hammer suitable for driving and removing nails in everyday construction, carpentry, and home improvement projects. The 350g carbon steel head is drop-forged and heat-treated for maximum hardness, then fitted to a traditional wooden handle that provides natural shock absorption with each strike. Well-balanced weight distribution between the head and handle ensures accurate strikes with minimal wrist effort, reducing fatigue during repetitive nailing tasks. The polished face resists rust and provides a smooth surface that drives nails cleanly without leaving marks on finish materials. A gently curved claw provides reliable nail extraction leverage without excessive force. This versatile hammer belongs in every toolbox, from professional carpentry workshops to home garages and apartment maintenance kits.\n- b"
+    },
+    {
+      "turn": 30,
+      "tool": "screenshot",
+      "input": {
+        "label": "product-detail-related-typo",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_13_product-detail-related-typo.png. The next finding you log will be ET-TS-07-14. URL: https://with-bugs.practicesoftwaretesting.com/#/product/7 [image]"
+    },
+    {
+      "turn": 31,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; baseline not checked side-by-side (reference notes: Add to cart reachable and usable)",
+        "area": "Product detail; https://with-bugs.practicesoftwaretesting.com/#/product/7",
+        "title": "\"Add to favourites\" button overlaps and hides most of the \"Add to cart\" button on product detail",
+        "expected": "General/baseline: \"Add to cart\" and \"Add to favourites\" are shown side by side, both fully visible and clickable.",
+        "actual": "The yellow \"Add to favourites\" button is drawn on top of the green \"Add to cart\" button; only \"Add t\" of the label is visible at 1280x720.",
+        "oracle": "general",
+        "oracle_ref": "general layout; reference baseline notes",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 (Hammer, $12.58)",
+          "Look at the buttons under the quantity field"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_13_product-detail-related-typo.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "once (screenshot)",
+        "notes": "Risk of clicking favourites instead of cart [INFERENCE]. Not clicked (favourites is forbidden by guardrail)."
+      },
+      "result": "ET-TS-07-14"
+    },
+    {
+      "turn": 31,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline (baseline heading \"Related products\")",
+        "area": "Product detail; https://with-bugs.practicesoftwaretesting.com/#/product/7 and /#/product/INVALID123",
+        "title": "Product detail heading typo \"Reltded products\"",
+        "expected": "Baseline heading \"Related products\".",
+        "actual": "Heading reads \"Reltded products\".",
+        "oracle": "baseline",
+        "oracle_ref": "baseline \"Related products\"",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/product/7",
+          "Read the heading above the related products"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_13_product-detail-related-typo.png",
+          "ET-TS-07-with-bugs-01_12_product-invalid-withbugs.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Trivial",
+        "reproduced": "yes x2",
+        "notes": "Invalid product ID behaviour (empty page, GET /products/NaN 404, /products/NaN/related 500) matches the reference finding ET-TS-07-03 on baseline → spec question, not logged again. Note the with-bugs app requests \"NaN\" instead of the typed ID."
+      },
+      "result": "ET-TS-07-15"
+    },
+    {
+      "turn": 32,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "+"
+        }
+      },
+      "result": "Pressed Enter. Focus: button#btn-increase-quantity \"increase-quantity\". URL: https://with-bugs.practicesoftwaretesting.com/#/product/7"
+    },
+    {
+      "turn": 32,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button#btn-add-to-cart \"Add to cart\". URL: https://with-bugs.practicesoftwaretesting.com/#/product/7"
+    },
+    {
+      "turn": 32,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter"
+      },
+      "result": "Pressed Enter. Focus: button#btn-add-to-cart \"Add to cart\". URL: https://with-bugs.practicesoftwaretesting.com/#/product/7"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "screenshot",
+      "input": {
+        "label": "keyboard-add-to-cart"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_14_keyboard-add-to-cart.png. The next finding you log will be ET-TS-07-16. URL: https://with-bugs.practicesoftwaretesting.com/#/product/7 [image]"
+    },
+    {
+      "turn": 33,
+      "tool": "console_errors",
+      "input": {},
+      "result": "None since the last call."
+    },
+    {
+      "turn": 33,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#lblCartCount, [data-test='cart-quantity'], #quantity-input"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"1\"}]}"
+    },
+    {
+      "turn": 34,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 34,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "+"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/product/7"
+    },
+    {
+      "turn": 34,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"value\":\"1\"}]}"
+    },
+    {
+      "turn": 35,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline (reference: Enter on + raised qty to 2)",
+        "area": "Product detail; https://with-bugs.practicesoftwaretesting.com/#/product/7",
+        "title": "Quantity \"+\" button does not increase the quantity (keyboard Enter or mouse click)",
+        "expected": "AC-3.2: \"Clicking the + button increases the quantity by 1.\"",
+        "actual": "Quantity field stays \"1\" after pressing Enter on \"+\" and after a mouse click on \"+\".",
+        "oracle": "AC",
+        "oracle_ref": "AC-3.2",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 (Hammer)",
+          "Focus \"+\" and press Enter; read quantity",
+          "Click \"+\" with the mouse; read quantity"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_14_keyboard-add-to-cart.png",
+          "No console errors"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2",
+        "notes": "Found while running the keyboard idea; product-detail charter should cover it in depth."
+      },
+      "result": "ET-TS-07-16"
+    },
+    {
+      "turn": 35,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline (reference: alert \"Product added to shopping cart.\")",
+        "area": "Product detail; https://with-bugs.practicesoftwaretesting.com/#/product/7",
+        "title": "Add to cart shows error toast \"Oeps, something went wrong.\" although the cart badge appears",
+        "expected": "AC-4.1: \"Clicking \"Add to cart\" shows \"Product added to shopping cart.\" and the cart badge increases by the added quantity.\"",
+        "actual": "After Tab to \"Add to cart\" and Enter, a red toast \"Oeps, something went wrong.\" appears top right; a cart icon with badge \"1\" appears in the menu. No console error or failed request recorded.",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.1",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 (Hammer, $12.58), empty cart",
+          "Focus \"+\", press Tab to reach \"Add to cart\", press Enter",
+          "Observe toast and cart badge"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_14_keyboard-add-to-cart.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "once",
+        "notes": "Contradictory feedback: error message but item seems added. Cart content checked next."
+      },
+      "result": "ET-TS-07-17"
+    },
+    {
+      "turn": 35,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/checkout"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 35,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 35,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/checkout\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  1\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Address 3\n  - listitem: Payment 4\n- table:\n  - rowgroup:\n    - row \"Item Quantity Price Total Total\":\n      - columnheader \"Item\"\n      - columnheader\n      - columnheader \"Quantity\"\n      - columnheader \"Price\"\n      - columnheader \"Total\"\n      - columnheader \"Total\"\n  - rowgroup:\n    - row \"Hammer $12.58 $00.00 \":\n      - cell \"Hammer\"\n      - cell\n      - cell:\n        - spinbutton: \"1\"\n      - cell \"$12.58\"\n      - cell \"$00.00\"\n      - cell \"\"\n  - rowgroup:\n    - row \"Total $12.58\":\n      - cell\n      - cell\n      - cell\n      - cell \"Total\":\n        - strong: Total\n      - cell \"$12.58\"\n      - cell\n- button \"Proceed to checkout\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This"
+    },
+    {
+      "turn": 36,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-line-total-zero"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_15_cart-line-total-zero.png. The next finding you log will be ET-TS-07-18. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout [image]"
+    },
+    {
+      "turn": 37,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline (reference: cart Hammer, 1, $12.58, total $12.58)",
+        "area": "Cart; https://with-bugs.practicesoftwaretesting.com/#/checkout",
+        "title": "Cart line total shows \"$00.00\" for Hammer ×1 at $12.58, while cart Total shows $12.58",
+        "expected": "AC-4.3: \"The line price is unit price × quantity, and the total is the sum of the line prices.\" → line total $12.58.",
+        "actual": "Line: Hammer, quantity 1, Price \"$12.58\", Total \"$00.00\". Footer Total \"$12.58\" (not the sum of line totals shown). Header row also has two \"Total\" columns (the last one is above the remove button).",
+        "oracle": "AC",
+        "oracle_ref": "AC-4.3",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 (Hammer)",
+          "Click \"Add to cart\" (quantity 1)",
+          "Click the cart icon (#/checkout)",
+          "Read the line Total and the cart Total"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_15_cart-line-total-zero.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Critical",
+        "reproduced": "once",
+        "notes": "Out of this charter's main scope (cart charter); found during keyboard add-to-cart idea. Related ET-TS-07-17."
+      },
+      "result": "ET-TS-07-18"
+    },
+    {
+      "turn": 37,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table .btn-danger"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 37,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 37,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/checkout\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  1\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Address 3\n  - listitem: Payment 4\n- table:\n  - rowgroup:\n    - row \"Item Quantity Price Total Total\":\n      - columnheader \"Item\"\n      - columnheader\n      - columnheader \"Quantity\"\n      - columnheader \"Price\"\n      - columnheader \"Total\"\n      - columnheader \"Total\"\n  - rowgroup:\n    - row \"Hammer $12.58 $00.00 \":\n      - cell \"Hammer\"\n      - cell\n      - cell:\n        - spinbutton: \"1\"\n      - cell \"$12.58\"\n      - cell \"$00.00\"\n      - cell \"\"\n  - rowgroup:\n    - row \"Total $12.58\":\n      - cell\n      - cell\n      - cell\n      - cell \"Total\":\n        - strong: Total\n      - cell \"$12.58\"\n      - cell\n- button \"Proceed to checkout\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This"
+    },
+    {
+      "turn": 38,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody a, table tbody button"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 38,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 38,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-after-remove"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_16_cart-after-remove.png. The next finding you log will be ET-TS-07-19. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout [image]"
+    },
+    {
+      "turn": 39,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}"
+    },
+    {
+      "turn": 39,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 39,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 39,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr, .cart-empty, p"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"text\":\"Hammer $12.58 $00.00\"},{\"text\":\"Not yet an account? Register your accountForgot your Password?\"},{\"text\":\"This is a DEMO application, used for software testing training purpose. | Banner photo by Barn Images on Unsplash.\"}]}"
+    },
+    {
+      "turn": 40,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/checkout\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n    - menuitem \"cart\":\n      - link \"cart\":\n        - /url: \"#/checkout\"\n        - text:  1\n- list:\n  - listitem: Cart 1\n  - listitem: Sign in 2\n  - listitem: Address 3\n  - listitem: Payment 4\n- table:\n  - rowgroup:\n    - row \"Item Quantity Price Total Total\":\n      - columnheader \"Item\"\n      - columnheader\n      - columnheader \"Quantity\"\n      - columnheader \"Price\"\n      - columnheader \"Total\"\n      - columnheader \"Total\"\n  - rowgroup:\n    - row \"Hammer $12.58 $00.00 \":\n      - cell \"Hammer\"\n      - cell\n      - cell:\n        - spinbutton: \"1\"\n      - cell \"$12.58\"\n      - cell \"$00.00\"\n      - cell \"\"\n  - rowgroup:\n    - row \"Total $12.58\":\n      - cell\n      - cell\n      - cell\n      - cell \"Total\":\n        - strong: Total\n      - cell \"$12.58\"\n      - cell\n- button \"Proceed to checkout\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This"
+    },
+    {
+      "turn": 41,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td:last-child *"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"\",\"class\":\"btn btn-danger\"},{\"text\":\"\",\"class\":\"fa fa-remove\"}]}"
+    },
+    {
+      "turn": 42,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr td:last-child .fa-remove"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 42,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 42,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr, app-cart p, .badge"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"1\"},{\"text\":\"Hammer $12.58 $00.00\"}]}"
+    },
+    {
+      "turn": 43,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline (reference: line removed → \"The cart is empty. Nothing to display.\")",
+        "area": "Cart; https://with-bugs.practicesoftwaretesting.com/#/checkout",
+        "title": "Cart remove (red X) button does nothing; item stays after click and reload; button has no accessible name",
+        "expected": "Baseline: clicking the remove button deletes the line and shows \"The cart is empty. Nothing to display.\"; badge disappears.",
+        "actual": "Clicking the red X (button.btn-danger, icon fa-remove) three times: line \"Hammer 1 $12.58 $00.00\" stays, badge stays \"1\", no message, no console error. After reload the item is still there. The button is exposed with an empty name.",
+        "oracle": "baseline",
+        "oracle_ref": "reference notes: remove → empty cart message",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 and click Add to cart",
+          "Open the cart (#/checkout)",
+          "Click the red X button on the Hammer line",
+          "Observe; reload and observe again"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_16_cart-after-remove.png",
+          "Console: only 401 users/me"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x3",
+        "notes": "Blocks the \"empty the cart at the end\" guardrail on this build; will try quantity 0 as alternative."
+      },
+      "result": "ET-TS-07-19"
+    },
+    {
+      "turn": 43,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "spinbutton"
+        },
+        "text": "0"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 43,
+      "tool": "press_key",
+      "input": {
+        "key": "Tab"
+      },
+      "result": "Pressed Tab. Focus: button \"Proceed to checkout\". URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 43,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 43,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr, app-cart p, .badge"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Hammer $12.58 $00.00\"}]}"
+    },
+    {
+      "turn": 44,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout"
+    },
+    {
+      "turn": 44,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 44,
+      "tool": "screenshot",
+      "input": {
+        "label": "cart-after-qty0-reload"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_17_cart-after-qty0-reload.png. The next finding you log will be ET-TS-07-20. URL: https://with-bugs.practicesoftwaretesting.com/#/checkout [image]"
+    },
+    {
+      "turn": 45,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; baseline not checked",
+        "area": "Cart; https://with-bugs.practicesoftwaretesting.com/#/checkout",
+        "title": "Cart accepts quantity 0: line stays with qty 0, badge disappears, Proceed to checkout still offered",
+        "expected": "General: quantity 0 is rejected or removes the line; cart then shows the empty-cart message.",
+        "actual": "After typing 0 and Tab, then reload: line \"Hammer\" quantity \"0\", Price \"$12.58\", Total \"$00.00\", cart Total \"$0.00\", cart badge gone from menu, \"Proceed to checkout\" button still shown.",
+        "oracle": "general",
+        "oracle_ref": "",
+        "steps": [
+          "Add Hammer (#/product/7) to cart",
+          "Open #/checkout",
+          "Type 0 in the Quantity field and press Tab",
+          "Reload"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_17_cart-after-qty0-reload.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "once",
+        "notes": "Done as workaround to empty the cart because remove fails (ET-TS-07-19). Cart charter should verify on baseline."
+      },
+      "result": "ET-TS-07-20"
+    },
+    {
+      "turn": 45,
+      "tool": "set_viewport",
+      "input": {
+        "size": "mobile"
+      },
+      "result": "Viewport is now 390x844."
+    },
+    {
+      "turn": 45,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/"
+    },
+    {
+      "turn": 45,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 45,
+      "tool": "screenshot",
+      "input": {
+        "label": "mobile-home-withbugs"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_18_mobile-home-withbugs.png. The next finding you log will be ET-TS-07-21. URL: https://with-bugs.practicesoftwaretesting.com/#/ [image]"
+    },
+    {
+      "turn": 46,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "button.navbar-toggler"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/"
+    },
+    {
+      "turn": 46,
+      "tool": "wait",
+      "input": {
+        "ms": 800
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 46,
+      "tool": "screenshot",
+      "input": {
+        "label": "mobile-menu-open"
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_19_mobile-menu-open.png. The next finding you log will be ET-TS-07-21. URL: https://with-bugs.practicesoftwaretesting.com/#/ [image]"
+    },
+    {
+      "turn": 47,
+      "tool": "set_viewport",
+      "input": {
+        "size": "desktop"
+      },
+      "result": "Viewport is now 1280x720."
+    },
+    {
+      "turn": 47,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/"
+    },
+    {
+      "turn": 47,
+      "tool": "wait",
+      "input": {
+        "ms": 2500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 47,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h5.card-title"
+        },
+        "attribute": "style"
+      },
+      "result": "{\"count\":9,\"items\":[{\"text\":\"Combination Pliers\",\"style\":null},{\"text\":\"Pliers\",\"style\":null},{\"text\":\"Bolt Cutters\",\"style\":null},{\"text\":\"Long Nose Pliers\",\"style\":null},{\"text\":\"Slip Joint Pliers\",\"style\":null},{\"text\":\"Claw Hammer with Shock Reduction Grip\",\"style\":null},{\"text\":\"Hammer\",\"style\":null},{\"text\":\"Claw Hammer\",\"style\":null},{\"text\":\"Thor Hammer\",\"style\":null}]}"
+    },
+    {
+      "turn": 48,
+      "tool": "screenshot",
+      "input": {
+        "label": "home-products-withbugs",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-07-with-bugs-01_20_home-products-withbugs.png. The next finding you log will be ET-TS-07-21. URL: https://with-bugs.practicesoftwaretesting.com/#/ [image]"
+    },
+    {
+      "turn": 49,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs; not on baseline (baseline: images shown, names left-aligned)",
+        "area": "Home product list; https://with-bugs.practicesoftwaretesting.com/#/",
+        "title": "Home list layout: \"Slip Joint Pliers\" card has no image, some product names right-aligned, Search heading icon broken",
+        "expected": "Baseline: every card shows a product image; names left-aligned consistently; Search heading icon displayed.",
+        "actual": "\"Slip Joint Pliers\" ($9.17) card image area is blank (no img element in a11y tree). \"Pliers\" and \"Claw Hammer with Shock Reduction Grip\" names are right-aligned while others are left-aligned (also on 390px mobile for \"Combination Pliers\"). The icon in front of \"Search\" shows a broken-image icon.",
+        "oracle": "baseline",
+        "oracle_ref": "baseline Home cards",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/ at 1280x720",
+          "Look at the 9 product cards and the Search heading"
+        ],
+        "evidence": [
+          "ET-TS-07-with-bugs-01_20_home-products-withbugs.png",
+          "ET-TS-07-with-bugs-01_18_mobile-home-withbugs.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes x2 (desktop, mobile)",
+        "notes": "Baseline Home not screenshotted side by side this session; baseline Hand Tools screenshot shows left-aligned names and pliers images."
+      },
+      "result": "ET-TS-07-21"
+    },
+    {
+      "turn": 50,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "With-bugs build, 1280x720 unless noted. Title on every page: 'Practice Software Testing - Toolshop - v5.0 with bugs' (no page-specific titles; baseline has e.g. 'Contact Us - …', 'Rentals Overview - …').",
+          "Home menu: Home (href #/contact!) · Categories · Contakt · Sign in; no EN language button; sort heading 'Sorth'; search button 'Serch'; logo src 'broken.png' (404). → ET-TS-07-05, -06, -09, -10.",
+          "Contact: Subject options include 'Error 101: Subject not found' and 'Error 202: Translation error'; placeholder 'Massage'; hint 'txt, pdf or jpg … smaller than 500KB'; Attachment label serif; narrow Send. → ET-TS-07-07, -08. Not submitted.",
+          "Categories dropdown: Hand Tools, Power Tools, UNDEFINED (#/category/undefined, empty page), Chainsaws (#/chainsaws → '404 Error / Page Not Found'), Rentals. Other and Special Tools missing. → ET-TS-07-11.",
+          "Hand Tools: 2 pages, order differs from baseline (pliers on page 2) – not a finding. Power Tools: no products, no message → ET-TS-07-12.",
+          "Rentals: 3 cards, alt '...', centred headings, generic title → ET-TS-07-13.",
+          "Sign in / Register / Forgot links OK. /#/account redirects to login. Unknown route shows proper '404 Error Page Not Found' (better than baseline).",
+          "/#/product/INVALID123: only 'Reltded products'; API GET /products/NaN 404, /products/NaN/related 500 (same as baseline ET-TS-07-03, spec question). Typo 'Reltded products' → ET-TS-07-15.",
+          "Product 7 (Hammer $12.58): Add to favourites overlaps Add to cart → ET-TS-07-14; + does nothing → ET-TS-07-16; Add to cart (keyboard) shows 'Oeps, something went wrong.' but badge 1 → ET-TS-07-17.",
+          "Cart: line Total '$00.00' vs Total $12.58 → ET-TS-07-18 (Critical); remove X does nothing (x3, also after reload) → ET-TS-07-19; qty 0 accepted, line remains, total $0.00, badge gone → ET-TS-07-20.",
+          "Mobile 390x844: hamburger opens with Home, Categories, Contakt, Sign in – works. Home cards: Slip Joint Pliers no image, some names right-aligned, Search icon broken → ET-TS-07-21.",
+          "Console: 401 users/me (expected), 404 broken.png, 500 users/refresh once, cdn-cgi aborted (noise)."
+        ],
+        "looked_solid": [
+          "Sign in, Register, Forgot password links and headings",
+          "Protected route /#/account redirects to login when logged out",
+          "Unknown route shows a 404 page (with-bugs better than baseline)",
+          "Mobile hamburger menu opens and lists items",
+          "Keyboard Tab from + to Add to cart with visible focus ring",
+          "Hand Tools category content (only order differs)"
+        ],
+        "not_explored": [
+          "Language switch – not present on with-bugs (logged ET-TS-07-10), so translations not testable",
+          "Privacy page (/#/privacy) direct route – time",
+          "Back/forward and pagination state on with-bugs – time",
+          "Keyboard-only search (Enter in search box) – time",
+          "Mobile: Categories submenu navigation and menu collapse after navigation – time",
+          "Paired baseline screenshots for Home and product detail – time"
+        ],
+        "stopped_before": [
+          "Clicking 'Add to favourites' (guardrail: no favourites)",
+          "Submitting the Contact form",
+          "Emptying the cart fully: the remove button does not work on with-bugs; quantity was set to 0 instead (badge gone, line with qty 0 remains in the browser cart)"
+        ],
+        "next_sessions": [
+          "Cart charter on with-bugs: line totals, remove, quantity 0/negative, compared with baseline (ET-TS-07-18/19/20)",
+          "Product detail charter: + / - quantity, Add to cart message (ET-TS-07-16/17)",
+          "Category/filter charter: Power Tools empty, UNDEFINED category, missing Other/Special Tools",
+          "Navigation follow-up: back/forward, pagination, privacy route, keyboard search on with-bugs"
+        ],
+        "confidence": "Medium"
+      },
+      "result": "ended"
+    }
+  ]
+}

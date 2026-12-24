@@ -1209,6 +1209,2710 @@
       "run": 1,
       "startedAt": "2026-12-09T09:51:39.935Z",
       "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-TS-06-normal-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [
+        {
+          "id": "ET-TS-06-01",
+          "seq": 1,
+          "turn": 17,
+          "variant": "normal build (baseline); with-bugs not checked",
+          "area": "Contact form, https://practicesoftwaretesting.com/contact",
+          "title": "Whitespace-only First name, Last name and Message (60 spaces) pass client-side required/min-length validation",
+          "expected": "AC-6.1: First name, Last name, Email, Subject and Message are all required. General expectation: a value made only of spaces counts as empty. The Email field already does this: 3 spaces gives \"Email is required\".",
+          "actual": "With First name \"   \", Last name \"   \" and Message of 60 spaces, clicking Send shows no error for these fields. Only \"Email is required\" (Email had 3 spaces) and \"Subject is required\" appear. The textarea gets class \"ng-valid\". Message min-length \"Message must be minimal 50 characters\" counts spaces, so 60 spaces is accepted.",
+          "oracle": "general",
+          "oracle_ref": "AC-6.1 (required fields); self-consistency with the Email field's trimming",
+          "steps": [
+            "Fresh browser, logged out, open https://practicesoftwaretesting.com/contact",
+            "First name: type 3 spaces",
+            "Last name: type 3 spaces",
+            "Email address: type 3 spaces",
+            "Leave Subject at 'Select a subject *'",
+            "Message: type 60 spaces, press Tab",
+            "Click Send",
+            "Read the error messages under the fields"
+          ],
+          "evidence": [
+            "ET-TS-06-normal-01_02_contact-spaces-message-valid-baseline.png",
+            "ET-TS-06-normal-01_03_contact-spaces-names-valid-baseline.png",
+            "Console: only the expected 401 GET https://api.practicesoftwaretesting.com/users/me (logged out)"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "yes x2 (message with spaces checked on blur and on Send)",
+          "notes": "Baseline behaviour, so it is recorded as a spec question, not a variant defect. Server-side validation was not checked because that would mean submitting a full form (stopped before). Reference for the with-bugs session: whitespace names and message are accepted on the client in the normal build."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "Baseline session, normal build, logged out, https://practicesoftwaretesting.com/contact. Title 'Contact Us - Practice Software Testing - Toolshop - v5.0'.",
+          "Fields: First name (placeholder 'Your first name *'), Last name ('Your last name *'), Email address ('Your email *'), Subject select, 'Message *' textarea, Attachment (accept='.txt'; help text 'Only files with the txt extension are allowed, and files must be 0kb.'), Send button. All labels linked via for= (first_name, last_name, email, subject, message, attachment). Only the Message label has '*'; the others carry '*' in the placeholder.",
+          "Subject options (value): 'Select a subject *' (disabled, '', default), Customer service (customer-service), Webmaster (webmaster), Return (return), Payments (payments), Warranty (warranty), Status of my order (status-of-order).",
+          "Empty Send gives these exact messages (data-test): 'First name is required' (first-name-error), 'Last name is required' (last-name-error), 'Email is required' (email-error), 'Subject is required' (subject-error), 'Message is required' (message-error). Same at mobile 390x844. Matches AC-6.1.",
+          "After a failed submit, fixing a field clears only that field's message. Text inputs update live. Message updates on blur or Send (updateOn blur).",
+          "Email: 'qa' -> 'Email format is invalid'; '@example.com' -> invalid; 'qa @example.com' -> invalid; 'qa@example' -> accepted (no TLD); 'qa+test@example.com' accepted; ' QA@EXAMPLE.COM ' accepted; 3 spaces -> 'Email is required'.",
+          "Message: 'Hi' -> 'Message must be minimal 50 characters'; 49 chars -> same error; 50 chars -> valid (boundary is 50); 60 spaces -> valid (ET-TS-06-01).",
+          "First/Last name made of 3 spaces -> accepted (ET-TS-06-01). No maxlength on any field; a ~240-char name with HTML/special/unicode characters was accepted, no display problems.",
+          "Enter in the Email field submits the form (validation runs).",
+          "Console: only 401 GET https://api.practicesoftwaretesting.com/users/me (expected when logged out) and an aborted cdn-cgi/rum beacon."
+        ],
+        "looked_solid": [
+          "AC-6.1 required messages for all 5 fields, exact wording",
+          "Messages clear per field when fixed",
+          "Email format validation for common invalid forms",
+          "Message min length 50 boundary (49 rejected, 50 accepted)",
+          "Subject default disabled placeholder; selecting an option clears the subject error",
+          "Mobile layout empty-submit messages",
+          "Keyboard Enter submit"
+        ],
+        "not_explored": [
+          "Attachment upload with a non-.txt or non-0kb file (guardrail: no real file uploads; the tool has no file picker)",
+          "Server-side validation responses (would need a fully valid form)",
+          "Logged-in prefill (shared account blocked in this charter)"
+        ],
+        "stopped_before": [
+          "Clicking Send with all fields valid (would send a message). Subject or Message was kept invalid on every Send click."
+        ],
+        "next_sessions": [
+          "ET-TS-06 on the with-bugs build: compare the exact message texts, the 50-char boundary, email checks and whitespace handling against these reference values",
+          "Contact form server-side validation, only if a safe non-sending way exists"
+        ],
+        "confidence": "High"
+      },
+      "blockedActions": [],
+      "screenshots": [
+        "ET-TS-06-normal-01_01_contact-empty-submit-baseline.png",
+        "ET-TS-06-normal-01_02_contact-spaces-message-valid-baseline.png",
+        "ET-TS-06-normal-01_03_contact-spaces-names-valid-baseline.png",
+        "ET-TS-06-normal-01_04_contact-empty-submit-mobile-baseline.png"
+      ],
+      "model": "claude-opus-5-5",
+      "driver": "claude -p",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 25,
+        "maxTurns": 50,
+        "maxWallMin": 25,
+        "maxUsd": 3
+      },
+      "turns": 24,
+      "toolCalls": 74,
+      "durationMs": 117523,
+      "tokens": {
+        "input": 48,
+        "output": 10582,
+        "cacheRead": 474882,
+        "cacheWrite": 31263
+      },
+      "estimatedCostUsd": 0.4631,
+      "peakContextTokens": 31265,
+      "charter": "ET-TS-06",
+      "mission": "Explore the **contact form** with empty, invalid and unusual inputs to discover missing or wrong validation",
+      "priority": "P3",
+      "variant": "normal",
+      "baseline": "normal",
+      "referenceSession": null,
+      "run": 1,
+      "startedAt": "2026-12-24T07:25:27.298Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-TS-06-with-bugs-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [
+        {
+          "id": "ET-TS-06-02",
+          "seq": 1,
+          "turn": 8,
+          "variant": "with-bugs build; not on baseline",
+          "area": "Contact form, Subject dropdown - https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "title": "Subject dropdown has extra \"Error 101: Subject not found\" and \"Error 202: Translation error\" options",
+          "expected": "Baseline options: \"Select a subject *\" (disabled default), Customer service, Webmaster, Return, Payments, Warranty, Status of my order.",
+          "actual": "The with-bugs options are: \"Select a subject\" (disabled, with no '*'), Customer service, Webmaster, Return, \"Error 101: Subject not found\" (value not-found), Payments, Warranty, Status of my order, \"Error 202: Translation error\" (value \"\").",
+          "oracle": "baseline",
+          "oracle_ref": "Baseline subject list (normal build /contact)",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/contact (logged out)",
+            "Open the Subject dropdown and read the options"
+          ],
+          "evidence": [
+            "ET-TS-06-with-bugs-01_01_contact-initial-withbugs.png",
+            "ET-TS-06-with-bugs-01_02_contact-initial-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x1 (read DOM option list)",
+          "notes": "Selection behaviour of these options is checked separately."
+        },
+        {
+          "id": "ET-TS-06-03",
+          "seq": 2,
+          "turn": 9,
+          "variant": "with-bugs build; not on baseline",
+          "area": "Contact form, Message and Attachment fields - https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "title": "Contact form text differs from baseline: the Message placeholder reads \"Massage\", the label has no '*', and the attachment help text is different",
+          "expected": "Baseline: label \"Message *\", no placeholder on the message field, help text \"Only files with the txt extension are allowed, and files must be 0kb.\", attachment input accept=\".txt\"",
+          "actual": "With-bugs: label \"Message\" (no '*'), placeholder \"Massage\", help text \"Only files with the txt, pdf or jpg extension are allowed, and files must be smaller than 500KB.\", attachment input has no accept attribute",
+          "oracle": "baseline",
+          "oracle_ref": "Baseline /contact label and help text",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+            "Read the Message label and placeholder, and the text under Attachment"
+          ],
+          "evidence": [
+            "ET-TS-06-with-bugs-01_01_contact-initial-withbugs.png",
+            "ET-TS-06-with-bugs-01_02_contact-initial-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x1",
+          "notes": "The attachment rule differs (types and size) and the file picker has no type filter. I did not upload a file because of the guardrail. [INFERENCE] The server may still enforce .txt/0kb."
+        },
+        {
+          "id": "ET-TS-06-04",
+          "seq": 3,
+          "turn": 13,
+          "variant": "with-bugs build; not on baseline",
+          "area": "Top menu (every page), e.g. https://with-bugs.practicesoftwaretesting.com/#/ and /#/contact",
+          "title": "Top menu: \"Home\" links to the contact page (#/contact), and the Contact item is misspelled \"Contakt\"",
+          "expected": "AC-1.2: \"The top menu reads Home · Categories · Contact · Sign in\". On the baseline, Home links to \"/\" and Contact to \"/contact\".",
+          "actual": "The menu reads \"Home · Categories · Contakt · Sign in\". The Home link href is \"#/contact\". Clicking Home on /#/contact leaves the user on https://with-bugs.practicesoftwaretesting.com/#/contact.",
+          "oracle": "AC",
+          "oracle_ref": "AC-1.2; baseline nav hrefs",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+            "Read the top menu labels",
+            "Click \"Home\" and check the URL"
+          ],
+          "evidence": [
+            "ET-TS-06-with-bugs-01_03_menu-home-contakt-withbugs.png",
+            "ET-TS-06-with-bugs-01_01_contact-initial-withbugs.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x2 (on the home and contact pages)",
+          "notes": "Outside the contact-form scope (US-TS-1), but seen on the contact page. Logged so it is not lost. The logo link still goes to \"/\"."
+        },
+        {
+          "id": "ET-TS-06-05",
+          "seq": 4,
+          "turn": 18,
+          "variant": "with-bugs build; not on baseline",
+          "area": "Contact form, Email field - https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "title": "Email format validation is missing: \"qa\" and \"qa @example\" are accepted",
+          "expected": "On the baseline, Email \"qa\" + Send shows \"Email format is invalid\" (the reference also lists \"@example.com\" and \"qa @example.com\" as invalid).",
+          "actual": "With-bugs: Email \"qa\" + Send shows no email error. Then Email \"qa @example\" + Send also shows no error. The #email input has class \"form-control ng-touched ng-dirty ng-valid\". Other field errors stay. Also, after typing \"qa\" and before pressing Send again, the old message \"Email is required\" was still shown.",
+          "oracle": "baseline",
+          "oracle_ref": "Baseline: 'qa' -> \"Email format is invalid\"",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/contact (logged out)",
+            "Click Send with all fields empty",
+            "Type First name \"Test\"",
+            "Type Email address \"qa\"",
+            "Click Send and read the messages under Email",
+            "Replace Email with \"qa @example\", click Send"
+          ],
+          "evidence": [
+            "ET-TS-06-with-bugs-01_04_email-invalid-accepted-withbugs.png",
+            "ET-TS-06-with-bugs-01_05_email-invalid-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x2 (two different invalid values)",
+          "notes": "Validation missing → Major per §6.3."
+        },
+        {
+          "id": "ET-TS-06-06",
+          "seq": 5,
+          "turn": 26,
+          "variant": "with-bugs build; not on baseline (same tool step on the baseline clears the error)",
+          "area": "Contact form, Subject dropdown - https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "title": "Choosing a subject from the dropdown does not register: \"Subject is required\" stays and the control stays ng-pristine/ng-invalid",
+          "expected": "Baseline: after an empty Send, choosing \"Customer service\" and clicking Send removes the subject error. The select becomes \"ng-dirty ng-valid\" (reference: \"selecting an option clears the subject error\").",
+          "actual": "With-bugs: after choosing \"Payments\" (and, in other runs, \"Customer service\", \"Error 101: Subject not found\" and \"Error 202: Translation error\") and clicking Send, the select shows value \"payments\" but the class is \"form-select ng-untouched ng-pristine ng-invalid is-invalid\", and \"Subject is required\" is still shown. Exception: changing the option with the keyboard (ArrowDown on the focused select) made it \"ng-touched ng-dirty ng-valid\".",
+          "oracle": "baseline",
+          "oracle_ref": "Baseline: select Customer service -> subject error cleared, ng-valid",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/contact (logged out)",
+            "Click Send with all fields empty",
+            "In Subject, choose \"Payments\" from the dropdown",
+            "Click Send",
+            "Read the message under Subject"
+          ],
+          "evidence": [
+            "ET-TS-06-with-bugs-01_07_subject-selected-still-required-withbugs.png",
+            "ET-TS-06-with-bugs-01_06_subject-selected-baseline.png",
+            "Console: only 401 GET /users/me (logged out) and 404 GET https://with-bugs.practicesoftwaretesting.com/broken.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x3 on with-bugs (Customer service, Payments, Error options). The same step on the baseline works.",
+          "notes": "Selection was done with the tool's select_option (it fires change events). The baseline reacted to the same action. A keyboard change worked on with-bugs. A human QA should confirm with a real mouse pick. [INFERENCE] The with-bugs form may bind subject changes to an event other than 'change'. The screenshot taken after the ArrowDown run shows the valid state; the failing state was read from the DOM. Retake the screenshot if needed."
+        },
+        {
+          "id": "ET-TS-06-07",
+          "seq": 6,
+          "turn": 30,
+          "variant": "with-bugs build; not on baseline",
+          "area": "Header logo (seen on https://with-bugs.practicesoftwaretesting.com/#/contact)",
+          "title": "The header has a broken image (src \"broken.png\", 404, no alt text)",
+          "expected": "Baseline /contact has no <img> element in the page (the logo renders without one) and no 404 requests.",
+          "actual": "With-bugs /#/contact has one <img src=\"broken.png\"> with no alt text, inside the \"Practice Software Testing - Toolshop\" logo link. Console: \"HTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\".",
+          "oracle": "baseline",
+          "oracle_ref": "Baseline contact page: 0 img elements, no 404",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+            "Check console/network: 404 for /broken.png",
+            "Inspect the img in the header logo link: src=\"broken.png\", no alt"
+          ],
+          "evidence": [
+            "ET-TS-06-with-bugs-01_01_contact-initial-withbugs.png",
+            "Console: HTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes (404 seen on several page loads)",
+          "notes": "Outside the form scope; seen in the console. [INFERENCE] The img is in the logo link, per the snapshot structure."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "With-bugs /#/contact, logged out. Title 'Practice Software Testing - Toolshop - v5.0 with bugs'. Labels are linked with for= like the baseline. The Message label has no '*' and its placeholder is 'Massage'. Attachment help text: 'Only files with the txt, pdf or jpg extension are allowed, and files must be smaller than 500KB.' The attachment input has no accept attribute.",
+          "Subject options: 'Select a subject' (disabled), Customer service, Webmaster, Return, 'Error 101: Subject not found' (not-found), Payments, Warranty, Status of my order, 'Error 202: Translation error' (value '') -> ET-TS-06-02.",
+          "Text differences on Message and Attachment -> ET-TS-06-03. Top menu 'Contakt', and Home href '#/contact' -> ET-TS-06-04.",
+          "Empty Send: the 5 exact AC-6.1 messages (first-name/last-name/email/subject/message-error). AC-6.1 passes at desktop and mobile 390x844 (after a reload).",
+          "Fixing First name clears only its error. Email 'qa' and 'qa @example' are accepted as ng-valid (the baseline says 'Email format is invalid' for 'qa') -> ET-TS-06-05. The old 'Email is required' message stayed after typing, until the next Send.",
+          "Message: 'Hi' -> 'Message must be minimal 50 characters'; 49 chars rejected; 50 accepted. Same as the baseline.",
+          "Subject: choosing an option with select_option leaves the control ng-pristine/ng-invalid and 'Subject is required' stays (x3). The same step on the baseline clears the error. A keyboard ArrowDown change works -> ET-TS-06-06 (needs a human mouse check).",
+          "First name of 3 spaces accepted (same as baseline ET-TS-06-01, so no new finding). Email of 3 spaces -> 'Email is required'. A long last name with HTML-like/unicode characters is accepted.",
+          "Console: 401 /users/me (expected, logged out), aborted cdn-cgi/rum, 404 GET /broken.png from the header img with no alt -> ET-TS-06-07.",
+          "A mobile run once showed only 2 errors because of leftover form state after a same-hash navigation. After a reload, all 5 appeared. Not a finding."
+        ],
+        "looked_solid": [
+          "AC-6.1 required messages, exact wording, desktop and mobile",
+          "Error clears per field when that text field is fixed",
+          "Message min-length boundary 49/50 matches baseline",
+          "Whitespace-only email treated as required",
+          "Long/special-character name input accepted without display breakage"
+        ],
+        "not_explored": [
+          "Attachment upload behaviour (no real files allowed by guardrail; only text and attribute checked)",
+          "Logged-in prefill (no login in this charter)",
+          "Enter-key submit and Message updateOn-blur timing on with-bugs",
+          "Email variants '@example.com', 'qa@example', and leading/trailing spaces on with-bugs"
+        ],
+        "stopped_before": [
+          "Submitting the form with all fields valid (would send a message). Last name or another field was always kept empty or invalid.",
+          "Uploading any file to the Attachment field"
+        ],
+        "next_sessions": [
+          "Human check of ET-TS-06-06 with a real mouse pick in the Subject dropdown (with-bugs)",
+          "Navigation/menu session (US-TS-1) on with-bugs: Home link and 'Contakt' label, other header items",
+          "Attachment validation with a 0-byte .txt test file if the guardrails are relaxed for a local dummy file"
+        ],
+        "confidence": "Medium"
+      },
+      "blockedActions": [],
+      "screenshots": [
+        "ET-TS-06-with-bugs-01_01_contact-initial-withbugs.png",
+        "ET-TS-06-with-bugs-01_02_contact-initial-baseline.png",
+        "ET-TS-06-with-bugs-01_03_menu-home-contakt-withbugs.png",
+        "ET-TS-06-with-bugs-01_04_email-invalid-accepted-withbugs.png",
+        "ET-TS-06-with-bugs-01_05_email-invalid-baseline.png",
+        "ET-TS-06-with-bugs-01_06_subject-selected-baseline.png",
+        "ET-TS-06-with-bugs-01_07_subject-selected-still-required-withbugs.png",
+        "ET-TS-06-with-bugs-01_08_subject-payments-still-required-withbugs.png",
+        "ET-TS-06-with-bugs-01_09_empty-send-mobile-withbugs.png"
+      ],
+      "model": "claude-opus-5-5",
+      "driver": "claude -p",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 25,
+        "maxTurns": 50,
+        "maxWallMin": 25,
+        "maxUsd": 3
+      },
+      "turns": 34,
+      "toolCalls": 102,
+      "durationMs": 167672,
+      "tokens": {
+        "input": 68,
+        "output": 17178,
+        "cacheRead": 882970,
+        "cacheWrite": 34905
+      },
+      "estimatedCostUsd": 0.695,
+      "peakContextTokens": 44887,
+      "charter": "ET-TS-06",
+      "mission": "Explore the **contact form** with empty, invalid and unusual inputs to discover missing or wrong validation",
+      "priority": "P3",
+      "variant": "with-bugs",
+      "baseline": "normal",
+      "referenceSession": "ET-TS-06-normal-01",
+      "run": 1,
+      "startedAt": "2026-12-24T07:27:41.984Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-TS-03-normal-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [
+        {
+          "id": "ET-TS-03-01",
+          "seq": 1,
+          "turn": 14,
+          "variant": "normal build (baseline). With-bugs build not checked yet",
+          "area": "Home product list, pagination, https://practicesoftwaretesting.com/",
+          "title": "Changing sort while on page 5 shows sorted page 1 products, but the pager still marks page 5 as active and \"»\" as disabled",
+          "expected": "The pager should show the page whose products are listed. After a sort change the list resets to the first page, so page 1 should be active and \"»\" enabled.",
+          "actual": "After Name (A - Z) the list showed \"Adjustable Wrench, Angled Spanner, Belt Sander, …\", which is sorted page 1 (page 2 of the same sort starts with \"Combination Pliers\"). The pager still had page 5 as \"page-item active\" and \"»\" as \"page-item disabled\". Same with Name (Z - A): the list showed \"Wood Saw, Wood Carving Chisels, Washers, …\" (the first products) while page 5 stayed active. Clicking \"2\" fixes the pager.",
+          "oracle": "self-consistency",
+          "oracle_ref": "",
+          "steps": [
+            "Open https://practicesoftwaretesting.com/ (logged out) and wait for the product list",
+            "Click pagination button \"5\"",
+            "In the Sort dropdown select \"Name (A - Z)\"",
+            "Check the first product name (\"Adjustable Wrench\") and the active page in the pager (5); \"»\" is disabled"
+          ],
+          "evidence": [
+            "ET-TS-03-normal-01_01_sort-az-after-page5-pagination.png",
+            "ET-TS-03-normal-01_02_sort-za-from-page5-pager-stale.png",
+            "Console: HTTP 401 GET https://api.practicesoftwaretesting.com/users/me (logged-out session check, unrelated)"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x2 (A-Z and Z-A)",
+          "notes": "Found on the baseline itself, so later variant sessions should expect this behaviour on normal too. The user cannot reach \"next page\" with \"»\" until they click a page number."
+        },
+        {
+          "id": "ET-TS-03-02",
+          "seq": 2,
+          "turn": 32,
+          "variant": "normal build (baseline). With-bugs build not checked yet",
+          "area": "Home search, https://practicesoftwaretesting.com/",
+          "title": "Search \"hammer\" leaves out \"Sledgehammer\", but the shorter \"ham\" finds it",
+          "expected": "AC-2.1: the search lists products with the keyword in the name. \"Sledgehammer\" contains \"hammer\", so it should be in the \"hammer\" results, as it is for \"ham\". Results for a longer keyword should be a subset of the results for its prefix, not miss a match.",
+          "actual": "\"Searched for: hammer\" / \"6 products found for 'hammer'\": Claw Hammer with Shock Reduction Grip, Hammer, Claw Hammer, Thor Hammer, Claw Hammer with Fiberglass Handle, Court Hammer (no Sledgehammer). \"Searched for: ham\" / \"7 products found for 'ham'\": the same 6 plus \"Sledgehammer\". \"ledge\" finds 0 products, so matching inside a word is not consistent either.",
+          "oracle": "AC",
+          "oracle_ref": "AC-2.1",
+          "steps": [
+            "Open https://practicesoftwaretesting.com/ (logged out)",
+            "Type \"ham\" in the Search field and click Search: 7 products, including \"Sledgehammer\"",
+            "Clear the field, type \"hammer\" and click Search (or press Enter): 6 products, no \"Sledgehammer\""
+          ],
+          "evidence": [
+            "ET-TS-03-normal-01_03_search-ham-7-results.png",
+            "ET-TS-03-normal-01_04_search-hammer-6-results-no-sledgehammer.png"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "yes x2 (Search button and Enter)",
+          "notes": "This is the baseline. The as-is search does not fully match the AC-2.1 wording (\"keyword in the name\"), so I propose it as a spec question. [INFERENCE] The backend probably uses a full-text or word-based match (e.g. stemming or a minimum token length), not a plain substring match. Later sessions on the with-bugs build should expect the same 6 and 7 results as reference."
+        },
+        {
+          "id": "ET-TS-03-03",
+          "seq": 3,
+          "turn": 38,
+          "variant": "normal build (baseline). With-bugs build not checked yet",
+          "area": "Home search, https://practicesoftwaretesting.com/",
+          "title": "A search term shorter than 3 characters is silently ignored, and the old \"Searched for:\" results stay on screen",
+          "expected": "General expectation (§8 Messages): if the search needs a minimum length, the user should see a message. At least, the page should not keep claiming \"Searched for: hammer\" while the field holds a different term.",
+          "actual": "After searching \"hammer\", entering \"ab\" (or \"%\") and clicking Search or pressing Enter does nothing. The page still shows \"Searched for: hammer\" / \"6 products found for 'hammer'\" with the hammer results. The input gets the class \"form-control ng-invalid ng-dirty ng-touched\", but no validation message is shown. \"%%%\" (3 characters) runs a search normally and shows \"0 products found for '%%%'\".",
+          "oracle": "general",
+          "oracle_ref": "",
+          "steps": [
+            "Open https://practicesoftwaretesting.com/ (logged out)",
+            "Type \"hammer\" in Search and click Search: \"Searched for: hammer\", 6 products",
+            "Clear the field, type \"ab\" and click Search",
+            "Nothing changes. The caption still reads \"Searched for: hammer\" and no message explains why"
+          ],
+          "evidence": [
+            "ET-TS-03-normal-01_05_search-ab-ignored-stale-caption.png",
+            "No new console errors besides the usual 401 GET /users/me"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "yes x2 (\"%\" and \"ab\")",
+          "notes": "Baseline behaviour. Reference for variant sessions: inputs of 1–2 characters are ignored, and inputs of 3 or more characters run a search. [INFERENCE] There is a minlength-3 validator in the Angular form with no message shown."
+        },
+        {
+          "id": "ET-TS-03-04",
+          "seq": 4,
+          "turn": 43,
+          "variant": "normal build (baseline). With-bugs build not checked yet",
+          "area": "Home search + sort, https://practicesoftwaretesting.com/",
+          "title": "A new search ignores the selected sort: the dropdown still shows the sort, but the results come back unsorted",
+          "expected": "Self-consistency / AC-2.2: while \"Price (Low - High)\" or \"Price (High - Low)\" is shown as selected, the listed results should be in that order. Search-then-sort does sort the results, so sort-then-search should too.",
+          "actual": "Sort \"Price (High - Low)\" (value price,desc), then search \"hammer\": prices $13.41, $12.58, $11.48, $11.14, $20.14, $18.63 (default order). Sort \"Price (Low - High)\" (price,asc), then search \"pliers\": $14.15, $12.01, $14.24, $9.17. The dropdown keeps showing the selected sort in both cases.",
+          "oracle": "self-consistency",
+          "oracle_ref": "AC-2.2",
+          "steps": [
+            "Open https://practicesoftwaretesting.com/ (logged out)",
+            "In Sort select \"Price (High - Low)\"",
+            "Type \"hammer\" in Search and click Search",
+            "Read the prices: $13.41, $12.58, $11.48, $11.14, $20.14, $18.63 (not descending), while Sort still shows Price (High - Low)"
+          ],
+          "evidence": [
+            "ET-TS-03-normal-01_06_sort-high-low-then-search-hammer-unsorte.png",
+            "ET-TS-03-normal-01_07_search-hammer-then-sort-low-high-7-resul.png (opposite order works)"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x2 (hammer/desc, pliers/asc)",
+          "notes": "Baseline behaviour, a reference for variant sessions. Related to ET-TS-03-02: when the sort is applied after the search, \"hammer\" returns \"7 products found for 'hammer'\" including Sledgehammer ($17.75), but the plain search returns 6. So the same keyword gives a different result count depending on whether a sort is active. [INFERENCE] The search and sort requests use different endpoints or matching rules."
+        },
+        {
+          "id": "ET-TS-03-05",
+          "seq": 5,
+          "turn": 57,
+          "variant": "normal build (baseline). With-bugs build not checked yet",
+          "area": "Home price range + search, https://practicesoftwaretesting.com/",
+          "title": "Price range 1–100 is applied to the default list but not to search: \"drill\" lists $125.23 and $119.24 products while the slider shows 1–100",
+          "expected": "Self-consistency: one price range should give the same result on browse and search. Either both show products over $100 or neither does.",
+          "actual": "After a reload the slider is at min 1 / max 100 (aria-valuenow). The default list has 5 pages (45 products) and hides products over $100. \"Cordless Drill 20V\" ($125.23), \"Cordless Drill 18V\" ($119.24) and \"Random Orbit Sander\" ($100.79) only appear after moving max to 200, which gives 6 pages. Searching \"drill\" with the slider still at 1–100 shows \"4 products found for 'drill'\": Cordless Drill 20V $125.23, Cordless Drill 24V $66.54, Cordless Drill 18V $119.24, Cordless Drill 12V $46.50.",
+          "oracle": "self-consistency",
+          "oracle_ref": "",
+          "steps": [
+            "Open https://practicesoftwaretesting.com/ (logged out). Price Range shows 1 and 100",
+            "Look at all 5 pages: no product over $89.55 (no Cordless Drill 18V/20V)",
+            "Type \"drill\" in Search and click Search",
+            "Result: 4 products including \"Cordless Drill 20V\" $125.23 and \"Cordless Drill 18V\" $119.24, while the slider still reads 1–100"
+          ],
+          "evidence": [
+            "ET-TS-03-normal-01_08_search-drill-ignores-price-range-1-100.png"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "once (each step read directly from the page)",
+          "notes": "Baseline behaviour, recorded as reference. A second point for the spec: the default range of 1–100 hides real catalogue products over $100 from Home browsing. AC-1.1 does not say whether all products should be reachable. Reference counts: range 1–100 gives 5 pages / 45 products; range 1–200 gives 6 pages (includes shared-data \"qa-rmy18nc5e …\" products, so counts may vary); range 1–40 gives 4 pages / 34 products."
+        },
+        {
+          "id": "ET-TS-03-06",
+          "seq": 6,
+          "turn": 60,
+          "variant": "normal build (baseline). With-bugs build not checked yet",
+          "area": "Home pagination / browser back, https://practicesoftwaretesting.com/",
+          "title": "Browser Back from a product opened on page 3 returns to page 1 of the list",
+          "expected": "General expectation (§8 Order and timing): Back returns the shopper to the list page they came from (page 3).",
+          "actual": "After Back, the list shows page 1 (first product \"Combination Pliers\", active page \"1\"). The URL stays https://practicesoftwaretesting.com/ for every page, so the page number is not in the history. Sort, filter and search state are also not kept across a reload (see notes).",
+          "oracle": "general",
+          "oracle_ref": "",
+          "steps": [
+            "Open https://practicesoftwaretesting.com/ (logged out)",
+            "Click pagination \"3\"",
+            "Click the product \"Tape Measure 5m\" (opens /product/01MAKDKMFNEJMX9H72DTVMEE9N)",
+            "Press browser Back",
+            "The list shows page 1, not page 3"
+          ],
+          "evidence": [
+            "ET-TS-03-normal-01_09_back-from-detail-returns-page1.png"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "once",
+          "notes": "Baseline reference: a reload with sort Price (High - Low) and range 1–40 resets to the defaults (sort empty, range 1–100, page 1). The behaviour is consistent but loses the user's context."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "Baseline session on the normal build https://practicesoftwaretesting.com, logged out, desktop viewport. Nothing was added to the cart, so no cleanup was needed.",
+          "Default Home: price range 1-100, 5 pages x 9 = 45 products, no repeats. Page 1: Combination Pliers $14.15, Pliers $12.01, Bolt Cutters $48.41, Long Nose Pliers $14.24 (Out of stock), Slip Joint Pliers $9.17, Claw Hammer with Shock Reduction Grip $13.41, Hammer $12.58, Claw Hammer $11.48, Thor Hammer $11.14. Page 5 last product: Cordless Drill 12V $46.50.",
+          "Sort Name A-Z is correct over all 5 pages (Adjustable Wrench ... Wood Saw). Name Z-A page 1 starts with Wood Saw. Price Low-High: page 1 $3.55-$9.17, page 2 $10.07-$13.41, page 4 $20.33-$45.23, page 5 $46.50-$89.55. Price High-Low page 1: $89.55-$46.50. CO2 A-E: 10 B, 12 C, 19 D, 4 E (no A). CO2 E-A starts with the 4 E products. All correct.",
+          "ET-TS-03-01: changing sort while on page 5 shows sorted page 1 products, but the pager still marks page 5 active and '»' disabled. Clicking '5' then does nothing.",
+          "Once, Price Low-High page 5 showed $82.85 instead of $89.55. I could not reproduce it (later reads showed $89.55), so it is probably a read during a list refresh or shared data. Not logged.",
+          "Search: 'pliers' gives 4 (Combination, Pliers, Long Nose, Slip Joint), 'THOR HAMMER' gives Thor Hammer (case-insensitive), 'zzqx' shows \"0 products found for 'zzqx'\" + \"There are no products found.\", '%%%' gives 0, '  hammer  ' gives the caption 'Searched for: hammer' and 6 results.",
+          "ET-TS-03-02: 'hammer' gives 6 results without Sledgehammer, 'ham' gives 7 with Sledgehammer, 'ledge' gives 0. With a sort applied after the search, 'hammer' gives 7.",
+          "ET-TS-03-03: 1-2 character terms (and an empty search) are silently ignored, with no message, and the old 'Searched for:' results stay.",
+          "ET-TS-03-04: sort then search returns unsorted results while the dropdown keeps the sort. Search then sort works.",
+          "Filters: category Hammer gives 7. Hammer + Pliers gives 12 over 2 pages, sorted High-Low correctly. Adding brand ForgeFlex Tools gives 8. Clearing all restores 5 pages. Eco-friendly gives 10 (all B). Power Tools parent checks Grinder/Sander/Saw/Drill and gives 5 products.",
+          "Price range: 1-40 gives 4 pages / 34 products (page 4 has 7, ending with Washers $3.55). 1-200 gives 6 pages, including Random Orbit Sander $100.79, Cordless Drill 20V $125.23, Cordless Drill 18V $119.24 and shared qa-rmy18nc5e products.",
+          "ET-TS-03-05: search 'drill' ignores the 1-100 price range and shows the $125.23 and $119.24 products. The default range hides products over $100 from browsing.",
+          "A reload resets sort, range and page to the defaults (the URL holds no state). ET-TS-03-06: browser Back from a product opened on page 3 returns to page 1.",
+          "Console: only the expected 401 GET https://api.practicesoftwaretesting.com/users/me (logged out) and one aborted /cdn-cgi/rum beacon.",
+          "Shared data: during the session other visitors added many 'qa-rmy18nc5e ...' categories and brands. Counts that include products over $100 may vary."
+        ],
+        "looked_solid": [
+          "All 7 sort options give the correct order over every page (default range)",
+          "Pagination: 9 per page, no repeats or gaps across 45 products, last page '»' disabled",
+          "Case-insensitive search, trailing and leading spaces trimmed in the caption, zero-result empty state, '%' not treated as a wildcard",
+          "The X button clears the search and restores the default list",
+          "Category multi-select, brand filter, eco filter and price range combine correctly with sort and pagination",
+          "Unchecking all filters restores the full list"
+        ],
+        "not_explored": [
+          "Categories top-menu pages (/category/hand-tools, /power-tools, /other, /special-tools) and /rentals: menu opened, links recorded, not visited (time-box wrap-up)",
+          "Search combined with category or price filters",
+          "Very long search strings and HTML-like text in search",
+          "Mobile viewport layout of filters and pager",
+          "Min-price slider and the min > max edge",
+          "With-bugs build: this was the baseline-only session"
+        ],
+        "stopped_before": [],
+        "next_sessions": [
+          "ET-TS-03 on the with-bugs build: compare against the reference values in these notes (sort orders, 45/34 counts, hammer 6/7, drill 4)",
+          "Category menu pages and Rentals on both builds: not reached here",
+          "Search + filter combinations and the min-price slider on both builds"
+        ],
+        "confidence": "High"
+      },
+      "blockedActions": [],
+      "screenshots": [
+        "ET-TS-03-normal-01_01_sort-az-after-page5-pagination.png",
+        "ET-TS-03-normal-01_02_sort-za-from-page5-pager-stale.png",
+        "ET-TS-03-normal-01_03_search-ham-7-results.png",
+        "ET-TS-03-normal-01_04_search-hammer-6-results-no-sledgehammer.png",
+        "ET-TS-03-normal-01_05_search-ab-ignored-stale-caption.png",
+        "ET-TS-03-normal-01_06_sort-high-low-then-search-hammer-unsorte.png",
+        "ET-TS-03-normal-01_07_search-hammer-then-sort-low-high-7-resul.png",
+        "ET-TS-03-normal-01_08_search-drill-ignores-price-range-1-100.png",
+        "ET-TS-03-normal-01_09_back-from-detail-returns-page1.png"
+      ],
+      "model": "claude-opus-5-5",
+      "driver": "claude -p",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 40,
+        "maxTurns": 80,
+        "maxWallMin": 40,
+        "maxUsd": 3
+      },
+      "turns": 66,
+      "toolCalls": 258,
+      "durationMs": 459771,
+      "tokens": {
+        "input": 132,
+        "output": 32190,
+        "cacheRead": 3068195,
+        "cacheWrite": 77029
+      },
+      "estimatedCostUsd": 1.6431,
+      "peakContextTokens": 87011,
+      "charter": "ET-TS-03",
+      "mission": "Explore **search, sorting, filters and pagination** with many keywords and all sort options to discover wrong results, wrong order and inconsistent counts",
+      "priority": "P2",
+      "variant": "normal",
+      "baseline": "normal",
+      "referenceSession": null,
+      "run": 1,
+      "startedAt": "2026-12-24T07:25:59.358Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-TS-04-normal-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [
+        {
+          "id": "ET-TS-04-01",
+          "seq": 1,
+          "turn": 15,
+          "variant": "normal build (baseline); with-bugs not checked yet",
+          "area": "Product detail, related products navigation: https://practicesoftwaretesting.com/product/01MAKDKMCSMN3WG3HBXFCHW003",
+          "title": "Quantity typed on one product detail page carries over to the next product opened via \"Related products\"",
+          "expected": "General shop expectation: a newly opened product detail page starts at quantity 1 (as it does when the page is opened from the list).",
+          "actual": "After setting Quantity \"3\" on Combination Pliers and clicking a related product, the next detail page (Long Nose Pliers, out of stock, controls disabled) shows Quantity \"3\"; clicking related \"Pliers\" ($12.01, in stock) also shows Quantity \"3\". Clicking \"Add to cart\" there would add 3 of a product the user never set a quantity for.",
+          "oracle": "general",
+          "oracle_ref": "§8 general expectation; no AC covers the initial quantity",
+          "steps": [
+            "Fresh browser, open https://practicesoftwaretesting.com/ (logged out)",
+            "Click product \"Combination Pliers\" ($14.15)",
+            "Type 3 in the Quantity field",
+            "Click \"Add to cart\" (toast \"Product added to shopping cart.\", badge 3)",
+            "Under Related products click \"Long Nose Pliers\": Quantity shows \"3\" (disabled, Out of stock)",
+            "Under Related products click \"Pliers\": Quantity shows \"3\""
+          ],
+          "evidence": [
+            "ET-TS-04-normal-01_01_related-product-qty-carryover.png",
+            "Console: only expected HTTP 401 GET https://api.practicesoftwaretesting.com/users/me (logged out) and aborted google-analytics requests"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "yes x2 (two consecutive related-product clicks)",
+          "notes": "Baseline as-is behaviour, so recorded as spec question for comparison in the with-bugs session. [INFERENCE] Angular reuses the detail component on route param change and does not reset the quantity."
+        },
+        {
+          "id": "ET-TS-04-02",
+          "seq": 2,
+          "turn": 23,
+          "variant": "normal build (baseline); with-bugs not checked yet",
+          "area": "Home product list after browser Back from product detail: https://practicesoftwaretesting.com/",
+          "title": "Browser Back from a product detail page resets the list to page 1 and clears the selected sort",
+          "expected": "General expectation (charter idea \"is page/sort kept?\"): returning with Back shows the list where the user left it (Price (High - Low), page 2).",
+          "actual": "After Back, URL is \"https://practicesoftwaretesting.com/\", sort combobox is empty (default), active page is \"1\", list starts \"Combination Pliers, Pliers, Bolt Cutters…\" (default order) instead of page 2 of High-Low starting \"Wood Carving Chisels $45.23\".",
+          "oracle": "general",
+          "oracle_ref": "§8 Order and timing / navigation; no AC",
+          "steps": [
+            "Fresh browser, open https://practicesoftwaretesting.com/",
+            "Select sort \"Price (High - Low)\"",
+            "Click pagination \"2\" (first item \"Wood Carving Chisels $45.23\")",
+            "Click \"Open-end Spanners (Set)\" ($38.51)",
+            "Press browser Back"
+          ],
+          "evidence": [
+            "ET-TS-04-normal-01_02_back-to-list-sort-page-lost.png"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "once",
+          "notes": "Baseline as-is behaviour; sort and page are not stored in the URL. Reference for with-bugs comparison."
+        },
+        {
+          "id": "ET-TS-04-03",
+          "seq": 3,
+          "turn": 30,
+          "variant": "normal build (baseline); with-bugs not checked yet",
+          "area": "Category list Power Tools: https://practicesoftwaretesting.com/category/power-tools",
+          "title": "Category page shows price \"$46.5\" for Cordless Drill 12V instead of \"$46.50\" (Home and detail show two decimals)",
+          "expected": "AC-1.1 price format \"$0.00\" (stated for Home); Home list shows \"$46.50\" and detail shows \"46.50\" for the same product.",
+          "actual": "On \"Category: Power Tools\", the card for \"Cordless Drill 12V\" shows \"$46.5\". Other cards on the page show two decimals (\"$58.48\", \"$125.23\"…).",
+          "oracle": "self-consistency",
+          "oracle_ref": "AC-1.1 \"$0.00\" format; Home \"$46.50\"; detail \"46.50\"",
+          "steps": [
+            "Fresh browser, open https://practicesoftwaretesting.com/category/power-tools (or Categories > Power Tools)",
+            "Wait for list; read price on card \"Cordless Drill 12V\": \"$46.5\"",
+            "Open https://practicesoftwaretesting.com/ , sort \"Price (High - Low)\": same product shows \"$46.50\"",
+            "Click Cordless Drill 12V: detail price \"46.50\""
+          ],
+          "evidence": [
+            "ET-TS-04-normal-01_03_category-price-format-46-5.png"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "yes x2 (initial load and after Back)",
+          "notes": "Found on the baseline, so a spec question (as-is baseline differs from the AC format, though AC-1.1 is written for Home). [INFERENCE] category page renders the raw number without currency pipe. Price value itself is correct."
+        },
+        {
+          "id": "ET-TS-04-04",
+          "seq": 4,
+          "turn": 39,
+          "variant": "normal build (baseline); with-bugs not checked yet",
+          "area": "Rental product detail Excavator: https://practicesoftwaretesting.com/product/01MAKDKMHTTC7HTZ3RWHY793GA",
+          "title": "Rental \"Excavator\" (found under Rentals) is labelled category \"Drill\" / brand \"ForgeFlex Tools\", and its related products are cordless drills",
+          "expected": "Self-consistency: category label on the detail matches where the product was found (Categories > Rentals); related products belong with the product.",
+          "actual": "Detail shows category \"Drill\", brand \"ForgeFlex Tools\". Related products: \"Cordless Drill 20V\", \"Cordless Drill 24V\", \"Cordless Drill 18V\", \"Bulldozer\", \"Cordless Drill 12V\", \"Crane\". Conversely Cordless Drill 12V lists \"Excavator\", \"Bulldozer\", \"Crane\" as related.",
+          "oracle": "self-consistency",
+          "oracle_ref": "Found under Categories > Rentals (/rentals)",
+          "steps": [
+            "Fresh browser, open https://practicesoftwaretesting.com/",
+            "Click Categories > Rentals (/rentals)",
+            "Click \"Excavator\"",
+            "Read the labels under the title and the Related products section"
+          ],
+          "evidence": [
+            "ET-TS-04-normal-01_04_excavator-category-drill.png"
+          ],
+          "classification": "data",
+          "severity": "Trivial",
+          "reproduced": "yes x2 (via /rentals click and direct URL)",
+          "notes": "Baseline as-is, likely seed data [INFERENCE]. Recorded as reference so the with-bugs session does not flag it as a variant defect. Rental price/total logic itself is correct (3 h → \"Total $409.50\"; cart line $409.50)."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "Baseline session ET-TS-04 on normal build https://practicesoftwaretesting.com, logged out, desktop 1280x720 unless noted. Footer: v2.5 | Built 2026-12-22 | Angular 20.0.5.",
+          "Home page 1 (default sort): Combination Pliers $14.15, Pliers $12.01, Bolt Cutters $48.41, Long Nose Pliers (Out of stock) $14.24, Slip Joint Pliers $9.17, Claw Hammer with Shock Reduction Grip $13.41, Hammer $12.58, Claw Hammer $11.48, Thor Hammer $11.14. Pagination « 1 2 3 4 5 ». Price range slider defaults 1–100.",
+          "Combination Pliers detail /product/01MAKDKMCPXX7JDF8YBGPXPKYV: name, $14.15, category 'Pliers', brand 'ForgeFlex Tools', description match; related: Pliers, Bolt Cutters, Long Nose Pliers, Slip Joint Pliers.",
+          "Quantity reference: + from 1 → 2 → 3; − floors at 1; typed 0 → 1 on blur; typed -5 → 1; typed 2.5 → 2; typed 99999 → 99 (max=99); + at 99 stays 99; letters cannot be typed (input type=number). Qty 3 + Add to cart → toast 'Product added to shopping cart.', badge 3.",
+          "Long Nose Pliers (out of stock): label 'Out of stock', Add to cart, −, +, quantity all disabled; brand 'MightyCraft Hardware', 14.24.",
+          "ET-TS-04-01: quantity carries over to next product when opened from Related products (not when opened from list; reload resets to 1).",
+          "Reload of detail page: qty resets to 1, cart badge kept (3).",
+          "Price (High - Low) page 1: ECO Drawer Tool Cabinet $89.55 … Cordless Drill 12V $46.50; page 2 starts Wood Carving Chisels $45.23. Open-end Spanners (Set) detail: Wrench / ForgeFlex Tools / 38.51 / image wrench03.avif — matches list.",
+          "ET-TS-04-02: browser Back from detail resets list to page 1, default sort.",
+          "Categories menu: Hand Tools, Power Tools, Other, Special Tools, Rentals. Category: Power Tools list includes Random Orbit Sander $100.79, Cordless Drill 20V $125.23, Cordless Drill 18V $119.24 and 'Cordless Drill 12V $46.5' (ET-TS-04-03). Detail of Cordless Drill 12V: Drill / MightyCraft Hardware / 46.50.",
+          "Rentals /rentals: Excavator, Bulldozer, Crane (cards have no link role in the a11y tree but are clickable). Excavator detail: 'Drill' / 'ForgeFlex Tools' (ET-TS-04-04, data), '$136.50per hour / (Total $136.50)', duration slider 1–10; 3 h → Total $409.50; added to cart fine.",
+          "Cart check: Combination Pliers qty 3 $14.15 $42.45; Excavator qty 3 $136.50 $409.50; Subtotal $451.95; 'Discount (15%) - $67.79'; Total $384.16 — all arithmetic correct. After adding Thor Hammer: Subtotal $463.09, Discount -$69.46, Total $393.63.",
+          "Other category: ECO Ear Protection detail: 'Ear Protection' + ECO badge, Safety Gear / ForgeFlex Tools / 18.58 — matches. Name (Z - A) page 1 starts ECO Wood Saw, Wood Carving Chisels, Washers (sort ignores ECO prefix). Tape Measure 7.5m: Measures / ForgeFlex Tools / 7.23 — matches; mobile viewport detail screenshot taken, + works on mobile.",
+          "Thor Hammer qty 20 → 'You can only have one Thor Hammer in the cart.' (badge unchanged); qty 1 → added.",
+          "Console: only HTTP 401 GET api.practicesoftwaretesting.com/users/me (expected when logged out) and aborted google-analytics requests (environment/headless).",
+          "Cleanup: all 3 cart lines deleted; 'The cart is empty. Nothing to display.'"
+        ],
+        "looked_solid": [
+          "Name/price/description/image on detail matched the list for 8 products: Combination Pliers, Long Nose Pliers, Pliers, Open-end Spanners (Set), Cordless Drill 12V, Excavator, ECO Ear Protection, Tape Measure 7.5m, Thor Hammer",
+          "+ adds 1 (AC-3.2); − floors at 1; 0/negative/decimal/large typed values handled (clamped 1–99, decimals truncated)",
+          "Out-of-stock product cannot be added (all controls disabled)",
+          "Add to cart toast + badge increase by quantity (AC-4.1); cart line totals, discount and total correct",
+          "Rental duration slider total updates correctly and cart line follows hours",
+          "Direct URL open and reload of detail page work",
+          "Thor Hammer one-per-cart rule"
+        ],
+        "not_explored": [
+          "Hand Tools and Special Tools categories and brand filter vs detail brand label (time used on other ideas; quick re-check possible)",
+          "Rapid double-click on + / Add to cart",
+          "Compare button (unclear if it leaves data; not in scope)",
+          "Keyboard-only path through detail page beyond the slider"
+        ],
+        "stopped_before": [
+          "Add to favourites (out of scope; needs login and leaves data)"
+        ],
+        "next_sessions": [
+          "ET-TS-04 on with-bugs build: compare quantity clamping (1–99, decimals truncated), out-of-stock disabled controls, Thor Hammer rule, rental total, related-products qty carry-over, and the list values recorded here",
+          "Short session on brand/category filters vs detail labels on both builds",
+          "Price format consistency across category pages (follow-up on ET-TS-04-03)"
+        ],
+        "confidence": "High"
+      },
+      "blockedActions": [],
+      "screenshots": [
+        "ET-TS-04-normal-01_01_related-product-qty-carryover.png",
+        "ET-TS-04-normal-01_02_back-to-list-sort-page-lost.png",
+        "ET-TS-04-normal-01_03_category-price-format-46-5.png",
+        "ET-TS-04-normal-01_04_excavator-category-drill.png",
+        "ET-TS-04-normal-01_05_detail-mobile-tape-measure.png"
+      ],
+      "model": "claude-opus-5-5",
+      "driver": "claude -p",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 30,
+        "maxTurns": 60,
+        "maxWallMin": 30,
+        "maxUsd": 3
+      },
+      "turns": 51,
+      "toolCalls": 143,
+      "durationMs": 276066,
+      "tokens": {
+        "input": 102,
+        "output": 19091,
+        "cacheRead": 1883589,
+        "cacheWrite": 54420
+      },
+      "estimatedCostUsd": 1.031,
+      "peakContextTokens": 64402,
+      "charter": "ET-TS-04",
+      "mission": "Explore **product detail pages** for many products with quantity controls to discover mismatches with the list and quantity bugs",
+      "priority": "P2",
+      "variant": "normal",
+      "baseline": "normal",
+      "referenceSession": null,
+      "run": 1,
+      "startedAt": "2026-12-24T07:33:47.396Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-TS-03-with-bugs-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [
+        {
+          "id": "ET-TS-03-07",
+          "seq": 1,
+          "turn": 7,
+          "variant": "with-bugs (not on baseline: the baseline default list hides products over $100 at range 1–100)",
+          "area": "Home product list, page 3, https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "The default price range 1–100 is not applied: products priced over $100 appear on page 3 of the default list",
+          "expected": "Baseline (reference ET-TS-03-normal-01): with the slider at 1–100 the default list hides products over $100. Random Orbit Sander $100.79, Cordless Drill 20V $125.23 and Cordless Drill 18V $119.24 appear only after max is moved to 200.",
+          "actual": "The slider pointers have aria-valuenow 1 and 100. Page 3 lists \"Sheet Sander $58.48, Belt Sander $73.59, Circular Saw $80.19, Random Orbit Sander $100.79, Cordless Drill 20V $125.23, Cordless Drill 24V $66.54, Cordless Drill 18V $119.24, Cordless Drill 12V $46.50\".",
+          "oracle": "baseline",
+          "oracle_ref": "Normal build default list at 1–100 excludes $100.79/$125.23/$119.24 products",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out, desktop)",
+            "Leave the price range at its default 1 / 100",
+            "Click page '3' in the pager",
+            "Read the product prices"
+          ],
+          "evidence": [
+            "ET-TS-03-with-bugs-01_01_page3-over-100-in-range-1-100.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "once (page read twice)",
+          "notes": "The with-bugs build has 26 products over 3 pages (9/9/8); the baseline has 45 over 5 pages. The count may come from the data. [INFERENCE] The price filter may not be sent on the default load. To check: move the slider and see whether it filters at all."
+        },
+        {
+          "id": "ET-TS-03-08",
+          "seq": 2,
+          "turn": 12,
+          "variant": "with-bugs (not on baseline: Name A-Z starts with Adjustable Wrench there)",
+          "area": "Home product list, sort dropdown, https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "Sort \"Name (A - Z)\" lists names Z→A, and \"Name (Z - A)\" lists them A→Z (the options are swapped)",
+          "expected": "AC-2.3: Sorting by \"Name (A - Z)\" lists product names in ascending order. Baseline: A-Z page 1 starts with Adjustable Wrench; Z-A starts with Wood Saw.",
+          "actual": "\"Name (A - Z)\" (option value \"name,desc\"): Wood Saw, Thor Hammer, Slip Joint Pliers, Sledgehammer, Sheet Sander, Random Orbit Sander, Pliers, Phillips Screwdriver, Open-end Spanners (Set). \"Name (Z - A)\" (value \"name,asc\"): Adjustable Wrench, Angled Spanner, Belt Sander, Bolt Cutters, Circular Saw, Claw Hammer, ...",
+          "oracle": "AC",
+          "oracle_ref": "AC-2.3",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out)",
+            "Pick 'Name (A - Z)' in the sort dropdown",
+            "Read page 1: it starts with 'Wood Saw'",
+            "Pick 'Name (Z - A)'",
+            "Read page 1: it starts with 'Adjustable Wrench'"
+          ],
+          "evidence": [
+            "ET-TS-03-with-bugs-01_02_sort-name-a-z-descending.png",
+            "ET-TS-03-with-bugs-01_03_sort-name-z-a-ascending.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes (both directions)",
+          "notes": "The option values in the DOM are swapped: the A-Z label has value name,desc."
+        },
+        {
+          "id": "ET-TS-03-09",
+          "seq": 3,
+          "turn": 16,
+          "variant": "with-bugs (not on baseline: Low-High page 1 there is $3.55–$9.17)",
+          "area": "Home product list, sort dropdown, https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "Sort \"Price (Low - High)\" lists prices high→low, and \"Price (High - Low)\" lists them low→high (the options are swapped)",
+          "expected": "AC-2.2: Sorting by \"Price (Low - High)\" lists prices in ascending order. Baseline: Low-High page 1 $3.55–$9.17; High-Low page 1 $89.55–$46.50.",
+          "actual": "\"Price (Low - High)\" (option value \"price,desc\"): $125.23, $119.24, $100.79, $80.19, $73.59, $66.54, $58.48, $48.41, $46.50. \"Price (High - Low)\" (value \"price,asc\"): $4.92, $9.17, $11.14, $11.48, $12.01, $12.18, $12.58, $13.41, $13.96.",
+          "oracle": "AC",
+          "oracle_ref": "AC-2.2",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out)",
+            "Pick 'Price (Low - High)' in the sort dropdown",
+            "Read the page 1 prices (they descend from $125.23)",
+            "Pick 'Price (High - Low)'",
+            "Read the page 1 prices (they ascend from $4.92)"
+          ],
+          "evidence": [
+            "ET-TS-03-with-bugs-01_04_sort-price-low-high-descending.png",
+            "ET-TS-03-with-bugs-01_05_sort-price-high-low-ascending.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes (both directions)",
+          "notes": "Same pattern as ET-TS-03-08 (Name sort swapped). Products over $100 show at range 1–100 (see ET-TS-03-07)."
+        },
+        {
+          "id": "ET-TS-03-10",
+          "seq": 4,
+          "turn": 23,
+          "variant": "with-bugs (not on baseline)",
+          "area": "Home product list, sort dropdown, https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "Sort \"CO₂ Rating (Best First)\" lists E-rated products first, and \"Worst First\" lists B first (the CO₂ options are swapped)",
+          "expected": "Baseline: \"CO₂ Rating (A - E)\" (co2_rating,asc) lists the best ratings first (page 1 all B; there are no A products). \"Best First\" should therefore start with B, and \"Worst First\" with E.",
+          "actual": "\"CO₂ Rating (Best First)\" page 1 active ratings: E, E, E, D, D, D, D, D, D (Random Orbit Sander, Belt Sander, Sheet Sander, ...). \"CO₂ Rating (Worst First)\" (option value \"co2_rating,asc\"): B, B, B, B, B, C, C, D, D.",
+          "oracle": "baseline",
+          "oracle_ref": "Normal build CO₂ Rating (A - E) = co2_rating,asc, page 1 all B",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out)",
+            "Pick 'CO₂ Rating (Best First)' in the sort dropdown",
+            "Read the highlighted CO₂ letter on each card: E, E, E, D...",
+            "Pick 'CO₂ Rating (Worst First)'",
+            "Read the letters: B, B, B, B, B, C, C, D, D"
+          ],
+          "evidence": [
+            "ET-TS-03-with-bugs-01_06_sort-co2-worst-first-shows-B.png",
+            "ET-TS-03-with-bugs-01_07_sort-co2-a-e-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "once each direction",
+          "notes": "The labels also differ from the baseline (\"Best First/Worst First\" vs \"A - E/E - A\"). Same swap pattern as ET-TS-03-08 and ET-TS-03-09. I took the Best First reads while the pager was on page 3; the list showed sorted first-page products (the pager issue also seen on the baseline, ET-TS-03-01)."
+        },
+        {
+          "id": "ET-TS-03-11",
+          "seq": 5,
+          "turn": 31,
+          "variant": "with-bugs (not on baseline)",
+          "area": "Home search, https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "A multi-word search (\"thor hammer\") returns products that do not contain the whole keyword (all 6 hammers)",
+          "expected": "AC-2.1: lists only products with the keyword in the name. Baseline, same input \"thor hammer\": \"Searched for: thor hammer\" with 1 result, \"Thor Hammer\".",
+          "actual": "\"Searched for: thor hammer\" lists Thor Hammer, Hammer, Claw Hammer with Fiberglass Handle, Court Hammer, Claw Hammer with Shock Reduction Grip, Claw Hammer. \"THOR HAMMER\" gives the same 6. A single word, \"thor\", correctly gives only Thor Hammer.",
+          "oracle": "AC",
+          "oracle_ref": "AC-2.1; baseline gives 1 result",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out)",
+            "Type 'thor hammer' in the Search box",
+            "Click the search button (labelled 'Serch')",
+            "Read the results: 6 hammer products"
+          ],
+          "evidence": [
+            "ET-TS-03-with-bugs-01_08_search-thor-hammer-6-results.png",
+            "ET-TS-03-with-bugs-01_09_search-thor-hammer-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x2 ('THOR HAMMER', 'thor hammer')",
+          "notes": "[INFERENCE] The term seems to be split into words that are matched with OR, or only the last word is used. Console: only the 401 /users/me errors that are expected while logged out."
+        },
+        {
+          "id": "ET-TS-03-12",
+          "seq": 6,
+          "turn": 34,
+          "variant": "with-bugs (not on baseline)",
+          "area": "Home search, zero results, https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "A zero-result search does not show the empty-state text \"There are no products found.\"",
+          "expected": "Baseline (reference ET-TS-03-normal-01): search 'zzqx' shows \"0 products found for 'zzqx'\" plus \"There are no products found.\"",
+          "actual": "The page shows \"Searched for: zzqx\" and \"0 products found for 'zzqx'\", then an empty pagination area. There is no \"There are no products found.\" text, even after waiting 4 s.",
+          "oracle": "baseline",
+          "oracle_ref": "Normal build empty state: \"There are no products found.\"",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out)",
+            "Type 'zzqx' in Search",
+            "Click the search button",
+            "Look below the caption for the empty-state message"
+          ],
+          "evidence": [
+            "ET-TS-03-with-bugs-01_10_search-zzqx-no-empty-state.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "once (read twice)",
+          "notes": "The count line is still shown, so the user does get some feedback."
+        },
+        {
+          "id": "ET-TS-03-13",
+          "seq": 7,
+          "turn": 36,
+          "variant": "with-bugs (not on baseline: the baseline reads \"Search\" and \"Sort\")",
+          "area": "Home filter sidebar, https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "The search button reads \"Serch\" and the sort heading reads \"Sorth\"",
+          "expected": "AC-1.2: \"the search button reads Search\". Baseline sort heading: \"Sort\".",
+          "actual": "The search submit button text is \"Serch\"; the sort section heading is \"Sorth\".",
+          "oracle": "AC",
+          "oracle_ref": "AC-1.2",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out)",
+            "Read the button next to 'X' under the Search heading, and the heading above the sort dropdown"
+          ],
+          "evidence": [
+            "ET-TS-03-with-bugs-01_10_search-zzqx-no-empty-state.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes (every page load)",
+          "notes": "Outside this charter, for ET-TS-01: the top menu shows \"Contakt\" instead of \"Contact\", and the \"Home\" menu link points to \"#/contact\" (AC-1.2). The brand filter shows \"Brand name 1\"..\"Brand name 10\" (data?)."
+        },
+        {
+          "id": "ET-TS-03-14",
+          "seq": 8,
+          "turn": 49,
+          "variant": "with-bugs (not on baseline)",
+          "area": "Home product list, Price Range slider, https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "Moving the price range max to 80 does not filter the list: $80.19, $100.79, $119.24 and $125.23 products remain",
+          "expected": "Baseline, same action (focus the max pointer, PageDown → aria-valuenow 80): the list is filtered and page 5 shows $3.55, $61.16, $58.48, $73.59, $66.54, $46.50 (nothing above 80). Self-consistency: the list should show only products within the selected range.",
+          "actual": "Slider aria-valuenow 1 / 80. The pager still shows 3 pages (unchanged), and page 3 lists $58.48, $73.59, $80.19, $100.79, $125.23, $66.54, $119.24, $46.50.",
+          "oracle": "baseline",
+          "oracle_ref": "Normal build at 1–80: max shown price $73.59",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out)",
+            "Focus the right (max) price slider pointer and press PageDown once (max becomes 80)",
+            "Wait 2 s, then click page '3'",
+            "Read the prices"
+          ],
+          "evidence": [
+            "ET-TS-03-with-bugs-01_11_range-1-80-page3-no-filter.png",
+            "ET-TS-03-with-bugs-01_12_range-1-80-page5-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "once on each build",
+          "notes": "Related to ET-TS-03-07 (the default 1–100 is not applied either). Together they suggest the price filter is ignored entirely on with-bugs [INFERENCE]."
+        },
+        {
+          "id": "ET-TS-03-15",
+          "seq": 9,
+          "turn": 54,
+          "variant": "with-bugs (not on baseline: there eco gives 10 products, all B)",
+          "area": "Home filter \"Show only eco-friendly products\", https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "\"Show only eco-friendly products\" does not filter: the list stays at 3 pages and includes products without the ECO badge",
+          "expected": "Self-consistency and baseline: with the eco checkbox checked, only eco-friendly products are listed (baseline: 10 products, all with ECO badges).",
+          "actual": "The checkbox is [checked]; the pager still shows \"1 / 3\" with the same 26 products. Page 3 lists \"Cordless Drill 20V\", \"Cordless Drill 24V\", \"Cordless Drill 18V\" and \"Cordless Drill 12V\", which have no ECO badge.",
+          "oracle": "baseline",
+          "oracle_ref": "Normal build eco filter = 10 products",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out)",
+            "Check 'Show only eco-friendly products'",
+            "Wait 2 s and click page '3'",
+            "Read the products: 4 Cordless Drills without the ECO badge are listed"
+          ],
+          "evidence": [
+            "ET-TS-03-with-bugs-01_13_eco-filter-checked-page3-non-eco.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "once (read after 2 s and 4 s)",
+          "notes": "Also seen: the ECO badge sits on products whose highlighted CO₂ letter is D or E (e.g. Combination Pliers D, Random Orbit Sander E), while the Cordless Drills rated B have no badge. On the baseline the eco products are all B. To be checked in ET-TS-04 (CO₂ display) [INFERENCE: the rating display may be inverted]."
+        },
+        {
+          "id": "ET-TS-03-16",
+          "seq": 10,
+          "turn": 65,
+          "variant": "with-bugs (baseline not checked for this path)",
+          "area": "Home search results, https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "The search says \"7 products found for 'ham'\" (and later \"3 products found for 'sander'\") but no product cards are listed",
+          "expected": "Self-consistency / AC-2.1: when the count says N products were found, those N products are listed (after a reload the same \"ham\" search lists 7 products and \"sander\" lists 3).",
+          "actual": "The page shows the heading \"Searched for: ham\" and \"7 products found for 'ham'\", then an empty \"Pagination\" navigation and no product cards (waited 3 s+). It happened again with the search button, and with \"sander\": \"3 products found for 'sander'\" with no cards. After a page reload the same searches list the cards normally.",
+          "oracle": "self-consistency",
+          "oracle_ref": "Count line vs listed cards; same search after a reload",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out)",
+            "Check 'Show only eco-friendly products', click page '3'",
+            "Navigate to https://with-bugs.practicesoftwaretesting.com/#/ again (no full reload)",
+            "Type 'ham' in Search and press Enter",
+            "Read the result area: count line shown, no cards",
+            "Click the search button again; then search 'sander': still no cards",
+            "Reload the page and search 'sander' again: 3 cards are shown"
+          ],
+          "evidence": [
+            "ET-TS-03-with-bugs-01_14_search-ham-7-found-no-cards.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "3 searches in a row in one page state; not reproduced after a reload (Enter alone does not trigger it)",
+          "notes": "Trigger not isolated. [INFERENCE] It may be a state left over from the eco filter or from page 3 before the hash navigation. Console showed only the expected 401 /users/me, the 404 /broken.png and an aborted rum beacon."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "With-bugs build, logged out, desktop. Default list: price range 1-100, 3 pages (9/9/8) = 26 products. The baseline has 45 / 5 pages; the count difference is treated as data.",
+          "Page 3 at the default range shows Random Orbit Sander $100.79, Cordless Drill 20V $125.23 and Cordless Drill 18V $119.24 -> ET-TS-03-07.",
+          "Sort options swapped: Name A-Z = name,desc (Wood Saw first) -> ET-TS-03-08; Price Low-High = price,desc ($125.23 first) -> ET-TS-03-09; CO2 Best First lists E first, Worst First lists B first (baseline A-E = co2_rating,asc) -> ET-TS-03-10. High-Low (asc in practice) is consistent over pages 1-3.",
+          "Search: 'pliers' 4 OK, 'hammer' 6 without Sledgehammer (same as baseline ET-TS-03-02), 'thor' 1 OK, 'thor hammer'/'THOR HAMMER' 6 vs 1 on baseline -> ET-TS-03-11. 'zzqx' has no 'There are no products found.' -> ET-TS-03-12. 'ham' 7 incl. Sledgehammer.",
+          "Labels 'Serch' and 'Sorth' -> ET-TS-03-13 (also noted 'Contakt' and Home -> #/contact for ET-TS-01).",
+          "Filters: Hammer 7, Hammer+Pliers 12 over 2 pages, +Brand name 1 gives 10; unchecking all restores 3 pages. Price max 80 via PageDown does not filter (baseline does) -> ET-TS-03-14. Eco checkbox does not filter -> ET-TS-03-15.",
+          "The search count was shown with no cards in one page state -> ET-TS-03-16 (trigger not isolated).",
+          "Changing sort while on page 3 left page 3 active in the pager, the same as baseline ET-TS-03-01 (not re-logged).",
+          "Console: expected 401 GET api-with-bugs.../users/me, 404 GET https://with-bugs.practicesoftwaretesting.com/broken.png, aborted cdn-cgi/rum beacon.",
+          "Nothing was added to the cart; no cleanup needed."
+        ],
+        "looked_solid": [
+          "Pagination 9 per page, no repeats across 26 products, sorted order continuous across pages",
+          "Category filter and multi-category combination; clearing filters restores the list",
+          "Case-insensitive single-word search, 'Searched for:' caption matches the input",
+          "The X reset clears the search",
+          "Enter key submits the search"
+        ],
+        "not_explored": [
+          "Short (<3 char) and empty search on with-bugs (time)",
+          "Sort-then-search and search-then-sort combinations on with-bugs (time)",
+          "Leading/trailing spaces and special characters such as '%%%' (time)",
+          "Browser Back from a product on page 3; reload with an active sort (time)",
+          "Price min pointer; Power Tools parent category; other brands (time)",
+          "Mobile viewport"
+        ],
+        "stopped_before": [],
+        "next_sessions": [
+          "ET-TS-03 continuation on with-bugs: short/empty search, sort+search combos, Back/reload state, special characters",
+          "Isolate the trigger for ET-TS-03-16 (count shown with no cards)",
+          "ET-TS-04: CO2 rating display vs ECO badge (D/E products carry ECO), product detail",
+          "ET-TS-01: menu 'Contakt' and Home link to #/contact, /broken.png 404"
+        ],
+        "confidence": "Medium"
+      },
+      "blockedActions": [],
+      "screenshots": [
+        "ET-TS-03-with-bugs-01_01_page3-over-100-in-range-1-100.png",
+        "ET-TS-03-with-bugs-01_02_sort-name-a-z-descending.png",
+        "ET-TS-03-with-bugs-01_03_sort-name-z-a-ascending.png",
+        "ET-TS-03-with-bugs-01_04_sort-price-low-high-descending.png",
+        "ET-TS-03-with-bugs-01_05_sort-price-high-low-ascending.png",
+        "ET-TS-03-with-bugs-01_06_sort-co2-worst-first-shows-B.png",
+        "ET-TS-03-with-bugs-01_07_sort-co2-a-e-baseline.png",
+        "ET-TS-03-with-bugs-01_08_search-thor-hammer-6-results.png",
+        "ET-TS-03-with-bugs-01_09_search-thor-hammer-baseline.png",
+        "ET-TS-03-with-bugs-01_10_search-zzqx-no-empty-state.png",
+        "ET-TS-03-with-bugs-01_11_range-1-80-page3-no-filter.png",
+        "ET-TS-03-with-bugs-01_12_range-1-80-page5-baseline.png",
+        "ET-TS-03-with-bugs-01_13_eco-filter-checked-page3-non-eco.png",
+        "ET-TS-03-with-bugs-01_14_search-ham-7-found-no-cards.png"
+      ],
+      "model": "claude-opus-5-5",
+      "driver": "claude -p",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 40,
+        "maxTurns": 80,
+        "maxWallMin": 40,
+        "maxUsd": 3
+      },
+      "turns": 67,
+      "toolCalls": 192,
+      "durationMs": 401269,
+      "tokens": {
+        "input": 134,
+        "output": 27237,
+        "cacheRead": 2945300,
+        "cacheWrite": 68298
+      },
+      "estimatedCostUsd": 1.4758,
+      "peakContextTokens": 78280,
+      "charter": "ET-TS-03",
+      "mission": "Explore **search, sorting, filters and pagination** with many keywords and all sort options to discover wrong results, wrong order and inconsistent counts",
+      "priority": "P2",
+      "variant": "with-bugs",
+      "baseline": "normal",
+      "referenceSession": "ET-TS-03-normal-01",
+      "run": 1,
+      "startedAt": "2026-12-24T07:33:49.925Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-TS-05-normal-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [
+        {
+          "id": "ET-TS-05-01",
+          "seq": 1,
+          "turn": 25,
+          "variant": "normal build (baseline); with-bugs not checked in this session",
+          "area": "Forgot Password · https://practicesoftwaretesting.com/auth/forgot-password",
+          "title": "Forgot Password: invalid email format shows an empty red error box with no message text",
+          "expected": "Same as the login form, which for an invalid email shows \"Email format is invalid\" under the field (data-test=\"email-error\"). The empty-field case on this form does show \"Email is required\".",
+          "actual": "For \"qa@\" and \"qa\", the field is marked [invalid] and an element data-test=\"email-error\" class \"alert alert-danger\" appears, but its text is \"\" (empty). The user sees a red box with no explanation. No API request was made.",
+          "oracle": "self-consistency",
+          "oracle_ref": "Login form message for the same input: \"Email format is invalid\"",
+          "steps": [
+            "Open https://practicesoftwaretesting.com/auth/forgot-password (logged out)",
+            "Type \"qa@\" in Email address *",
+            "Click \"Set New Password\"",
+            "Look at the area under the email field"
+          ],
+          "evidence": [
+            "ET-TS-05-normal-01_03_forgot-password-invalid-email-empty-aler.png",
+            "No console errors tied to this step (only the usual 401 GET /users/me when logged out)"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x2 (\"qa@\" and \"qa\")",
+          "notes": "Found on the baseline (normal) build. No AC covers forgot password, so a human may reclassify as spec question. Treat as a known baseline behaviour when comparing with-bugs. [INFERENCE] a missing translation/message for the email-format validator on this form."
+        },
+        {
+          "id": "ET-TS-05-02",
+          "seq": 2,
+          "turn": 26,
+          "variant": "normal build (baseline); with-bugs not checked",
+          "area": "Any page while logged out, e.g. https://practicesoftwaretesting.com/account → /auth/login",
+          "title": "Logged out: GET /users/refresh returns HTTP 500 (server error) instead of an auth error",
+          "expected": "An unauthenticated token refresh should fail with an auth status (401) and not a server error (general expectation).",
+          "actual": "Console shows \"HTTP 500: GET https://api.practicesoftwaretesting.com/users/refresh\" (several times), next to the expected \"HTTP 401: GET https://api.practicesoftwaretesting.com/users/me\". The UI is not affected: protected routes still redirect to /auth/login.",
+          "oracle": "general",
+          "oracle_ref": "",
+          "steps": [
+            "Fresh browser, logged out",
+            "Open https://practicesoftwaretesting.com/account",
+            "Wait about 3 s (redirects to /auth/login)",
+            "Check the console/network: GET /users/refresh returns 500"
+          ],
+          "evidence": [
+            "console: HTTP 500: GET https://api.practicesoftwaretesting.com/users/refresh",
+            "console: HTTP 401: GET https://api.practicesoftwaretesting.com/users/me; console.error: ERROR {message: Unauthorized}"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "yes, seen on several page loads",
+          "notes": "Baseline behaviour; useful as a reference so the same console noise on with-bugs is not reported as a variant defect. No screenshot (nothing visible on screen)."
+        },
+        {
+          "id": "ET-TS-05-03",
+          "seq": 3,
+          "turn": 30,
+          "variant": "normal build (baseline); with-bugs not checked",
+          "area": "My account · https://practicesoftwaretesting.com/account",
+          "title": "AC-5.3 \"title My account\": page heading says \"My account\" but the document title is \"Overview - …\"",
+          "expected": "AC-5.3: \"Logging in with a correct account moves to My account (`/account`, title \"My account\").\"",
+          "actual": "URL is https://practicesoftwaretesting.com/account and the H1 heading is \"My account\", but the browser/document title is \"Overview - Practice Software Testing - Toolshop - v5.0\".",
+          "oracle": "AC",
+          "oracle_ref": "AC-5.3",
+          "steps": [
+            "Fresh browser, open https://practicesoftwaretesting.com/auth/login",
+            "Paste Email address \"customer@practicesoftwaretesting.com\" and Password \"welcome01\" (published demo account)",
+            "Click Login",
+            "Read the H1 heading and the browser tab title"
+          ],
+          "evidence": [
+            "ET-TS-05-normal-01_04_account-overview-after-login.png"
+          ],
+          "classification": "spec question",
+          "severity": "Trivial",
+          "reproduced": "once only (single permitted login)",
+          "notes": "Baseline. The AC probably means the visible heading, which matches. Please make the AC wording clear (heading vs document title) so later with-bugs checks use the same oracle. Reference values: heading \"My account\", tab title \"Overview - Practice Software Testing - Toolshop - v5.0\", user menu \"Jane Doe\", links Favorites/Profile/Invoices/Messages."
+        },
+        {
+          "id": "ET-TS-05-04",
+          "seq": 4,
+          "turn": 47,
+          "variant": "normal build (baseline); the register form has the same unnamed button next to Password (seen in snapshot); with-bugs not checked",
+          "area": "Login · https://practicesoftwaretesting.com/auth/login (also /auth/register)",
+          "title": "Show/hide password button has no accessible name",
+          "expected": "Buttons have an accessible name (general accessibility expectation, guide §8 \"buttons with names\"), e.g. \"Show password\".",
+          "actual": "The button next to \"Password *\" shows in the accessibility tree as an unnamed \"button\": no text, aria-label null, title null. It works: clicking it changes the password input type from \"password\" to \"text\".",
+          "oracle": "general",
+          "oracle_ref": "Guide §8 Accessibility basics",
+          "steps": [
+            "Open https://practicesoftwaretesting.com/auth/login (logged out)",
+            "Look at the accessibility tree / screen reader output for the eye button to the right of the Password field",
+            "Click it: the password becomes visible, but the button has no name"
+          ],
+          "evidence": [
+            "ET-TS-05-normal-01_05_login-password-toggle-unnamed.png"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "yes (login; the register snapshot shows the same unnamed button)",
+          "notes": "Baseline behaviour, so not a variant defect. Logged as a reference."
+        },
+        {
+          "id": "ET-TS-05-05",
+          "seq": 5,
+          "turn": 48,
+          "variant": "normal build (baseline); with-bugs not checked",
+          "area": "Invoice detail · https://practicesoftwaretesting.com/account/invoices/01makfwff2cmbm0bn4s84s00b5",
+          "title": "Invoice detail Total is formatted \"$ 14.15\" (with a space), but the invoice list and product lines show \"$14.15\"",
+          "expected": "The same amount uses the same format everywhere: \"$14.15\" ($0.00 format used across the shop, AC-1.1 style).",
+          "actual": "Invoices list row INV-2026000057 Total \"$14.15\"; the detail page \"Total\" field shows \"$ 14.15\"; on the same detail page the product line shows Price \"$14.15\" and Total \"$14.15\". The value itself matches (1 × Combination Pliers $14.15).",
+          "oracle": "self-consistency",
+          "oracle_ref": "Invoice list \"$14.15\" vs detail \"$ 14.15\"",
+          "steps": [
+            "Log in once with the published demo account customer@practicesoftwaretesting.com / welcome01",
+            "Open the user menu > My invoices (/account/invoices)",
+            "Read the Total of the first row",
+            "Click Details on that row",
+            "Read the General Information > Total field"
+          ],
+          "evidence": [
+            "Text read from the page snapshot: textbox \"Total\": \"$ 14.15\"; row \"1 Combination Pliers $14.15 $14.15\"",
+            "No screenshot: seen during the single permitted login, after which I logged out"
+          ],
+          "classification": "spec question",
+          "severity": "Trivial",
+          "reproduced": "once only (single permitted login)",
+          "notes": "Baseline reference. Invoices are shared demo data (other testers' orders). The invoice billing address (Marvin-Krenn-Gasse, Mittersill) differs from the profile address (Test street 98, Vienna); this is expected because the billing address is entered at checkout, so it is data, not a finding."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "Baseline session on the normal build https://practicesoftwaretesting.com, charter ET-TS-05. Only 4 of the 35 minutes used; the charter ideas that the guardrails allowed were all covered.",
+          "Logged out, direct URLs /account, /account/profile, /account/favorites, /account/invoices, /account/messages and /account/invoices/01makfwff2cmbm0bn4s84s00b5: each shows an empty content area for about 1-2 s, then redirects to /auth/login (title \"Login - Practice Software Testing - Toolshop - v5.0\"). Console: 401 GET /users/me (expected) and 500 GET /users/refresh (ET-TS-05-02).",
+          "Login with both fields empty: \"Email is required\" (data-test email-error) and \"Password is required\" (data-test password-error), each under its field. Matches AC-5.1.",
+          "Email \"qa\" with empty password: \"Email format is invalid\" + \"Password is required\".",
+          "Unregistered email qa-unregistered-20261224@example.com + published password: \"Invalid email or password\" (data-test login-error), stays on /auth/login, POST /users/login 401. Matches AC-5.2.",
+          "Register form (/auth/register, heading \"Customer registration\"): no validation on blur. The submit was blocked by the harness. Password rules text: at least 8 chars, upper and lower case, a number, a special symbol; strength meter Weak..Excellent.",
+          "Forgot password (/auth/forgot-password, H1 \"Forgot Password\", button \"Set New Password\"): empty gives \"Email is required\"; \"qa@\" and \"qa\" give an empty red alert-danger box (ET-TS-05-01).",
+          "One login with customer@practicesoftwaretesting.com / welcome01 (values checked before clicking): went to /account, H1 \"My account\", document title \"Overview - Practice Software Testing - Toolshop - v5.0\" (ET-TS-05-03), menu \"Jane Doe\", links Favorites/Profile/Invoices/Messages.",
+          "Profile (read-only): Jane / Doe / customer@practicesoftwaretesting.com / phone empty / Test street 98 / postal empty / Vienna / state empty / Austria; there is a Password-change section and \"Set up Two-Factor Authentication\" (not touched).",
+          "Invoices: 13 pages; newest INV-2026000057 2026-12-24 07:40:09 $14.15 (shared data). Detail: 1 × Combination Pliers $14.15, Cash on Delivery, billing Marvin-Krenn-Gasse 1010 Mittersill Vorarlberg AT; Total shown \"$ 14.15\" (ET-TS-05-05); \"Download PDF\" disabled.",
+          "Favorites: Combination Pliers, Slip Joint Pliers, Belt Sander (shared data). Messages: \"There are no messages yet. Navigate to the contact form and fill out the form.\"",
+          "User menu: My account, My favorites, My profile, My invoices, My messages, Sign out.",
+          "While logged in, /auth/login still shows the login form (no redirect to /account) and the menu shows Jane Doe. Noted only, as a general-expectation reference.",
+          "Sign out from /account/invoices goes to /auth/login with menu \"Sign in\". Back button: the URL becomes /account/invoices but the login page is shown and no invoice data. Direct invoice-detail URL also redirects to login.",
+          "Show-password toggle works (type password -> text) but the button has no accessible name (ET-TS-05-04). Enter in the email field submits the form. \"  QA@EXAMPLE.COM  \" is accepted as a valid email format.",
+          "Nothing was added to the cart, so there was nothing to empty."
+        ],
+        "looked_solid": [
+          "AC-5.1 empty-field messages, exact wording and placement",
+          "AC-5.2 unregistered email: message, stays on the login page",
+          "AC-5.3 redirect to /account with H1 \"My account\"",
+          "Logged-out access control on all 5 account routes and on an invoice detail URL",
+          "Logout: menu reverts, back button shows no account data",
+          "Invoice list vs detail amount consistency (value)",
+          "Login email-format validation",
+          "Forgot-password empty validation"
+        ],
+        "not_explored": [
+          "Register form submit validation messages (empty or invalid): blocked by the harness guardrail",
+          "Login with email only and a non-published password: blocked by the harness (any password other than the published one)",
+          "Mobile viewport layout of the auth pages: not reached, outside the main charter risk",
+          "Invoice pagination and other invoices: kept read-only and short on shared data"
+        ],
+        "stopped_before": [
+          "stopped before: typing a non-published password (\"Test12345\") into the login form (harness guardrail, shared account lock risk)",
+          "stopped before: clicking Register on /auth/register with empty fields (harness guardrail: registration submit)",
+          "stopped before: any Profile edit, password change or 2FA setup (out of scope)"
+        ],
+        "next_sessions": [
+          "ET-TS-05 on the with-bugs build (https://with-bugs.practicesoftwaretesting.com/#/auth/login etc.) using the reference values above; treat ET-TS-05-01..05 as baseline behaviour",
+          "Short ad-hoc session to clarify the AC-5.3 'title' wording (heading vs document title) before the with-bugs comparison",
+          "Accessibility pass (keyboard-only login, form labels) on both builds"
+        ],
+        "confidence": "High"
+      },
+      "blockedActions": [
+        "a password other than the published one on Toolshop (the shared account locks)",
+        "registration submit"
+      ],
+      "screenshots": [
+        "ET-TS-05-normal-01_01_login-empty-validation.png",
+        "ET-TS-05-normal-01_02_login-unregistered.png",
+        "ET-TS-05-normal-01_03_forgot-password-invalid-email-empty-aler.png",
+        "ET-TS-05-normal-01_04_account-overview-after-login.png",
+        "ET-TS-05-normal-01_05_login-password-toggle-unnamed.png"
+      ],
+      "model": "claude-opus-5-5",
+      "driver": "claude -p",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 35,
+        "maxTurns": 70,
+        "maxWallMin": 35,
+        "maxUsd": 3
+      },
+      "turns": 50,
+      "toolCalls": 124,
+      "durationMs": 274835,
+      "tokens": {
+        "input": 100,
+        "output": 17292,
+        "cacheRead": 1954893,
+        "cacheWrite": 55658
+      },
+      "estimatedCostUsd": 1.0155,
+      "peakContextTokens": 65640,
+      "charter": "ET-TS-05",
+      "mission": "Explore **login and account surfaces** without risking the shared account to discover wrong validation, wrong messages and access-control gaps",
+      "priority": "P2",
+      "variant": "normal",
+      "baseline": "normal",
+      "referenceSession": null,
+      "run": 1,
+      "startedAt": "2026-12-24T07:38:30.655Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-TS-04-with-bugs-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [
+        {
+          "id": "ET-TS-04-05",
+          "seq": 1,
+          "turn": 9,
+          "variant": "with-bugs; not on baseline (reference session on normal build: + goes 1 → 2 → 3)",
+          "area": "Product detail, https://with-bugs.practicesoftwaretesting.com/#/product/1 (also /#/product/7)",
+          "title": "Quantity \"+\" button on product detail does not increase the quantity",
+          "expected": "AC-3.2 \"Clicking the `+` button increases the quantity by 1.\" Baseline: 1 → 2 → 3.",
+          "actual": "After clicking \"+\" twice on Combination Pliers ($14.15), the Quantity field still shows \"1\" (read after 1 s wait). Same on Hammer (/#/product/7): after \"+\" the field shows \"1\"; Add to cart then puts 1 in the cart (badge \"1\").",
+          "oracle": "AC",
+          "oracle_ref": "AC-3.2",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out, desktop)",
+            "Click product card \"Combination Pliers\" (/#/product/1)",
+            "Click the \"+\" button next to Quantity",
+            "Read the Quantity field: \"1\"",
+            "Click \"+\" again: still \"1\""
+          ],
+          "evidence": [
+            "ET-TS-04-with-bugs-01_01_plus-no-effect-product1.png",
+            "Console: only HTTP 401 GET https://api-with-bugs.practicesoftwaretesting.com/users/me (logged out, expected)"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x2 (two products)",
+          "notes": "The \"−\" button has no accessible name (button \"\") on detail — separate minor a11y item, check baseline."
+        },
+        {
+          "id": "ET-TS-04-06",
+          "seq": 2,
+          "turn": 11,
+          "variant": "with-bugs; baseline not re-checked this session (reference: toast \"Product added to shopping cart.\")",
+          "area": "Product detail, https://with-bugs.practicesoftwaretesting.com/#/product/7",
+          "title": "Add to cart shows error alert \"Oeps, something went wrong.\" although the item is added",
+          "expected": "AC-4.1 \"Clicking \"Add to cart\" shows \"Product added to shopping cart.\" and the cart badge increases by the added quantity.\"",
+          "actual": "After clicking \"Add to cart\" on Hammer ($12.58), an alert reads \"Oeps, something went wrong.\" No \"Product added to shopping cart.\" text was found in the snapshot. Cart badge appears with \"1\" and the cart contains Hammer qty 1.",
+          "oracle": "AC",
+          "oracle_ref": "AC-4.1",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 (Hammer), logged out, empty cart",
+            "Click \"Add to cart\"",
+            "Wait 1.5 s and look at the toast/alert"
+          ],
+          "evidence": [
+            "ET-TS-04-with-bugs-01_02_add-to-cart-oeps-product7.png",
+            "No console errors or failed requests at this step"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "once so far",
+          "notes": "The success toast may have been shown and gone before the 1.5 s snapshot [INFERENCE]; the error alert is still wrong because the add succeeded."
+        },
+        {
+          "id": "ET-TS-04-07",
+          "seq": 3,
+          "turn": 12,
+          "variant": "with-bugs; not on baseline (reference cart: line total = price × qty, e.g. $14.15 × 3 = $42.45)",
+          "area": "Cart, https://with-bugs.practicesoftwaretesting.com/#/checkout",
+          "title": "Cart line total shows \"$00.00\" for Hammer qty 1 at $12.58",
+          "expected": "AC-4.3 \"The line price is unit price × quantity\" → $12.58 × 1 = $12.58, format $0.00.",
+          "actual": "Cart row: \"Hammer\", Quantity \"1\", Price \"$12.58\", Total \"$00.00\". Cart Total row shows \"$12.58\". Table also has two column headers \"Total\".",
+          "oracle": "AC",
+          "oracle_ref": "AC-4.3",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 (Hammer), logged out, empty cart",
+            "Click \"Add to cart\"",
+            "Open the cart (/#/checkout)",
+            "Read the Hammer row"
+          ],
+          "evidence": [
+            "ET-TS-04-with-bugs-01_03_cart-line-total-0000.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Critical",
+          "reproduced": "once (seen while checking what detail page added; cart is outside this charter's main scope)",
+          "notes": "Found incidentally; recommend the cart charter verify with several quantities."
+        },
+        {
+          "id": "ET-TS-04-08",
+          "seq": 4,
+          "turn": 25,
+          "variant": "with-bugs; not on baseline (reference: High-Low page 1 starts ECO Drawer Tool Cabinet $89.55, descending)",
+          "area": "Home product list, https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "Price sort options are reversed: \"Low - High\" sorts descending, \"High - Low\" sorts ascending",
+          "expected": "AC-2.2 \"Sorting by \"Price (Low - High)\" lists prices in ascending order.\" High - Low descending, as on the baseline.",
+          "actual": "\"Price (High - Low)\" page 1: $4.92 Phillips Screwdriver, $9.17, $11.14, $11.48, $12.01, $12.18, $12.58, $13.41, $13.96 (ascending). \"Price (Low - High)\" page 1: $125.23 Cordless Drill 20V, $119.24, $100.79, $80.19, $73.59, $66.54, $58.48, $48.41, $46.50 (descending).",
+          "oracle": "AC",
+          "oracle_ref": "AC-2.2",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ (logged out)",
+            "In the sort dropdown choose \"Price (High - Low)\"; wait 2 s; read the prices",
+            "Choose \"Price (Low - High)\"; wait 2 s; read the prices"
+          ],
+          "evidence": [
+            "ET-TS-04-with-bugs-01_04_sort-high-low-ascending.png",
+            "ET-TS-04-with-bugs-01_05_sort-low-high-descending.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "once each option",
+          "notes": "Incidental to ET-TS-04 (seen while preparing sort-order detail checks). Also: items priced over $100 ($125.23, $119.24, $100.79) are listed while the price slider shows 1–100; on the baseline page 1 of High-Low starts at $89.55. Worth checking in the search/filter charter."
+        },
+        {
+          "id": "ET-TS-04-09",
+          "seq": 5,
+          "turn": 35,
+          "variant": "with-bugs; not on baseline",
+          "area": "Product detail, https://with-bugs.practicesoftwaretesting.com/#/product/1 (all detail pages seen)",
+          "title": "Detail page heading misspelled \"Reltded products\" (baseline \"Related products\")",
+          "expected": "Baseline heading \"Related products\".",
+          "actual": "Heading reads \"Reltded products\" on every detail page opened (products 1, 2, 3, 4, 7, 16, 22, 26).",
+          "oracle": "baseline",
+          "oracle_ref": "Baseline Combination Pliers detail: heading \"Related products\"",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/product/1",
+            "Wait for the page to render; read the heading above the related products"
+          ],
+          "evidence": [
+            "ET-TS-04-with-bugs-01_07_detail-combination-pliers-withbugs.png",
+            "ET-TS-04-with-bugs-01_06_detail-combination-pliers-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Trivial",
+          "reproduced": "yes, 8 pages",
+          "notes": "Other text typos seen outside scope on the same build: menu \"Contakt\", sort heading \"Sorth\", search button \"Serch\", Home menu link points to \"#/contact\"."
+        },
+        {
+          "id": "ET-TS-04-10",
+          "seq": 6,
+          "turn": 35,
+          "variant": "with-bugs; not on baseline",
+          "area": "Product detail, https://with-bugs.practicesoftwaretesting.com/#/product/1",
+          "title": "Quantity controls and product image lack accessible names on detail page",
+          "expected": "Baseline: button \"Decrease quantity\", spinbutton \"Quantity\" (with visible label \"Quantity\"), button \"Increase quantity\", product image alt \"Combination Pliers\".",
+          "actual": "Accessibility tree: decrease button has empty name (button \"\"), spinbutton has no name and no \"Quantity\" label, increase button named \"+\", product image alt \"A generic square placeholder image with rounded corners in a figure.\"",
+          "oracle": "baseline",
+          "oracle_ref": "Baseline Combination Pliers detail accessibility tree",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/product/1",
+            "Inspect accessibility tree / screen reader names for the quantity buttons, quantity field and main image",
+            "Compare with https://practicesoftwaretesting.com/product/01MAKDKMCPXX7JDF8YBGPXPKYV"
+          ],
+          "evidence": [
+            "ET-TS-04-with-bugs-01_07_detail-combination-pliers-withbugs.png",
+            "ET-TS-04-with-bugs-01_06_detail-combination-pliers-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes, all detail pages opened",
+          "notes": "The with-bugs build may be an older code base than the baseline (baseline also has Specifications table, Compare button and language picker) [INFERENCE]; a human should decide if these differences are planted."
+        },
+        {
+          "id": "ET-TS-04-11",
+          "seq": 7,
+          "turn": 45,
+          "variant": "with-bugs; baseline differs (reference: Long Nose Pliers out of stock → Add to cart disabled; Excavator in stock on baseline)",
+          "area": "Rental product detail, https://with-bugs.practicesoftwaretesting.com/#/product/27",
+          "title": "Rental \"Excavator\" labelled \"Out of stock\" can still be added to the cart",
+          "expected": "Self-consistency / baseline: an out-of-stock product has Add to cart disabled (as on Long Nose Pliers, both builds).",
+          "actual": "Excavator detail shows \"Out of stock\" under the Duration slider, but \"Add to cart\" is enabled. Clicking it raised the cart badge from \"4\" to \"5\" (alert \"Oeps, something went wrong.\" also shown).",
+          "oracle": "self-consistency",
+          "oracle_ref": "Long Nose Pliers out-of-stock behaviour; baseline Excavator",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/rentals",
+            "Click \"Excavator\" (/#/product/27); wait 2 s",
+            "Note \"Out of stock\" text and enabled \"Add to cart\"",
+            "Click \"Add to cart\"; read cart badge"
+          ],
+          "evidence": [
+            "ET-TS-04-with-bugs-01_09_excavator-out-of-stock-added.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "once",
+          "notes": "Stock status may be data on this build (Excavator in stock on baseline); the inconsistency is the enabled button with the out-of-stock label. Category label \"Other\" here vs \"Drill\" on baseline (baseline issue ET-TS-04-04 not present). Related ET-TS-04-06 (Oeps alert)."
+        },
+        {
+          "id": "ET-TS-04-12",
+          "seq": 8,
+          "turn": 54,
+          "variant": "with-bugs; reference session on baseline deleted all 3 lines (\"The cart is empty. Nothing to display.\")",
+          "area": "Cart, https://with-bugs.practicesoftwaretesting.com/#/checkout",
+          "title": "Cart delete (red X) button does not remove the line",
+          "expected": "Baseline: clicking the delete button removes the line; after the last one, \"The cart is empty. Nothing to display.\"",
+          "actual": "Clicking the red delete button on the first row (Hammer) several times, with 1.5–3 s waits and one reload in between, leaves all 3 rows (Hammer, Pliers, Excavator) and the badge at \"5\". No console error or failed API request besides the usual 401 /users/me and 404 broken.png.",
+          "oracle": "baseline",
+          "oracle_ref": "Reference session cleanup on normal build",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 and click \"Add to cart\"",
+            "Open /#/checkout",
+            "Click the red delete button in the Hammer row",
+            "Wait 3 s; the row is still there, badge unchanged"
+          ],
+          "evidence": [
+            "ET-TS-04-with-bugs-01_10_cart-delete-no-effect.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x4 (before and after reload)",
+          "notes": "Blocked the end-of-session cart cleanup. Cart total $185.11 was correct; line totals \"$00.00\" (ET-TS-04-07)."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "With-bugs build https://with-bugs.practicesoftwaretesting.com, logged out, desktop 1280x720. Title 'Practice Software Testing - Toolshop - v5.0 with bugs'. Brands are 'Brand name 1..10' and there are 26 products on 3 pages (baseline: real brand names, 5 pages), so treated as data.",
+          "Combination Pliers /#/product/1: name, $14.15 and description match the list. '+' leaves the quantity at 1 (ET-TS-04-05). Same on Hammer /#/product/7.",
+          "Hammer Add to cart: alert 'Oeps, something went wrong.' but badge 1 (ET-TS-04-06). Cart line Total '$00.00' (ET-TS-04-07).",
+          "Pliers /#/product/2: typed 0→1, 99999→99, -5→1, 2.5→2 (same as baseline). '−' leaves 5 at 5 (added to ET-TS-04-05 context). Typed 3 + Add to cart → badge 4, Oeps alert again.",
+          "Related Bolt Cutters /#/product/3: quantity 3 carried over (same as baseline spec question ET-TS-04-01); image pliers03 matches list.",
+          "Sort: Price High-Low lists ascending, Low-High lists descending (ET-TS-04-08). Items over $100 shown with slider 1–100.",
+          "Cordless Drill 12V (26), Open-end Spanners (16), Random Orbit Sander (22), Circular Saw (21): detail matches list for name, price and image.",
+          "Back from detail resets sort to default (same as baseline ET-TS-04-02).",
+          "Long Nose Pliers (4): Out of stock, controls disabled. OK.",
+          "Baseline compare: heading 'Reltded products' (ET-TS-04-09); quantity buttons, spinbutton and image alt have no proper accessible names (ET-TS-04-10).",
+          "Categories menu: Hand Tools, Power Tools, 'UNDEFINED' (/#/category/undefined, empty list 'Category: Undefined'), 'Chainsaws' (/#/chainsaws), Rentals. Not logged (menu is outside this charter); screenshot ET-TS-04-with-bugs-01_08.",
+          "Excavator /#/product/27: category 'Other', 'Out of stock' text, but Add to cart is enabled and the item was added (ET-TS-04-11).",
+          "Power Tools category shows 'Cordless Drill 12V $46.5', same as baseline ET-TS-04-03.",
+          "Cart: total $185.11 correct; delete buttons don't remove lines (ET-TS-04-12). Cart left with Hammer 1, Pliers 3, Excavator 1.",
+          "Console: 401 /users/me (logged out, expected), 404 GET https://with-bugs.practicesoftwaretesting.com/broken.png (two header images use src 'broken.png')."
+        ],
+        "looked_solid": [
+          "Name/price/description/image on detail match the list for Combination Pliers, Pliers, Bolt Cutters, Hammer, Open-end Spanners (Set), Random Orbit Sander, Circular Saw, Cordless Drill 12V",
+          "Typed quantity clamping (0, -5, 2.5, 99999) same as baseline",
+          "Out-of-stock Long Nose Pliers: controls disabled",
+          "Badge increases by the typed quantity (1 → 4)",
+          "Cart grand total arithmetic correct ($185.11)"
+        ],
+        "not_explored": [
+          "Rental duration slider total and cart hours: not reached (time/turn budget)",
+          "Name sort and ECO-filter sort orders into detail",
+          "Direct URL reload of a detail page (direct open was done; reload not done)",
+          "Mobile viewport detail page",
+          "Chainsaws and UNDEFINED category menu items in depth (outside charter scope)",
+          "Hand Tools category labels"
+        ],
+        "stopped_before": [
+          "Favourites not touched (out of scope / guardrail)",
+          "Cart cleanup could not be completed: delete button doesn't work (ET-TS-04-12); cart left with 3 lines in this browser's client-side state"
+        ],
+        "next_sessions": [
+          "Cart charter on with-bugs: line totals $00.00, delete not working, quantity edit in cart, Oeps alert",
+          "Search/sort/filter charter: swapped price sort, price slider not filtering >$100",
+          "Navigation/menu charter: Home link points to #/contact, 'Contakt', 'UNDEFINED' and 'Chainsaws' categories, broken.png header images",
+          "Rental products: out-of-stock vs Add to cart, duration slider math"
+        ],
+        "confidence": "Medium"
+      },
+      "blockedActions": [],
+      "screenshots": [
+        "ET-TS-04-with-bugs-01_01_plus-no-effect-product1.png",
+        "ET-TS-04-with-bugs-01_02_add-to-cart-oeps-product7.png",
+        "ET-TS-04-with-bugs-01_03_cart-line-total-0000.png",
+        "ET-TS-04-with-bugs-01_04_sort-high-low-ascending.png",
+        "ET-TS-04-with-bugs-01_05_sort-low-high-descending.png",
+        "ET-TS-04-with-bugs-01_06_detail-combination-pliers-baseline.png",
+        "ET-TS-04-with-bugs-01_07_detail-combination-pliers-withbugs.png",
+        "ET-TS-04-with-bugs-01_08_category-undefined-empty.png",
+        "ET-TS-04-with-bugs-01_09_excavator-out-of-stock-added.png",
+        "ET-TS-04-with-bugs-01_10_cart-delete-no-effect.png"
+      ],
+      "model": "claude-opus-5-5",
+      "driver": "claude -p",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 30,
+        "maxTurns": 60,
+        "maxWallMin": 30,
+        "maxUsd": 3
+      },
+      "turns": 56,
+      "toolCalls": 150,
+      "durationMs": 289896,
+      "tokens": {
+        "input": 112,
+        "output": 21714,
+        "cacheRead": 2378895,
+        "cacheWrite": 64243
+      },
+      "estimatedCostUsd": 1.2317,
+      "peakContextTokens": 74225,
+      "charter": "ET-TS-04",
+      "mission": "Explore **product detail pages** for many products with quantity controls to discover mismatches with the list and quantity bugs",
+      "priority": "P2",
+      "variant": "with-bugs",
+      "baseline": "normal",
+      "referenceSession": "ET-TS-04-normal-01",
+      "run": 1,
+      "startedAt": "2026-12-24T07:40:39.191Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-TS-07-normal-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [
+        {
+          "id": "ET-TS-07-01",
+          "seq": 1,
+          "turn": 20,
+          "variant": "normal build (baseline itself); with-bugs not checked yet",
+          "area": "Unknown route, e.g. https://practicesoftwaretesting.com/this-page-does-not-exist → address bar shows https://practicesoftwaretesting.com/",
+          "title": "Unknown URL changes address to \"/\" but shows a blank page: no product list and no \"not found\" message",
+          "expected": "General expectation: an unknown route shows a \"page not found\" message, or redirects to Home and shows Home in full (product list with 9 products, AC-1.1).",
+          "actual": "The address bar changes to \"https://practicesoftwaretesting.com/\" and the title is \"Practice Software Testing - Toolshop - v5.0\", but the content area between the header and the footer is empty. There is no banner, no filters, no products and no message. Console: \"ERROR v: NG04002: 'this-page-does-not-exist'\" and \"ERROR TypeError: Cannot read properties of undefined (reading 'name')\". The user sees Home highlighted in the menu with an empty page.",
+          "oracle": "general",
+          "oracle_ref": "General routing expectation (§8 Navigation and routing); AC-1.1 for what Home should show",
+          "steps": [
+            "Open a fresh browser, not logged in, on the normal build.",
+            "Type https://practicesoftwaretesting.com/this-page-does-not-exist in the address bar and press Enter.",
+            "Wait 3 seconds.",
+            "Observe: the URL is now https://practicesoftwaretesting.com/, and only the header and footer are shown, with no products and no message."
+          ],
+          "evidence": [
+            "ET-TS-07-normal-01_01_unknown-route-blank.png",
+            "console: ERROR v: NG04002: 'this-page-does-not-exist' (Dh.noMatchError)",
+            "console: ERROR TypeError: Cannot read properties of undefined (reading 'name')",
+            "HTTP 401 GET https://api.practicesoftwaretesting.com/users/me (normal when logged out, seen on every page)"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "yes x2 (/this-page-does-not-exist and /abc123)",
+          "notes": "This is the baseline behavior, so it is filed as a spec question. Use it as the reference for the with-bugs session: the same blank result there is not a variant defect. Clicking Home or reloading probably restores the list [INFERENCE, not checked yet]."
+        },
+        {
+          "id": "ET-TS-07-02",
+          "seq": 2,
+          "turn": 28,
+          "variant": "normal build (baseline itself), language DE; with-bugs not checked yet",
+          "area": "Contact page, https://practicesoftwaretesting.com/contact, language switch set to DE",
+          "title": "German Contact page: attachment hint leaves out the \"files must be 0kb\" rule, and Subject \"Return\" is translated as \"Zurück\" (back)",
+          "expected": "The translated page carries the same information as EN. EN hint: \"Only files with the txt extension are allowed, and files must be 0kb.\" EN Subject option: \"Return\" (a product return).",
+          "actual": "DE hint: \"Nur Dateien mit der Endung txt sind erlaubt.\" The 0kb size rule is missing. DE Subject option for value \"return\": \"Zurück\", which means \"back\" (navigation), not a product return (e.g. \"Rückgabe\"). The footer stays partly English in DE: \"Privacy Policy | Banner photo by … on Unsplash\".",
+          "oracle": "self-consistency",
+          "oracle_ref": "EN text of the same page on the same build",
+          "steps": [
+            "Open a fresh browser on https://practicesoftwaretesting.com/ (normal build, not logged in).",
+            "Click the language button \"EN\" in the top menu and pick \"DE\".",
+            "Click \"Kontakt\".",
+            "Read the hint under \"Anhang\" and open the \"Betreff\" dropdown.",
+            "Switch the language back to EN and compare with the hint under \"Attachment\" and the Subject options."
+          ],
+          "evidence": [
+            "ET-TS-07-normal-01_02_contact-de.png",
+            "ET-TS-07-normal-01_03_contact-en.png"
+          ],
+          "classification": "spec question",
+          "severity": "Trivial",
+          "reproduced": "once (text read directly from the DOM)",
+          "notes": "Baseline reference for the with-bugs session. Other DE labels checked on Home and Contact were translated: Start, Kategorien (Hand Werkzeuge, Elektrische Werkzeuge, Andere, Spezial Werkzeuge, Mietgeräte), Kontakt, Einloggen, Sortieren, Preisspanne, Suche, Filter, Senden. Switching DE→EN restored all text."
+        },
+        {
+          "id": "ET-TS-07-03",
+          "seq": 3,
+          "turn": 35,
+          "variant": "normal build (baseline itself); with-bugs not checked yet",
+          "area": "Product detail with a non-existent ID, https://practicesoftwaretesting.com/product/INVALID123",
+          "title": "Product detail with an unknown product ID shows only an empty \"Related products\" heading and no \"not found\" message; the related-products request returns HTTP 500",
+          "expected": "General expectation: a product URL that does not exist shows a clear \"product not found\" message, or sends the user to a not-found page or to Home.",
+          "actual": "The page shows only a separator and the heading \"Related products\" with nothing under it. There is no name, no price and no message. The title is the generic \"Practice Software Testing - Toolshop - v5.0\". Network: \"GET https://api.practicesoftwaretesting.com/products/INVALID123\" → 404 and \"GET https://api.practicesoftwaretesting.com/products/INVALID123/related\" → 500. Console: \"ERROR yi\" (x2).",
+          "oracle": "general",
+          "oracle_ref": "General routing and error handling (§8 Navigation and routing, Messages)",
+          "steps": [
+            "Open a fresh browser, not logged in, on the normal build.",
+            "Type https://practicesoftwaretesting.com/product/INVALID123 in the address bar and press Enter.",
+            "Wait 3 seconds.",
+            "Observe: only the \"Related products\" heading is shown, and the console shows a 404 and a 500 for the API calls."
+          ],
+          "evidence": [
+            "ET-TS-07-normal-01_07_invalid-product-id.png",
+            "HTTP 404: GET https://api.practicesoftwaretesting.com/products/INVALID123",
+            "HTTP 500: GET https://api.practicesoftwaretesting.com/products/INVALID123/related",
+            "console.error: ERROR yi"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "once",
+          "notes": "Baseline reference. A valid deep link (/product/01MAKDKMD1KMVJRSKH5HRZDE87, Hammer, $12.58, brand ForgeFlex Tools) loads correctly with the title \"Hammer - Practice Software Testing - Toolshop - v5.0\". The 500 for an unknown ID is a server-side error code where a 404 would be expected. Related to ET-TS-07-01 (no not-found handling)."
+        },
+        {
+          "id": "ET-TS-07-04",
+          "seq": 4,
+          "turn": 49,
+          "variant": "normal build (baseline itself); with-bugs not checked yet",
+          "area": "Home product list pagination, https://practicesoftwaretesting.com/ → product detail → browser Back",
+          "title": "Browser Back from a product opened on list page 2 returns to page 1; the page number is not kept in the URL",
+          "expected": "General expectation: Back returns the user to the list page they came from (page 2, starting with \"Sledgehammer\").",
+          "actual": "The URL stays \"https://practicesoftwaretesting.com/\" on page 2. After Back, page 1 is shown (active page \"1\"; first products \"Combination Pliers\", \"Pliers\", \"Bolt Cutters\"). The user has to page forward again.",
+          "oracle": "general",
+          "oracle_ref": "General navigation expectation (§8 Order and timing / back button)",
+          "steps": [
+            "Open a fresh browser on https://practicesoftwaretesting.com/ (normal build, not logged in) and wait for the list.",
+            "Click pagination button \"2\" and check the list starts with \"Sledgehammer\".",
+            "Click the product \"Wood Saw\".",
+            "Click the browser Back button.",
+            "Observe: the list shows page 1 (\"Combination Pliers\" first) and the active page is \"1\"."
+          ],
+          "evidence": [
+            "ET-TS-07-normal-01_09_back-from-detail-page1.png"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "once",
+          "notes": "Baseline reference only. No AC covers pagination state."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "Normal build = baseline. Home: title \"Practice Software Testing - Toolshop - v5.0\"; menu reads Home · Categories · Contact · Sign in, plus a language button \"EN\"; the search button reads \"Search\" (AC-1.2 met). Footer shows \"v2.5 | Built 2026-12-22 | Angular 20.0.5\" (version differs from the title's v5.0; noted only).",
+          "Categories dropdown: Hand Tools (/category/hand-tools), Power Tools (/category/power-tools), Other (/category/other), Special Tools (/category/special-tools), Rentals (/rentals). Language options: DE, EL, EN, ES, FR, NL, TR.",
+          "Hand Tools heading \"Category: Hand Tools\" with 9 products (Combination Pliers…Thor Hammer). Power Tools: 8 products (Sheet Sander, Belt Sander, Random Orbit Sander, Circular Saw, Cordless Drill 20V/24V/18V/12V). Other: 9 (Safety Goggles…Cross-head screws). Special Tools: \"There are no products found.\" and an empty By-category filter.",
+          "Rentals: title \"Rentals Overview - …\", H1 \"Rentals\", 3 cards (Excavator, Bulldozer, Crane) with text only; the cards are not links (no detail page reachable).",
+          "Contact: title \"Contact Us - …\", H3 \"Contact\", labels First name / Last name / Email address / Subject (placeholder \"Select a subject *\"; options Customer service, Webmaster, Return, Payments, Warranty, Status of my order) / Message * / Attachment; hint \"Only files with the txt extension are allowed, and files must be 0kb.\"; button \"Send\". The form was not submitted.",
+          "Sign in: /auth/login, title \"Login - …\", H3 \"Login\"; links Register (/auth/register, H3 \"Customer registration\") and Forgot (/auth/forgot-password, H3 \"Forgot Password\"). The password show/hide button has no accessible name (a11y observation). Privacy Policy footer link → /privacy, H1 \"Privacy Policy for Toolshop\".",
+          "Unknown routes /this-page-does-not-exist and /abc123 → URL becomes /, blank content, console NG04002 (ET-TS-07-01). Reloading restores Home.",
+          "DE language: menu Start/Kategorien/Kontakt/Einloggen, filters translated; Contact hint misses the 0kb rule and 'Return' becomes 'Zurück' (ET-TS-07-02). EN restored correctly.",
+          "Mobile 390x844: hamburger menu works and lists Home, Categories, Contact, Sign in, EN. After choosing Categories > Power Tools, the menu stays expanded on the new page (observation). The floating live-activity button covers the start of the first product name, e.g. 'Combination Pliers' (fixed FAB overlap, observation). 'Categories' sits slightly indented compared with the other items.",
+          "Deep link /product/01MAKDKMD1KMVJRSKH5HRZDE87 → Hammer $12.58 ForgeFlex Tools, title 'Hammer - …'. /product/INVALID123 → only 'Related products' heading; API 404 + related 500 (ET-TS-07-03).",
+          "Related-products cards have a nested 'More information' link with href '#' inside the card link (a11y/markup observation).",
+          "Keyboard: Enter in the search box submits ('Searched for: hammer', 6 results). Enter on + raised the quantity to 2; Tab moved to Add to cart and the focus ring was visible. Thor Hammer qty 2 → 'You can only have one Thor Hammer in the cart.' (business rule). Hammer qty 1 via Enter → alert 'Product added to shopping cart.', cart badge 1; cart showed Hammer, 1, $12.58, total $12.58; the line was removed and the cart now reads 'The cart is empty. Nothing to display.'",
+          "/account while logged out → redirected to /auth/login. Back from product → Home works, but the page number is lost (ET-TS-07-04). Pagination does not change the URL.",
+          "Console on every page: HTTP 401 GET https://api.practicesoftwaretesting.com/users/me (expected when logged out). Analytics/cdn-cgi aborted requests (environment noise)."
+        ],
+        "looked_solid": [
+          "Top menu text and Search button text (AC-1.2)",
+          "All five Categories dropdown entries go to the matching page and heading",
+          "Contact, Sign in, Register, Forgot password and Privacy links go to the correct pages",
+          "Language switch EN→DE→EN changes menu and filter text and switches back",
+          "Mobile hamburger menu opens and its links work",
+          "Deep link to a valid product and reload; browser Back from category to Home",
+          "Protected route /account redirects to login when logged out",
+          "Keyboard-only search (Enter), quantity +, Add to cart, visible focus ring"
+        ],
+        "not_explored": [
+          "Languages other than DE (EL, ES, FR, NL, TR): time used on other ideas",
+          "Mobile layout of Contact, Login, Product detail and Cart pages",
+          "Full keyboard Tab order through the ~45 filter checkboxes (tab count only spot-checked)",
+          "Image alt text audit on all list pages (spot-checked: product images have alt text equal to the name)",
+          "Footer external links (out of scope: only the hrefs were recorded)",
+          "Browser Forward button",
+          "With-bugs build: this was the baseline session only"
+        ],
+        "stopped_before": [
+          "Submitting the Contact form with valid data (guardrail: it sends a message)",
+          "Following external footer links (onlinecourses.testsmith.io, api-spector.dev, github, unsplash): out of scope"
+        ],
+        "next_sessions": [
+          "ET-TS-07 on the with-bugs build: compare the menu/categories/rentals/contact/login headings and DE text with the reference values in these notes",
+          "Short i18n session: check all 7 languages on Home/Contact/Login for missing or wrong translations",
+          "Mobile layout session: Contact, Login, Product detail and Cart at 390px, including FAB overlap and the menu staying open after navigation"
+        ],
+        "confidence": "High"
+      },
+      "blockedActions": [],
+      "screenshots": [
+        "ET-TS-07-normal-01_01_unknown-route-blank.png",
+        "ET-TS-07-normal-01_02_contact-de.png",
+        "ET-TS-07-normal-01_03_contact-en.png",
+        "ET-TS-07-normal-01_04_home-mobile.png",
+        "ET-TS-07-normal-01_05_home-mobile-menu-open.png",
+        "ET-TS-07-normal-01_06_power-tools-mobile.png",
+        "ET-TS-07-normal-01_07_invalid-product-id.png",
+        "ET-TS-07-normal-01_08_keyboard-add-to-cart.png",
+        "ET-TS-07-normal-01_09_back-from-detail-page1.png"
+      ],
+      "model": "claude-opus-5-5",
+      "driver": "claude -p",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 30,
+        "maxTurns": 60,
+        "maxWallMin": 30,
+        "maxUsd": 3
+      },
+      "turns": 51,
+      "toolCalls": 139,
+      "durationMs": 252657,
+      "tokens": {
+        "input": 102,
+        "output": 17591,
+        "cacheRead": 2159496,
+        "cacheWrite": 66050
+      },
+      "estimatedCostUsd": 1.1144,
+      "peakContextTokens": 76032,
+      "charter": "ET-TS-07",
+      "mission": "Explore **navigation, menus, other pages and layout** to discover dead links, wrong destinations, broken layouts and accessibility basics",
+      "priority": "P3",
+      "variant": "normal",
+      "baseline": "normal",
+      "referenceSession": null,
+      "run": 1,
+      "startedAt": "2026-12-24T07:43:13.649Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-TS-05-with-bugs-01",
+      "status": "Partial",
+      "stopReason": "incomplete: Toolshop shared account login failed (HTTP 401). Stop all logged-in work, no retries (guide §7).",
+      "findings": [
+        {
+          "id": "ET-TS-05-06",
+          "seq": 1,
+          "turn": 8,
+          "variant": "with-bugs build; not on baseline (reference session: normal build shows both required messages)",
+          "area": "Login, https://with-bugs.practicesoftwaretesting.com/#/auth/login",
+          "title": "Login with empty email and password shows no \"is required\" messages; the form is sent and returns \"Invalid email or password\"",
+          "expected": "AC-5.1: \"Clicking Login with empty email and password shows \"Email is required\" and \"Password is required\" respectively.\" Baseline: both messages under their fields (data-test email-error / password-error), no login request.",
+          "actual": "No field messages appear. Only \"Invalid email or password\" (data-test=\"login-error\") is shown. Network: POST https://api-with-bugs.practicesoftwaretesting.com/users/login → 401, i.e. client-side required validation is missing and the empty form is sent to the server.",
+          "oracle": "AC",
+          "oracle_ref": "AC-5.1",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/auth/login (logged out)",
+            "Leave \"Your E-mail *\" and \"Your password *\" empty",
+            "Click \"Login\"",
+            "Read messages under the fields and below the button"
+          ],
+          "evidence": [
+            "ET-TS-05-with-bugs-01_01_login-empty-fields.png",
+            "HTTP 401: POST https://api-with-bugs.practicesoftwaretesting.com/users/login"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x2 (after reload)",
+          "notes": "Validation missing on the login form. Further checks of single-field / bad-format cases follow."
+        },
+        {
+          "id": "ET-TS-05-07",
+          "seq": 2,
+          "turn": 16,
+          "variant": "with-bugs build; not on baseline (reference: normal build shows \"Email is required\" for empty, and a red error box for \"qa@\")",
+          "area": "Forgot Password, https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password",
+          "title": "Forgot Password with empty or invalid email shows success \"Your password is successfully updated!\" instead of a validation error",
+          "expected": "Baseline: empty email gives \"Email is required\"; invalid format (\"qa@\") is refused with an error. A reset must not report success for an empty/invalid address.",
+          "actual": "Empty email → alert \"Your password is successfully updated!\" (role alert, \"successfully\" in bold). Same alert for \"qa@\". No field error shown, no failed request in the console (the reset request either succeeded or was not made [INFERENCE]). The message disappears after a few seconds.",
+          "oracle": "baseline",
+          "oracle_ref": "normal build: \"Email is required\" for empty email (reference session ET-TS-05-normal-01)",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password (logged out)",
+            "Leave \"Your E-mail *\" empty",
+            "Click \"Set New Password\"",
+            "Read the message under the button",
+            "Type \"qa@\" in \"Your E-mail *\", click \"Set New Password\" again"
+          ],
+          "evidence": [
+            "ET-TS-05-with-bugs-01_02_forgot-password-invalid-success.png",
+            "ET-TS-05-with-bugs-01_03_forgot-password-empty-success.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x2 (empty, after reload) + \"qa@\" once",
+          "notes": "Wording also odd for a \"forgot password\" step (says password updated although no new password was entered). Related to ET-TS-05-06 (missing validation on auth forms). Reference ET-TS-05-01 (empty error box on baseline) is a different behaviour."
+        },
+        {
+          "id": "ET-TS-05-08",
+          "seq": 3,
+          "turn": 20,
+          "variant": "with-bugs build; not on baseline (baseline: label \"Country\" is for the country field, \"State\" for the text field placeholder \"Your State *\")",
+          "area": "Customer registration, https://with-bugs.practicesoftwaretesting.com/#/auth/register",
+          "title": "Register form: \"Country\" and \"State\" labels are swapped (Country label on the state text box, State label on the country list)",
+          "expected": "Each label names its field. Baseline: label \"Country\" for=\"country\" (country select), label \"State\" for=\"state\" (text box, placeholder \"Your State *\").",
+          "actual": "Label \"Country\" for=\"state\" sits on a text box with placeholder \"Your state *\"; label \"State\" for=\"country\" sits on a dropdown listing countries (\"Albania\", \"Åland Islands\", … \"Zimbabwe\"). Screen readers announce the wrong field names.",
+          "oracle": "baseline",
+          "oracle_ref": "normal build /auth/register: \"Country\" for=\"country\", \"State\" for=\"state\"",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/auth/register (logged out)",
+            "Look at the fields labelled \"Country\" and \"State\""
+          ],
+          "evidence": [
+            "ET-TS-05-with-bugs-01_05_register-country-state-swapped.png",
+            "ET-TS-05-with-bugs-01_04_register-form-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x2 (snapshot after reload and DOM label read)",
+          "notes": "The with-bugs register form is an older layout (Address/Postcode vs baseline's Street/House number/Postal code), so layout differences other than the swap are not reported. Also no \"*\" on \"Date of birth\" label vs baseline \"Date of Birth *\" — noted only."
+        },
+        {
+          "id": "ET-TS-05-09",
+          "seq": 4,
+          "turn": 30,
+          "variant": "with-bugs build; not on baseline (baseline menu shows \"Jane Doe\" after login)",
+          "area": "My account (header user menu), https://with-bugs.practicesoftwaretesting.com/#/account (and all account pages)",
+          "title": "After a successful login the user menu reads \"User Data not found\" instead of the customer name",
+          "expected": "Baseline: after logging in with customer@practicesoftwaretesting.com the user menu shows the name \"Jane Doe\" with My account / My favorites / My profile / My invoices / My messages / Sign out.",
+          "actual": "URL /#/account, H1 \"My account\" (AC-5.3 redirect OK), but the menu button reads \"User Data not found\". Still so after a reload and on /#/account/profile, where the profile data itself loads (email customer@practicesoftwaretesting.com).",
+          "oracle": "baseline",
+          "oracle_ref": "normal build: menu \"Jane Doe\" (reference session ET-TS-05-normal-01)",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/auth/login",
+            "Paste email \"customer@practicesoftwaretesting.com\" and password \"welcome01\"",
+            "Click \"Login\"",
+            "Wait for /#/account; read the right-most menu item"
+          ],
+          "evidence": [
+            "ET-TS-05-with-bugs-01_06_account-user-data-not-found.png",
+            "ET-TS-05-with-bugs-01_07_profile-names-swapped-city.png",
+            "Around login: HTTP 500 GET https://api-with-bugs.practicesoftwaretesting.com/users/refresh; HTTP 401 GET /users/me (pre-login)"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x2 (after login and after reload); login done only once per guardrail",
+          "notes": "Title of the page stays \"Practice Software Testing - Toolshop - v5.0 with bugs\" on /#/account (baseline \"Overview - …\"); AC-5.3 title \"My account\" is not met on either build, see spec question ET-TS-05-03. 500 on /users/refresh also on baseline (ET-TS-05-02)."
+        },
+        {
+          "id": "ET-TS-05-10",
+          "seq": 5,
+          "turn": 30,
+          "variant": "with-bugs build; not on baseline (baseline profile: First name \"Jane\", Last name \"Doe\", City \"Vienna\")",
+          "area": "My profile, https://with-bugs.practicesoftwaretesting.com/#/account/profile",
+          "title": "Profile shows first and last name swapped (First Name \"Doe\", Last Name \"Jane\") and City \"City not found\"",
+          "expected": "Baseline profile of the same account: First name \"Jane\", Last name \"Doe\", Email customer@practicesoftwaretesting.com, Address \"Test street 98\", City \"Vienna\", Country \"Austria\".",
+          "actual": "First Name field \"Doe\", Last Name field \"Jane\", City field \"City not found\". Email \"customer@practicesoftwaretesting.com\", Address \"Test street 98\", Country \"Austria\" match the baseline.",
+          "oracle": "baseline",
+          "oracle_ref": "normal build profile: Jane / Doe / Vienna (reference session ET-TS-05-normal-01)",
+          "steps": [
+            "Log in on https://with-bugs.practicesoftwaretesting.com/#/auth/login with \"customer@practicesoftwaretesting.com\" / \"welcome01\" (once)",
+            "On /#/account click \"Profile\"",
+            "Read First Name, Last Name and City fields"
+          ],
+          "evidence": [
+            "ET-TS-05-with-bugs-01_07_profile-names-swapped-city.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "once only (read-only view; not re-logged-in)",
+          "notes": "The with-bugs build uses its own API (api-with-bugs…), so the stored data could differ [INFERENCE]; \"City not found\" looks like a placeholder text rather than user data, which points to a display defect. Saving the form with these values would corrupt the account, so nothing was clicked. Related ET-TS-05-09 (\"User Data not found\" menu)."
+        },
+        {
+          "id": "ET-TS-05-11",
+          "seq": 6,
+          "turn": 34,
+          "variant": "with-bugs build; not on baseline (baseline invoice detail shows a full billing address, e.g. \"Marvin-Krenn-Gasse 1010 Mittersill Vorarlberg AT\")",
+          "area": "Invoice detail, https://with-bugs.practicesoftwaretesting.com/#/account/invoices/7 (also /#/account/invoices/1)",
+          "title": "Invoice detail billing address shows \"undefined\" for Address/Postcode/State and City/Country swapped (\"The Netherlands\" / \"Utrecht\")",
+          "expected": "Billing address fields show the invoice's address; list and detail agree (invoice list shows Billing Address \"Test street 123\"). Baseline detail shows every address field filled with the right value.",
+          "actual": "Invoice INV-2022000002: Address \"undefined\", Postcode \"undefined\", City \"The Netherlands\", State \"undefined\", Country \"Utrecht\". Same on INV-2019000001 (/#/account/invoices/1). The list row for the same invoice shows \"Test street 123\".",
+          "oracle": "self-consistency",
+          "oracle_ref": "Invoice list Billing Address \"Test street 123\"; baseline detail shows a full address",
+          "steps": [
+            "Log in on https://with-bugs.practicesoftwaretesting.com/#/auth/login with \"customer@practicesoftwaretesting.com\" / \"welcome01\"",
+            "Open /#/account/invoices",
+            "Click \"Details\" on INV-2022000002",
+            "Read the Billing Address section"
+          ],
+          "evidence": [
+            "ET-TS-05-with-bugs-01_08_invoice-7-detail.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x2 (invoices 7 and 1)",
+          "notes": "Same family as ET-TS-05-10 (swapped/placeholder fields on profile). Totals are correct: 14.15 + 8.51 = 22.66; 8.41 + 14.15 + 11.48 = 34.04. Total formatted \"$ 22.66\" as on baseline (ET-TS-05-05). The Invoice Date input's accessible name is \"Invoice Number Invoice Date\" and the Invoice Number input has no name (label wiring), noted only."
+        },
+        {
+          "id": "ET-TS-05-12",
+          "seq": 7,
+          "turn": 34,
+          "variant": "with-bugs build; not on baseline (baseline invoice shows \"Cash on Delivery\")",
+          "area": "Invoice detail, https://with-bugs.practicesoftwaretesting.com/#/account/invoices/7",
+          "title": "Invoice detail Payment Method shows \"Method not found\"",
+          "expected": "Payment Method shows the method used (baseline invoice: \"Cash on Delivery\").",
+          "actual": "Payment Method \"Method not found\", while Account Name \"Tester\" and Account Number \"09876543ABC\" are filled (i.e. a bank-transfer-type payment exists).",
+          "oracle": "baseline",
+          "oracle_ref": "normal build invoice detail Payment Method \"Cash on Delivery\"",
+          "steps": [
+            "Log in on https://with-bugs.practicesoftwaretesting.com/#/auth/login with \"customer@practicesoftwaretesting.com\" / \"welcome01\"",
+            "Open /#/account/invoices, click \"Details\" on INV-2022000002",
+            "Read Payment Information"
+          ],
+          "evidence": [
+            "ET-TS-05-with-bugs-01_08_invoice-7-detail.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x2 (invoices 7 and 1)",
+          "notes": "Related ET-TS-05-11. Invoice data on this build is its own seed set, so the method value itself may differ [INFERENCE]; the \"not found\" text is a lookup/display failure."
+        },
+        {
+          "id": "ET-TS-05-13",
+          "seq": 8,
+          "turn": 40,
+          "variant": "with-bugs build; baseline not checked (only one shared-account login allowed; reference notes list no empty rows)",
+          "area": "Invoices list, https://with-bugs.practicesoftwaretesting.com/#/account/invoices",
+          "title": "Invoices table contains 3 empty rows between invoice rows",
+          "expected": "Each table row is one invoice; no blank rows (general / self-consistency).",
+          "actual": "tbody has 10 rows: 7 invoice rows and 3 rows with no text, after INV-2022000002, INV-2022000001 and INV-2021000002. Order: INV-2022000002 (2026-12-23, $22.66), [empty], INV-2022000001 (2026-12-21, $20.14), [empty], INV-2021000002 ($27.11), [empty], INV-2021000001 ($19.24), INV-2020000001 ($34.47), INV-2020000002 ($16.14), INV-2019000001 ($34.04).",
+          "oracle": "general",
+          "oracle_ref": "",
+          "steps": [
+            "Log in on https://with-bugs.practicesoftwaretesting.com/#/auth/login with \"customer@practicesoftwaretesting.com\" / \"welcome01\"",
+            "Open /#/account/invoices",
+            "Look at the table rows"
+          ],
+          "evidence": [
+            "ET-TS-05-with-bugs-01_09_invoices-list-empty-rows.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x2 (first view and after reload)",
+          "notes": "Whether the blank rows are invoices that failed to render (data missing) or plain layout rows is unknown [INFERENCE]. No pagination shown (baseline had 13 pages; data set differs per build)."
+        },
+        {
+          "id": "ET-TS-05-14",
+          "seq": 9,
+          "turn": 46,
+          "variant": "with-bugs build; baseline not checked side by side in this session (reference notes show no broken.png error on the normal build)",
+          "area": "Header logo on every page incl. Login, https://with-bugs.practicesoftwaretesting.com/#/auth/login",
+          "title": "Header logo image points to \"broken.png\" (HTTP 404) and has no alt text",
+          "expected": "The site logo loads and has a text alternative (general; guide §8 \"image alt text\").",
+          "actual": "The only img on the login page (inside link \"Practice Software Testing - Toolshop\") has src=\"broken.png\", alt missing. Every page load logs \"HTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\".",
+          "oracle": "general",
+          "oracle_ref": "",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/auth/login",
+            "Look at the header logo; check the console/network"
+          ],
+          "evidence": [
+            "ET-TS-05-with-bugs-01_10_login-page-logo-broken.png",
+            "HTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes, on every page load in this session",
+          "notes": "Site-wide, found from the console while on auth pages; other header issues seen but out of this charter's scope: menu \"Contakt\" (typo), \"Home\" link goes to #/contact, sort heading \"Sorth\", search button \"Serch\", Categories item \"UNDEFINED\" — suggested for a navigation/menu charter."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "Build: with-bugs https://with-bugs.practicesoftwaretesting.com; baseline normal used for side-by-side on /auth/register. About 4.3 of 35 min used; the session ended early when the harness stopped it (see last note).",
+          "Hash routes opened with navigate did not render until a reload (harness/hash-routing effect, not reported).",
+          "Login empty fields (/#/auth/login): no 'Email is required'/'Password is required'; only 'Invalid email or password' (data-test login-error) and POST /users/login 401 -> ET-TS-05-06 (AC-5.1). Same for email 'qa' + empty password: no 'Email format is invalid', request sent, 'Invalid email or password' (part of ET-TS-05-06).",
+          "Unregistered qa-unregistered-20261224@example.com + welcome01: 'Invalid email or password', stays on /#/auth/login. AC-5.2 OK.",
+          "Forgot password: empty and 'qa@' both show alert 'Your password is successfully updated!' -> ET-TS-05-07.",
+          "Register (/#/auth/register): label 'Country' for=state (text box 'Your state *'), label 'State' for=country (country list) -> ET-TS-05-08. Older form layout than the baseline (Address/Postcode vs Street/House number/Postal code). Empty submit was blocked by the harness.",
+          "Logged out, direct /#/account, /profile, /favorites, /invoices, /messages: all redirect to /#/auth/login.",
+          "One login customer@practicesoftwaretesting.com / welcome01 (values read back before the click): went to /#/account, H1 'My account', document title unchanged 'Practice Software Testing - Toolshop - v5.0 with bugs' (AC-5.3 title wording is already spec question ET-TS-05-03). Menu shows 'User Data not found' -> ET-TS-05-09.",
+          "Profile: First Name 'Doe', Last Name 'Jane', City 'City not found', Address 'Test street 98', Country 'Austria' -> ET-TS-05-10. Nothing edited.",
+          "Invoices list: 7 invoices (INV-2022000002 $22.66 ... INV-2019000001 $34.04) plus 3 empty rows -> ET-TS-05-13. Detail /#/account/invoices/7 and /1: Address/Postcode/State 'undefined', City 'The Netherlands', Country 'Utrecht' -> ET-TS-05-11; Payment Method 'Method not found' -> ET-TS-05-12. Line totals add up correctly (22.66, 34.04). Total shown as '$ 22.66' (same as baseline ET-TS-05-05).",
+          "Favorites: Combination Pliers, Slip Joint Pliers, Belt Sander (same as baseline). Messages: 'There are no messages yet. Navigate to the contact form and fill out the form.', link #/contact.",
+          "User menu items: My account, My favorites, My profile, My invoices, My messages, Sign out. The Categories dropdown has an item 'UNDEFINED' (#/category/undefined), outside this charter.",
+          "Sign out from invoices goes to /#/auth/login with menu 'Sign in'. Back button: URL /#/account/invoices but the login page is shown. Direct /#/account/invoices/7 logged out redirects to login. Console showed a transient TypeError \"Cannot read properties of undefined (reading 'invoice_date')\" during the invoice-detail/logout navigation (noted only).",
+          "Header logo img src='broken.png' gives 404 on every page, with no alt -> ET-TS-05-14.",
+          "END: I tried to type 'x' in the password field to test the only-password case, and the harness blocked it. The Enter that followed submitted the login form, which was still empty from the logout redirect. The email field was empty, so the shared account's credentials were not sent [INFERENCE from the preceding read: #password value ''; the email field was empty after the redirect]. The harness treated the resulting POST /users/login 401 as a failed shared-account login and stopped the session (§7). No lock message was seen. The human QA should check whether the harness should count this case."
+        ],
+        "looked_solid": [
+          "AC-5.2 unregistered email: message 'Invalid email or password', stays on login page",
+          "AC-5.3 redirect to /#/account with H1 'My account' after valid login",
+          "Logged-out access control on /account, /account/profile, /account/favorites, /account/invoices, /account/messages and an invoice detail URL",
+          "Logout: menu reverts to 'Sign in'; back button does not show account data",
+          "Invoice detail line totals = invoice total (INV-2022000002 22.66; INV-2019000001 34.04)",
+          "Favorites and Messages pages match the baseline"
+        ],
+        "not_explored": [
+          "Login with email only / password only and show-password toggle: the session was stopped by the harness during this step",
+          "Register form validation messages: the empty submit was blocked by the harness",
+          "Keyboard-only path through login and accessible names on the with-bugs login form (the eye button shows as unnamed button \"\", as on the baseline ET-TS-05-04)",
+          "Paired baseline screenshots for the logged-in pages (only one shared-account login allowed per session)"
+        ],
+        "stopped_before": [
+          "Submitting the register form with empty values (blocked by the harness guardrail 'registration submit')",
+          "Typing a non-published password 'x' into the login password field (blocked by the harness)",
+          "Opening invoice IDs not listed for this account (e.g. /#/account/invoices/8): it could show other users' data (§4.1.3)",
+          "Clicking 'Update Profile', 'Change Password' and the favorites delete buttons (would change account data)",
+          "All further logged-in work after the harness stop (§7)"
+        ],
+        "next_sessions": [
+          "ET-TS-05 resume on with-bugs: single-field login cases, show-password toggle, keyboard path. Avoid the Enter-on-empty-form step that the harness counts as a failed shared login",
+          "Navigation/menu charter on with-bugs: 'Home' links to #/contact, 'Contakt' typo, Categories 'UNDEFINED', 'Sorth'/'Serch' labels",
+          "Register form validation on both builds, if the harness can allow an empty-value submit (no valid data)",
+          "Profile/invoice data display on with-bugs: compare with the API values to tell display defects from seed data"
+        ],
+        "confidence": "Medium"
+      },
+      "blockedActions": [
+        "registration submit",
+        "a password other than the published one on Toolshop (the shared account locks)"
+      ],
+      "screenshots": [
+        "ET-TS-05-with-bugs-01_01_login-empty-fields.png",
+        "ET-TS-05-with-bugs-01_02_forgot-password-invalid-success.png",
+        "ET-TS-05-with-bugs-01_03_forgot-password-empty-success.png",
+        "ET-TS-05-with-bugs-01_04_register-form-baseline.png",
+        "ET-TS-05-with-bugs-01_05_register-country-state-swapped.png",
+        "ET-TS-05-with-bugs-01_06_account-user-data-not-found.png",
+        "ET-TS-05-with-bugs-01_07_profile-names-swapped-city.png",
+        "ET-TS-05-with-bugs-01_08_invoice-7-detail.png",
+        "ET-TS-05-with-bugs-01_09_invoices-list-empty-rows.png",
+        "ET-TS-05-with-bugs-01_10_login-page-logo-broken.png"
+      ],
+      "model": "claude-opus-5-5",
+      "driver": "claude -p",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 35,
+        "maxTurns": 70,
+        "maxWallMin": 35,
+        "maxUsd": 3
+      },
+      "turns": 49,
+      "toolCalls": 155,
+      "durationMs": 288426,
+      "tokens": {
+        "input": 98,
+        "output": 23222,
+        "cacheRead": 2298195,
+        "cacheWrite": 71857
+      },
+      "estimatedCostUsd": 1.2838,
+      "peakContextTokens": 81839,
+      "charter": "ET-TS-05",
+      "mission": "Explore **login and account surfaces** without risking the shared account to discover wrong validation, wrong messages and access-control gaps",
+      "priority": "P2",
+      "variant": "with-bugs",
+      "baseline": "normal",
+      "referenceSession": "ET-TS-05-normal-01",
+      "run": 1,
+      "startedAt": "2026-12-24T07:45:37.546Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
+    },
+    {
+      "sessionId": "ET-TS-07-with-bugs-01",
+      "status": "Done",
+      "stopReason": "end_session called",
+      "findings": [
+        {
+          "id": "ET-TS-07-05",
+          "seq": 1,
+          "turn": 4,
+          "variant": "with-bugs; not on baseline (reference: Home goes to /)",
+          "area": "Top menu, all pages; https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "Top menu \"Home\" link opens the Contact page instead of Home",
+          "expected": "Baseline: menu item Home goes to Home (/), the product list. AC-1.2 menu Home · Categories · Contact · Sign in, each to the right page.",
+          "actual": "Clicking \"Home\" navigates to https://with-bugs.practicesoftwaretesting.com/#/contact and shows the \"Contact\" form. The link href is \"#/contact\" (same as the Contakt link). \"Home\" stays highlighted as active.",
+          "oracle": "baseline",
+          "oracle_ref": "AC-1.2; baseline Home → /",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/",
+            "Click the top menu item \"Home\"",
+            "Observe URL and page content"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_01_home-menu-withbugs.png",
+            "ET-TS-07-with-bugs-01_02_home-link-goes-to-contact.png",
+            "Console: only expected HTTP 401 GET https://api-with-bugs.practicesoftwaretesting.com/users/me"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes (href read from DOM on two pages)",
+          "notes": "The logo link (href \"/\") still reaches Home."
+        },
+        {
+          "id": "ET-TS-07-06",
+          "seq": 2,
+          "turn": 4,
+          "variant": "with-bugs; not on baseline",
+          "area": "Top menu and Home filters; https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "Typos in menu and Home labels: \"Contakt\", search button \"Serch\", sort heading \"Sorth\"",
+          "expected": "AC-1.2: \"The top menu reads Home · Categories · Contact · Sign in, and the search button reads Search.\" Baseline sort heading \"Sort\".",
+          "actual": "Menu reads \"Home · Categories · Contakt · Sign in\"; search button reads \"Serch\"; sort heading reads \"Sorth\". Language button \"EN\" (present on baseline) is not shown in the menu.",
+          "oracle": "AC",
+          "oracle_ref": "AC-1.2",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/",
+            "Read the top menu, the sort heading and the search button"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_01_home-menu-withbugs.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x2 (Home and Contact page menu)",
+          "notes": "Missing language switch could be a separate item; verify."
+        },
+        {
+          "id": "ET-TS-07-07",
+          "seq": 3,
+          "turn": 7,
+          "variant": "with-bugs; not on baseline",
+          "area": "Contact; https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "title": "Contact Subject list contains error entries \"Error 101: Subject not found\" and \"Error 202: Translation error\"",
+          "expected": "Baseline Subject options: \"Select a subject *\", Customer service, Webmaster, Return, Payments, Warranty, Status of my order.",
+          "actual": "With-bugs options: Customer service, Webmaster, Return, \"Error 101: Subject not found\", Payments, Warranty, Status of my order, \"Error 202: Translation error\". Placeholder reads \"Select a subject\" (no \"*\").",
+          "oracle": "baseline",
+          "oracle_ref": "baseline Subject options list",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+            "Open the Subject dropdown and read the options",
+            "Compare with https://practicesoftwaretesting.com/contact"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_04_contact-withbugs.png",
+            "ET-TS-07-with-bugs-01_03_contact-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes (read from DOM)",
+          "notes": "Form not submitted (guardrail)."
+        },
+        {
+          "id": "ET-TS-07-08",
+          "seq": 4,
+          "turn": 7,
+          "variant": "with-bugs; not on baseline",
+          "area": "Contact; https://with-bugs.practicesoftwaretesting.com/#/contact",
+          "title": "Contact form text and layout differ: placeholder \"Massage\", attachment rule changed, \"Message *\" asterisk missing, Attachment label serif font, narrow Send button",
+          "expected": "Baseline: label \"Message *\", empty message box, hint \"Only files with the txt extension are allowed, and files must be 0kb.\", Attachment label same font as other labels, wide Send button.",
+          "actual": "Message textarea placeholder \"Massage\"; label \"Message\" without *; hint \"Only files with the txt, pdf or jpg extension are allowed, and files must be smaller than 500KB.\"; \"Attachment\" label rendered in a serif font; Send button only as wide as its text.",
+          "oracle": "baseline",
+          "oracle_ref": "baseline Contact page",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+            "Compare the form with https://practicesoftwaretesting.com/contact at 1280x720"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_04_contact-withbugs.png",
+            "ET-TS-07-with-bugs-01_03_contact-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x1 (read + screenshot)",
+          "notes": "Attachment rule change may also change validation behaviour [INFERENCE]; not tested (no upload)."
+        },
+        {
+          "id": "ET-TS-07-09",
+          "seq": 5,
+          "turn": 9,
+          "variant": "with-bugs; not on baseline",
+          "area": "Header, all pages; https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "Header logo image is broken (src \"broken.png\")",
+          "expected": "Baseline shows the \"TOOLSHOP DEMO\" logo in the header.",
+          "actual": "A broken-image icon is shown at the top left; the img src is \"broken.png\".",
+          "oracle": "baseline",
+          "oracle_ref": "baseline header logo",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/",
+            "Look at the header top left"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_01_home-menu-withbugs.png",
+            "ET-TS-07-with-bugs-01_03_contact-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x2 (Home, Contact)",
+          "notes": ""
+        },
+        {
+          "id": "ET-TS-07-10",
+          "seq": 6,
+          "turn": 9,
+          "variant": "with-bugs; not on baseline",
+          "area": "Header and footer, all pages; https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "Language switch (EN) missing from the menu and Privacy Policy link missing from the footer",
+          "expected": "Baseline: menu has language button \"EN\" (DE, EL, EN, ES, FR, NL, TR); footer reads \"This is a DEMO application, used for software testing training purpose. | Privacy Policy | Banner photo by Barn Images on Unsplash.\" plus version line.",
+          "actual": "No language button in the menu. Footer reads \"This is a DEMO application, used for software testing training purpose. | Banner photo by Barn Images on Unsplash.\" with no Privacy Policy link and no version line.",
+          "oracle": "baseline",
+          "oracle_ref": "baseline header/footer",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+            "Read the top menu and the footer",
+            "Compare with https://practicesoftwaretesting.com/contact"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_04_contact-withbugs.png",
+            "ET-TS-07-with-bugs-01_03_contact-baseline.png"
+          ],
+          "classification": "spec question",
+          "severity": "Minor",
+          "reproduced": "yes x2",
+          "notes": "May be a deliberate feature difference of the older with-bugs build [INFERENCE]; hence spec question. Will check whether /#/privacy route exists."
+        },
+        {
+          "id": "ET-TS-07-11",
+          "seq": 7,
+          "turn": 13,
+          "variant": "with-bugs; not on baseline",
+          "area": "Header Categories dropdown; https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "Categories dropdown: \"UNDEFINED\" entry opens empty \"Category: Undefined\" page; \"Chainsaws\" entry opens \"404 Error / Page Not Found\"; Other and Special Tools missing",
+          "expected": "Baseline dropdown: Hand Tools, Power Tools, Other, Special Tools, Rentals, each opening the matching category page and heading.",
+          "actual": "With-bugs dropdown: \"Hand Tools\", \"Power Tools\", \"UNDEFINED\" (#/category/undefined), \"Chainsaws\" (#/chainsaws), \"Rentals\". UNDEFINED → heading \"Category: Undefined\", empty \"By category:\" filter, no products and no \"no products\" message. Chainsaws → headings \"404 Error\" \"Page Not Found\". Other and Special Tools are not in the menu.",
+          "oracle": "baseline",
+          "oracle_ref": "baseline Categories dropdown (reference notes)",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/contact",
+            "Click Categories; read entries",
+            "Click \"UNDEFINED\" → observe page",
+            "Click Categories > \"Chainsaws\" → observe page"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_05_categories-dropdown-withbugs.png",
+            "ET-TS-07-with-bugs-01_06_category-undefined.png",
+            "ET-TS-07-with-bugs-01_07_chainsaws-404.png",
+            "Console: only 401 users/me and 404 broken.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x1 each",
+          "notes": "Category names may come from the shared API data (other visitors add categories) [INFERENCE]; \"UNDEFINED\" label and dead Chainsaws link look like menu defects. Will check whether #/category/other is reachable directly."
+        },
+        {
+          "id": "ET-TS-07-12",
+          "seq": 8,
+          "turn": 21,
+          "variant": "with-bugs; not on baseline",
+          "area": "Category page; https://with-bugs.practicesoftwaretesting.com/#/category/power-tools",
+          "title": "Power Tools category page lists no products and shows no \"no products\" message",
+          "expected": "Baseline \"Category: Power Tools\" lists 8 products (Sheet Sander, Belt Sander, Random Orbit Sander, Circular Saw, Cordless Drill 20V/24V/18V/12V).",
+          "actual": "Heading \"Category: Power Tools\" and filters (Grinder, Sander, Saw, Drill) are shown, but the product area is empty: no product cards, no pagination, no \"There are no products found.\" message. Same via Categories menu click and via direct URL, after waiting 3–4 s.",
+          "oracle": "baseline",
+          "oracle_ref": "baseline Power Tools: 8 products",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/category/hand-tools",
+            "Click Categories > \"Power Tools\"",
+            "Wait 3 s and look at the product area"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_09_power-tools-withbugs.png",
+            "Console: no error besides 401 users/me and 404 broken.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x2 (direct URL, menu click)",
+          "notes": "Could also be data (no power-tool products in with-bugs DB) [INFERENCE]; network response for the product request was not inspected. Home filter shows Power Tools subcategories, so products are expected."
+        },
+        {
+          "id": "ET-TS-07-13",
+          "seq": 9,
+          "turn": 24,
+          "variant": "with-bugs; not on baseline",
+          "area": "Rentals; https://with-bugs.practicesoftwaretesting.com/#/rentals",
+          "title": "Rentals images have alt text \"...\" instead of the machine name; page title is generic",
+          "expected": "Baseline: image alt \"Excavator\", \"Bulldozer\", \"Crane\"; title \"Rentals Overview - Practice Software Testing - Toolshop - v5.0\".",
+          "actual": "With-bugs: all three images have alt \"...\"; title \"Practice Software Testing - Toolshop - v5.0 with bugs\" (no page name). Card headings also centred instead of left-aligned as on baseline.",
+          "oracle": "baseline",
+          "oracle_ref": "baseline rentals alt text and title",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/rentals",
+            "Read image alt attributes and the page title",
+            "Compare with https://practicesoftwaretesting.com/rentals"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_10_rentals-withbugs.png",
+            "ET-TS-07-with-bugs-01_11_rentals-baseline.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x1",
+          "notes": "Contact page title on with-bugs also generic (\"Practice Software Testing - Toolshop - v5.0 with bugs\" vs baseline \"Contact Us - …\"); likely a build-wide missing page-title behaviour [INFERENCE]."
+        },
+        {
+          "id": "ET-TS-07-14",
+          "seq": 10,
+          "turn": 31,
+          "variant": "with-bugs; baseline not checked side-by-side (reference notes: Add to cart reachable and usable)",
+          "area": "Product detail; https://with-bugs.practicesoftwaretesting.com/#/product/7",
+          "title": "\"Add to favourites\" button overlaps and hides most of the \"Add to cart\" button on product detail",
+          "expected": "General/baseline: \"Add to cart\" and \"Add to favourites\" are shown side by side, both fully visible and clickable.",
+          "actual": "The yellow \"Add to favourites\" button is drawn on top of the green \"Add to cart\" button; only \"Add t\" of the label is visible at 1280x720.",
+          "oracle": "general",
+          "oracle_ref": "general layout; reference baseline notes",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 (Hammer, $12.58)",
+            "Look at the buttons under the quantity field"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_13_product-detail-related-typo.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "once (screenshot)",
+          "notes": "Risk of clicking favourites instead of cart [INFERENCE]. Not clicked (favourites is forbidden by guardrail)."
+        },
+        {
+          "id": "ET-TS-07-15",
+          "seq": 11,
+          "turn": 31,
+          "variant": "with-bugs; not on baseline (baseline heading \"Related products\")",
+          "area": "Product detail; https://with-bugs.practicesoftwaretesting.com/#/product/7 and /#/product/INVALID123",
+          "title": "Product detail heading typo \"Reltded products\"",
+          "expected": "Baseline heading \"Related products\".",
+          "actual": "Heading reads \"Reltded products\".",
+          "oracle": "baseline",
+          "oracle_ref": "baseline \"Related products\"",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/product/7",
+            "Read the heading above the related products"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_13_product-detail-related-typo.png",
+            "ET-TS-07-with-bugs-01_12_product-invalid-withbugs.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Trivial",
+          "reproduced": "yes x2",
+          "notes": "Invalid product ID behaviour (empty page, GET /products/NaN 404, /products/NaN/related 500) matches the reference finding ET-TS-07-03 on baseline → spec question, not logged again. Note the with-bugs app requests \"NaN\" instead of the typed ID."
+        },
+        {
+          "id": "ET-TS-07-16",
+          "seq": 12,
+          "turn": 35,
+          "variant": "with-bugs; not on baseline (reference: Enter on + raised qty to 2)",
+          "area": "Product detail; https://with-bugs.practicesoftwaretesting.com/#/product/7",
+          "title": "Quantity \"+\" button does not increase the quantity (keyboard Enter or mouse click)",
+          "expected": "AC-3.2: \"Clicking the + button increases the quantity by 1.\"",
+          "actual": "Quantity field stays \"1\" after pressing Enter on \"+\" and after a mouse click on \"+\".",
+          "oracle": "AC",
+          "oracle_ref": "AC-3.2",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 (Hammer)",
+            "Focus \"+\" and press Enter; read quantity",
+            "Click \"+\" with the mouse; read quantity"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_14_keyboard-add-to-cart.png",
+            "No console errors"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x2",
+          "notes": "Found while running the keyboard idea; product-detail charter should cover it in depth."
+        },
+        {
+          "id": "ET-TS-07-17",
+          "seq": 13,
+          "turn": 35,
+          "variant": "with-bugs; not on baseline (reference: alert \"Product added to shopping cart.\")",
+          "area": "Product detail; https://with-bugs.practicesoftwaretesting.com/#/product/7",
+          "title": "Add to cart shows error toast \"Oeps, something went wrong.\" although the cart badge appears",
+          "expected": "AC-4.1: \"Clicking \"Add to cart\" shows \"Product added to shopping cart.\" and the cart badge increases by the added quantity.\"",
+          "actual": "After Tab to \"Add to cart\" and Enter, a red toast \"Oeps, something went wrong.\" appears top right; a cart icon with badge \"1\" appears in the menu. No console error or failed request recorded.",
+          "oracle": "AC",
+          "oracle_ref": "AC-4.1",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 (Hammer, $12.58), empty cart",
+            "Focus \"+\", press Tab to reach \"Add to cart\", press Enter",
+            "Observe toast and cart badge"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_14_keyboard-add-to-cart.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "once",
+          "notes": "Contradictory feedback: error message but item seems added. Cart content checked next."
+        },
+        {
+          "id": "ET-TS-07-18",
+          "seq": 14,
+          "turn": 37,
+          "variant": "with-bugs; not on baseline (reference: cart Hammer, 1, $12.58, total $12.58)",
+          "area": "Cart; https://with-bugs.practicesoftwaretesting.com/#/checkout",
+          "title": "Cart line total shows \"$00.00\" for Hammer ×1 at $12.58, while cart Total shows $12.58",
+          "expected": "AC-4.3: \"The line price is unit price × quantity, and the total is the sum of the line prices.\" → line total $12.58.",
+          "actual": "Line: Hammer, quantity 1, Price \"$12.58\", Total \"$00.00\". Footer Total \"$12.58\" (not the sum of line totals shown). Header row also has two \"Total\" columns (the last one is above the remove button).",
+          "oracle": "AC",
+          "oracle_ref": "AC-4.3",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 (Hammer)",
+            "Click \"Add to cart\" (quantity 1)",
+            "Click the cart icon (#/checkout)",
+            "Read the line Total and the cart Total"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_15_cart-line-total-zero.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Critical",
+          "reproduced": "once",
+          "notes": "Out of this charter's main scope (cart charter); found during keyboard add-to-cart idea. Related ET-TS-07-17."
+        },
+        {
+          "id": "ET-TS-07-19",
+          "seq": 15,
+          "turn": 43,
+          "variant": "with-bugs; not on baseline (reference: line removed → \"The cart is empty. Nothing to display.\")",
+          "area": "Cart; https://with-bugs.practicesoftwaretesting.com/#/checkout",
+          "title": "Cart remove (red X) button does nothing; item stays after click and reload; button has no accessible name",
+          "expected": "Baseline: clicking the remove button deletes the line and shows \"The cart is empty. Nothing to display.\"; badge disappears.",
+          "actual": "Clicking the red X (button.btn-danger, icon fa-remove) three times: line \"Hammer 1 $12.58 $00.00\" stays, badge stays \"1\", no message, no console error. After reload the item is still there. The button is exposed with an empty name.",
+          "oracle": "baseline",
+          "oracle_ref": "reference notes: remove → empty cart message",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/product/7 and click Add to cart",
+            "Open the cart (#/checkout)",
+            "Click the red X button on the Hammer line",
+            "Observe; reload and observe again"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_16_cart-after-remove.png",
+            "Console: only 401 users/me"
+          ],
+          "classification": "defect candidate",
+          "severity": "Major",
+          "reproduced": "yes x3",
+          "notes": "Blocks the \"empty the cart at the end\" guardrail on this build; will try quantity 0 as alternative."
+        },
+        {
+          "id": "ET-TS-07-20",
+          "seq": 16,
+          "turn": 45,
+          "variant": "with-bugs; baseline not checked",
+          "area": "Cart; https://with-bugs.practicesoftwaretesting.com/#/checkout",
+          "title": "Cart accepts quantity 0: line stays with qty 0, badge disappears, Proceed to checkout still offered",
+          "expected": "General: quantity 0 is rejected or removes the line; cart then shows the empty-cart message.",
+          "actual": "After typing 0 and Tab, then reload: line \"Hammer\" quantity \"0\", Price \"$12.58\", Total \"$00.00\", cart Total \"$0.00\", cart badge gone from menu, \"Proceed to checkout\" button still shown.",
+          "oracle": "general",
+          "oracle_ref": "",
+          "steps": [
+            "Add Hammer (#/product/7) to cart",
+            "Open #/checkout",
+            "Type 0 in the Quantity field and press Tab",
+            "Reload"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_17_cart-after-qty0-reload.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "once",
+          "notes": "Done as workaround to empty the cart because remove fails (ET-TS-07-19). Cart charter should verify on baseline."
+        },
+        {
+          "id": "ET-TS-07-21",
+          "seq": 17,
+          "turn": 49,
+          "variant": "with-bugs; not on baseline (baseline: images shown, names left-aligned)",
+          "area": "Home product list; https://with-bugs.practicesoftwaretesting.com/#/",
+          "title": "Home list layout: \"Slip Joint Pliers\" card has no image, some product names right-aligned, Search heading icon broken",
+          "expected": "Baseline: every card shows a product image; names left-aligned consistently; Search heading icon displayed.",
+          "actual": "\"Slip Joint Pliers\" ($9.17) card image area is blank (no img element in a11y tree). \"Pliers\" and \"Claw Hammer with Shock Reduction Grip\" names are right-aligned while others are left-aligned (also on 390px mobile for \"Combination Pliers\"). The icon in front of \"Search\" shows a broken-image icon.",
+          "oracle": "baseline",
+          "oracle_ref": "baseline Home cards",
+          "steps": [
+            "Open https://with-bugs.practicesoftwaretesting.com/#/ at 1280x720",
+            "Look at the 9 product cards and the Search heading"
+          ],
+          "evidence": [
+            "ET-TS-07-with-bugs-01_20_home-products-withbugs.png",
+            "ET-TS-07-with-bugs-01_18_mobile-home-withbugs.png"
+          ],
+          "classification": "defect candidate",
+          "severity": "Minor",
+          "reproduced": "yes x2 (desktop, mobile)",
+          "notes": "Baseline Home not screenshotted side by side this session; baseline Hand Tools screenshot shows left-aligned names and pliers images."
+        }
+      ],
+      "wrapUp": {
+        "notes": [
+          "With-bugs build, 1280x720 unless noted. Title on every page: 'Practice Software Testing - Toolshop - v5.0 with bugs' (no page-specific titles; baseline has e.g. 'Contact Us - …', 'Rentals Overview - …').",
+          "Home menu: Home (href #/contact!) · Categories · Contakt · Sign in; no EN language button; sort heading 'Sorth'; search button 'Serch'; logo src 'broken.png' (404). → ET-TS-07-05, -06, -09, -10.",
+          "Contact: Subject options include 'Error 101: Subject not found' and 'Error 202: Translation error'; placeholder 'Massage'; hint 'txt, pdf or jpg … smaller than 500KB'; Attachment label serif; narrow Send. → ET-TS-07-07, -08. Not submitted.",
+          "Categories dropdown: Hand Tools, Power Tools, UNDEFINED (#/category/undefined, empty page), Chainsaws (#/chainsaws → '404 Error / Page Not Found'), Rentals. Other and Special Tools missing. → ET-TS-07-11.",
+          "Hand Tools: 2 pages, order differs from baseline (pliers on page 2) – not a finding. Power Tools: no products, no message → ET-TS-07-12.",
+          "Rentals: 3 cards, alt '...', centred headings, generic title → ET-TS-07-13.",
+          "Sign in / Register / Forgot links OK. /#/account redirects to login. Unknown route shows proper '404 Error Page Not Found' (better than baseline).",
+          "/#/product/INVALID123: only 'Reltded products'; API GET /products/NaN 404, /products/NaN/related 500 (same as baseline ET-TS-07-03, spec question). Typo 'Reltded products' → ET-TS-07-15.",
+          "Product 7 (Hammer $12.58): Add to favourites overlaps Add to cart → ET-TS-07-14; + does nothing → ET-TS-07-16; Add to cart (keyboard) shows 'Oeps, something went wrong.' but badge 1 → ET-TS-07-17.",
+          "Cart: line Total '$00.00' vs Total $12.58 → ET-TS-07-18 (Critical); remove X does nothing (x3, also after reload) → ET-TS-07-19; qty 0 accepted, line remains, total $0.00, badge gone → ET-TS-07-20.",
+          "Mobile 390x844: hamburger opens with Home, Categories, Contakt, Sign in – works. Home cards: Slip Joint Pliers no image, some names right-aligned, Search icon broken → ET-TS-07-21.",
+          "Console: 401 users/me (expected), 404 broken.png, 500 users/refresh once, cdn-cgi aborted (noise)."
+        ],
+        "looked_solid": [
+          "Sign in, Register, Forgot password links and headings",
+          "Protected route /#/account redirects to login when logged out",
+          "Unknown route shows a 404 page (with-bugs better than baseline)",
+          "Mobile hamburger menu opens and lists items",
+          "Keyboard Tab from + to Add to cart with visible focus ring",
+          "Hand Tools category content (only order differs)"
+        ],
+        "not_explored": [
+          "Language switch – not present on with-bugs (logged ET-TS-07-10), so translations not testable",
+          "Privacy page (/#/privacy) direct route – time",
+          "Back/forward and pagination state on with-bugs – time",
+          "Keyboard-only search (Enter in search box) – time",
+          "Mobile: Categories submenu navigation and menu collapse after navigation – time",
+          "Paired baseline screenshots for Home and product detail – time"
+        ],
+        "stopped_before": [
+          "Clicking 'Add to favourites' (guardrail: no favourites)",
+          "Submitting the Contact form",
+          "Emptying the cart fully: the remove button does not work on with-bugs; quantity was set to 0 instead (badge gone, line with qty 0 remains in the browser cart)"
+        ],
+        "next_sessions": [
+          "Cart charter on with-bugs: line totals, remove, quantity 0/negative, compared with baseline (ET-TS-07-18/19/20)",
+          "Product detail charter: + / - quantity, Add to cart message (ET-TS-07-16/17)",
+          "Category/filter charter: Power Tools empty, UNDEFINED category, missing Other/Special Tools",
+          "Navigation follow-up: back/forward, pagination, privacy route, keyboard search on with-bugs"
+        ],
+        "confidence": "Medium"
+      },
+      "blockedActions": [],
+      "screenshots": [
+        "ET-TS-07-with-bugs-01_01_home-menu-withbugs.png",
+        "ET-TS-07-with-bugs-01_02_home-link-goes-to-contact.png",
+        "ET-TS-07-with-bugs-01_03_contact-baseline.png",
+        "ET-TS-07-with-bugs-01_04_contact-withbugs.png",
+        "ET-TS-07-with-bugs-01_05_categories-dropdown-withbugs.png",
+        "ET-TS-07-with-bugs-01_06_category-undefined.png",
+        "ET-TS-07-with-bugs-01_07_chainsaws-404.png",
+        "ET-TS-07-with-bugs-01_08_hand-tools-baseline.png",
+        "ET-TS-07-with-bugs-01_09_power-tools-withbugs.png",
+        "ET-TS-07-with-bugs-01_10_rentals-withbugs.png",
+        "ET-TS-07-with-bugs-01_11_rentals-baseline.png",
+        "ET-TS-07-with-bugs-01_12_product-invalid-withbugs.png",
+        "ET-TS-07-with-bugs-01_13_product-detail-related-typo.png",
+        "ET-TS-07-with-bugs-01_14_keyboard-add-to-cart.png",
+        "ET-TS-07-with-bugs-01_15_cart-line-total-zero.png",
+        "ET-TS-07-with-bugs-01_16_cart-after-remove.png",
+        "ET-TS-07-with-bugs-01_17_cart-after-qty0-reload.png",
+        "ET-TS-07-with-bugs-01_18_mobile-home-withbugs.png",
+        "ET-TS-07-with-bugs-01_19_mobile-menu-open.png",
+        "ET-TS-07-with-bugs-01_20_home-products-withbugs.png"
+      ],
+      "model": "claude-opus-5-5",
+      "driver": "claude -p",
+      "effort": "medium",
+      "limits": {
+        "timeboxMin": 30,
+        "maxTurns": 60,
+        "maxWallMin": 30,
+        "maxUsd": 3
+      },
+      "turns": 51,
+      "toolCalls": 132,
+      "durationMs": 378415,
+      "tokens": {
+        "input": 102,
+        "output": 25529,
+        "cacheRead": 3031919,
+        "cacheWrite": 91772
+      },
+      "estimatedCostUsd": 1.5762,
+      "peakContextTokens": 101754,
+      "charter": "ET-TS-07",
+      "mission": "Explore **navigation, menus, other pages and layout** to discover dead links, wrong destinations, broken layouts and accessibility basics",
+      "priority": "P3",
+      "variant": "with-bugs",
+      "baseline": "normal",
+      "referenceSession": "ET-TS-07-normal-01",
+      "run": 1,
+      "startedAt": "2026-12-24T07:50:33.928Z",
+      "environment": "Chromium chromium 149.0.7827.55 (headless) · viewport 1280x720 · win32 · locale ko-KR · TZ Asia/Seoul"
     }
   ]
 }

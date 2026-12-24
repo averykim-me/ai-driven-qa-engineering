@@ -1,0 +1,1681 @@
+{
+  "sessionId": "ET-TS-05-with-bugs-01",
+  "transcript": [
+    {
+      "turn": 1,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- paragraph:\n  - img\n- separator\n- heading \" Sorth\" [level=4]\n- separator\n- combobox:\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (Best First)\"\n  - option \"CO₂ Rating (Worst First)\"\n- heading \" Price Range\" [level=4]\n- separator\n- slider \"ngx-slider\"\n- slider \"ngx-slider-max\"\n- text: 0 200 1 100\n- heading \"Search\" [level=4]:\n  - img\n  - text: Search\n- separator\n- textbox\n- button \"X\"\n- button \"Serch\"\n- heading \" Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- text: Hand Tools\n- list:\n  - checkbox \"Hammer\"\n  - text: Hammer\n  - checkbox \"Hand Saw\"\n  - text: Hand Saw\n  - checkbox \"Wrench\"\n  - text: Wrench\n  - checkbox \"Screwdriver\"\n  - text: Screwdriver\n  - checkbox \"Pliers\"\n  - text: Pliers\n- text: Power Tools\n- list:\n  - checkbox \"Grinder\"\n  - text: Grinder\n  - checkbox \"Sander\"\n  - text: Sander\n  - checkbox \"Saw\"\n  - text: Saw\n  - checkbox \"Drill\"\n  - text: Drill\n- checkbox \"Other\"\n- text: Other\n- heading \"By brand:\" [level=4]\n- checkbox \"Brand name 1\"\n- text: Brand name 1\n- checkbox \"Brand name 2\"\n- text: Brand name 2\n- checkbox \"Brand name 3\"\n- text: Brand name 3\n- checkbox \"Brand name 4\"\n- text: Brand name 4\n- ch"
+    },
+    {
+      "turn": 2,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/auth/login"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+    },
+    {
+      "turn": 2,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- paragraph:\n  - img\n- separator\n- heading \" Sorth\" [level=4]\n- separator\n- combobox:\n  - option [selected]\n  - option \"Name (A - Z)\"\n  - option \"Name (Z - A)\"\n  - option \"Price (High - Low)\"\n  - option \"Price (Low - High)\"\n  - option \"CO₂ Rating (Best First)\"\n  - option \"CO₂ Rating (Worst First)\"\n- heading \" Price Range\" [level=4]\n- separator\n- slider \"ngx-slider\"\n- slider \"ngx-slider-max\"\n- text: 0 200 1 100\n- heading \"Search\" [level=4]:\n  - img\n  - text: Search\n- separator\n- textbox\n- button \"X\"\n- button \"Serch\"\n- heading \" Filters\" [level=4]\n- separator\n- heading \"By category:\" [level=4]\n- text: Hand Tools\n- list:\n  - checkbox \"Hammer\"\n  - text: Hammer\n  - checkbox \"Hand Saw\"\n  - text: Hand Saw\n  - checkbox \"Wrench\"\n  - text: Wrench\n  - checkbox \"Screwdriver\"\n  - text: Screwdriver\n  - checkbox \"Pliers\"\n  - text: Pliers\n- text: Power Tools\n- list:\n  - checkbox \"Grinder\"\n  - text: Grinder\n  - checkbox \"Sander\"\n  - text: Sander\n  - checkbox \"Saw\"\n  - text: Saw\n  - checkbox \"Drill\"\n  - text: Drill\n- checkbox \"Other\"\n- text: Other\n- heading \"By brand:\" [level=4]\n- checkbox \"Brand name 1\"\n- text: Brand name 1\n- checkbox \"Brand name 2\"\n- text: Brand name 2\n- checkbox \"Brand name 3\"\n- text: Brand name 3\n- checkbox \"Brand name 4\"\n- text: Brand n"
+    },
+    {
+      "turn": 3,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+    },
+    {
+      "turn": 3,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 3,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Login\" [level=3]\n- textbox \"Your E-mail *\"\n- textbox \"Your password *\"\n- button \"\"\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: \"#/auth/register\"\n  - link \"Forgot your Password?\":\n    - /url: \"#/auth/forgot-password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 4,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+    },
+    {
+      "turn": 4,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        }
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Invalid email or password\"}]}"
+    },
+    {
+      "turn": 4,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: POST https://api-with-bugs.practicesoftwaretesting.com/users/login\nconsole.error: Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "turn": 5,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Login\" [level=3]\n- textbox \"Your E-mail *\"\n- textbox \"Your password *\"\n- button \"\"\n- button \"Login\"\n- text: Invalid email or password\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: \"#/auth/register\"\n  - link \"Forgot your Password?\":\n    - /url: \"#/auth/forgot-password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 6,
+      "tool": "screenshot",
+      "input": {
+        "label": "login-empty-fields"
+      },
+      "result": "Saved ET-TS-05-with-bugs-01_01_login-empty-fields.png. The next finding you log will be ET-TS-05-06. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 7,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+    },
+    {
+      "turn": 7,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 7,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+    },
+    {
+      "turn": 7,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Invalid email or password\",\"data-test\":\"login-error\"}]}"
+    },
+    {
+      "turn": 8,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (reference session: normal build shows both required messages)",
+        "area": "Login, https://with-bugs.practicesoftwaretesting.com/#/auth/login",
+        "title": "Login with empty email and password shows no \"is required\" messages; the form is sent and returns \"Invalid email or password\"",
+        "expected": "AC-5.1: \"Clicking Login with empty email and password shows \"Email is required\" and \"Password is required\" respectively.\" Baseline: both messages under their fields (data-test email-error / password-error), no login request.",
+        "actual": "No field messages appear. Only \"Invalid email or password\" (data-test=\"login-error\") is shown. Network: POST https://api-with-bugs.practicesoftwaretesting.com/users/login → 401, i.e. client-side required validation is missing and the empty form is sent to the server.",
+        "oracle": "AC",
+        "oracle_ref": "AC-5.1",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/auth/login (logged out)",
+          "Leave \"Your E-mail *\" and \"Your password *\" empty",
+          "Click \"Login\"",
+          "Read messages under the fields and below the button"
+        ],
+        "evidence": [
+          "ET-TS-05-with-bugs-01_01_login-empty-fields.png",
+          "HTTP 401: POST https://api-with-bugs.practicesoftwaretesting.com/users/login"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2 (after reload)",
+        "notes": "Validation missing on the login form. Further checks of single-field / bad-format cases follow."
+      },
+      "result": "ET-TS-05-06"
+    },
+    {
+      "turn": 9,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+    },
+    {
+      "turn": 9,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 9,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Your E-mail *"
+        },
+        "text": "qa"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 9,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+    },
+    {
+      "turn": 9,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Invalid email or password\",\"data-test\":\"login-error\"}]}"
+    },
+    {
+      "turn": 9,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: POST https://api-with-bugs.practicesoftwaretesting.com/users/login\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: POST https://api-with-bugs.practicesoftwaretesting.com/users/login\nconsole.error: Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "turn": 10,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Your E-mail *"
+        },
+        "text": "qa-unregistered-20261224@example.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 10,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Your password *"
+        },
+        "text": "welcome01"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 10,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+    },
+    {
+      "turn": 10,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 10,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Login\" [level=3]\n- textbox \"Your E-mail *\": qa-unregistered-20261224@example.com\n- textbox \"Your password *\": welcome01\n- button \"\"\n- button \"Login\"\n- text: Invalid email or password\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: \"#/auth/register\"\n  - link \"Forgot your Password?\":\n    - /url: \"#/auth/forgot-password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 11,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Forgot your Password?"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password"
+    },
+    {
+      "turn": 11,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 11,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Forgot Password\" [level=3]\n- textbox \"Your E-mail *\"\n- button \"Set New Password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 12,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Set New Password"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password"
+    },
+    {
+      "turn": 12,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Your password is successfully updated!\",\"data-test\":null}]}"
+    },
+    {
+      "turn": 12,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Your E-mail *"
+        },
+        "text": "qa@"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 12,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Set New Password"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password"
+    },
+    {
+      "turn": 12,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"Your password is successfully updated!\",\"data-test\":null}]}"
+    },
+    {
+      "turn": 12,
+      "tool": "console_errors",
+      "input": {},
+      "result": "HTTP 401: POST https://api-with-bugs.practicesoftwaretesting.com/users/login\nconsole.error: Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "turn": 13,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Forgot Password\" [level=3]\n- textbox \"Your E-mail *\": qa@\n- button \"Set New Password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 13,
+      "tool": "screenshot",
+      "input": {
+        "label": "forgot-password-invalid-success"
+      },
+      "result": "Saved ET-TS-05-with-bugs-01_02_forgot-password-invalid-success.png. The next finding you log will be ET-TS-05-07. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 14,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".alert"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 14,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Your password is successfully updated!"
+        },
+        "attribute": "style"
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 15,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password"
+    },
+    {
+      "turn": 15,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 15,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Set New Password"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password"
+    },
+    {
+      "turn": 15,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Forgot Password\" [level=3]\n- textbox \"Your E-mail *\"\n- button \"Set New Password\"\n- alert:\n  - text: Your password is\n  - strong: successfully\n  - text: updated!\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 15,
+      "tool": "screenshot",
+      "input": {
+        "label": "forgot-password-empty-success"
+      },
+      "result": "Saved ET-TS-05-with-bugs-01_03_forgot-password-empty-success.png. The next finding you log will be ET-TS-05-07. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 15,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()"
+    },
+    {
+      "turn": 16,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (reference: normal build shows \"Email is required\" for empty, and a red error box for \"qa@\")",
+        "area": "Forgot Password, https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password",
+        "title": "Forgot Password with empty or invalid email shows success \"Your password is successfully updated!\" instead of a validation error",
+        "expected": "Baseline: empty email gives \"Email is required\"; invalid format (\"qa@\") is refused with an error. A reset must not report success for an empty/invalid address.",
+        "actual": "Empty email → alert \"Your password is successfully updated!\" (role alert, \"successfully\" in bold). Same alert for \"qa@\". No field error shown, no failed request in the console (the reset request either succeeded or was not made [INFERENCE]). The message disappears after a few seconds.",
+        "oracle": "baseline",
+        "oracle_ref": "normal build: \"Email is required\" for empty email (reference session ET-TS-05-normal-01)",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/auth/forgot-password (logged out)",
+          "Leave \"Your E-mail *\" empty",
+          "Click \"Set New Password\"",
+          "Read the message under the button",
+          "Type \"qa@\" in \"Your E-mail *\", click \"Set New Password\" again"
+        ],
+        "evidence": [
+          "ET-TS-05-with-bugs-01_02_forgot-password-invalid-success.png",
+          "ET-TS-05-with-bugs-01_03_forgot-password-empty-success.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2 (empty, after reload) + \"qa@\" once",
+        "notes": "Wording also odd for a \"forgot password\" step (says password updated although no new password was entered). Related to ET-TS-05-06 (missing validation on auth forms). Reference ET-TS-05-01 (empty error box on baseline) is a different behaviour."
+      },
+      "result": "ET-TS-05-07"
+    },
+    {
+      "turn": 17,
+      "tool": "navigate",
+      "input": {
+        "path": "/#/auth/register"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/auth/register"
+    },
+    {
+      "turn": 17,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/register"
+    },
+    {
+      "turn": 17,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 17,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/register\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Customer registration\" [level=3]\n- text: First name\n- textbox \"First name\":\n  - /placeholder: Your first name *\n- text: Last name\n- textbox \"Last name\":\n  - /placeholder: Your last name *\n- text: Date of birth\n- textbox \"Date of birth\":\n  - /placeholder: YYYY-MM-DD\n- text: Address\n- textbox \"Address\":\n  - /placeholder: Your address *\n- text: Postcode\n- textbox \"Postcode\":\n  - /placeholder: Your postcode *\n- text: City\n- textbox \"City\":\n  - /placeholder: Your city *\n- text: Country\n- textbox \"Country\":\n  - /placeholder: Your state *\n- text: State\n- combobox \"State\":\n  - option \"Albania\"\n  - option \"Åland Islands\"\n  - option \"Algeria\"\n  - option \"American Samoa\"\n  - option \"Andorra\"\n  - option \"Angola\"\n  - option \"Anguilla\"\n  - option \"Antarctica\"\n  - option \"Antigua and Barbuda\"\n  - option \"Argentina\"\n  - option \"Armenia\"\n  - option \"Aruba\"\n  - option \"Australia\"\n  - option \"Austria\"\n  - option \"Azerbaijan\"\n  - option \"Bahamas (the)\"\n  - option \"Bahrain\"\n  - option \"Bangladesh\"\n  - option \"Barbados\"\n  - option \"Belarus\"\n  - option \"Belgium\"\n  - option \"Belize\"\n  - option \"Benin\"\n  - option \"Bermuda\"\n  - option \"Bhutan\"\n  - option \"Bolivia (Plurinational State of)\"\n  - option \"Bonaire, Sint Eustatius and Saba\"\n  - option \"Bosnia an"
+    },
+    {
+      "turn": 18,
+      "tool": "navigate",
+      "input": {
+        "path": "https://practicesoftwaretesting.com/auth/register"
+      },
+      "result": "Now at https://practicesoftwaretesting.com/auth/register"
+    },
+    {
+      "turn": 18,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 18,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "form label"
+        },
+        "attribute": "for"
+      },
+      "result": "{\"count\":12,\"items\":[{\"text\":\"First name\",\"for\":\"first_name\"},{\"text\":\"Last name\",\"for\":\"last_name\"},{\"text\":\"Date of Birth *\",\"for\":\"dob\"},{\"text\":\"Country\",\"for\":\"country\"},{\"text\":\"Postal code\",\"for\":\"postal_code\"},{\"text\":\"House number\",\"for\":\"house_number\"},{\"text\":\"Street\",\"for\":\"street\"},{\"text\":\"City\",\"for\":\"city\"},{\"text\":\"State\",\"for\":\"state\"},{\"text\":\"Phone\",\"for\":\"phone\"},{\"text\":\"Email address\",\"for\":\"email\"},{\"text\":\"Password\",\"for\":\"password\"}]}"
+    },
+    {
+      "turn": 18,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "form input, form select"
+        },
+        "attribute": "placeholder"
+      },
+      "result": "{\"count\":12,\"items\":[{\"value\":\"\",\"placeholder\":\"First name *\"},{\"value\":\"\",\"placeholder\":\"Your last name *\"},{\"value\":\"\",\"placeholder\":\"YYYY-MM-DD\"},{\"value\":\"\",\"placeholder\":null},{\"value\":\"\",\"placeholder\":\"Your Postcode *\"},{\"value\":\"\",\"placeholder\":\"e.g. 42 *\"},{\"value\":\"\",\"placeholder\":\"Your Street *\"},{\"value\":\"\",\"placeholder\":\"Your City *\"},{\"value\":\"\",\"placeholder\":\"Your State *\"},{\"value\":\"\",\"placeholder\":\"Your phone *\"},{\"value\":\"\",\"placeholder\":\"Your email *\"},{\"value\":\"\",\"placeholder\":\"Your password\"}]}"
+    },
+    {
+      "turn": 19,
+      "tool": "screenshot",
+      "input": {
+        "label": "register-form-baseline"
+      },
+      "result": "Saved ET-TS-05-with-bugs-01_04_register-form-baseline.png. The next finding you log will be ET-TS-05-08. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 19,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/auth/register"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/auth/register"
+    },
+    {
+      "turn": 19,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 19,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "form label"
+        },
+        "attribute": "for"
+      },
+      "result": "{\"count\":11,\"items\":[{\"text\":\"First name\",\"for\":\"first_name\"},{\"text\":\"Last name\",\"for\":\"last_name\"},{\"text\":\"Date of birth\",\"for\":\"dob\"},{\"text\":\"Address\",\"for\":\"address\"},{\"text\":\"Postcode\",\"for\":\"postcode\"},{\"text\":\"City\",\"for\":\"city\"},{\"text\":\"Country\",\"for\":\"state\"},{\"text\":\"State\",\"for\":\"country\"},{\"text\":\"Phone\",\"for\":\"phone\"},{\"text\":\"E-mail address\",\"for\":\"email\"},{\"text\":\"Password\",\"for\":\"password\"}]}"
+    },
+    {
+      "turn": 19,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "form input, form select"
+        },
+        "attribute": "id"
+      },
+      "result": "{\"count\":11,\"items\":[{\"value\":\"\",\"id\":\"first_name\"},{\"value\":\"\",\"id\":\"last_name\"},{\"value\":\"\",\"id\":\"dob\"},{\"value\":\"\",\"id\":\"address\"},{\"value\":\"\",\"id\":\"postcode\"},{\"value\":\"\",\"id\":\"city\"},{\"value\":\"\",\"id\":\"state\"},{\"value\":\"\",\"id\":\"country\"},{\"value\":\"\",\"id\":\"phone\"},{\"value\":\"\",\"id\":\"email\"},{\"value\":\"\",\"id\":\"password\"}]}"
+    },
+    {
+      "turn": 20,
+      "tool": "screenshot",
+      "input": {
+        "label": "register-country-state-swapped"
+      },
+      "result": "Saved ET-TS-05-with-bugs-01_05_register-country-state-swapped.png. The next finding you log will be ET-TS-05-08. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 20,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (baseline: label \"Country\" is for the country field, \"State\" for the text field placeholder \"Your State *\")",
+        "area": "Customer registration, https://with-bugs.practicesoftwaretesting.com/#/auth/register",
+        "title": "Register form: \"Country\" and \"State\" labels are swapped (Country label on the state text box, State label on the country list)",
+        "expected": "Each label names its field. Baseline: label \"Country\" for=\"country\" (country select), label \"State\" for=\"state\" (text box, placeholder \"Your State *\").",
+        "actual": "Label \"Country\" for=\"state\" sits on a text box with placeholder \"Your state *\"; label \"State\" for=\"country\" sits on a dropdown listing countries (\"Albania\", \"Åland Islands\", … \"Zimbabwe\"). Screen readers announce the wrong field names.",
+        "oracle": "baseline",
+        "oracle_ref": "normal build /auth/register: \"Country\" for=\"country\", \"State\" for=\"state\"",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/auth/register (logged out)",
+          "Look at the fields labelled \"Country\" and \"State\""
+        ],
+        "evidence": [
+          "ET-TS-05-with-bugs-01_05_register-country-state-swapped.png",
+          "ET-TS-05-with-bugs-01_04_register-form-baseline.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes x2 (snapshot after reload and DOM label read)",
+        "notes": "The with-bugs register form is an older layout (Address/Postcode vs baseline's Street/House number/Postal code), so layout differences other than the swap are not reported. Also no \"*\" on \"Date of birth\" label vs baseline \"Date of Birth *\" — noted only."
+      },
+      "result": "ET-TS-05-08"
+    },
+    {
+      "turn": 21,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Register"
+        }
+      },
+      "result": "Blocked by guardrail: registration submit. Record it as \"stopped before\" and move on.",
+      "error": true
+    },
+    {
+      "turn": 21,
+      "tool": "wait",
+      "input": {
+        "ms": 1000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 21,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test$='-error'], .alert, .invalid-feedback"
+        },
+        "attribute": "data-test"
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 21,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nrequest failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 401: GET https://api.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}"
+    },
+    {
+      "turn": 22,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/account"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/account"
+    },
+    {
+      "turn": 22,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/account"
+    },
+    {
+      "turn": 22,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 22,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Login\" [level=3]\n- textbox \"Your E-mail *\"\n- textbox \"Your password *\"\n- button \"\"\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: \"#/auth/register\"\n  - link \"Forgot your Password?\":\n    - /url: \"#/auth/forgot-password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 23,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/account/profile"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/account/profile"
+    },
+    {
+      "turn": 23,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/account/profile"
+    },
+    {
+      "turn": 23,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 23,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h3, [data-test=nav-sign-in]"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Sign in\"},{\"text\":\"Login\"}]}"
+    },
+    {
+      "turn": 23,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Login\" [level=3]\n- textbox \"Your E-mail *\"\n- textbox \"Your password *\"\n- button \"\"\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: \"#/auth/register\"\n  - link \"Forgot your Password?\":\n    - /url: \"#/auth/forgot-password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 24,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/account/favorites"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/account/favorites"
+    },
+    {
+      "turn": 24,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/account/favorites"
+    },
+    {
+      "turn": 24,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h3, [data-test=nav-sign-in]"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Sign in\"},{\"text\":\"Login\"}]}"
+    },
+    {
+      "turn": 24,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/account/invoices"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/account/invoices"
+    },
+    {
+      "turn": 24,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/account/invoices"
+    },
+    {
+      "turn": 24,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 24,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h3, [data-test=nav-sign-in]"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Sign in\"},{\"text\":\"Login\"}]}"
+    },
+    {
+      "turn": 24,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/account/messages"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/account/messages"
+    },
+    {
+      "turn": 24,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/account/messages"
+    },
+    {
+      "turn": 24,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 24,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Login\" [level=3]\n- textbox \"Your E-mail *\"\n- textbox \"Your password *\"\n- button \"\"\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: \"#/auth/register\"\n  - link \"Forgot your Password?\":\n    - /url: \"#/auth/forgot-password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 25,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Your E-mail *"
+        },
+        "text": "customer@practicesoftwaretesting.com"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 25,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Your password *"
+        },
+        "text": "welcome01"
+      },
+      "result": "Typed."
+    },
+    {
+      "turn": 25,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#email, #password"
+        }
+      },
+      "result": "{\"count\":3,\"items\":[{\"value\":\"customer@practicesoftwaretesting.com\"},{\"text\":\"\"},{\"value\":\"welcome01\"}]}"
+    },
+    {
+      "turn": 26,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Login",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/account"
+    },
+    {
+      "turn": 26,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 26,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/account\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"User Data not found\":\n      - button \"User Data not found\"\n- heading \"My account\" [level=1]\n- paragraph: Here you can manage your profile, favorites and orders.\n- button \" Favorites\"\n- button \" Profile\"\n- button \" Invoices\"\n- button \" Messages\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 27,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 27,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "[data-test=nav-menu], #menu"
+        }
+      },
+      "result": "{\"count\":0,\"items\":[]}"
+    },
+    {
+      "turn": 27,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nrequest failed: GET https://api-with-bugs.practicesoftwaretesting.com/users/refresh (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 500: GET https://api-with-bugs.practicesoftwaretesting.com/users/refresh\nconsole.error: Failed to load resource: the server responded with a status of 500 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nrequest failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nrequest failed: GET https://api-with-bugs.practicesoftwaretesting.com/users/refresh (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nconsole.error: ERROR {message: Unauthorized}\nHTTP 500: GET https://api-with-bugs.practicesoftwaretesting.com/users/refresh\nconsole.error: Failed to load resource: the server responded with a status of 500 ()\nHTTP 401: GET https://api-with-bugs.practicesoftwaretesting.com/users/me\nconsole.error: Failed to load resource: the server responded with a status of 401 ()\nHTTP 500: GET https://api-with-bugs.practicesoftwaretesting.com/users/refresh\nconsole.error: Failed to load resource: the server responded with a status of 500 ()\nrequest failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cg"
+    },
+    {
+      "turn": 27,
+      "tool": "screenshot",
+      "input": {
+        "label": "account-user-data-not-found"
+      },
+      "result": "Saved ET-TS-05-with-bugs-01_06_account-user-data-not-found.png. The next finding you log will be ET-TS-05-09. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 28,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/account"
+    },
+    {
+      "turn": 28,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 28,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "menuitem"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"Home\"},{\"text\":\"Categories\"},{\"text\":\"Contakt\"},{\"text\":\"User Data not found\"}]}"
+    },
+    {
+      "turn": 28,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()"
+    },
+    {
+      "turn": 29,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "Profile"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/account/profile"
+    },
+    {
+      "turn": 29,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 29,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/account/profile\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"User Data not found\":\n      - button \"User Data not found\"\n- heading \"Profile\" [level=2]\n- text: First Name\n- textbox \"First Name\": Doe\n- text: Last Name\n- textbox \"Last Name\": Jane\n- text: Email\n- textbox \"Email\": customer@practicesoftwaretesting.com\n- text: Phone\n- textbox \"Phone\"\n- text: Address\n- textbox \"Address\": Test street 98\n- text: Postcode\n- textbox \"Postcode\"\n- text: City\n- textbox \"City\": City not found\n- text: State\n- textbox \"State\"\n- text: Country\n- textbox \"Country\": Austria\n- button \"Update Profile\"\n- heading \"Password\" [level=2]\n- text: Current Password\n- textbox \"Current Password\"\n- text: New Password\n- textbox \"New Password\"\n- text: Confirm New Password\n- textbox \"Confirm New Password\"\n- button \"Change Password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /u"
+    },
+    {
+      "turn": 30,
+      "tool": "screenshot",
+      "input": {
+        "label": "profile-names-swapped-city"
+      },
+      "result": "Saved ET-TS-05-with-bugs-01_07_profile-names-swapped-city.png. The next finding you log will be ET-TS-05-09. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 30,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (baseline menu shows \"Jane Doe\" after login)",
+        "area": "My account (header user menu), https://with-bugs.practicesoftwaretesting.com/#/account (and all account pages)",
+        "title": "After a successful login the user menu reads \"User Data not found\" instead of the customer name",
+        "expected": "Baseline: after logging in with customer@practicesoftwaretesting.com the user menu shows the name \"Jane Doe\" with My account / My favorites / My profile / My invoices / My messages / Sign out.",
+        "actual": "URL /#/account, H1 \"My account\" (AC-5.3 redirect OK), but the menu button reads \"User Data not found\". Still so after a reload and on /#/account/profile, where the profile data itself loads (email customer@practicesoftwaretesting.com).",
+        "oracle": "baseline",
+        "oracle_ref": "normal build: menu \"Jane Doe\" (reference session ET-TS-05-normal-01)",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/auth/login",
+          "Paste email \"customer@practicesoftwaretesting.com\" and password \"welcome01\"",
+          "Click \"Login\"",
+          "Wait for /#/account; read the right-most menu item"
+        ],
+        "evidence": [
+          "ET-TS-05-with-bugs-01_06_account-user-data-not-found.png",
+          "ET-TS-05-with-bugs-01_07_profile-names-swapped-city.png",
+          "Around login: HTTP 500 GET https://api-with-bugs.practicesoftwaretesting.com/users/refresh; HTTP 401 GET /users/me (pre-login)"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes x2 (after login and after reload); login done only once per guardrail",
+        "notes": "Title of the page stays \"Practice Software Testing - Toolshop - v5.0 with bugs\" on /#/account (baseline \"Overview - …\"); AC-5.3 title \"My account\" is not met on either build, see spec question ET-TS-05-03. 500 on /users/refresh also on baseline (ET-TS-05-02)."
+      },
+      "result": "ET-TS-05-09"
+    },
+    {
+      "turn": 30,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (baseline profile: First name \"Jane\", Last name \"Doe\", City \"Vienna\")",
+        "area": "My profile, https://with-bugs.practicesoftwaretesting.com/#/account/profile",
+        "title": "Profile shows first and last name swapped (First Name \"Doe\", Last Name \"Jane\") and City \"City not found\"",
+        "expected": "Baseline profile of the same account: First name \"Jane\", Last name \"Doe\", Email customer@practicesoftwaretesting.com, Address \"Test street 98\", City \"Vienna\", Country \"Austria\".",
+        "actual": "First Name field \"Doe\", Last Name field \"Jane\", City field \"City not found\". Email \"customer@practicesoftwaretesting.com\", Address \"Test street 98\", Country \"Austria\" match the baseline.",
+        "oracle": "baseline",
+        "oracle_ref": "normal build profile: Jane / Doe / Vienna (reference session ET-TS-05-normal-01)",
+        "steps": [
+          "Log in on https://with-bugs.practicesoftwaretesting.com/#/auth/login with \"customer@practicesoftwaretesting.com\" / \"welcome01\" (once)",
+          "On /#/account click \"Profile\"",
+          "Read First Name, Last Name and City fields"
+        ],
+        "evidence": [
+          "ET-TS-05-with-bugs-01_07_profile-names-swapped-city.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "once only (read-only view; not re-logged-in)",
+        "notes": "The with-bugs build uses its own API (api-with-bugs…), so the stored data could differ [INFERENCE]; \"City not found\" looks like a placeholder text rather than user data, which points to a display defect. Saving the form with these values would corrupt the account, so nothing was clicked. Related ET-TS-05-09 (\"User Data not found\" menu)."
+      },
+      "result": "ET-TS-05-10"
+    },
+    {
+      "turn": 31,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/account/invoices"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/account/invoices"
+    },
+    {
+      "turn": 31,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/account/invoices"
+    },
+    {
+      "turn": 31,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 31,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/account/invoices\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"User Data not found\":\n      - button \"User Data not found\"\n- heading \"Invoices\" [level=1]\n- table:\n  - rowgroup:\n    - row \"Invoice Number Billing Address Invoice Date Total\":\n      - columnheader \"Invoice Number\"\n      - columnheader \"Billing Address\"\n      - columnheader \"Invoice Date\"\n      - columnheader \"Total\"\n  - rowgroup:\n    - row \"INV-2022000002 Test street 123 2026-12-23 07:01:13 $22.66 Details\":\n      - cell \"INV-2022000002\"\n      - cell \"Test street 123\"\n      - cell \"2026-12-23 07:01:13\"\n      - cell \"$22.66\"\n      - cell \"Details\":\n        - link \"Details\":\n          - /url: \"#/account/invoices/7\"\n    - row\n    - row \"INV-2022000001 Test street 123 2026-12-21 07:01:13 $20.14 Details\":\n      - cell \"INV-2022000001\"\n      - cell \"Test street 123\"\n      - cell \"2026-12-21 07:01:13\"\n      - cell \"$20.14\"\n      - cell \"Details\":\n        - link \"Details\":\n          - /url: \"#/account/invoices/6\"\n    - row\n    - row \"INV-2021000002 Test street 123 2021-10-30 22:04:47 $27.11 Details\":\n      - cell \"INV-2021000002\"\n      - cell \"Test street 123\"\n      - cell \"2021-10-30 22:04:47\"\n      - cell \"$27.11\"\n      - cell \"Details\":\n        - link \"Details\":\n          - /url: \"#/account/invoices/5\"\n    - row\n    - row \"INV-2021000001 Test street 123 2021-09-25 22:04:47 $19.24 Details\":\n      - cell \"INV"
+    },
+    {
+      "turn": 32,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"INV-2022000002 Test street 123 2026-12-23 07:01:13 $22.66 Details\",\"class\":null},{\"text\":\"\",\"class\":null},{\"text\":\"INV-2022000001 Test street 123 2026-12-21 07:01:13 $20.14 Details\",\"class\":null},{\"text\":\"\",\"class\":null},{\"text\":\"INV-2021000002 Test street 123 2021-10-30 22:04:47 $27.11 Details\",\"class\":null},{\"text\":\"\",\"class\":null},{\"text\":\"INV-2021000001 Test street 123 2021-09-25 22:04:47 $19.24 Details\",\"class\":null},{\"text\":\"INV-2020000001 Test street 123 2020-07-16 22:04:47 $34.47 Details\",\"class\":null},{\"text\":\"INV-2020000002 Test street 123 2020-03-20 22:04:47 $16.14 Details\",\"class\":null},{\"text\":\"INV-2019000001 Test street 123 2019-04-05 22:04:47 $34.04 Details\",\"class\":null}]}"
+    },
+    {
+      "turn": 32,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "link",
+          "name": "Details",
+          "nth": 0
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/account/invoices/7"
+    },
+    {
+      "turn": 32,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 32,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/account/invoices/7\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"User Data not found\":\n      - button \"User Data not found\"\n- heading \"General Information\" [level=3]\n- text: Invoice Number\n- textbox: INV-2022000002\n- text: Invoice Date\n- textbox \"Invoice Number Invoice Date\": 2026-12-23 07:01:13\n- text: Total\n- textbox \"Total\": $ 22.66\n- heading \"Billing Address\" [level=3]\n- text: Address\n- textbox \"Address\": undefined\n- text: Postcode\n- textbox \"Postcode\": undefined\n- text: City\n- textbox \"City\": The Netherlands\n- text: State\n- textbox \"State\": undefined\n- text: Country\n- textbox \"Country\": Utrecht\n- heading \"Payment Information\" [level=3]\n- text: Payment Method\n- textbox \"Payment Method\": Method not found\n- text: Account Name\n- textbox \"Account Name\": Tester\n- text: Account Number\n- textbox \"Account Number\": 09876543ABC\n- heading \"Products\" [level=3]\n- table:\n  - rowgroup:\n    - row \"Quantity Product Price Total\":\n      - columnheader \"Quantity\"\n      - columnheader \"Product\"\n      - columnheader \"Price\"\n      - columnheader \"Total\"\n  - rowgroup:\n    - row \"1 Combination Pliers $14.15 $14.15\":\n      - cell \"1\"\n      - cell \"Combination Pliers\"\n      - cell \"$14.15\"\n      - cell \"$14.15\"\n    - row \"1 Open-end Spanners (Set) $8.51 $8.51\":\n      - cell \"1\"\n      - cell \"Open-end Spanners (Set)\"\n      - cell \"$8.51\"\n      - cell \"$8.51\"\n- contentinfo:\n  - text: Lea"
+    },
+    {
+      "turn": 33,
+      "tool": "screenshot",
+      "input": {
+        "label": "invoice-7-detail",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-05-with-bugs-01_08_invoice-7-detail.png. The next finding you log will be ET-TS-05-11. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 33,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/account/invoices/1"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/account/invoices/1"
+    },
+    {
+      "turn": 33,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/account/invoices/1"
+    },
+    {
+      "turn": 33,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 33,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "input, table tbody tr"
+        }
+      },
+      "result": "{\"count\":14,\"items\":[{\"value\":\"INV-2019000001\"},{\"value\":\"2019-04-05 22:04:47\"},{\"value\":\"$ 34.04\"},{\"value\":\"undefined\"},{\"value\":\"undefined\"},{\"value\":\"The Netherlands\"},{\"value\":\"undefined\"},{\"value\":\"Utrecht\"},{\"value\":\"Method not found\"},{\"value\":\"Tester\"},{\"value\":\"09876543ABC\"},{\"text\":\"1 Bolt Cutters $8.41 $8.41\"},{\"text\":\"1 Combination Pliers $14.15 $14.15\"},{\"text\":\"1 Claw Hammer $11.48 $11.48\"}]}"
+    },
+    {
+      "turn": 34,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (baseline invoice detail shows a full billing address, e.g. \"Marvin-Krenn-Gasse 1010 Mittersill Vorarlberg AT\")",
+        "area": "Invoice detail, https://with-bugs.practicesoftwaretesting.com/#/account/invoices/7 (also /#/account/invoices/1)",
+        "title": "Invoice detail billing address shows \"undefined\" for Address/Postcode/State and City/Country swapped (\"The Netherlands\" / \"Utrecht\")",
+        "expected": "Billing address fields show the invoice's address; list and detail agree (invoice list shows Billing Address \"Test street 123\"). Baseline detail shows every address field filled with the right value.",
+        "actual": "Invoice INV-2022000002: Address \"undefined\", Postcode \"undefined\", City \"The Netherlands\", State \"undefined\", Country \"Utrecht\". Same on INV-2019000001 (/#/account/invoices/1). The list row for the same invoice shows \"Test street 123\".",
+        "oracle": "self-consistency",
+        "oracle_ref": "Invoice list Billing Address \"Test street 123\"; baseline detail shows a full address",
+        "steps": [
+          "Log in on https://with-bugs.practicesoftwaretesting.com/#/auth/login with \"customer@practicesoftwaretesting.com\" / \"welcome01\"",
+          "Open /#/account/invoices",
+          "Click \"Details\" on INV-2022000002",
+          "Read the Billing Address section"
+        ],
+        "evidence": [
+          "ET-TS-05-with-bugs-01_08_invoice-7-detail.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Major",
+        "reproduced": "yes x2 (invoices 7 and 1)",
+        "notes": "Same family as ET-TS-05-10 (swapped/placeholder fields on profile). Totals are correct: 14.15 + 8.51 = 22.66; 8.41 + 14.15 + 11.48 = 34.04. Total formatted \"$ 22.66\" as on baseline (ET-TS-05-05). The Invoice Date input's accessible name is \"Invoice Number Invoice Date\" and the Invoice Number input has no name (label wiring), noted only."
+      },
+      "result": "ET-TS-05-11"
+    },
+    {
+      "turn": 34,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; not on baseline (baseline invoice shows \"Cash on Delivery\")",
+        "area": "Invoice detail, https://with-bugs.practicesoftwaretesting.com/#/account/invoices/7",
+        "title": "Invoice detail Payment Method shows \"Method not found\"",
+        "expected": "Payment Method shows the method used (baseline invoice: \"Cash on Delivery\").",
+        "actual": "Payment Method \"Method not found\", while Account Name \"Tester\" and Account Number \"09876543ABC\" are filled (i.e. a bank-transfer-type payment exists).",
+        "oracle": "baseline",
+        "oracle_ref": "normal build invoice detail Payment Method \"Cash on Delivery\"",
+        "steps": [
+          "Log in on https://with-bugs.practicesoftwaretesting.com/#/auth/login with \"customer@practicesoftwaretesting.com\" / \"welcome01\"",
+          "Open /#/account/invoices, click \"Details\" on INV-2022000002",
+          "Read Payment Information"
+        ],
+        "evidence": [
+          "ET-TS-05-with-bugs-01_08_invoice-7-detail.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes x2 (invoices 7 and 1)",
+        "notes": "Related ET-TS-05-11. Invoice data on this build is its own seed set, so the method value itself may differ [INFERENCE]; the \"not found\" text is a lookup/display failure."
+      },
+      "result": "ET-TS-05-12"
+    },
+    {
+      "turn": 35,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/account/favorites"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/account/favorites"
+    },
+    {
+      "turn": 35,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/account/favorites"
+    },
+    {
+      "turn": 35,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 35,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/account/favorites\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"User Data not found\":\n      - button \"User Data not found\"\n- heading \"Favorites\" [level=1]\n- img \"Combination Pliers\"\n- heading \"Combination Pliers\" [level=5]\n- paragraph: Versatile combination pliers designed for gripping, bending, and cutting wire with ease. Featuring chrome vanadium steel construction with induction-hardened cutting edges, these pliers deliver excellent grip and leverage for a wide range of tasks. T...\n- button \"\"\n- img \"Slip Joint Pliers\"\n- heading \"Slip Joint Pliers\" [level=5]\n- paragraph: Adjustable slip joint pliers that feature a two-position pivot mechanism for switching between regular and wide jaw openings to accommodate different fastener sizes. The PVC-coated handles offer a comfortable, non-slip grip while the precisely machin...\n- button \"\"\n- img \"Belt Sander\"\n- heading \"Belt Sander\" [level=5]\n- paragraph: Powerful 800W belt sander engineered for aggressive material removal on large flat surfaces including tabletops, doors, hardwood flooring, and timber decking. The 76x533mm sanding belt travels at an impressive 380 meters per minute, enabling rapid st...\n- button \"\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Sp"
+    },
+    {
+      "turn": 36,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/account/messages"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/account/messages"
+    },
+    {
+      "turn": 36,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/account/messages"
+    },
+    {
+      "turn": 36,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 36,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, p, table tr, .alert"
+        }
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"Messages\"},{\"text\":\"This is a DEMO application, used for software testing training purpose. | Banner photo by Barn Images on Unsplash.\"}]}"
+    },
+    {
+      "turn": 36,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "User Data not found"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/account/messages"
+    },
+    {
+      "turn": 36,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": ".dropdown-menu a, .dropdown-menu button"
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":11,\"items\":[{\"text\":\"Hand Tools\",\"href\":\"#/category/hand-tools\"},{\"text\":\"Power Tools\",\"href\":\"#/category/power-tools\"},{\"text\":\"UNDEFINED\",\"href\":\"#/category/undefined\"},{\"text\":\"Chainsaws\",\"href\":\"#/chainsaws\"},{\"text\":\"Rentals\",\"href\":\"#/rentals\"},{\"text\":\"My account\",\"href\":\"#/account\"},{\"text\":\"My favorites\",\"href\":\"#/account/favorites\"},{\"text\":\"My profile\",\"href\":\"#/account/profile\"},{\"text\":\"My invoices\",\"href\":\"#/account/invoices\"},{\"text\":\"My messages\",\"href\":\"#/account/messages\"},{\"text\":\"Sign out\",\"href\":null}]}"
+    },
+    {
+      "turn": 37,
+      "tool": "press_key",
+      "input": {
+        "key": "Escape"
+      },
+      "result": "Pressed Escape. Focus: a#user-menu \"User Data not found\". URL: https://with-bugs.practicesoftwaretesting.com/#/account/messages"
+    },
+    {
+      "turn": 37,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 37,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "app-messages, app-messages *"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"Messages There are no messages yet. Navigate to the contact form and fill out the form.\"},{\"text\":\"Messages\"},{\"text\":\"There are no messages yet. Navigate to the contact form and fill out the form.\"},{\"text\":\"contact form\"}]}"
+    },
+    {
+      "turn": 38,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "contact form",
+          "exact": true
+        },
+        "attribute": "href"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"contact form\",\"href\":\"#/contact\"}]}"
+    },
+    {
+      "turn": 39,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/account/invoices"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/account/invoices"
+    },
+    {
+      "turn": 39,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/account/invoices"
+    },
+    {
+      "turn": 39,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 39,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "table tbody tr"
+        },
+        "attribute": "innerHTML"
+      },
+      "result": "{\"count\":10,\"items\":[{\"text\":\"INV-2022000002 Test street 123 2026-12-23 07:01:13 $22.66 Details\",\"innerHTML\":null},{\"text\":\"\",\"innerHTML\":null},{\"text\":\"INV-2022000001 Test street 123 2026-12-21 07:01:13 $20.14 Details\",\"innerHTML\":null},{\"text\":\"\",\"innerHTML\":null},{\"text\":\"INV-2021000002 Test street 123 2021-10-30 22:04:47 $27.11 Details\",\"innerHTML\":null},{\"text\":\"\",\"innerHTML\":null},{\"text\":\"INV-2021000001 Test street 123 2021-09-25 22:04:47 $19.24 Details\",\"innerHTML\":null},{\"text\":\"INV-2020000001 Test street 123 2020-07-16 22:04:47 $34.47 Details\",\"innerHTML\":null},{\"text\":\"INV-2020000002 Test street 123 2020-03-20 22:04:47 $16.14 Details\",\"innerHTML\":null},{\"text\":\"INV-2019000001 Test street 123 2019-04-05 22:04:47 $34.04 Details\",\"innerHTML\":null}]}"
+    },
+    {
+      "turn": 40,
+      "tool": "screenshot",
+      "input": {
+        "label": "invoices-list-empty-rows",
+        "full_page": true
+      },
+      "result": "Saved ET-TS-05-with-bugs-01_09_invoices-list-empty-rows.png. The next finding you log will be ET-TS-05-13. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 40,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; baseline not checked (only one shared-account login allowed; reference notes list no empty rows)",
+        "area": "Invoices list, https://with-bugs.practicesoftwaretesting.com/#/account/invoices",
+        "title": "Invoices table contains 3 empty rows between invoice rows",
+        "expected": "Each table row is one invoice; no blank rows (general / self-consistency).",
+        "actual": "tbody has 10 rows: 7 invoice rows and 3 rows with no text, after INV-2022000002, INV-2022000001 and INV-2021000002. Order: INV-2022000002 (2026-12-23, $22.66), [empty], INV-2022000001 (2026-12-21, $20.14), [empty], INV-2021000002 ($27.11), [empty], INV-2021000001 ($19.24), INV-2020000001 ($34.47), INV-2020000002 ($16.14), INV-2019000001 ($34.04).",
+        "oracle": "general",
+        "oracle_ref": "",
+        "steps": [
+          "Log in on https://with-bugs.practicesoftwaretesting.com/#/auth/login with \"customer@practicesoftwaretesting.com\" / \"welcome01\"",
+          "Open /#/account/invoices",
+          "Look at the table rows"
+        ],
+        "evidence": [
+          "ET-TS-05-with-bugs-01_09_invoices-list-empty-rows.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes x2 (first view and after reload)",
+        "notes": "Whether the blank rows are invoices that failed to render (data missing) or plain layout rows is unknown [INFERENCE]. No pagination shown (baseline had 13 pages; data set differs per build)."
+      },
+      "result": "ET-TS-05-13"
+    },
+    {
+      "turn": 41,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "User Data not found"
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/account/invoices"
+    },
+    {
+      "turn": 41,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "text",
+          "value": "Sign out",
+          "exact": true
+        }
+      },
+      "result": "Clicked. URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+    },
+    {
+      "turn": 41,
+      "tool": "wait",
+      "input": {
+        "ms": 2000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 41,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "menuitem"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"Home\"},{\"text\":\"Categories\"},{\"text\":\"Contakt\"},{\"text\":\"Sign in\"}]}"
+    },
+    {
+      "turn": 42,
+      "tool": "go_back",
+      "input": {},
+      "result": "Went back. URL: https://with-bugs.practicesoftwaretesting.com/#/account/invoices"
+    },
+    {
+      "turn": 42,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 42,
+      "tool": "snapshot",
+      "input": {},
+      "result": "URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login\nTitle: Practice Software Testing - Toolshop - v5.0 with bugs\n- text: View the\n- link \"Documentation\":\n  - /url: https://testsmith-io.github.io/practice-software-testing/#/\n- text: for this application. 🐛 Bug Hunting Mode - Find & Report Bugs!\n- button \"Bug Hunting Guide\"\n- navigation:\n  - link \"Practice Software Testing - Toolshop\":\n    - /url: /\n    - img\n  - menubar \"Main menu\":\n    - menuitem \"Home\":\n      - link \"Home\":\n        - /url: \"#/contact\"\n    - menuitem \"Categories\":\n      - button \"Categories\"\n    - menuitem \"Contakt\":\n      - link \"Contakt\":\n        - /url: \"#/contact\"\n    - menuitem \"Sign in\":\n      - link \"Sign in\":\n        - /url: \"#/auth/login\"\n- heading \"Login\" [level=3]\n- textbox \"Your E-mail *\"\n- textbox \"Your password *\"\n- button \"\"\n- button \"Login\"\n- paragraph:\n  - text: Not yet an account?\n  - link \"Register your account\":\n    - /url: \"#/auth/register\"\n  - link \"Forgot your Password?\":\n    - /url: \"#/auth/forgot-password\"\n- contentinfo:\n  - text: Learn & Explore\n  - link \"Learn Test Automation Hands-on courses for Playwright, Robot Framework, APIs and more\":\n    - /url: https://onlinecourses.testsmith.io\n  - link \"API Spector Open-source API testing, mocking and contract testing\":\n    - /url: https://api-spector.dev\n  - link \"GitHub Source code, issues and contributions\":\n    - /url: https://github.com/testsmith-io/practice-software-testing\n  - paragraph:\n    - text: This is a DEMO application, used for software testing training purpose. | Banner photo by\n    - link \"Barn Images\":\n      - /url: https://unsplash.com/@barnimages\n    - text: \"on\"\n    - link \"Unsplash\":\n      - /url: https://unsplash.com/photos/t5YUoHW6zRo\n    - text: .\n- button \"Open chat\":\n  - img"
+    },
+    {
+      "turn": 43,
+      "tool": "navigate",
+      "input": {
+        "path": "https://with-bugs.practicesoftwaretesting.com/#/account/invoices/7"
+      },
+      "result": "Now at https://with-bugs.practicesoftwaretesting.com/#/account/invoices/7"
+    },
+    {
+      "turn": 43,
+      "tool": "reload",
+      "input": {},
+      "result": "Reloaded. URL: https://with-bugs.practicesoftwaretesting.com/#/account/invoices/7"
+    },
+    {
+      "turn": 43,
+      "tool": "wait",
+      "input": {
+        "ms": 3000
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 43,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "h1, h3, input"
+        }
+      },
+      "result": "{\"count\":4,\"items\":[{\"text\":\"Login\"},{\"value\":\"\"},{\"value\":\"\"},{\"value\":\"Login\"}]}"
+    },
+    {
+      "turn": 43,
+      "tool": "console_errors",
+      "input": {},
+      "result": "request failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nrequest failed: GET https://api-with-bugs.practicesoftwaretesting.com/invoices?page=1 (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nconsole.error: ERROR TypeError: Cannot read properties of undefined (reading 'invoice_date')\n    at template (https://with-bugs.practicesoftwaretesting.com/chunk-UYZXHEB2.js:2:9682)\n    at av (https://with-bugs.practicesoftwaretesting.com/chunk-T2DMJ3NQ.js:7:39700)\n    at U_ (https://with-bugs.practicesoftwaretest\nconsole.error: ERROR TypeError: Cannot read properties of undefined (reading 'invoice_date')\n    at template (https://with-bugs.practicesoftwaretesting.com/chunk-UYZXHEB2.js:2:9682)\n    at av (https://with-bugs.practicesoftwaretesting.com/chunk-T2DMJ3NQ.js:7:39700)\n    at U_ (https://with-bugs.practicesoftwaretest\nrequest failed: POST https://with-bugs.practicesoftwaretesting.com/cdn-cgi/rum? (net::ERR_ABORTED)\nHTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\nconsole.error: Failed to load resource: the server responded with a status of 404 ()\nconsole.error: ERROR TypeError: Cannot read properties of undefined (reading 'invoice_date')\n    at template (https://with-bugs.practicesoftwaretesting.com/chunk-UYZXHEB2.js:2:9682)\n    at av (https://with-bugs.practicesoftwaretesting.com/chunk-T2DMJ3NQ.js:7:39700)\n    at U_ (https://with-bugs.practicesoftwaretest\nconsole.error: ERROR TypeError: Cannot read properties of undefined (reading 'invoice_date')\n    at template (https://with-bugs.practicesoftwaretesting.com/chunk-UYZXHEB2.js:2:9682)\n    at av (https://with-bugs.practicesoftwaretesting.com/chunk-T2DMJ3NQ.js:7:39700)\n    at U_ (https://with-bugs.practicesoftwaretest\nconsole.error: ERROR TypeError: Cannot read properties of undefined (reading 'invoice_date')\n    at template (https://wit"
+    },
+    {
+      "turn": 44,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "img"
+        },
+        "attribute": "src"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"src\":\"broken.png\"}]}"
+    },
+    {
+      "turn": 45,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "img"
+        },
+        "attribute": "alt"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"alt\":null}]}"
+    },
+    {
+      "turn": 45,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "img"
+        },
+        "attribute": "class"
+      },
+      "result": "{\"count\":1,\"items\":[{\"text\":\"\",\"class\":null}]}"
+    },
+    {
+      "turn": 46,
+      "tool": "screenshot",
+      "input": {
+        "label": "login-page-logo-broken"
+      },
+      "result": "Saved ET-TS-05-with-bugs-01_10_login-page-logo-broken.png. The next finding you log will be ET-TS-05-14. (Images are not shown to you in this charter; read the page with snapshot/read instead.)"
+    },
+    {
+      "turn": 46,
+      "tool": "log_finding",
+      "input": {
+        "variant": "with-bugs build; baseline not checked side by side in this session (reference notes show no broken.png error on the normal build)",
+        "area": "Header logo on every page incl. Login, https://with-bugs.practicesoftwaretesting.com/#/auth/login",
+        "title": "Header logo image points to \"broken.png\" (HTTP 404) and has no alt text",
+        "expected": "The site logo loads and has a text alternative (general; guide §8 \"image alt text\").",
+        "actual": "The only img on the login page (inside link \"Practice Software Testing - Toolshop\") has src=\"broken.png\", alt missing. Every page load logs \"HTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png\".",
+        "oracle": "general",
+        "oracle_ref": "",
+        "steps": [
+          "Open https://with-bugs.practicesoftwaretesting.com/#/auth/login",
+          "Look at the header logo; check the console/network"
+        ],
+        "evidence": [
+          "ET-TS-05-with-bugs-01_10_login-page-logo-broken.png",
+          "HTTP 404: GET https://with-bugs.practicesoftwaretesting.com/broken.png"
+        ],
+        "classification": "defect candidate",
+        "severity": "Minor",
+        "reproduced": "yes, on every page load in this session",
+        "notes": "Site-wide, found from the console while on auth pages; other header issues seen but out of this charter's scope: menu \"Contakt\" (typo), \"Home\" link goes to #/contact, sort heading \"Sorth\", search button \"Serch\", Categories item \"UNDEFINED\" — suggested for a navigation/menu charter."
+      },
+      "result": "ET-TS-05-14"
+    },
+    {
+      "turn": 47,
+      "tool": "fill",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Your password *"
+        },
+        "text": "x"
+      },
+      "result": "Blocked by guardrail: a password other than the published one on Toolshop (the shared account locks). Record it as \"stopped before\" and move on.",
+      "error": true
+    },
+    {
+      "turn": 47,
+      "tool": "click",
+      "input": {
+        "target": {
+          "by": "role",
+          "value": "button",
+          "name": "",
+          "exact": true
+        }
+      },
+      "result": "No element matches the target. Take a snapshot and check the role and name.",
+      "error": true
+    },
+    {
+      "turn": 47,
+      "tool": "read",
+      "input": {
+        "target": {
+          "by": "css",
+          "value": "#password"
+        },
+        "attribute": "type"
+      },
+      "result": "{\"count\":2,\"items\":[{\"text\":\"\",\"type\":null},{\"value\":\"\",\"type\":\"password\"}]}"
+    },
+    {
+      "turn": 47,
+      "tool": "press_key",
+      "input": {
+        "key": "Enter",
+        "target": {
+          "by": "role",
+          "value": "textbox",
+          "name": "Your password *"
+        }
+      },
+      "result": "Pressed Enter. Focus: input#password \"Your password *\". URL: https://with-bugs.practicesoftwaretesting.com/#/auth/login"
+    },
+    {
+      "turn": 47,
+      "tool": "wait",
+      "input": {
+        "ms": 1500
+      },
+      "result": "Waited."
+    },
+    {
+      "turn": 48,
+      "tool": "end_session",
+      "input": {
+        "notes": [
+          "Build: with-bugs https://with-bugs.practicesoftwaretesting.com; baseline normal used for side-by-side on /auth/register. About 4.3 of 35 min used; the session ended early when the harness stopped it (see last note).",
+          "Hash routes opened with navigate did not render until a reload (harness/hash-routing effect, not reported).",
+          "Login empty fields (/#/auth/login): no 'Email is required'/'Password is required'; only 'Invalid email or password' (data-test login-error) and POST /users/login 401 -> ET-TS-05-06 (AC-5.1). Same for email 'qa' + empty password: no 'Email format is invalid', request sent, 'Invalid email or password' (part of ET-TS-05-06).",
+          "Unregistered qa-unregistered-20261224@example.com + welcome01: 'Invalid email or password', stays on /#/auth/login. AC-5.2 OK.",
+          "Forgot password: empty and 'qa@' both show alert 'Your password is successfully updated!' -> ET-TS-05-07.",
+          "Register (/#/auth/register): label 'Country' for=state (text box 'Your state *'), label 'State' for=country (country list) -> ET-TS-05-08. Older form layout than the baseline (Address/Postcode vs Street/House number/Postal code). Empty submit was blocked by the harness.",
+          "Logged out, direct /#/account, /profile, /favorites, /invoices, /messages: all redirect to /#/auth/login.",
+          "One login customer@practicesoftwaretesting.com / welcome01 (values read back before the click): went to /#/account, H1 'My account', document title unchanged 'Practice Software Testing - Toolshop - v5.0 with bugs' (AC-5.3 title wording is already spec question ET-TS-05-03). Menu shows 'User Data not found' -> ET-TS-05-09.",
+          "Profile: First Name 'Doe', Last Name 'Jane', City 'City not found', Address 'Test street 98', Country 'Austria' -> ET-TS-05-10. Nothing edited.",
+          "Invoices list: 7 invoices (INV-2022000002 $22.66 ... INV-2019000001 $34.04) plus 3 empty rows -> ET-TS-05-13. Detail /#/account/invoices/7 and /1: Address/Postcode/State 'undefined', City 'The Netherlands', Country 'Utrecht' -> ET-TS-05-11; Payment Method 'Method not found' -> ET-TS-05-12. Line totals add up correctly (22.66, 34.04). Total shown as '$ 22.66' (same as baseline ET-TS-05-05).",
+          "Favorites: Combination Pliers, Slip Joint Pliers, Belt Sander (same as baseline). Messages: 'There are no messages yet. Navigate to the contact form and fill out the form.', link #/contact.",
+          "User menu items: My account, My favorites, My profile, My invoices, My messages, Sign out. The Categories dropdown has an item 'UNDEFINED' (#/category/undefined), outside this charter.",
+          "Sign out from invoices goes to /#/auth/login with menu 'Sign in'. Back button: URL /#/account/invoices but the login page is shown. Direct /#/account/invoices/7 logged out redirects to login. Console showed a transient TypeError \"Cannot read properties of undefined (reading 'invoice_date')\" during the invoice-detail/logout navigation (noted only).",
+          "Header logo img src='broken.png' gives 404 on every page, with no alt -> ET-TS-05-14.",
+          "END: I tried to type 'x' in the password field to test the only-password case, and the harness blocked it. The Enter that followed submitted the login form, which was still empty from the logout redirect. The email field was empty, so the shared account's credentials were not sent [INFERENCE from the preceding read: #password value ''; the email field was empty after the redirect]. The harness treated the resulting POST /users/login 401 as a failed shared-account login and stopped the session (§7). No lock message was seen. The human QA should check whether the harness should count this case."
+        ],
+        "looked_solid": [
+          "AC-5.2 unregistered email: message 'Invalid email or password', stays on login page",
+          "AC-5.3 redirect to /#/account with H1 'My account' after valid login",
+          "Logged-out access control on /account, /account/profile, /account/favorites, /account/invoices, /account/messages and an invoice detail URL",
+          "Logout: menu reverts to 'Sign in'; back button does not show account data",
+          "Invoice detail line totals = invoice total (INV-2022000002 22.66; INV-2019000001 34.04)",
+          "Favorites and Messages pages match the baseline"
+        ],
+        "not_explored": [
+          "Login with email only / password only and show-password toggle: the session was stopped by the harness during this step",
+          "Register form validation messages: the empty submit was blocked by the harness",
+          "Keyboard-only path through login and accessible names on the with-bugs login form (the eye button shows as unnamed button \"\", as on the baseline ET-TS-05-04)",
+          "Paired baseline screenshots for the logged-in pages (only one shared-account login allowed per session)"
+        ],
+        "stopped_before": [
+          "Submitting the register form with empty values (blocked by the harness guardrail 'registration submit')",
+          "Typing a non-published password 'x' into the login password field (blocked by the harness)",
+          "Opening invoice IDs not listed for this account (e.g. /#/account/invoices/8): it could show other users' data (§4.1.3)",
+          "Clicking 'Update Profile', 'Change Password' and the favorites delete buttons (would change account data)",
+          "All further logged-in work after the harness stop (§7)"
+        ],
+        "next_sessions": [
+          "ET-TS-05 resume on with-bugs: single-field login cases, show-password toggle, keyboard path. Avoid the Enter-on-empty-form step that the harness counts as a failed shared login",
+          "Navigation/menu charter on with-bugs: 'Home' links to #/contact, 'Contakt' typo, Categories 'UNDEFINED', 'Sorth'/'Serch' labels",
+          "Register form validation on both builds, if the harness can allow an empty-value submit (no valid data)",
+          "Profile/invoice data display on with-bugs: compare with the API values to tell display defects from seed data"
+        ],
+        "confidence": "Medium"
+      },
+      "result": "ended"
+    }
+  ]
+}

@@ -5,7 +5,8 @@ import path from 'path';
 import { REALWORLD, SAUCEDEMO_PASSWORD, TOOLSHOP, TOOLSHOP_CUSTOMER } from '../utils/env';
 import { APP_INFO, loadCharters, loadGuideSummary, loadStories, type Charter, type EtApp } from './et-charters';
 import { ET_TRANSCRIPTS, findingIds, latest, loadStore, nextRun, referenceNotes, saveSession, type StoredSession } from './et-report';
-import { runSession } from './et-runner';
+import { runSession as runSessionSdk } from './et-runner';
+import { runSessionCli } from './et-runner-cli';
 
 /**
  * Agent exploratory sessions — one test per charter x variant (project).
@@ -15,11 +16,13 @@ import { runSession } from './et-runner';
  * Run:  npm run et:saucedemo -- --project=problem_user -g "ET-SD-01"
  *       npm run et:toolshop -- -g "\[P1\]"              (P1 charters only)
  *       npm run et:adhoc:saucedemo -- --project=error_user   (ad-hoc control session, no charter)
- * Settings: ET_BASELINE=rerun (run the baseline again even if one exists), ET_IMAGES=layout|all|none (default layout),
+ * Settings: ET_DRIVER=cli (run the model through the Claude Code CLI login, no API key),
+ *           ET_BASELINE=rerun (run the baseline again even if one exists), ET_IMAGES=layout|all|none (default layout),
  *           ET_ADHOC_MIN (ad-hoc time-box, default 20), plus the runner settings in et-runner.ts.
  */
 const app = (process.env.AGENT_SUITE || 'saucedemo') as EtApp;
 if (!APP_INFO[app]) throw new Error('AGENT_SUITE must be saucedemo, toolshop or realworld');
+const runSession = process.env.ET_DRIVER === 'cli' ? runSessionCli : runSessionSdk;
 const adhoc = process.env.ET_MODE === 'adhoc';
 const info = APP_INFO[app];
 
